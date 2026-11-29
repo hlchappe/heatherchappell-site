@@ -1,5 +1,5 @@
 # 12 Decision Log
-Version 1.1 draft · November 25, 2026 · Owner: Lena Marsh, Documentation Specialist, Process and Governance
+Version 1.2 draft · November 28, 2026 · Owner: Lena Marsh, Documentation Specialist, Process and Governance
 Status: DRAFT for Heather's review
 **Who this is for:** Anyone designing, producing or checking a SIDE EYE issue, and anyone changing these standards.
 **Use it when:** Two sources disagree, you need to know whether a rule is Heather's own call, or you are adding a decision after Heather says yes.
@@ -118,8 +118,9 @@ Docs are named by number in the "Applied in" column. The full titles are in the 
 | D-053 | 2026-11-24 | SIDE EYE Bucks stay clearly unlike U.S. money (no U.S. portraits, seals, serial numbers, Treasury wording, note size or green; NOT LEGAL TENDER on the face). If the design gets close, they become a download only. | 00 Issue Hub, SE-V02 The Money Is Fake Issue | Yes | 03 |
 | D-054 | 2026-11-24 | Vol. 1's known corrections go public. Where they print is still open. | side-eye-magazine-writing session, Nov 24, 2026 | Yes | 03 |
 | D-055 | In the hub as read 2026-11-24 | No host last name, phone, email or location in any file name or anything public. | Brand Standards hub, Privacy | Yes (via hub) | 09, 10 |
-| D-056 | Existing Drive practice | Drive titles: the live version ends "(CURRENT)"; a retired one is renamed `SUPERSEDED – <old title> (use v<N>)` and moved to the archive folder. | Drive titles as of Nov 24, 2026; 09 | No (existing practice) | 00, 01, 09, 10, 11 |
+| D-056 | Existing Drive practice | Drive titles: the live version ends "(CURRENT)"; a retired one is renamed `SUPERSEDED – <old title> (use v<N>)` and moved to the archive folder. Replaced by D-059 on 2026-11-28. | Drive titles as of Nov 24, 2026; 09 | No (existing practice) | 00, 01, 09, 10, 11 |
 | D-057 | 2026-11-24 | Issue code `SE-V<vol>` with two digits starts every art and layout file name. `-final` goes only on files uploaded to KDP. | 09 File Naming, Folders and Handoff Specs | No (team standard) | 01, 07, 09, 11 |
+| D-059 | 2026-11-27 | Archiving follows the Brand Standards hub, section 13: Drive or it isn't saved; save as you go; save the full file, not a summary; never overwrite or delete; leave a README. A replaced file gets SUPERSEDED at the end of its title and a "Replaced by" link, and moves to the issue's _Archive. Each issue's art and layout work keeps a README and a newest-first decision log. | Heather, November 27, 2026 ("We should always be able to dip back into a topic where we left off"); Brand Standards hub, section 13 (v1.2) | Yes | 09 (section 7); 00, 01, 10, 11 to follow |
 
 ---
 
@@ -141,6 +142,7 @@ Only the process owner (the Documentation Specialist for Process and Governance)
 
 ## Sources this is built on
 
+- SIDE EYE Brand Standards hub, section 13 Working with AI and archiving (v1.2, November 27, 2026)
 - SIDE EYE Brand Standards hub, section 11 Midjourney (standards as of November 25, 2026)
 - SIDE EYE Brand Standards hub (Decision log; The golden rules; What always needs Heather's yes; How a feature gets made; Image rights; People in pictures; The magazine; Print spec; Privacy; Logo)
 - SIDE EYE Design System v3: Neon Zine Print
@@ -159,3 +161,7 @@ Only the process owner (the Documentation Specialist for Process and Governance)
 ## Changes in 1.1
 
 - New D-058: the hub's section 11 Midjourney V8.2 rules. D-029 is replaced; D-012 is narrowed for living people.
+
+## Changes in 1.2
+
+- New D-059: archiving follows the hub's section 13, Heather's call on November 27, 2026. D-056 is replaced. 09 File Naming, Folders and Handoff Specs v1.1 applies it; 00, 01, 10 and 11 still describe the old Drive title practice and follow 09 and section 13 where they differ.

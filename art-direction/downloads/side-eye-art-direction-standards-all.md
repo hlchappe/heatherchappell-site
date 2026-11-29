@@ -1,6 +1,6 @@
 # SIDE EYE Art Direction Standards (all documents)
 
-Version 1.1 draft · November 25, 2026. One file for loading into an AI agent. Brand rules live in the SIDE EYE Brand Standards hub, which wins on logo, color and brand.
+Version 1.1 draft · November 28, 2026. One file for loading into an AI agent. Brand rules live in the SIDE EYE Brand Standards hub, which wins on logo, color and brand.
 
 
 ---
@@ -5199,8 +5199,9 @@ Who passes each gate follows 01 Issue Design Process: From Brief to Print-Ready 
 ---
 
 # 09 File Naming, Folders and Handoff Specs
-Version 1.0 draft · November 24, 2026 · Owner: Wren Hale, Onboarding and Handoff
+Version 1.1 draft · November 27, 2026 · Owner: Wren Hale, Onboarding and Handoff
 Status: DRAFT for Heather's review
+What changed in v1.1: new section 7, Archiving and picking work back up, which points to the Brand Standards hub, section 13 (Working with AI and archiving), and adds art and layout rules. Rules 3 and 4 below, the _Archive row, and the Replaced docs row now follow section 13. Where this document and section 13 differ, section 13 wins.
 **Who this is for:** Everyone who saves, names, delivers or receives a SIDE EYE issue file: designers, illustrators, AI agents, print vendors and the art director.
 **Use it when:** You create a folder, save or rename a file, deliver work, or hand an issue to someone else.
 **Related:** 01 Issue Design Process: From Brief to Print-Ready Files; 05 Art and Illustration Direction (with Midjourney Prompt Standards); 06 Imagery Sourcing, Rights and Credits; 07 Print Production and Prepress (Amazon KDP); 08 Quality Checklists; 11 Templates (issue brief, flatplan, art-direction doc, handoff note); Design System v2 Addendum A: KDP Production Spec, 8.5 x 11; SIDE EYE Brand Standards (section Logo)
@@ -5211,8 +5212,8 @@ Status: DRAFT for Heather's review
 
 1. **Save it in the issue's folder tree,** in the stage folder it belongs to. Nothing lives on a desktop or in a personal folder.
 2. **Name it by the pattern in this doc.** A file someone else can't identify from its name alone is misnamed.
-3. **Never overwrite a delivered file.** Save a new version number instead.
-4. **Never move, rename or delete a file you didn't make.** Older issue files stay where they are until Heather says yes to a cleanup.
+3. **Never overwrite or delete a file.** Save a new version number instead. When a new version replaces an old one, mark the old one SUPERSEDED and move it to the issue's _Archive (section 7). Never trash anything.
+4. **Never move, rename or delete a file someone else made,** except to archive a version that your own newer version replaced. Older issue files stay where they are until Heather says yes to a cleanup.
 5. **Update the art log and the rights log** every time you add, pick, change or place an image.
 
 ---
@@ -5286,7 +5287,7 @@ The issue's YouTube files stay out of this tree. Video has its own folders and r
 | The flattened file layout places | 04 Art/09 Finals |
 | A review PDF with Heather's comments | 06 Reviews and Legal |
 | The PDF uploaded to KDP | 07 KDP and Print/Interior or Cover |
-| An older version of anything | _Archive (keep the same name) |
+| An older version of anything | _Archive, with SUPERSEDED added to the end of its name (section 7) |
 
 ### Where Vol. 1 material sits (map, nothing moved)
 
@@ -5418,7 +5419,7 @@ Drive already uses two title styles. Keep both.
 | Stage-tree working docs | `<NN> <Doc name> – SE-V<vol> <Issue title>` | 00 Art Log – SE-V03 The Mating Issue |
 | Standalone issue docs | `SIDE EYE Vol. <N> – <Doc name> v<N> (CURRENT)` | SIDE EYE Vol. 1 – Manuscript v3 (CURRENT) |
 | Drafts | add ` – DRAFT, <YYYY-MM-DD>` | ... – DRAFT, 2026-12-03 |
-| Replaced docs | rename the old one to `SUPERSEDED – <old title> (use v<N>)` and move it to _Archive | SUPERSEDED – MASTER Writing Style Guide v1 (use v2, CURRENT) |
+| Replaced files | add ` SUPERSEDED` to the end of the old title (before any file extension), put "Replaced by v<N>" and a link at the top of a doc or in the file's Drive description, and move it to _Archive | SE-V02_Money-Is-Fake_mockup-v6.6_interior SUPERSEDED.pdf |
 
 Rules:
 
@@ -5609,7 +5610,44 @@ Run this before every delivery. Run the matching checklists in 08 too.
 
 ---
 
+## 7. Archiving and picking work back up
+
+The Brand Standards hub, section 13 (Working with AI and archiving), is the house rule for saving and archiving. Read it first. Its five rules: Drive or it isn't saved; save as you go; save the full file, not a summary; never overwrite or delete; leave a README. This section adds what art and layout need on top of it. Where the two differ, section 13 wins.
+
+The goal, in Heather's words: "We should always be able to dip back into a topic where we left off."
+
+### Images
+
+- **Every chosen image is saved with its record:** the exact prompt, the Midjourney job ID, the slot code, and the date it was picked. Put the record in the art log row and in the image's Drive description. An image with no record can't be redone, so it doesn't go in layout.
+- **Runners-up are kept.** Save the candidates you didn't pick in a "Runners-up" subfolder next to the picks, named by slot code. Never delete them; a later issue or a reprint may want one.
+- **Archival images keep their rights evidence** in 04 Art/06 Rights Evidence, named by image ID (see 06).
+- The Midjourney desk owns the prompts. Art direction lists the images needed and picks results. Both the prompt and the pick are recorded, whoever wrote them.
+
+### Layout
+
+- **Every saved layout version gets a new number** in Drive: the interior PDF, the cover file, and a zip of the layout source (build code, styles, specs, text inputs and any drawn art) as it stood for that version. Fonts that are free-license and unchanged can be left out of the zip; say so in the README.
+- **The version it replaces is archived** in the same session: SUPERSEDED at the end of its name, "Replaced by v<N>" with a link in its description, moved to the issue's _Archive.
+- **The README is updated at every layout version** (see below), and the decision log gets one line for any choice that changed.
+- Fit reports, page specs and slot lists that go with a version are saved as Google Docs with the same version number.
+
+### The README and the decision log
+
+- **Each issue's art and layout work has its own README** (a Google Doc named `README – SE-V<vol> – Art and layout`, in 05 Layout), next to the issue's own `README – SE-V<vol>`. The art direction standards folder has one too.
+- The README opens with **Current best thinking**, five bullets or fewer: where things stand, the approved or newest version with a link, the main choices and why, what's ruled out, and what's open. Then what's in each folder, where else things live, open items, the date, and a filled-in handoff note.
+- **The decision log is newest first.** Each line: date, decision, who, why, link. A change of mind adds a new line; old lines stay. If the README and the log disagree, the log wins.
+- A new session, person or agent reads the README first, then the log, then the newest files.
+
+### Before a session or thread ends
+
+- Nothing lives only in a chat or on a session's disk. Save working files, notes and drafts to Drive (zip them if there are many), named `YYYY-MM-DD Snapshot – <what>`.
+- Save a `_Chat archive YYYY-MM-DD – <topic>` folder in the issue's _Archive with everything the session made and a short README.
+- The handoff note's last line, "Not in Drive yet", must read "none".
+
+---
+
 ## Sources this is built on
+
+- SIDE EYE Brand Standards hub, section 13, Working with AI and archiving (v1.2, November 27, 2026)
 
 - SIDE EYE Brand Standards (the Brand Standards hub), sections For vendors, editors and AI agents, Logo, Decision log
 - Design System v2 Addendum A: KDP Production Spec, 8.5 x 11
@@ -6548,7 +6586,7 @@ Date: <date> · Prepared by: Production
 ---
 
 # 12 Decision Log
-Version 1.1 draft · November 25, 2026 · Owner: Lena Marsh, Documentation Specialist, Process and Governance
+Version 1.2 draft · November 28, 2026 · Owner: Lena Marsh, Documentation Specialist, Process and Governance
 Status: DRAFT for Heather's review
 **Who this is for:** Anyone designing, producing or checking a SIDE EYE issue, and anyone changing these standards.
 **Use it when:** Two sources disagree, you need to know whether a rule is Heather's own call, or you are adding a decision after Heather says yes.
@@ -6667,8 +6705,9 @@ Docs are named by number in the "Applied in" column. The full titles are in the 
 | D-053 | 2026-11-24 | SIDE EYE Bucks stay clearly unlike U.S. money (no U.S. portraits, seals, serial numbers, Treasury wording, note size or green; NOT LEGAL TENDER on the face). If the design gets close, they become a download only. | 00 Issue Hub, SE-V02 The Money Is Fake Issue | Yes | 03 |
 | D-054 | 2026-11-24 | Vol. 1's known corrections go public. Where they print is still open. | side-eye-magazine-writing session, Nov 24, 2026 | Yes | 03 |
 | D-055 | In the hub as read 2026-11-24 | No host last name, phone, email or location in any file name or anything public. | Brand Standards hub, Privacy | Yes (via hub) | 09, 10 |
-| D-056 | Existing Drive practice | Drive titles: the live version ends "(CURRENT)"; a retired one is renamed `SUPERSEDED – <old title> (use v<N>)` and moved to the archive folder. | Drive titles as of Nov 24, 2026; 09 | No (existing practice) | 00, 01, 09, 10, 11 |
+| D-056 | Existing Drive practice | Drive titles: the live version ends "(CURRENT)"; a retired one is renamed `SUPERSEDED – <old title> (use v<N>)` and moved to the archive folder. Replaced by D-059 on 2026-11-28. | Drive titles as of Nov 24, 2026; 09 | No (existing practice) | 00, 01, 09, 10, 11 |
 | D-057 | 2026-11-24 | Issue code `SE-V<vol>` with two digits starts every art and layout file name. `-final` goes only on files uploaded to KDP. | 09 File Naming, Folders and Handoff Specs | No (team standard) | 01, 07, 09, 11 |
+| D-059 | 2026-11-27 | Archiving follows the Brand Standards hub, section 13: Drive or it isn't saved; save as you go; save the full file, not a summary; never overwrite or delete; leave a README. A replaced file gets SUPERSEDED at the end of its title and a "Replaced by" link, and moves to the issue's _Archive. Each issue's art and layout work keeps a README and a newest-first decision log. | Heather, November 27, 2026 ("We should always be able to dip back into a topic where we left off"); Brand Standards hub, section 13 (v1.2) | Yes | 09 (section 7); 00, 01, 10, 11 to follow |
 
 ---
 
@@ -6690,6 +6729,7 @@ Only the process owner (the Documentation Specialist for Process and Governance)
 
 ## Sources this is built on
 
+- SIDE EYE Brand Standards hub, section 13 Working with AI and archiving (v1.2, November 27, 2026)
 - SIDE EYE Brand Standards hub, section 11 Midjourney (standards as of November 25, 2026)
 - SIDE EYE Brand Standards hub (Decision log; The golden rules; What always needs Heather's yes; How a feature gets made; Image rights; People in pictures; The magazine; Print spec; Privacy; Logo)
 - SIDE EYE Design System v3: Neon Zine Print
@@ -6708,3 +6748,7 @@ Only the process owner (the Documentation Specialist for Process and Governance)
 ## Changes in 1.1
 
 - New D-058: the hub's section 11 Midjourney V8.2 rules. D-029 is replaced; D-012 is narrowed for living people.
+
+## Changes in 1.2
+
+- New D-059: archiving follows the hub's section 13, Heather's call on November 27, 2026. D-056 is replaced. 09 File Naming, Folders and Handoff Specs v1.1 applies it; 00, 01, 10 and 11 still describe the old Drive title practice and follow 09 and section 13 where they differ.
