@@ -460,6 +460,14 @@ def _md_html(text):
         h = markdown.markdown(text, extensions=["tables"])
     except Exception:
         h = "".join(f"<p>{esc(x)}</p>" for x in text.split("\n\n"))
+    def _label(tm):  # give each cell its column name so the table can stack into cards on phones
+        t = tm.group(0)
+        heads = [re.sub(r"<[^>]+>", "", x).strip() for x in re.findall(r"<th[^>]*>(.*?)</th>", t, re.S)]
+        def row(rm):
+            cells = iter(heads)
+            return re.sub(r"<td(?=[ >])", lambda _: f'<td data-label="{esc(next(cells, ""))}"', rm.group(0))
+        return re.sub(r"<tr>.*?</tr>", row, t, flags=re.S)
+    h = re.sub(r"<table>.*?</table>", _label, h, flags=re.S)
     h = h.replace("<table>", '<div class="wa-tbl"><table>').replace("</table>", "</table></div>")
     return re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', h)
 

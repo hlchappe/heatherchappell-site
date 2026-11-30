@@ -307,7 +307,13 @@ dialog.reader::backdrop{background:#0d0d0d}
 .wa-tbl{overflow-x:auto;margin:18px 0 26px}.wa-tbl table{border-collapse:collapse;min-width:620px;font-size:15px;line-height:1.45}
 .wa-tbl th,.wa-tbl td{border:2px solid var(--ink);padding:10px 12px;text-align:left;vertical-align:top}.wa-tbl th{background:var(--ink);color:var(--paper);font:700 12px/1.3 var(--mono);text-transform:uppercase}
 .wa-tbl tr:nth-child(even) td{background:#fff8ec}
-@media(max-width:640px){.wa-dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.wa-dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.wa-tbl{overflow:visible}.wa-tbl table{min-width:0;width:100%;border:0}.wa-tbl thead{display:none}
+.wa-tbl tr{display:block;margin:0 0 18px;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--pink);background:#fff}
+.wa-tbl td{display:block;border:0;border-top:2px dashed #d8cfbf;padding:10px 14px;background:#fff!important}
+.wa-tbl td:first-child{border-top:0;background:var(--ink)!important;color:var(--paper);font-size:17px}
+.wa-tbl td:first-child strong{color:var(--yel)}
+.wa-tbl td:not(:first-child)::before{content:attr(data-label);display:block;font:700 11px/1.3 var(--mono);text-transform:uppercase;color:var(--pinkd);margin-bottom:4px}}
 .ddx-tools{display:grid;grid-template-columns:2fr repeat(5,minmax(0,1fr));gap:12px;align-items:end;margin:0 0 26px;padding:16px;border:3px solid var(--ink);background:#fff8ec;box-shadow:6px 6px 0 var(--ink)}
 #ddx:not(.js) .ddx-tools{display:none}
 .ddx-tools label span{display:block;font:700 11px/1 var(--mono);text-transform:uppercase;margin-bottom:6px}
@@ -1295,39 +1301,39 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </thead>
 <tbody>
 <tr>
-<td><strong>The Lego study</strong> (Duke/MIT, 2008)</td>
-<td>Paid to build Lego figures. In one group, each finished figure was taken apart in front of the builder. That group built 32% fewer and quit sooner.</td>
-<td>Work that feels wasted drains effort, even when pay is the same.</td>
+<td data-label="Study"><strong>The Lego study</strong> (Duke/MIT, 2008)</td>
+<td data-label="What happened">Paid to build Lego figures. In one group, each finished figure was taken apart in front of the builder. That group built 32% fewer and quit sooner.</td>
+<td data-label="What it means for you">Work that feels wasted drains effort, even when pay is the same.</td>
 </tr>
 <tr>
-<td><strong>Medical image labeling</strong> (MIT/Wharton, 2013)</td>
-<td>About 2,500 online workers did the same tedious task. Those told it would help identify cancer cells were 23% more likely to be high performers.</td>
-<td>One sentence of real purpose changes effort.</td>
+<td data-label="Study"><strong>Medical image labeling</strong> (MIT/Wharton, 2013)</td>
+<td data-label="What happened">About 2,500 online workers did the same tedious task. Those told it would help identify cancer cells were 23% more likely to be high performers.</td>
+<td data-label="What it means for you">One sentence of real purpose changes effort.</td>
 </tr>
 <tr>
-<td><strong>Cancelled project</strong> (Germany, 2017)</td>
-<td>Workers learned a project they'd worked on was cancelled. Their effort dropped. Workers who were given a credible new purpose for that work bounced back completely.</td>
-<td>When work gets scrapped, how you explain it decides what happens next.</td>
+<td data-label="Study"><strong>Cancelled project</strong> (Germany, 2017)</td>
+<td data-label="What happened">Workers learned a project they'd worked on was cancelled. Their effort dropped. Workers who were given a credible new purpose for that work bounced back completely.</td>
+<td data-label="What it means for you">When work gets scrapped, how you explain it decides what happens next.</td>
 </tr>
 <tr>
-<td><strong>Call center</strong> (Wharton, 2008)</td>
-<td>Fundraisers who met or read about a student their work had helped made far more calls and raised far more money.</td>
-<td>Connect people to the humans their work helps.</td>
+<td data-label="Study"><strong>Call center</strong> (Wharton, 2008)</td>
+<td data-label="What happened">Fundraisers who met or read about a student their work had helped made far more calls and raised far more money.</td>
+<td data-label="What it means for you">Connect people to the humans their work helps.</td>
 </tr>
 <tr>
-<td><strong>Hospital cleaners</strong> (Yale, 2001)</td>
-<td>Some cleaners saw themselves as part of patient care and added small acts of care to their days. They found the work far more meaningful.</td>
-<td>People can build meaning when you give them room.</td>
+<td data-label="Study"><strong>Hospital cleaners</strong> (Yale, 2001)</td>
+<td data-label="What happened">Some cleaners saw themselves as part of patient care and added small acts of care to their days. They found the work far more meaningful.</td>
+<td data-label="What it means for you">People can build meaning when you give them room.</td>
 </tr>
 <tr>
-<td><strong>Work diaries</strong> (Harvard, 2011)</td>
-<td>Of nearly 12,000 diary entries, the best workdays came from making progress, even small. The worst came from setbacks.</td>
-<td>Make progress visible every week.</td>
+<td data-label="Study"><strong>Work diaries</strong> (Harvard, 2011)</td>
+<td data-label="What happened">Of nearly 12,000 diary entries, the best workdays came from making progress, even small. The worst came from setbacks.</td>
+<td data-label="What it means for you">Make progress visible every week.</td>
 </tr>
 <tr>
-<td><strong>Meta-analysis</strong> (44 studies, 23,000+ people, 2019)</td>
-<td>Meaningful work is strongly linked to engagement, commitment and job satisfaction.</td>
-<td>Meaning pays off first in retention and engagement.</td>
+<td data-label="Study"><strong>Meta-analysis</strong> (44 studies, 23,000+ people, 2019)</td>
+<td data-label="What happened">Meaningful work is strongly linked to engagement, commitment and job satisfaction.</td>
+<td data-label="What it means for you">Meaning pays off first in retention and engagement.</td>
 </tr>
 </tbody>
 </table></div>
