@@ -2,15 +2,15 @@
 
 People work harder, longer and for less when they can see their work matters, and they disengage fast when it seems wasted. Meaning is one of the cheapest performance levers a manager has, and one of the easiest to destroy by accident.
 
-- **Same job, same pay, about 30% less output.** When people watched their work get undone, they built 7.2 units instead of 10.6.
-- **Meaning lowers what it costs to keep people going.** People whose work was wasted quit at a 40% higher pay rate ($1.40 vs. $1.01 per unit).
+- **Same job, same pay, 32% less output.** When people watched their work get undone, they built 7.2 units instead of 10.6.
+- **Meaning lowers what it costs to keep people going.** People whose work was wasted quit at a 39% higher pay rate ($1.40 vs. $1.01 per unit).
 - **A five-minute story can double results.** Call-center fundraisers who met one scholarship student their work had funded raised more than twice as much in the weeks after.
 
 ## What the research shows
 
 | Study | What happened | What it means for you |
 | --- | --- | --- |
-| **The Lego study** (Duke/MIT, 2008) | Paid to build Lego figures. In one group, each finished figure was taken apart in front of the builder. That group built about 30% fewer and quit sooner. | Work that feels wasted drains effort, even when pay is the same. |
+| **The Lego study** (Duke/MIT, 2008) | Paid to build Lego figures. In one group, each finished figure was taken apart in front of the builder. That group built 32% fewer and quit sooner. | Work that feels wasted drains effort, even when pay is the same. |
 | **Medical image labeling** (MIT/Wharton, 2013) | About 2,500 online workers did the same tedious task. Those told it would help identify cancer cells were 23% more likely to be high performers. | One sentence of real purpose changes effort. |
 | **Cancelled project** (Germany, 2017) | Workers learned a project they'd worked on was cancelled. Their effort dropped. Workers who were given a credible new purpose for that work bounced back completely. | When work gets scrapped, how you explain it decides what happens next. |
 | **Call center** (Wharton, 2008) | Fundraisers who met or read about a student their work had helped made far more calls and raised far more money. | Connect people to the humans their work helps. |

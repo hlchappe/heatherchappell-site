@@ -1435,7 +1435,10 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
 
     # work: the resume sections on their own
     def work_t(doc):
-        doc = keep(keep(doc, "work"), "about")
+        m = re.search(r'<section class="ideas band" id="ideas".*?</section>\n?', doc, re.S)
+        if m:  # on /work/ the resume comes first, then the articles
+            doc = doc.replace(m.group(0), "", 1).replace('<section class="about band" id="about"', m.group(0) + '<section class="about band" id="about"', 1)
+        doc = keep(keep(keep(doc, "work"), "about"), "ideas")
         doc = retag(doc, "wh", "h1", "as-h2")
         return doc.replace('<section class="work band" id="work"', back_bar("/#work") + '\n<section class="work band" id="work"', 1)
     emit("/work/", "work", ctx_for("work", "/work/"),

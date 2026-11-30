@@ -23,9 +23,9 @@ if _wc:
         f'<span><span class="wk">{html.escape(x.get("kind") or "Article")}</span><b>{html.escape(x["title"])}</b><i>{html.escape(x.get("dek") or "")}</i>'
         f'<span class="go">Read it{" + get the handout" if x.get("handout") else ""} →</span></span></a>'
         for x in sorted(_wc, key=lambda x: x.get('date') or '', reverse=True))
-    t = t.replace('<!--__WORKCONTENT__-->', '<div class="wrap wcont"><div class="wcont-h"><h3>Ideas for people who lead people</h3>'
+    t = t.replace('<!--__WORKCONTENT__-->', '<section class="ideas band" id="ideas" aria-labelledby="ih"><div class="wrap wcont"><div class="wcont-h"><div><span class="kick">Work · articles &amp; handouts</span><h2 id="ih">Ideas for people who lead people</h2></div>'
                   '<p>Research-backed briefings and handouts on marketing, teams and leadership. Free to use and share.</p></div>'
-                  f'<div class="wcards">{_cards}</div></div>')
+                  f'<div class="wcards">{_cards}</div></div></section>')
 # PERF: games are NOT inlined. Each stays at games/<id>.js (upload the games/ folder)
 # and loads only when its cabinet is opened. The page gets just the cabinet
 # title/tagline (read from the module itself via node; fallback below) + a cache-busting src.
