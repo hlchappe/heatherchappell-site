@@ -15,6 +15,17 @@ t = t.replace('__CONFIG__', cfg.replace('</', '<\\/'))
 t = t.replace('__COPYJSON__', json.dumps(copy, ensure_ascii=False).replace('</', '<\\/'))
 story = (D/'story_section.html').read_text() if (D/'story_section.html').exists() else ''
 t = t.replace('<!--__STORY__-->', story)
+# Work > content (articles, handouts): cards under the Work section; pages are built in seo/prerender.py
+_wc = json.loads(cfg).get('work', {}).get('content') or []
+if _wc:
+    _cards = ''.join(
+        f'<a class="wcard" href="/work/{html.escape(x["slug"])}/"><img src="{html.escape(x.get("image") or "")}" alt="" loading="lazy" width="120" height="155">'
+        f'<span><span class="wk">{html.escape(x.get("kind") or "Article")}</span><b>{html.escape(x["title"])}</b><i>{html.escape(x.get("dek") or "")}</i>'
+        f'<span class="go">Read it{" + get the handout" if x.get("handout") else ""} →</span></span></a>'
+        for x in sorted(_wc, key=lambda x: x.get('date') or '', reverse=True))
+    t = t.replace('<!--__WORKCONTENT__-->', '<div class="wrap wcont"><div class="wcont-h"><h3>Ideas for people who lead people</h3>'
+                  '<p>Research-backed briefings and handouts on marketing, teams and leadership. Free to use and share.</p></div>'
+                  f'<div class="wcards">{_cards}</div></div>')
 # PERF: games are NOT inlined. Each stays at games/<id>.js (upload the games/ folder)
 # and loads only when its cabinet is opened. The page gets just the cabinet
 # title/tagline (read from the module itself via node; fallback below) + a cache-busting src.

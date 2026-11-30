@@ -286,6 +286,27 @@ dialog.reader::backdrop{background:#0d0d0d}
 .wall{font-size:22px;text-transform:uppercase;margin-bottom:18px}
 @media(max-width:760px){.wfeat{grid-template-columns:1fr}}
 
+.wcont{margin-top:clamp(40px,6vw,72px);border-top:4px solid var(--ink);padding-top:28px}
+.wcont-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:20px}
+.wcont-h h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(26px,3.4vw,40px);line-height:1;margin:0}
+.wcont-h p{margin:0;font:15px/1.5 var(--serif);max-width:52ch}
+.wcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:24px}
+.wcard{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:start;background:#fff;border:3px solid var(--ink);box-shadow:7px 7px 0 var(--pink);padding:16px;text-decoration:none;color:var(--ink);transition:transform .12s}
+.wcard:hover{transform:translate(-2px,-2px)}
+.wcard img{width:120px;height:auto;display:block;border:2px solid var(--ink);transform:rotate(-2deg);background:#fbf7ee}
+.wcard .wk{font:700 11px/1 var(--mono);text-transform:uppercase;color:var(--pinkd)}
+.wcard b{display:block;font:400 22px/1.1 var(--disp);text-transform:uppercase;margin:8px 0}
+.wcard i{display:block;font-style:normal;font:15px/1.45 var(--serif)}
+.wcard .go{display:inline-block;margin-top:10px;font:700 12px/1 var(--mono);text-transform:uppercase;border-bottom:2px solid currentColor}
+@media(max-width:520px){.wcard{grid-template-columns:84px 1fr}.wcard img{width:84px}}
+.wa-dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0 10px}
+.wa-dl a{display:block}.wa-dl img{width:100%;height:auto;display:block;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--teal);background:#fbf7ee}
+.wa-box{border:3px solid var(--ink);background:#fff8ec;box-shadow:7px 7px 0 var(--ink);padding:20px 22px;margin:8px 0 36px}
+.wa-box h2{margin-top:0}
+.wa-tbl{overflow-x:auto;margin:18px 0 26px}.wa-tbl table{border-collapse:collapse;min-width:620px;font-size:15px;line-height:1.45}
+.wa-tbl th,.wa-tbl td{border:2px solid var(--ink);padding:10px 12px;text-align:left;vertical-align:top}.wa-tbl th{background:var(--ink);color:var(--paper);font:700 12px/1.3 var(--mono);text-transform:uppercase}
+.wa-tbl tr:nth-child(even) td{background:#fff8ec}
+@media(max-width:640px){.wa-dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ddx-tools{display:grid;grid-template-columns:2fr repeat(5,minmax(0,1fr));gap:12px;align-items:end;margin:0 0 26px;padding:16px;border:3px solid var(--ink);background:#fff8ec;box-shadow:6px 6px 0 var(--ink)}
 #ddx:not(.js) .ddx-tools{display:none}
 .ddx-tools label span{display:block;font:700 11px/1 var(--mono);text-transform:uppercase;margin-bottom:6px}
@@ -633,6 +654,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
   <ol class="roles" id="roles"></ol>
  </div>
+ <!--__WORKCONTENT__-->
 </section>
 
 <section class="about band" id="about" aria-labelledby="ah">

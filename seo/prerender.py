@@ -454,6 +454,36 @@ def render_dive(slug, d, DD, path):
             + "".join(f'<a href="{esc(path)}#{i_}" data-jump="{i_}">{esc(l)}</a>' for i_, l in toc) + "</aside></div>")
 
 
+def _md_html(text):
+    try:
+        import markdown
+        h = markdown.markdown(text, extensions=["tables"])
+    except Exception:
+        h = "".join(f"<p>{esc(x)}</p>" for x in text.split("\n\n"))
+    h = h.replace("<table>", '<div class="wa-tbl"><table>').replace("</table>", "</table></div>")
+    return re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', h)
+
+
+def render_work_article(wa, site_dir):
+    md = (pathlib.Path(site_dir) / wa["md"]).read_text() if wa.get("md") else ""
+    body = _md_html(md)
+    ho = wa.get("handout") or {}
+    box = ""
+    if ho.get("pdf"):
+        thumbs = "".join(f'<a href="{esc(ho["pdf"])}" download><img src="{esc(pg)}" alt="Handout page {i}" loading="lazy" width="816" height="1056"></a>'
+                         for i, pg in enumerate(ho.get("pages") or [], 1))
+        box = (f'<div class="wa-box"><h2>Get the handout</h2><p><b>{esc(ho.get("title") or "The handout")}</b>: '
+               f'{len(ho.get("pages") or [])} printable pages with the action steps and a summary of every study.</p>'
+               f'<div class="wa-dl">{thumbs}</div><p style="margin:14px 0 0"><a class="btn pink" href="{esc(ho["pdf"])}" download>Download the handout (PDF) ↓</a></p></div>')
+    meta = f'<b>Work · {esc(wa.get("kind") or "Article")}</b><span>{esc(fmt(wa.get("date")))}</span>'
+    return (f'<header class="dv-top"><div class="wrap"><a class="dv-back" href="/work/">← Back to work</a><div class="dv-meta">{meta}</div>'
+            f'<h1>{esc(wa["title"])}</h1><p class="dv-from" style="text-transform:none;font:18px/1.55 var(--serif);color:#cfc6b8">{esc(wa.get("dek") or "")}</p>'
+            f'<p class="dv-from" style="text-transform:none">By Heather Chappell</p></div></header>'
+            f'<div class="wrap dv-grid"><div class="dv-body">{box}{body}'
+            f'<div class="ia-cta"><p>More from Heather on marketing, teams and leadership.</p><div class="ia-acts" style="margin:0">'
+            f'<a class="btn paper" href="/work/">All work</a><a class="btn" href="/#contact" data-topic="Hiring or work">Let\'s talk →</a></div></div></div></div>')
+
+
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 
@@ -1178,7 +1208,7 @@ def _hook(modname, fn):
 
 
 def _call(f, page_type, ctx):
-    if not f:
+    if not f or page_type == "work_article":  # built from config here; meta.py/jsonld.py don't know this type
         return None
     try:
         return f(page_type, ctx)
@@ -1412,6 +1442,19 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
          {"title": "Heather Chappell — B2B Demand Generation & Growth Marketing",
           "description": _desc((copy.get("work") or {}).get("intro")), "image": head_abs},
          work_t, "work", "sec-on")
+
+    # work content: one page per article/handout in config work.content
+    for wa in (cfg.get("work") or {}).get("content") or []:
+        p = f"/work/{wa['slug']}/"
+        img = _abs(wa.get("image") or "assets/share-card.jpg")
+        ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": wa["title"], "description": wa.get("dek") or "",
+                         "datePublished": wa.get("date"), "image": img, "url": BASE + p,
+                         "author": {"@type": "Person", "name": "Heather Chappell", "url": BASE + "/"}}, ensure_ascii=False)
+        emit(p, "work_article", ctx_for("work_article", p),
+             {"title": f"{wa['title']} · Heather Chappell", "description": _desc(wa.get("dek")), "image": img},
+             divepage(render_work_article(wa, site_dir)), f"work:{wa['slug']}", "dive-on", og_type="article",
+             head_extra=f'<script type="application/ld+json">{ld.replace("</", "<\\/")}</script>')
+        images[p] = [wa.get("image")] + list((wa.get("handout") or {}).get("pages") or [])
 
     # homepage last: canonical + meta + JSON-LD + pre-filled sections; no <base>, no route
     emit("/", "home", ctx_for("home", "/"),

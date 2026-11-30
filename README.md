@@ -25,3 +25,9 @@ The form is built in and posts to **Web3Forms** (free: 250 messages/month), with
 2. In your Web3Forms dashboard turn on hCaptcha under spam protection.
 3. Paste the key into `"web3formsKey": ""` in the config block of index.html (or ask Claude to do it).
 Every message arrives from Web3Forms with the subject `[heatherchappell.com] <topic> — <name>`, and hitting Reply goes straight to the sender.
+
+## Adding to Work → "Ideas for people who lead people"
+1. Put the article text in `content/work/<slug>.md` (Markdown; tables are fine).
+2. Put any handout PDF and page images in `assets/work/`.
+3. Add an entry to `config.json` → `work.content`: `slug, date, kind, title, dek, md, image`, and optionally `handout: {pdf, title, pages:[…]}`.
+4. Run `python3 build.py` and push. The card appears under Work on the homepage and /work/, and the article gets its own page at /work/<slug>/.

@@ -287,6 +287,27 @@ dialog.reader::backdrop{background:#0d0d0d}
 .wall{font-size:22px;text-transform:uppercase;margin-bottom:18px}
 @media(max-width:760px){.wfeat{grid-template-columns:1fr}}
 
+.wcont{margin-top:clamp(40px,6vw,72px);border-top:4px solid var(--ink);padding-top:28px}
+.wcont-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:20px}
+.wcont-h h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(26px,3.4vw,40px);line-height:1;margin:0}
+.wcont-h p{margin:0;font:15px/1.5 var(--serif);max-width:52ch}
+.wcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:24px}
+.wcard{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:start;background:#fff;border:3px solid var(--ink);box-shadow:7px 7px 0 var(--pink);padding:16px;text-decoration:none;color:var(--ink);transition:transform .12s}
+.wcard:hover{transform:translate(-2px,-2px)}
+.wcard img{width:120px;height:auto;display:block;border:2px solid var(--ink);transform:rotate(-2deg);background:#fbf7ee}
+.wcard .wk{font:700 11px/1 var(--mono);text-transform:uppercase;color:var(--pinkd)}
+.wcard b{display:block;font:400 22px/1.1 var(--disp);text-transform:uppercase;margin:8px 0}
+.wcard i{display:block;font-style:normal;font:15px/1.45 var(--serif)}
+.wcard .go{display:inline-block;margin-top:10px;font:700 12px/1 var(--mono);text-transform:uppercase;border-bottom:2px solid currentColor}
+@media(max-width:520px){.wcard{grid-template-columns:84px 1fr}.wcard img{width:84px}}
+.wa-dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0 10px}
+.wa-dl a{display:block}.wa-dl img{width:100%;height:auto;display:block;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--teal);background:#fbf7ee}
+.wa-box{border:3px solid var(--ink);background:#fff8ec;box-shadow:7px 7px 0 var(--ink);padding:20px 22px;margin:8px 0 36px}
+.wa-box h2{margin-top:0}
+.wa-tbl{overflow-x:auto;margin:18px 0 26px}.wa-tbl table{border-collapse:collapse;min-width:620px;font-size:15px;line-height:1.45}
+.wa-tbl th,.wa-tbl td{border:2px solid var(--ink);padding:10px 12px;text-align:left;vertical-align:top}.wa-tbl th{background:var(--ink);color:var(--paper);font:700 12px/1.3 var(--mono);text-transform:uppercase}
+.wa-tbl tr:nth-child(even) td{background:#fff8ec}
+@media(max-width:640px){.wa-dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ddx-tools{display:grid;grid-template-columns:2fr repeat(5,minmax(0,1fr));gap:12px;align-items:end;margin:0 0 26px;padding:16px;border:3px solid var(--ink);background:#fff8ec;box-shadow:6px 6px 0 var(--ink)}
 #ddx:not(.js) .ddx-tools{display:none}
 .ddx-tools label span{display:block;font:700 11px/1 var(--mono);text-transform:uppercase;margin-bottom:6px}
@@ -1431,6 +1452,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
   <ol class="roles" id="roles"><li><span class="yr">2026–</span><div><b>Control Bionics</b><em>Demand Generation Manager, NeuroTech</em><p>Building the demand engine for the NeuroTech division.</p></div></li><li><span class="yr">2024–2026</span><div><b>FedEx</b><em>Digital Commercialization Manager</em><p>Owned the B2B customer journey and digital upsell paths, built ABM from the ground up, and enabled 400 global enterprise reps on digital-product GTM.</p></div></li><li><span class="yr">2021–2023</span><div><b>FlavorCloud</b><em>Head of Marketing</em><p>900% revenue growth, back-to-back Inc. 5000 rankings, and a Gartner Cool Vendor nod in Logistics.</p></div></li><li><span class="yr">2019–2021</span><div><b>Optimizely</b><em>Head of Demand Generation</em><p>247% more leads, 96% more meetings, 27% lower CAC, and a predictive target-account list 4–8x likelier to convert, inside the team that grew ARR from $130M to $315M.</p></div></li><li><span class="yr">2017–2019</span><div><b>Autocar Trucks</b><em>Director of Acquisition</em><p>Built true 1:1 ABM for North America&#39;s oldest motor-vehicle maker; repositioned GTM around safety data ahead of record 2018 sales.</p></div></li><li><span class="yr">2015–2017</span><div><b>Wolters Kluwer Tax &amp; Accounting</b><em>Head of Marketing</em><p>Marketing lead for a $500M business unit; launched the Stevie Awards&#39; Best New B2B Product of 2017; ABM that lifted leads 400%.</p></div></li><li><span class="yr">2009–2015</span><div><b>Wolters Kluwer Health</b><em>Director of Digital Marketing</em><p>Analytics-led marketing for a global institutional business and 280+ medical and nursing journals.</p></div></li><li><span class="yr">2004–2009</span><div><b>Catherines &amp; Lane Bryant Outlet</b><em>Ecommerce Marketing Manager</em><p>Ran e-commerce and internet marketing; delivered a planned 17% revenue increase in 2009.</p></div></li></ol>
  </div>
+ <div class="wrap wcont"><div class="wcont-h"><h3>Ideas for people who lead people</h3><p>Research-backed briefings and handouts on marketing, teams and leadership. Free to use and share.</p></div><div class="wcards"><a class="wcard" href="/work/meaning-at-work/"><img decoding="async" src="assets/work/meaning-at-work-p1.webp" alt="" loading="lazy" width="120" height="155"><span><span class="wk">Briefing + handout</span><b>Why Meaning Drives Performance</b><i>People paid to build toy figures quit far sooner when each one was taken apart in front of them. What that study, and eight more, mean for leaders and people managers.</i><span class="go">Read it + get the handout →</span></span></a></div></div>
 </section>
 
 <section class="about band" id="about" aria-labelledby="ah">
@@ -1454,337 +1476,357 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- ===================== EDIT ME: everything that updates lives here ===================== -->
 <script id="site-config" type="application/json">
 {
-  "_HOW_TO_UPDATE": "New issue: add an object to 'issues' (status 'out' or 'soon'). New episode: add {id, ep, title, date, thumb} to the END of youtube.episodes (id = the part after watch?v=; thumb = an image in assets/, or leave it out to use YouTube's own thumbnail). Once youtube.channelId is filled in, the player on heatherchappell.com shows the newest uploads automatically. New Deep Dive: add it to the TOP of 'deepDives' (slug, date, title, words, topic, url, bottomLine) and put its full text in dives/<slug>.json; the first one is featured automatically. Contact form: paste your Web3Forms access key into contact.web3formsKey.",
-  "issues": [
-    {
-      "vol": 1,
-      "title": "The Losers Issue",
-      "status": "out",
-      "coverlines": [
-        "The Great Emu War",
-        "Napoleon wasn't short",
-        "Hannibal's audit",
-        "Ross Perot"
-      ],
-      "cover": "assets/cover-vol1.jpg",
-      "pdf": "https://drive.google.com/file/d/1pr3ruiFJ7ZR1DdG7IkpJ0kPtmNgzsvmT/view",
-      "amazon": "https://a.co/d/02FwgFhM",
-      "sources": "https://docs.google.com/document/d/1jUywtBZyBH9Ge-buXBDbmsIyyHYLFYSbw5G2jf-tAbU/view",
-      "reader": {
-        "dir": "issue1",
-        "pages": 111,
-        "front": "issue1/cover.jpg",
-        "back": "issue1/back.jpg"
-      }
-    }
-  ],
-  "youtube": {
-    "channelUrl": "https://www.youtube.com/@SideEyeMag",
-    "channelId": "UCKaL1eAqrf5lh9mFv4I1kCQ",
-    "episodes": [
-      {
-        "id": "ry-CURU1r1k",
-        "ep": "EP01",
-        "title": "How Rupert Murdoch's dad + Emu Wars changed today's media",
-        "runtime": "27:41",
-        "date": "2026-11-04",
-        "thumb": "assets/ep-emu.jpg"
-      },
-      {
-        "id": "9Jd4LOEjBzo",
-        "ep": "EP02",
-        "title": "Napoleon Was Their Third Pick",
-        "date": "2026-11-20",
-        "thumb": "assets/ep-napoleon.jpg",
-        "runtime": "13:54"
-      },
-      {
-        "id": "MAxg-0yCBug",
-        "ep": "EP03",
-        "title": "Theranos died in 2018. Who JUST renewed its Patents... and WHY?",
-        "date": "2026-11-22",
-        "thumb": "assets/ep-theranos.jpg",
-        "runtime": "2:33"
-      }
-    ]
-  },
-  "inlineVideoHosts": [
-    "heatherchappell.com"
-  ],
-  "work": {
-    "resumePdf": "assets/Heather-Chappell-Resume.pdf",
-    "roles": [
-      {
-        "years": "2026–",
-        "org": "Control Bionics",
-        "title": "Demand Generation Manager, NeuroTech",
-        "note": "Building the demand engine for the NeuroTech division."
-      },
-      {
-        "years": "2024–2026",
-        "org": "FedEx",
-        "title": "Digital Commercialization Manager",
-        "note": "Owned the B2B customer journey and digital upsell paths, built ABM from the ground up, and enabled 400 global enterprise reps on digital-product GTM."
-      },
-      {
-        "years": "2021–2023",
-        "org": "FlavorCloud",
-        "title": "Head of Marketing",
-        "note": "900% revenue growth, back-to-back Inc. 5000 rankings, and a Gartner Cool Vendor nod in Logistics."
-      },
-      {
-        "years": "2019–2021",
-        "org": "Optimizely",
-        "title": "Head of Demand Generation",
-        "note": "247% more leads, 96% more meetings, 27% lower CAC, and a predictive target-account list 4–8x likelier to convert, inside the team that grew ARR from $130M to $315M."
-      },
-      {
-        "years": "2017–2019",
-        "org": "Autocar Trucks",
-        "title": "Director of Acquisition",
-        "note": "Built true 1:1 ABM for North America's oldest motor-vehicle maker; repositioned GTM around safety data ahead of record 2018 sales."
-      },
-      {
-        "years": "2015–2017",
-        "org": "Wolters Kluwer Tax & Accounting",
-        "title": "Head of Marketing",
-        "note": "Marketing lead for a $500M business unit; launched the Stevie Awards' Best New B2B Product of 2017; ABM that lifted leads 400%."
-      },
-      {
-        "years": "2009–2015",
-        "org": "Wolters Kluwer Health",
-        "title": "Director of Digital Marketing",
-        "note": "Analytics-led marketing for a global institutional business and 280+ medical and nursing journals."
-      },
-      {
-        "years": "2004–2009",
-        "org": "Catherines & Lane Bryant Outlet",
-        "title": "Ecommerce Marketing Manager",
-        "note": "Ran e-commerce and internet marketing; delivered a planned 17% revenue increase in 2009."
-      }
-    ],
-    "skills": [
-      "Demand generation",
-      "ABM",
-      "Lifecycle & email",
-      "Paid media",
-      "Attribution",
-      "HubSpot",
-      "Salesforce",
-      "Marketo",
-      "6sense",
-      "Generative AI",
-      "Predictive modeling",
-      "Wake Forest, cum laude"
-    ]
-  },
-  "about": {
-    "headshot": "assets/headshot.jpg",
-    "links": [
-      {
-        "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/growthmktg"
-      },
-      {
-        "label": "SIDE EYE on YouTube",
-        "url": "https://www.youtube.com/@SideEyeMag"
-      },
-      {
-        "label": "SIDE EYE on Amazon",
-        "url": "https://a.co/d/02FwgFhM"
-      }
-    ]
-  },
-  "deepDives": [
-    {
-      "slug": "trump-gdp-attack",
-      "date": "2026-11-27",
-      "title": "Trump's GDP attack: a pre-election data fight with limited evidence",
-      "words": 3256,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/1Cef9ugkHIZe6YaycIzl7RzSm2Y6fID5S/view",
-      "bottomLine": "The dispute over the Q3 2026 GDP revision is less about the numbers than about whether the president can discredit official statistics that cut against his messaging. The revision is large but within historical range, the BEA followed its published calendar, and Trump offered no evidence of error or manipulation. The real stake is institutional: the independence of data that markets, the Federal Reserve and Congress depend on, which has already been eroded by the 2025 BLS firing and by BEA staffing cuts."
-    },
-    {
-      "slug": "snap-eligibility-rule",
-      "date": "2026-11-27",
-      "title": "USDA's SNAP Eligibility Rule: Scale, Legality, and a December 10 Deadline",
-      "words": 3276,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/1qZcwKkwkPbA6TLPsk2izRledrjsBjdKq/view",
-      "bottomLine": "The November 10, 2026 USDA proposal to end broad-based categorical eligibility is a multi-billion-dollar change to food aid that rests on contested fraud claims and a legal-authority dispute that Congress has repeatedly declined to resolve. The proposal's real-world effect, projected to reach full strength only in FY2029, will be shaped less by the December 10 comment deadline than by how the rule is finalized, whether courts accept USDA's authority, and whether Democrats win enough leverage in 2027 to reverse it. Policymakers should treat the headline numbers as projections, not outcomes."
-    },
-    {
-      "slug": "fcc-abc-license-review",
-      "date": "2026-11-25",
-      "title": "Judge halts FCC's ABC license review: a retaliation test for press freedom",
-      "words": 3093,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/1bMJxBO1yZfttF4ZUdETSLFbK7c8yqk9u/view",
-      "bottomLine": "The ruling is less about ABC's eight stations than about whether a regulator can use dormant licensing powers as leverage against a broadcaster's speech. Judge AliKhan found the FCC's early renewal order likely retaliatory, and the case will shape how far the government's licensing authority can reach into news and entertainment programming. Its outcome matters for U.S. free-press norms, for the limits of agency independence, and for how investors and allies read the durability of American media protections."
-    },
-    {
-      "slug": "lukashenko-moscow-offer",
-      "date": "2026-11-25",
-      "title": "Lukashenko's Moscow flight offer: a stalled channel, not a breakthrough",
-      "words": 3131,
-      "topic": "World",
-      "url": "https://drive.google.com/file/d/1o19RHfRBePu9Cs6NU2ymZkOHuMEDQWQW/view",
-      "bottomLine": "Lukashenko's offer to fly Zelensky to Moscow is a signal of Belarus and Moscow seeking a Slavic-only format that excludes Europe, not a credible path to peace; Kyiv has rejected it outright. For U.S. interests the story matters because it sits alongside a live US-brokered trilateral track, and because Belarus's own sanctions-for-prisoners channel with Washington gives Minsk leverage it can use to shape who gets a seat at the table."
-    },
-    {
-      "slug": "xi-shanghai-purge",
-      "date": "2026-11-25",
-      "title": "Xi's Anti-Corruption Purge Reaches Shanghai's Top Politburo Seat",
-      "words": 3381,
-      "topic": "World",
-      "url": "https://drive.google.com/file/d/1PgFAMG9CcdojaPK9U0weD_8jeg8wToQ5/view",
-      "bottomLine": "Chen Jining's investigation is the fourth Politburo-level case since 2025, and it signals that Xi's campaign now reaches the leadership core rather than only the military and provincial tiers. Official language cites corruption, but the absence of specifics and the explicit loyalty framing mean analysts cannot confirm the motive; Washington should treat the case as a signal of elite consolidation ahead of the 2027 Party Congress, not as a reliable indicator of China's policy direction. For U.S. interests the immediate risk is a less predictable interlocutor and a delayed, politicized succession, not an abrupt shift in trade or security policy."
-    },
-    {
-      "slug": "fulton-county-records",
-      "date": "2026-11-25",
-      "title": "Fulton County 2020 records: a state-federal custody fight",
-      "words": 3365,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/1-GywAyPE65Fq9jrBg9eODwWlXea9yr2F/view",
-      "bottomLine": "The Fulton County order is less about whether 2020 was run honestly, which courts and audits have repeatedly affirmed, than about who controls the physical and digital evidence of that election. Whether the State Election Board or federal prosecutors hold the ballot images is becoming the operative question, with consequences for election administration authority, the reach of federal records law, and public trust. As of November 25, 2026, delivery is ordered but contested on appeal, and no federal charges have been filed."
-    },
-    {
-      "slug": "trilateral-commission-trump",
-      "date": "2026-11-24",
-      "title": "Trilateral Commission Membership and the Trump Question: What the Record Shows",
-      "words": 3048,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/14EVfuYPYe1ZpuBNuggToDcYUIm18E7f7/view",
-      "bottomLine": "The record does not show Donald Trump as a Trilateral Commission member in 2016–2020 or at any other time, and the bylaws bar sitting officials from membership, so a sitting president could not have been one. The real story is a documented but modest overlap: a few Trump-era appointees who were members before or after government service, wrapped in conspiracy framing that the evidence does not support. Officials should treat the Trump-membership claim as unverified and rely on the Commission's own rosters before citing it."
-    },
-    {
-      "slug": "omar-home-search",
-      "date": "2026-11-23",
-      "title": "Omar search: a constitutional test with unresolved charges",
-      "words": 3357,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/1_P5LtMK6m3Fcnfq87OuPPbQiToENrGUH/view",
-      "bottomLine": "The Omar search is less a settled criminal case than an unresolved test of whether federal agents can search a sitting member of Congress's home and how Speech or Debate protections apply there. The public record shows a judge who forced procedural safeguards and DOJ claims of a decades-long criminal probe that remain unproven and largely sealed. For U.S. interests the stakes are separation of powers, the integrity of pre-election investigative practice, and public trust in both DOJ and Congress."
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Trump's DOJ Speech Tests Prosecutorial Independence and Public Trust",
-      "words": 3318,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/1BVQPqzCur_zRP4hPQEkr_jUUxBxoJpaF/view",
-      "bottomLine": "The November 23, 2026 Justice Department speech is less a policy announcement than a visible test of whether the department operates as the president's instrument against political opponents. Courts, grand juries and public opinion have already rejected many such cases, and the midterm result gives Congress new tools to examine them. For U.S. interests the central question is whether the department's credibility, which depends on independence from the White House, can be restored once the norm is weakened.",
-      "slug": "trump-doj-speech"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Fauci, the Wuhan lab-leak question, and a contested contempt fight",
-      "words": 3427,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/14SeZf5XiA_h-1p5odv8WFbeFTtrgR-OL/view",
-      "bottomLine": "This is less a settled finding about COVID's origin than a fight over definitions and legal process: whether NIH-funded Wuhan work met the government's definition of gain-of-function research, and whether Fauci's categorical denials to Congress were knowingly false. The intelligence picture is split at low-to-moderate confidence, the criminal and contempt routes face serious procedural and pardon obstacles, and the policy consequences (funding bans and oversight rules) are already reshaping U.S. biosecurity research regardless of how the Fauci dispute resolves.",
-      "slug": "fauci-contempt-fight"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Gain-of-function policy: a federal funding ban with unresolved scope",
-      "words": 3068,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/1osoQTo8Ga3ILEfSJFiPMkB4ujwnaeG5Q/view",
-      "bottomLine": "The July 2026 U.S. Government Policy for Stopping High-Risk Life Sciences Research is best understood as a federal-funding ban whose real impact depends on definitions, review mechanics and an unresolved private-research gap that have not yet been tested in practice. It matters to U.S. interests because it reshapes how biodefense and countermeasure science is funded, while the lab-origin debate and personnel fights keep the issue politically charged. Policymakers face a choice between tightening scope, clarifying definitions quickly, or accepting chilling effects on infectious-disease research.",
-      "slug": "gain-of-function-ban"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Nvidia China chip sales: a control failure or a policy split?",
-      "words": 3249,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/1nCqOpluFPb6lxcUWQvxQilJ2VvVct14o/view",
-      "bottomLine": "The Nvidia chip story is less about one company's conduct than about whether U.S. export controls can hold when licensing decisions, interagency turf and presidential trade bargaining pull in different directions. Roughly 880,000 advanced chips were approved for China-tied firms, Megaspeed remains off the Entity List, and the administration is publicly split over who owns the failure. The core test for U.S. interests is whether the new remote-access rule and congressional oversight can restore credible enforcement before the next wave of diversion.",
-      "slug": "nvidia-china-chips"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Seattle airport arrests expose contested authority over enforcement in public spaces",
-      "words": 3167,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/1OVuR-xtnSYWAvEkFjI2F8-DQkaH7uu1j/view",
-      "bottomLine": "The Sea-Tac arrests are less a single incident than a test of who controls immigration enforcement inside American transit hubs, where federal arrest authority meets local port control and no clear statute or published protocol sets the limits. The core factual dispute, whether force was excessive and whether agents entered a secure area with help, is unresolved, so policymakers face a legitimacy and oversight problem regardless of how the legal fight ends. The outcome matters for airport security operations, federal-state relations, and the wider debate over enforcement tactics before the new Congress convenes in January 2027.",
-      "slug": "seattle-airport-arrests"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Nvidia's SEC Probe Tests Market Trust in the AI Boom",
-      "words": 2901,
-      "topic": "Markets",
-      "url": "https://drive.google.com/file/d/145WLVNcARMtLtDKL4eOTcsK0k6tOOP-s/view",
-      "bottomLine": "The reported SEC accounting inquiry into Nvidia is, on current evidence, an unconfirmed investigation that has been priced into a sharp, partly unrelated selloff rather than proof of fraud. Its real significance is what it exposes: heavy retail and pension exposure to a handful of AI stocks, and a leadership vacuum that concentrates financial oversight in an interim CEO who is also CFO.",
-      "slug": "nvidia-sec-probe"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "FBI Criminal Database Breach: Unconfirmed, Politicized, and Unresolved",
-      "words": 3201,
-      "topic": "Cybersecurity",
-      "url": "https://drive.google.com/file/d/1Aj4O2gX2RCRV3amv6C9E2YCmFULGQQ2N/view",
-      "bottomLine": "Credibly sourced but officially unconfirmed; the scope, entry point and attacker remain unknown.",
-      "slug": "fbi-database-breach"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "Trump's Contractor Order Pre-empts Democratic Oversight in January",
-      "words": 2691,
-      "topic": "Government",
-      "url": "https://drive.google.com/file/d/1tYp8cN3ZM7dowLd6rZ0W-RPDNS6jzcPF/view",
-      "bottomLine": "Its real leverage is economic: contract termination, suspension and debarment across roughly 100,000 firms.",
-      "slug": "contractor-order"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "NCIC Intrusion: Unconfirmed Breach, Real Accuracy Risk",
-      "words": 3289,
-      "topic": "Cybersecurity",
-      "url": "https://drive.google.com/file/d/1PVWSiQ_bkZZecAFqXhdbVDQiTEeZEHps/view",
-      "bottomLine": "The gravest risk is corrupted or unreliable records rather than mere exposure.",
-      "slug": "ncic-intrusion"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "Market Correction Driven by AI Doubt; Export Policy Stays Put",
-      "words": 2685,
-      "topic": "Markets",
-      "url": "https://drive.google.com/file/d/1j87IRawkpGTQOmTIqRqwW-P3KahLqaNs/view",
-      "bottomLine": "A confidence break in the AI trade, layered on a Bitcoin slide with disputed causes, rather than a clean policy shock.",
-      "slug": "market-correction"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "Iran's Gulf Strikes Test Hormuz, Bahrain and U.S. Restraint",
-      "words": 3257,
-      "topic": "World",
-      "url": "https://drive.google.com/file/d/1MYicNNHHdd6bbKQsCSMV7UeGsUu2FDUY/view",
-      "bottomLine": "A calibrated, escalating campaign using cheap drones and missiles, without yet triggering full war.",
-      "slug": "iran-gulf-strikes"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "Escalating Baltic and Ukrainian Strikes Test NATO's Limits and U.S. Diplomacy",
-      "words": 3137,
-      "topic": "World",
-      "url": "https://drive.google.com/file/d/1DZEx1mD1KLGAy4woyqyOMRVX4X8FjHqa/view",
-      "bottomLine": "The peace track is weakening just as strikes move closer to alliance territory.",
-      "slug": "baltic-ukraine-strikes"
-    }
-  ],
-  "deepDivesArchiveUrl": "https://drive.google.com/drive/folders/1NdKMpjvLSHJS3gC29kJhPHr4JHpYyJeL",
-  "contact": {
-    "web3formsKey": "fee501f3-981e-4df0-81d9-54408e84caa3",
-    "subjectTag": "[heatherchappell.com]",
-    "fallbackUrl": "https://www.linkedin.com/in/growthmktg"
+ "_HOW_TO_UPDATE": "New issue: add an object to 'issues' (status 'out' or 'soon'). New episode: add {id, ep, title, date, thumb} to the END of youtube.episodes (id = the part after watch?v=; thumb = an image in assets/, or leave it out to use YouTube's own thumbnail). Once youtube.channelId is filled in, the player on heatherchappell.com shows the newest uploads automatically. New Deep Dive: add it to the TOP of 'deepDives' (slug, date, title, words, topic, url, bottomLine) and put its full text in dives/<slug>.json; the first one is featured automatically. Contact form: paste your Web3Forms access key into contact.web3formsKey.",
+ "issues": [
+  {
+   "vol": 1,
+   "title": "The Losers Issue",
+   "status": "out",
+   "coverlines": [
+    "The Great Emu War",
+    "Napoleon wasn't short",
+    "Hannibal's audit",
+    "Ross Perot"
+   ],
+   "cover": "assets/cover-vol1.jpg",
+   "pdf": "https://drive.google.com/file/d/1pr3ruiFJ7ZR1DdG7IkpJ0kPtmNgzsvmT/view",
+   "amazon": "https://a.co/d/02FwgFhM",
+   "sources": "https://docs.google.com/document/d/1jUywtBZyBH9Ge-buXBDbmsIyyHYLFYSbw5G2jf-tAbU/view",
+   "reader": {
+    "dir": "issue1",
+    "pages": 111,
+    "front": "issue1/cover.jpg",
+    "back": "issue1/back.jpg"
+   }
   }
+ ],
+ "youtube": {
+  "channelUrl": "https://www.youtube.com/@SideEyeMag",
+  "channelId": "UCKaL1eAqrf5lh9mFv4I1kCQ",
+  "episodes": [
+   {
+    "id": "ry-CURU1r1k",
+    "ep": "EP01",
+    "title": "How Rupert Murdoch's dad + Emu Wars changed today's media",
+    "runtime": "27:41",
+    "date": "2026-11-04",
+    "thumb": "assets/ep-emu.jpg"
+   },
+   {
+    "id": "9Jd4LOEjBzo",
+    "ep": "EP02",
+    "title": "Napoleon Was Their Third Pick",
+    "date": "2026-11-20",
+    "thumb": "assets/ep-napoleon.jpg",
+    "runtime": "13:54"
+   },
+   {
+    "id": "MAxg-0yCBug",
+    "ep": "EP03",
+    "title": "Theranos died in 2018. Who JUST renewed its Patents... and WHY?",
+    "date": "2026-11-22",
+    "thumb": "assets/ep-theranos.jpg",
+    "runtime": "2:33"
+   }
+  ]
+ },
+ "inlineVideoHosts": [
+  "heatherchappell.com"
+ ],
+ "work": {
+  "resumePdf": "assets/Heather-Chappell-Resume.pdf",
+  "roles": [
+   {
+    "years": "2026–",
+    "org": "Control Bionics",
+    "title": "Demand Generation Manager, NeuroTech",
+    "note": "Building the demand engine for the NeuroTech division."
+   },
+   {
+    "years": "2024–2026",
+    "org": "FedEx",
+    "title": "Digital Commercialization Manager",
+    "note": "Owned the B2B customer journey and digital upsell paths, built ABM from the ground up, and enabled 400 global enterprise reps on digital-product GTM."
+   },
+   {
+    "years": "2021–2023",
+    "org": "FlavorCloud",
+    "title": "Head of Marketing",
+    "note": "900% revenue growth, back-to-back Inc. 5000 rankings, and a Gartner Cool Vendor nod in Logistics."
+   },
+   {
+    "years": "2019–2021",
+    "org": "Optimizely",
+    "title": "Head of Demand Generation",
+    "note": "247% more leads, 96% more meetings, 27% lower CAC, and a predictive target-account list 4–8x likelier to convert, inside the team that grew ARR from $130M to $315M."
+   },
+   {
+    "years": "2017–2019",
+    "org": "Autocar Trucks",
+    "title": "Director of Acquisition",
+    "note": "Built true 1:1 ABM for North America's oldest motor-vehicle maker; repositioned GTM around safety data ahead of record 2018 sales."
+   },
+   {
+    "years": "2015–2017",
+    "org": "Wolters Kluwer Tax & Accounting",
+    "title": "Head of Marketing",
+    "note": "Marketing lead for a $500M business unit; launched the Stevie Awards' Best New B2B Product of 2017; ABM that lifted leads 400%."
+   },
+   {
+    "years": "2009–2015",
+    "org": "Wolters Kluwer Health",
+    "title": "Director of Digital Marketing",
+    "note": "Analytics-led marketing for a global institutional business and 280+ medical and nursing journals."
+   },
+   {
+    "years": "2004–2009",
+    "org": "Catherines & Lane Bryant Outlet",
+    "title": "Ecommerce Marketing Manager",
+    "note": "Ran e-commerce and internet marketing; delivered a planned 17% revenue increase in 2009."
+   }
+  ],
+  "skills": [
+   "Demand generation",
+   "ABM",
+   "Lifecycle & email",
+   "Paid media",
+   "Attribution",
+   "HubSpot",
+   "Salesforce",
+   "Marketo",
+   "6sense",
+   "Generative AI",
+   "Predictive modeling",
+   "Wake Forest, cum laude"
+  ],
+  "content": [
+   {
+    "slug": "meaning-at-work",
+    "date": "2026-11-30",
+    "kind": "Briefing + handout",
+    "title": "Why Meaning Drives Performance",
+    "dek": "People paid to build toy figures quit far sooner when each one was taken apart in front of them. What that study, and eight more, mean for leaders and people managers.",
+    "md": "content/work/meaning-at-work.md",
+    "handout": {
+     "pdf": "assets/work/meaning-at-work-handout.pdf",
+     "title": "Don't Take It Apart: a field guide for leaders",
+     "pages": [
+      "assets/work/meaning-at-work-p1.jpg",
+      "assets/work/meaning-at-work-p2.jpg",
+      "assets/work/meaning-at-work-p3.jpg",
+      "assets/work/meaning-at-work-p4.jpg"
+     ]
+    },
+    "image": "assets/work/meaning-at-work-p1.jpg"
+   }
+  ]
+ },
+ "about": {
+  "headshot": "assets/headshot.jpg",
+  "links": [
+   {
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/growthmktg"
+   },
+   {
+    "label": "SIDE EYE on YouTube",
+    "url": "https://www.youtube.com/@SideEyeMag"
+   },
+   {
+    "label": "SIDE EYE on Amazon",
+    "url": "https://a.co/d/02FwgFhM"
+   }
+  ]
+ },
+ "deepDives": [
+  {
+   "slug": "trump-gdp-attack",
+   "date": "2026-11-27",
+   "title": "Trump's GDP attack: a pre-election data fight with limited evidence",
+   "words": 3256,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1Cef9ugkHIZe6YaycIzl7RzSm2Y6fID5S/view",
+   "bottomLine": "The dispute over the Q3 2026 GDP revision is less about the numbers than about whether the president can discredit official statistics that cut against his messaging. The revision is large but within historical range, the BEA followed its published calendar, and Trump offered no evidence of error or manipulation. The real stake is institutional: the independence of data that markets, the Federal Reserve and Congress depend on, which has already been eroded by the 2025 BLS firing and by BEA staffing cuts."
+  },
+  {
+   "slug": "snap-eligibility-rule",
+   "date": "2026-11-27",
+   "title": "USDA's SNAP Eligibility Rule: Scale, Legality, and a December 10 Deadline",
+   "words": 3276,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1qZcwKkwkPbA6TLPsk2izRledrjsBjdKq/view",
+   "bottomLine": "The November 10, 2026 USDA proposal to end broad-based categorical eligibility is a multi-billion-dollar change to food aid that rests on contested fraud claims and a legal-authority dispute that Congress has repeatedly declined to resolve. The proposal's real-world effect, projected to reach full strength only in FY2029, will be shaped less by the December 10 comment deadline than by how the rule is finalized, whether courts accept USDA's authority, and whether Democrats win enough leverage in 2027 to reverse it. Policymakers should treat the headline numbers as projections, not outcomes."
+  },
+  {
+   "slug": "fcc-abc-license-review",
+   "date": "2026-11-25",
+   "title": "Judge halts FCC's ABC license review: a retaliation test for press freedom",
+   "words": 3093,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1bMJxBO1yZfttF4ZUdETSLFbK7c8yqk9u/view",
+   "bottomLine": "The ruling is less about ABC's eight stations than about whether a regulator can use dormant licensing powers as leverage against a broadcaster's speech. Judge AliKhan found the FCC's early renewal order likely retaliatory, and the case will shape how far the government's licensing authority can reach into news and entertainment programming. Its outcome matters for U.S. free-press norms, for the limits of agency independence, and for how investors and allies read the durability of American media protections."
+  },
+  {
+   "slug": "lukashenko-moscow-offer",
+   "date": "2026-11-25",
+   "title": "Lukashenko's Moscow flight offer: a stalled channel, not a breakthrough",
+   "words": 3131,
+   "topic": "World",
+   "url": "https://drive.google.com/file/d/1o19RHfRBePu9Cs6NU2ymZkOHuMEDQWQW/view",
+   "bottomLine": "Lukashenko's offer to fly Zelensky to Moscow is a signal of Belarus and Moscow seeking a Slavic-only format that excludes Europe, not a credible path to peace; Kyiv has rejected it outright. For U.S. interests the story matters because it sits alongside a live US-brokered trilateral track, and because Belarus's own sanctions-for-prisoners channel with Washington gives Minsk leverage it can use to shape who gets a seat at the table."
+  },
+  {
+   "slug": "xi-shanghai-purge",
+   "date": "2026-11-25",
+   "title": "Xi's Anti-Corruption Purge Reaches Shanghai's Top Politburo Seat",
+   "words": 3381,
+   "topic": "World",
+   "url": "https://drive.google.com/file/d/1PgFAMG9CcdojaPK9U0weD_8jeg8wToQ5/view",
+   "bottomLine": "Chen Jining's investigation is the fourth Politburo-level case since 2025, and it signals that Xi's campaign now reaches the leadership core rather than only the military and provincial tiers. Official language cites corruption, but the absence of specifics and the explicit loyalty framing mean analysts cannot confirm the motive; Washington should treat the case as a signal of elite consolidation ahead of the 2027 Party Congress, not as a reliable indicator of China's policy direction. For U.S. interests the immediate risk is a less predictable interlocutor and a delayed, politicized succession, not an abrupt shift in trade or security policy."
+  },
+  {
+   "slug": "fulton-county-records",
+   "date": "2026-11-25",
+   "title": "Fulton County 2020 records: a state-federal custody fight",
+   "words": 3365,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1-GywAyPE65Fq9jrBg9eODwWlXea9yr2F/view",
+   "bottomLine": "The Fulton County order is less about whether 2020 was run honestly, which courts and audits have repeatedly affirmed, than about who controls the physical and digital evidence of that election. Whether the State Election Board or federal prosecutors hold the ballot images is becoming the operative question, with consequences for election administration authority, the reach of federal records law, and public trust. As of November 25, 2026, delivery is ordered but contested on appeal, and no federal charges have been filed."
+  },
+  {
+   "slug": "trilateral-commission-trump",
+   "date": "2026-11-24",
+   "title": "Trilateral Commission Membership and the Trump Question: What the Record Shows",
+   "words": 3048,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/14EVfuYPYe1ZpuBNuggToDcYUIm18E7f7/view",
+   "bottomLine": "The record does not show Donald Trump as a Trilateral Commission member in 2016–2020 or at any other time, and the bylaws bar sitting officials from membership, so a sitting president could not have been one. The real story is a documented but modest overlap: a few Trump-era appointees who were members before or after government service, wrapped in conspiracy framing that the evidence does not support. Officials should treat the Trump-membership claim as unverified and rely on the Commission's own rosters before citing it."
+  },
+  {
+   "slug": "omar-home-search",
+   "date": "2026-11-23",
+   "title": "Omar search: a constitutional test with unresolved charges",
+   "words": 3357,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1_P5LtMK6m3Fcnfq87OuPPbQiToENrGUH/view",
+   "bottomLine": "The Omar search is less a settled criminal case than an unresolved test of whether federal agents can search a sitting member of Congress's home and how Speech or Debate protections apply there. The public record shows a judge who forced procedural safeguards and DOJ claims of a decades-long criminal probe that remain unproven and largely sealed. For U.S. interests the stakes are separation of powers, the integrity of pre-election investigative practice, and public trust in both DOJ and Congress."
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Trump's DOJ Speech Tests Prosecutorial Independence and Public Trust",
+   "words": 3318,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1BVQPqzCur_zRP4hPQEkr_jUUxBxoJpaF/view",
+   "bottomLine": "The November 23, 2026 Justice Department speech is less a policy announcement than a visible test of whether the department operates as the president's instrument against political opponents. Courts, grand juries and public opinion have already rejected many such cases, and the midterm result gives Congress new tools to examine them. For U.S. interests the central question is whether the department's credibility, which depends on independence from the White House, can be restored once the norm is weakened.",
+   "slug": "trump-doj-speech"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Fauci, the Wuhan lab-leak question, and a contested contempt fight",
+   "words": 3427,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/14SeZf5XiA_h-1p5odv8WFbeFTtrgR-OL/view",
+   "bottomLine": "This is less a settled finding about COVID's origin than a fight over definitions and legal process: whether NIH-funded Wuhan work met the government's definition of gain-of-function research, and whether Fauci's categorical denials to Congress were knowingly false. The intelligence picture is split at low-to-moderate confidence, the criminal and contempt routes face serious procedural and pardon obstacles, and the policy consequences (funding bans and oversight rules) are already reshaping U.S. biosecurity research regardless of how the Fauci dispute resolves.",
+   "slug": "fauci-contempt-fight"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Gain-of-function policy: a federal funding ban with unresolved scope",
+   "words": 3068,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1osoQTo8Ga3ILEfSJFiPMkB4ujwnaeG5Q/view",
+   "bottomLine": "The July 2026 U.S. Government Policy for Stopping High-Risk Life Sciences Research is best understood as a federal-funding ban whose real impact depends on definitions, review mechanics and an unresolved private-research gap that have not yet been tested in practice. It matters to U.S. interests because it reshapes how biodefense and countermeasure science is funded, while the lab-origin debate and personnel fights keep the issue politically charged. Policymakers face a choice between tightening scope, clarifying definitions quickly, or accepting chilling effects on infectious-disease research.",
+   "slug": "gain-of-function-ban"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Nvidia China chip sales: a control failure or a policy split?",
+   "words": 3249,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1nCqOpluFPb6lxcUWQvxQilJ2VvVct14o/view",
+   "bottomLine": "The Nvidia chip story is less about one company's conduct than about whether U.S. export controls can hold when licensing decisions, interagency turf and presidential trade bargaining pull in different directions. Roughly 880,000 advanced chips were approved for China-tied firms, Megaspeed remains off the Entity List, and the administration is publicly split over who owns the failure. The core test for U.S. interests is whether the new remote-access rule and congressional oversight can restore credible enforcement before the next wave of diversion.",
+   "slug": "nvidia-china-chips"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Seattle airport arrests expose contested authority over enforcement in public spaces",
+   "words": 3167,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1OVuR-xtnSYWAvEkFjI2F8-DQkaH7uu1j/view",
+   "bottomLine": "The Sea-Tac arrests are less a single incident than a test of who controls immigration enforcement inside American transit hubs, where federal arrest authority meets local port control and no clear statute or published protocol sets the limits. The core factual dispute, whether force was excessive and whether agents entered a secure area with help, is unresolved, so policymakers face a legitimacy and oversight problem regardless of how the legal fight ends. The outcome matters for airport security operations, federal-state relations, and the wider debate over enforcement tactics before the new Congress convenes in January 2027.",
+   "slug": "seattle-airport-arrests"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Nvidia's SEC Probe Tests Market Trust in the AI Boom",
+   "words": 2901,
+   "topic": "Markets",
+   "url": "https://drive.google.com/file/d/145WLVNcARMtLtDKL4eOTcsK0k6tOOP-s/view",
+   "bottomLine": "The reported SEC accounting inquiry into Nvidia is, on current evidence, an unconfirmed investigation that has been priced into a sharp, partly unrelated selloff rather than proof of fraud. Its real significance is what it exposes: heavy retail and pension exposure to a handful of AI stocks, and a leadership vacuum that concentrates financial oversight in an interim CEO who is also CFO.",
+   "slug": "nvidia-sec-probe"
+  },
+  {
+   "date": "2026-11-21",
+   "title": "FBI Criminal Database Breach: Unconfirmed, Politicized, and Unresolved",
+   "words": 3201,
+   "topic": "Cybersecurity",
+   "url": "https://drive.google.com/file/d/1Aj4O2gX2RCRV3amv6C9E2YCmFULGQQ2N/view",
+   "bottomLine": "Credibly sourced but officially unconfirmed; the scope, entry point and attacker remain unknown.",
+   "slug": "fbi-database-breach"
+  },
+  {
+   "date": "2026-11-21",
+   "title": "Trump's Contractor Order Pre-empts Democratic Oversight in January",
+   "words": 2691,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1tYp8cN3ZM7dowLd6rZ0W-RPDNS6jzcPF/view",
+   "bottomLine": "Its real leverage is economic: contract termination, suspension and debarment across roughly 100,000 firms.",
+   "slug": "contractor-order"
+  },
+  {
+   "date": "2026-11-21",
+   "title": "NCIC Intrusion: Unconfirmed Breach, Real Accuracy Risk",
+   "words": 3289,
+   "topic": "Cybersecurity",
+   "url": "https://drive.google.com/file/d/1PVWSiQ_bkZZecAFqXhdbVDQiTEeZEHps/view",
+   "bottomLine": "The gravest risk is corrupted or unreliable records rather than mere exposure.",
+   "slug": "ncic-intrusion"
+  },
+  {
+   "date": "2026-11-21",
+   "title": "Market Correction Driven by AI Doubt; Export Policy Stays Put",
+   "words": 2685,
+   "topic": "Markets",
+   "url": "https://drive.google.com/file/d/1j87IRawkpGTQOmTIqRqwW-P3KahLqaNs/view",
+   "bottomLine": "A confidence break in the AI trade, layered on a Bitcoin slide with disputed causes, rather than a clean policy shock.",
+   "slug": "market-correction"
+  },
+  {
+   "date": "2026-11-21",
+   "title": "Iran's Gulf Strikes Test Hormuz, Bahrain and U.S. Restraint",
+   "words": 3257,
+   "topic": "World",
+   "url": "https://drive.google.com/file/d/1MYicNNHHdd6bbKQsCSMV7UeGsUu2FDUY/view",
+   "bottomLine": "A calibrated, escalating campaign using cheap drones and missiles, without yet triggering full war.",
+   "slug": "iran-gulf-strikes"
+  },
+  {
+   "date": "2026-11-21",
+   "title": "Escalating Baltic and Ukrainian Strikes Test NATO's Limits and U.S. Diplomacy",
+   "words": 3137,
+   "topic": "World",
+   "url": "https://drive.google.com/file/d/1DZEx1mD1KLGAy4woyqyOMRVX4X8FjHqa/view",
+   "bottomLine": "The peace track is weakening just as strikes move closer to alliance territory.",
+   "slug": "baltic-ukraine-strikes"
+  }
+ ],
+ "deepDivesArchiveUrl": "https://drive.google.com/drive/folders/1NdKMpjvLSHJS3gC29kJhPHr4JHpYyJeL",
+ "contact": {
+  "web3formsKey": "fee501f3-981e-4df0-81d9-54408e84caa3",
+  "subjectTag": "[heatherchappell.com]",
+  "fallbackUrl": "https://www.linkedin.com/in/growthmktg"
+ }
 }
-
 </script>
 <script id="dives" type="application/json">{"baltic-ukraine-strikes": {"_stub": 1}, "contractor-order": {"_stub": 1}, "fauci-contempt-fight": {"_stub": 1}, "fbi-database-breach": {"_stub": 1}, "fcc-abc-license-review": {"_stub": 1}, "fulton-county-records": {"_stub": 1}, "gain-of-function-ban": {"_stub": 1}, "iran-gulf-strikes": {"_stub": 1}, "lukashenko-moscow-offer": {"_stub": 1}, "market-correction": {"_stub": 1}, "ncic-intrusion": {"_stub": 1}, "nvidia-china-chips": {"_stub": 1}, "nvidia-sec-probe": {"_stub": 1}, "omar-home-search": {"_stub": 1}, "seattle-airport-arrests": {"_stub": 1}, "snap-eligibility-rule": {"_stub": 1}, "trilateral-commission-trump": {"_stub": 1}, "trump-doj-speech": {"_stub": 1}, "trump-gdp-attack": {"_stub": 1}, "xi-shanghai-purge": {"_stub": 1}}</script>
 <script>window.HC_GAME_META={"caught": {"title": "DON'T GET CAUGHT", "tagline": "Hold the side eye. Let go before they look.", "src": "games/caught.js?v=1a544f6e"}, "buzzword": {"title": "BUZZWORD INVADERS", "tagline": "Defend your calendar from descending jargon with one withering look.", "src": "games/buzzword.js?v=2f96f197"}, "allegedly": {"title": "ALLEGEDLY", "tagline": "Side-eye the myths. Nod at the facts. Fifteen placards, no refunds.", "src": "games/allegedly.js?v=86e66106"}, "sommelier": {"title": "SIDE-EYE SOMMELIER", "tagline": "Pair the offense with the correct vintage of side-eye. Chef’s kiss optional.", "src": "games/sommelier.js?v=c2ae7f65"}};</script>
