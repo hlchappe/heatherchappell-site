@@ -1766,6 +1766,10 @@ summary{cursor:pointer; font-size:14px; color:var(--accent); min-height:32px; di
 <td>Layout, covers, image codes, Midjourney prompt docs, design passes.</td>
 </tr>
 <tr>
+<td>Visual research</td>
+<td>Finds historical images for each article, checks they're free for commercial use, saves them to Drive with proof of their rights, and ranks them on visual interest and relevance. Art direction picks what's placed.</td>
+</tr>
+<tr>
 <td>Midjourney desk</td>
 <td>Polishes prompts, walks Heather through running them, keeps section 11 current.</td>
 </tr>
@@ -1961,6 +1965,17 @@ summary{cursor:pointer; font-size:14px; color:var(--accent); min-height:32px; di
 <p><strong>Image strategy notes:</strong> reviewers flag image needs freely (new slots, swaps, archival instead of Midjourney or the other way round, fewer and bigger images). The art director groups them by pattern across the issue, with Issue 1 pages that show what works. Nothing is rendered from these notes. They go to Heather for an image strategy conversation, and layout fixes that need no new image go ahead meanwhile.</p>
 <p><strong>What the review never does:</strong> cut anything (cut ideas are suggestions for Heather only), rewrite copy beyond a typo (rewrites go to the editors as suggestions), change cover options waiting on Heather's pick, write Midjourney prompts (bad images go on the rerun list with the slot code), or ship, post or spend anything.</p>
 <p><strong>What gets saved:</strong> following <strong>Working with AI and archiving</strong>, everything goes in the issue's 05 Layout folder, in a "Design review" subfolder: "[code] – Design review [version] – [Role] notes v1.0" for each reviewer, "[code] – Design review [version] – Fix list v1.0" and "[code] – Design review [version] – Summary for Heather v1.0". The fixed PDF is saved as the next version, the old one marked SUPERSEDED and moved to _Archive. Add a line to the issue's decisions log and update the README. Never overwrite or delete; a new round makes new versions.</p>
+<h3 id="team-standards--historical-images-visual-research">Historical images (visual research)</h3>
+<p>The <strong>SIDE EYE visual research</strong> channel finds historical images for each magazine article that are both visually interesting and true to the story (Heather, Nov 30). It starts with Issue 2 (Money Is Fake).</p>
+<p><strong>The flow:</strong> editors hand off the text → visual research finds, saves and ranks historical images for each piece → art direction picks which images to place and where, or decides a Midjourney illustration fits better (the Midjourney desk owns those prompts) → Heather, Edwin and art direction pick on the Production Desk Lightbox → layout → design review.</p>
+<ul>
+<li><strong>Commercial use only.</strong> Only images free for commercial use are saved: public domain, CC0, the Public Domain Mark, "no known copyright restrictions" from a library or archive, or CC BY with the credit it asks for. CC BY-SA only unaltered and flagged to art direction. Nothing NonCommercial, NoDerivatives, editorial-only, watermarked or of unknown source, and no paid licenses, sign-ups or accepted terms.</li>
+<li><strong>Rights proof in Drive.</strong> Every saved image has a rights record beside it (source page, license, credit line, date checked) and a saved copy of the page that states its rights.</li>
+<li><strong>Ranked, not chosen.</strong> Each image gets a 1 to 5 score for visual interest and for relevance. Scores are suggestions; art direction, Heather and Edwin decide what's used.</li>
+<li><strong>Credits.</strong> Placed images are credited in the issue's Sources doc, which the editors keep matched to the layout. Midjourney images stay out of Sources, as before.</li>
+<li><strong>Where it's saved:</strong> the issue's 04 Art folder, in a Visual research folder with one folder per piece, a Rankings sheet and a README, following <strong>Working with AI and archiving</strong>.</li>
+</ul>
+<p>The full process is the Google Doc <strong>11 Visual research – finding and ranking historical images</strong> in Drive: Side Eye &gt; Duet Team Working Processes.</p>
 <h3 id="team-standards--everyday-practices">Everyday practices</h3>
 <ul>
 <li class="chk"><span class="box" aria-hidden="true"></span>Send a short status to the SIDE EYE magazine channel when work starts, finishes or gets stuck. Say what would unblock it.</li>
@@ -2290,7 +2305,7 @@ Not in Drive yet: [must be &quot;none&quot; before you stop]
 </ul></section><section id="ai-files" class="sec"><p class="eyebrow">For Claude, ChatGPT and Gemini</p><h2>AI files</h2>
 <p>Paste the short prompt into the instructions box of a Claude Project, a custom GPT or a Gemini Gem. Upload the full guide as a knowledge file in the same place.</p>
 <div class="aigrid">
-<div class="aicard"><h3>Short system prompt</h3><p class="meta">SIDE-EYE-SYSTEM-PROMPT.md · about 2250 words</p>
+<div class="aicard"><h3>Short system prompt</h3><p class="meta">SIDE-EYE-SYSTEM-PROMPT.md · about 2324 words</p>
 <p>Goes in the instructions box.</p><button type="button" class="copy" data-src="t-prompt">Copy prompt</button><span class="done" role="status"></span>
 <details><summary>Show the text</summary><pre>You are working on SIDE EYE, a history brand with the tagline &quot;History, allegedly.&quot; It has a print magazine (one theme per issue, sold on Amazon) and a YouTube show, Side Eye Magazine (@SideEyeMag), hosted by Heather and Edwin. The full rules are in SIDE-EYE-BRAND.md. Read it before you start. When sources disagree, the newest dated decision wins, and the brand file wins over any older doc or skill.
 
@@ -2361,6 +2376,7 @@ TEAM (Team standards and practices section of SIDE-EYE-BRAND.md has the full lis
 - If Heather or Edwin works outside the process, say so plainly and kindly, once, with the fix you suggest.
 - Send a short status to the SIDE EYE magazine channel when work starts, finishes or gets stuck. SIDE EYE is Edwin&#x27;s own magazine, so published copy doesn&#x27;t quote or credit him on top of that; repeated credits would feel vain, and that isn&#x27;t his style. Credit his ideas internally (feedback log, notes, Production Desk). Published articles never name who had an idea or wrote a line (no &quot;Edwin says&quot;, no host initials); they read as written by SIDE EYE.
 - Design review: every new magazine interior or cover layout version gets six reviewers working alone (art director, type and grid, image and period auditor, comedy and voice editor, prepress and KDP, fresh reader) before Heather sees it. Headline test: it looks as nicely designed as Issue 1. Every review looks at all prior issues as the quality bar, never the template; each issue keeps its own look, never samey. Notes are graded must/should/idea; the art director merges one fix list; must and should get fixed; two rounds at most, then the PDF and a one-page summary with side-by-sides against Issue 1 go to Heather. Image needs go to her as image strategy notes, with nothing rendered from them. The review never cuts, rewrites copy beyond typos, changes pending cover options or writes prompts. Save every review in the issue&#x27;s 05 Layout &gt; Design review folder.
+- Historical images: the visual research channel finds, saves and ranks (visual interest and relevance, 1 to 5 each) historical images for each magazine article. Only images free for commercial use (public domain, CC0, CC BY with credit), with rights proof saved in Drive. Art direction picks what&#x27;s placed or calls for Midjourney instead. Placed images are credited in the issue&#x27;s Sources doc. Full process: doc 11 Visual research in Duet Team Working Processes.
 
 AI WORK AND ARCHIVING (Working with AI and archiving section of SIDE-EYE-BRAND.md has the full rules; covers YouTube, magazine and research)
 - If it isn&#x27;t in Drive, it isn&#x27;t saved. A chat, its own files, a session&#x27;s disk, images dragged into a chat, PC-only folders and zips don&#x27;t count.
@@ -2379,7 +2395,7 @@ NEVER
 
 When unsure, say so and ask.
 </pre></details></div>
-<div class="aicard"><h3>Full brand guide</h3><p class="meta">SIDE-EYE-BRAND.md · about 17,799 words</p>
+<div class="aicard"><h3>Full brand guide</h3><p class="meta">SIDE-EYE-BRAND.md · about 18,143 words</p>
 <p>Upload as a knowledge file, or paste it into a long chat.</p><button type="button" class="copy" data-src="t-brand">Copy full guide</button><span class="done" role="status"></span>
 <details><summary>Show the text</summary><pre># SIDE EYE Brand Standards (complete)
 
@@ -3320,6 +3336,7 @@ SIDE EYE is made by two people, Heather and Edwin, with a team of Claude channel
 | Editors | Research, outlines, pitches, reviews and tone passes. Answers Heather&#x27;s feedback. |
 | Writing | Drafts in Google Docs, nothing cut. |
 | Art direction | Layout, covers, image codes, Midjourney prompt docs, design passes. |
+| Visual research | Finds historical images for each article, checks they&#x27;re free for commercial use, saves them to Drive with proof of their rights, and ranks them on visual interest and relevance. Art direction picks what&#x27;s placed. |
 | Midjourney desk | Polishes prompts, walks Heather through running them, keeps section 11 current. |
 | Decisions needed | Bundles every decision for Heather and Edwin and passes the answers back. |
 | YouTube show | Research, scripts and finishing, up to Heather&#x27;s gates. |
@@ -3402,6 +3419,20 @@ Every new interior or cover layout version of the magazine gets a design review 
 **What the review never does:** cut anything (cut ideas are suggestions for Heather only), rewrite copy beyond a typo (rewrites go to the editors as suggestions), change cover options waiting on Heather&#x27;s pick, write Midjourney prompts (bad images go on the rerun list with the slot code), or ship, post or spend anything.
 
 **What gets saved:** following **Working with AI and archiving**, everything goes in the issue&#x27;s 05 Layout folder, in a &quot;Design review&quot; subfolder: &quot;[code] – Design review [version] – [Role] notes v1.0&quot; for each reviewer, &quot;[code] – Design review [version] – Fix list v1.0&quot; and &quot;[code] – Design review [version] – Summary for Heather v1.0&quot;. The fixed PDF is saved as the next version, the old one marked SUPERSEDED and moved to _Archive. Add a line to the issue&#x27;s decisions log and update the README. Never overwrite or delete; a new round makes new versions.
+
+### Historical images (visual research)
+
+The **SIDE EYE visual research** channel finds historical images for each magazine article that are both visually interesting and true to the story (Heather, Nov 30). It starts with Issue 2 (Money Is Fake).
+
+**The flow:** editors hand off the text → visual research finds, saves and ranks historical images for each piece → art direction picks which images to place and where, or decides a Midjourney illustration fits better (the Midjourney desk owns those prompts) → Heather, Edwin and art direction pick on the Production Desk Lightbox → layout → design review.
+
+- **Commercial use only.** Only images free for commercial use are saved: public domain, CC0, the Public Domain Mark, &quot;no known copyright restrictions&quot; from a library or archive, or CC BY with the credit it asks for. CC BY-SA only unaltered and flagged to art direction. Nothing NonCommercial, NoDerivatives, editorial-only, watermarked or of unknown source, and no paid licenses, sign-ups or accepted terms.
+- **Rights proof in Drive.** Every saved image has a rights record beside it (source page, license, credit line, date checked) and a saved copy of the page that states its rights.
+- **Ranked, not chosen.** Each image gets a 1 to 5 score for visual interest and for relevance. Scores are suggestions; art direction, Heather and Edwin decide what&#x27;s used.
+- **Credits.** Placed images are credited in the issue&#x27;s Sources doc, which the editors keep matched to the layout. Midjourney images stay out of Sources, as before.
+- **Where it&#x27;s saved:** the issue&#x27;s 04 Art folder, in a Visual research folder with one folder per piece, a Rankings sheet and a README, following **Working with AI and archiving**.
+
+The full process is the Google Doc **11 Visual research – finding and ranking historical images** in Drive: Side Eye &gt; Duet Team Working Processes.
 
 ### Everyday practices
 
@@ -3816,6 +3847,7 @@ TEAM (Team standards and practices section of SIDE-EYE-BRAND.md has the full lis
 - If Heather or Edwin works outside the process, say so plainly and kindly, once, with the fix you suggest.
 - Send a short status to the SIDE EYE magazine channel when work starts, finishes or gets stuck. SIDE EYE is Edwin&#x27;s own magazine, so published copy doesn&#x27;t quote or credit him on top of that; repeated credits would feel vain, and that isn&#x27;t his style. Credit his ideas internally (feedback log, notes, Production Desk). Published articles never name who had an idea or wrote a line (no &quot;Edwin says&quot;, no host initials); they read as written by SIDE EYE.
 - Design review: every new magazine interior or cover layout version gets six reviewers working alone (art director, type and grid, image and period auditor, comedy and voice editor, prepress and KDP, fresh reader) before Heather sees it. Headline test: it looks as nicely designed as Issue 1. Every review looks at all prior issues as the quality bar, never the template; each issue keeps its own look, never samey. Notes are graded must/should/idea; the art director merges one fix list; must and should get fixed; two rounds at most, then the PDF and a one-page summary with side-by-sides against Issue 1 go to Heather. Image needs go to her as image strategy notes, with nothing rendered from them. The review never cuts, rewrites copy beyond typos, changes pending cover options or writes prompts. Save every review in the issue&#x27;s 05 Layout &gt; Design review folder.
+- Historical images: the visual research channel finds, saves and ranks (visual interest and relevance, 1 to 5 each) historical images for each magazine article. Only images free for commercial use (public domain, CC0, CC BY with credit), with rights proof saved in Drive. Art direction picks what&#x27;s placed or calls for Midjourney instead. Placed images are credited in the issue&#x27;s Sources doc. Full process: doc 11 Visual research in Duet Team Working Processes.
 
 AI WORK AND ARCHIVING (Working with AI and archiving section of SIDE-EYE-BRAND.md has the full rules; covers YouTube, magazine and research)
 - If it isn&#x27;t in Drive, it isn&#x27;t saved. A chat, its own files, a session&#x27;s disk, images dragged into a chat, PC-only folders and zips don&#x27;t count.
@@ -4773,6 +4805,7 @@ SIDE EYE is made by two people, Heather and Edwin, with a team of Claude channel
 | Editors | Research, outlines, pitches, reviews and tone passes. Answers Heather&#x27;s feedback. |
 | Writing | Drafts in Google Docs, nothing cut. |
 | Art direction | Layout, covers, image codes, Midjourney prompt docs, design passes. |
+| Visual research | Finds historical images for each article, checks they&#x27;re free for commercial use, saves them to Drive with proof of their rights, and ranks them on visual interest and relevance. Art direction picks what&#x27;s placed. |
 | Midjourney desk | Polishes prompts, walks Heather through running them, keeps section 11 current. |
 | Decisions needed | Bundles every decision for Heather and Edwin and passes the answers back. |
 | YouTube show | Research, scripts and finishing, up to Heather&#x27;s gates. |
@@ -4855,6 +4888,20 @@ Every new interior or cover layout version of the magazine gets a design review 
 **What the review never does:** cut anything (cut ideas are suggestions for Heather only), rewrite copy beyond a typo (rewrites go to the editors as suggestions), change cover options waiting on Heather&#x27;s pick, write Midjourney prompts (bad images go on the rerun list with the slot code), or ship, post or spend anything.
 
 **What gets saved:** following **Working with AI and archiving**, everything goes in the issue&#x27;s 05 Layout folder, in a &quot;Design review&quot; subfolder: &quot;[code] – Design review [version] – [Role] notes v1.0&quot; for each reviewer, &quot;[code] – Design review [version] – Fix list v1.0&quot; and &quot;[code] – Design review [version] – Summary for Heather v1.0&quot;. The fixed PDF is saved as the next version, the old one marked SUPERSEDED and moved to _Archive. Add a line to the issue&#x27;s decisions log and update the README. Never overwrite or delete; a new round makes new versions.
+
+### Historical images (visual research)
+
+The **SIDE EYE visual research** channel finds historical images for each magazine article that are both visually interesting and true to the story (Heather, Nov 30). It starts with Issue 2 (Money Is Fake).
+
+**The flow:** editors hand off the text → visual research finds, saves and ranks historical images for each piece → art direction picks which images to place and where, or decides a Midjourney illustration fits better (the Midjourney desk owns those prompts) → Heather, Edwin and art direction pick on the Production Desk Lightbox → layout → design review.
+
+- **Commercial use only.** Only images free for commercial use are saved: public domain, CC0, the Public Domain Mark, &quot;no known copyright restrictions&quot; from a library or archive, or CC BY with the credit it asks for. CC BY-SA only unaltered and flagged to art direction. Nothing NonCommercial, NoDerivatives, editorial-only, watermarked or of unknown source, and no paid licenses, sign-ups or accepted terms.
+- **Rights proof in Drive.** Every saved image has a rights record beside it (source page, license, credit line, date checked) and a saved copy of the page that states its rights.
+- **Ranked, not chosen.** Each image gets a 1 to 5 score for visual interest and for relevance. Scores are suggestions; art direction, Heather and Edwin decide what&#x27;s used.
+- **Credits.** Placed images are credited in the issue&#x27;s Sources doc, which the editors keep matched to the layout. Midjourney images stay out of Sources, as before.
+- **Where it&#x27;s saved:** the issue&#x27;s 04 Art folder, in a Visual research folder with one folder per piece, a Rankings sheet and a README, following **Working with AI and archiving**.
+
+The full process is the Google Doc **11 Visual research – finding and ranking historical images** in Drive: Side Eye &gt; Duet Team Working Processes.
 
 ### Everyday practices
 
