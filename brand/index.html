@@ -528,7 +528,7 @@ summary{cursor:pointer; font-size:14px; color:var(--accent); min-height:32px; di
 <tr>
 <td style="text-align: left;"><strong>COLLAGE</strong></td>
 <td style="text-align: left;">Covers, section openers, the tabloid poster</td>
-<td style="text-align: left;">Paper ground, one photoreal scene in flat color, neon color fields, brush border and wobbly ink frame, a cut-out hero with big eyes breaking the frame, up to 4 cover lines on torn strips</td>
+<td style="text-align: left;">Paper ground, one photoreal scene in flat color, neon color fields, a cut-out hero with big eyes breaking in from the edge, no brush border or ink frame, up to 4 cover lines on torn strips</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>WOOD TYPE</strong></td>
@@ -1699,7 +1699,7 @@ summary{cursor:pointer; font-size:14px; color:var(--accent); min-height:32px; di
 <li><strong>Raw, always.</strong> Every prompt uses <code>--raw</code>. This replaces <code>--style raw</code>, the old V5 to V7 spelling, in the Design System v3 templates.</li>
 <li><strong>Stylize.</strong> Photographs <code>--s 50</code> to <code>--s 100</code>. Prints and illustration <code>--s 100</code> to <code>--s 250</code>. Never above 300.</li>
 <li><strong>HD for big art.</strong> Add <code>--hd</code> for full pages, spreads, covers and YouTube hero art. HD caps the aspect ratio at 4:1.</li>
-<li><strong>Style references.</strong> Only SIDE EYE's own approved images. RELIEF uses the powdered-wig skull print at <code>--sw 60</code>. COLLAGE backgrounds use the approved emu cover at <code>--sw 30</code>. Never <code>--sw</code> without <code>--sref</code>. No moodboards.</li>
+<li><strong>Style references.</strong> Only SIDE EYE's own approved images. RELIEF uses the powdered-wig skull print at <code>--sw 60</code>. Never <code>--sw</code> without <code>--sref</code>. No moodboards.</li>
 <li><strong>Switched off for house art.</strong> Personalization (<code>--p</code>, and turn it off in settings), <code>--weird</code>, <code>--exp</code>, <code>--q</code>, <code>--sv</code>, <code>--oref</code>, <code>--ow</code>, <code>--cref</code> and <code>::</code> weights. Chaos stays at 0 for finals.</li>
 <li><strong>A --no list on every prompt.</strong> It always includes text, letters, words, numbers, logo, watermark. Prints also add glow, gradient, chrome. A photo with a real lamp in it leaves glow out. No generated lettering anywhere: all type is set in layout.</li>
 <li><strong>Three versions per image.</strong> A is the safe read, B the bold joke, C a different take. Each one is complete and ready to copy and paste, one per code block, with no placeholders.</li>
@@ -1709,7 +1709,7 @@ summary{cursor:pointer; font-size:14px; color:var(--accent); min-height:32px; di
 <li><strong>No names in prompts.</strong> No artist, studio, shop or magazine names. Film stocks and camera models may be named as materials, but no brand or logo appears in an image. Adult and fun, never explicit.</li>
 <li><strong>Credit for photo-real period stills.</strong> "Photo illustration: SIDE EYE (made with Midjourney V8.2). Not a historical photograph." These stills stay out of Sources and are never captioned as archival.</li>
 <li><strong>Links in prompts.</strong> Source or inspiration image URLs go in the prompt: image prompts first, or after <code>--sref</code>. Drive links don't work in Midjourney.</li>
-<li><strong>Collages for covers, feature images and spread openers.</strong> These are built in layers, never in one prompt. The subject, one animal or one object, runs alone as a real studio photograph on a plain seamless background (white, or mid-gray for a pale subject). Pick the strongest result and refine it with Vary (Subtle) or the same seed. A separate background plate runs as a hand-made mixed-media paper collage: a real photograph printed in flat silkscreen color fields, in black, acid yellow and fluorescent pink, with pink on one object only, torn scraps of completely blank paper inside the picture, and full bleed with no border or frame. The two are layered in layout, with a soft drop shadow on the subject. A cover's brush border and ink frame, and all type, are added in layout too.</li>
+<li><strong>Collages for covers, feature images and spread openers.</strong> These are built in layers, never in one prompt. The subject, one animal or one object, runs alone as a real studio photograph on a plain seamless background (white, or mid-gray for a pale subject). Pick the strongest result and refine it with Vary (Subtle) or the same seed. A separate background plate runs as a hand-made mixed-media paper collage: a real photograph printed in flat silkscreen color fields, in black, acid yellow and fluorescent pink, with pink on one object only, torn scraps of completely blank paper inside the picture, and full bleed with no border or frame. The two are layered in layout, with a soft drop shadow on the subject. All type is added in layout too. No collage, cover included, gets a brush border or ink frame.</li>
 </ol>
 <h3 id="midjourney--what-these-rules-replaced">What these rules replaced</h3>
 <ul>
@@ -1717,7 +1717,8 @@ summary{cursor:pointer; font-size:14px; color:var(--accent); min-height:32px; di
 <li><strong>Two prompts per image</strong> (A safer, B bolder) are now three versions, A, B and C (rule 8).</li>
 <li><strong>"No generated faces of real people"</strong> (in the art direction skill) is gone. Historical likenesses are fine (rule 10).</li>
 <li><strong>Living people in any style, as long as the facts are sourced,</strong> is narrowed to caricature or print only, never photoreal (rule 10).</li>
-<li><strong>A frame on every collage plate:</strong> collage backgrounds no longer carry the pink brush border and ink frame. Interior opener plates bleed full with no frame, and only covers get the border and frame, placed in layout (rule 15).</li>
+<li><strong>The brush border and ink frame on collages</strong> are gone. No collage gets them, covers included, in Midjourney or in layout (rule 15).</li>
+<li><strong>The emu cover as the COLLAGE style reference</strong> (<code>--sw 30</code>) is gone (rule 5).</li>
 <li><strong>Generated art credit:</strong> photo-real period stills now carry their own credit line (rule 13). Other generated art keeps "Illustration generated with Midjourney and edited by SIDE EYE."</li>
 </ul>
 <h3 id="midjourney--keeping-this-section-current">Keeping this section current</h3>
@@ -2354,7 +2355,7 @@ Not in Drive yet: [must be &quot;none&quot; before you stop]
 </ul></section><section id="ai-files" class="sec"><p class="eyebrow">For Claude, ChatGPT and Gemini</p><h2>AI files</h2>
 <p>Paste the short prompt into the instructions box of a Claude Project, a custom GPT or a Gemini Gem. Upload the full guide as a knowledge file in the same place.</p>
 <div class="aigrid">
-<div class="aicard"><h3>Short system prompt</h3><p class="meta">SIDE-EYE-SYSTEM-PROMPT.md · about 2400 words</p>
+<div class="aicard"><h3>Short system prompt</h3><p class="meta">SIDE-EYE-SYSTEM-PROMPT.md · about 2398 words</p>
 <p>Goes in the instructions box.</p><button type="button" class="copy" data-src="t-prompt">Copy prompt</button><span class="done" role="status"></span>
 <details><summary>Show the text</summary><pre>You are working on SIDE EYE, a history brand with the tagline &quot;History, allegedly.&quot; It has a print magazine (one theme per issue, sold on Amazon) and a YouTube show, Side Eye Magazine (@SideEyeMag), hosted by Heather and Edwin. The full rules are in SIDE-EYE-BRAND.md. Read it before you start. When sources disagree, the newest dated decision wins, and the brand file wins over any older doc or skill.
 
@@ -2408,7 +2409,7 @@ VISUALS
 
 MIDJOURNEY (V8.2, standards as of Dec 1, 2026; the Midjourney section of SIDE-EYE-BRAND.md has all 15 rules and wins over older templates and skills)
 - Every prompt ends with --v 8.2 and uses --raw (never --style raw). Stylize: photos --s 50 to 100, prints and illustration --s 100 to 250, never above 300. --hd for full pages, spreads, covers and YouTube hero art.
-- Style references: only SIDE EYE&#x27;s own approved images (RELIEF: the powdered-wig skull print at --sw 60; COLLAGE backgrounds: the approved emu cover at --sw 30). Never --sw without --sref. No moodboards. Off: --p, --weird, --exp, --q, --sv, --oref, --ow, --cref, :: weights. Chaos 0 for finals.
+- Style references: only SIDE EYE&#x27;s own approved images (RELIEF: the powdered-wig skull print at --sw 60). Never --sw without --sref. No moodboards. Off: --p, --weird, --exp, --q, --sv, --oref, --ow, --cref, :: weights. Chaos 0 for finals.
 - Every prompt ends with a --no list including text, letters, words, numbers, logo, watermark (prints add glow, gradient, chrome). No generated lettering; type is set in layout.
 - Three complete, copy-ready versions per image (A safe read, B bold joke, C different take), one per code block, no placeholders.
 - Never looks AI: name the real capture or print process and light source, match camera and film to the year, two or three real imperfections, ordinary people with real skin, off-center cropped framing. No gloss words (photorealistic, cinematic, 8k, masterpiece, ultra realistic, glowing, epic). Photographic stills get no neon or pink.
@@ -2416,7 +2417,7 @@ MIDJOURNEY (V8.2, standards as of Dec 1, 2026; the Midjourney section of SIDE-EY
 - No artist, studio, shop or magazine names in prompts; film stocks and cameras are fine as materials. No brand or logo in an image. Adult and fun, never explicit.
 - Photo-real period stills are credited &quot;Photo illustration: SIDE EYE (made with Midjourney V8.2). Not a historical photograph.&quot;, kept out of Sources and never captioned as archival.
 - Image URLs go in the prompt (image prompts first, or after --sref). Drive links don&#x27;t work in Midjourney.
-- Covers, feature images and spread openers are collages built in layers: the subject alone as a real studio photo on plain seamless white (mid-gray if pale), refined with Vary (Subtle); a separate full-bleed paper-collage background plate in flat silkscreen color (black, acid yellow, fluorescent pink on one object only, torn blank paper scraps, no border or frame); layered in layout with a soft drop shadow. Cover border, frame and all type are added in layout.
+- Covers, feature images and spread openers are collages built in layers: the subject alone as a real studio photo on plain seamless white (mid-gray if pale), refined with Vary (Subtle); a separate full-bleed paper-collage background plate in flat silkscreen color (black, acid yellow, fluorescent pink on one object only, torn blank paper scraps, no border or frame); layered in layout with a soft drop shadow. All type is added in layout. No collage, cover included, gets a brush border or ink frame.
 
 MAGAZINE SOURCES: the Sources and corrections file is always a view-only PDF that readers download from Drive through a Bitly link, matched one to one with the fact-check log. The printed issue has one pointer page to it, never a printed Sources section. Recommended: keep these PDFs in a Drive folder that holds only public files, separate from working docs, and update a PDF with Manage versions &gt; Upload new version so the Bitly link never breaks. Sharing the PDF and making the Bitly link are Heather&#x27;s steps; agents never share files or make links.
 
@@ -2445,7 +2446,7 @@ NEVER
 
 When unsure, say so and ask.
 </pre></details></div>
-<div class="aicard"><h3>Full brand guide</h3><p class="meta">SIDE-EYE-BRAND.md · about 18,879 words</p>
+<div class="aicard"><h3>Full brand guide</h3><p class="meta">SIDE-EYE-BRAND.md · about 18,873 words</p>
 <p>Upload as a knowledge file, or paste it into a long chat.</p><button type="button" class="copy" data-src="t-brand">Copy full guide</button><span class="done" role="status"></span>
 <details><summary>Show the text</summary><pre># SIDE EYE Brand Standards (complete)
 
@@ -2647,7 +2648,7 @@ Pick **one** per image. Midjourney settings for every process are in **Midjourne
 | Process | Use it for | What it looks like |
 | :- | :- | :- |
 | **RELIEF** (house illustration) | Spot art, visual jokes, column art, icons, timeline pins | Thick wobbly black line, pink punchline, pale cyan fills, coarse halftone, speckle, slight misregistration, bare cream paper, one joke, lots of empty space |
-| **COLLAGE** | Covers, section openers, the tabloid poster | Paper ground, one photoreal scene in flat color, neon color fields, brush border and wobbly ink frame, a cut-out hero with big eyes breaking the frame, up to 4 cover lines on torn strips |
+| **COLLAGE** | Covers, section openers, the tabloid poster | Paper ground, one photoreal scene in flat color, neon color fields, a cut-out hero with big eyes breaking in from the edge, no brush border or ink frame, up to 4 cover lines on torn strips |
 | **WOOD TYPE** | Title plates, dividers, Box Score, contents, Case File posters, promo posters | Stacked condensed wood-type caps, rules and stars, uneven inking, one split-fountain blend, a small woodcut picture, cream or kraft stock |
 | **HYBRID** | Openers about a real historical person | Public-domain period figure cut out, black line and halftone with peach skin only, RELIEF hands and props make the point, navy or cream field |
 | **NEWSPRINT** | QUIET pages, Out Back, tabloid interiors | Gray newsprint, soft black, halftone photos. No neon, no collage, no jokes |
@@ -3336,7 +3337,7 @@ The numbers match the desk&#x27;s list, so a change can name its rule.
 2. **Raw, always.** Every prompt uses `--raw`. This replaces `--style raw`, the old V5 to V7 spelling, in the Design System v3 templates.
 3. **Stylize.** Photographs `--s 50` to `--s 100`. Prints and illustration `--s 100` to `--s 250`. Never above 300.
 4. **HD for big art.** Add `--hd` for full pages, spreads, covers and YouTube hero art. HD caps the aspect ratio at 4:1.
-5. **Style references.** Only SIDE EYE&#x27;s own approved images. RELIEF uses the powdered-wig skull print at `--sw 60`. COLLAGE backgrounds use the approved emu cover at `--sw 30`. Never `--sw` without `--sref`. No moodboards.
+5. **Style references.** Only SIDE EYE&#x27;s own approved images. RELIEF uses the powdered-wig skull print at `--sw 60`. Never `--sw` without `--sref`. No moodboards.
 6. **Switched off for house art.** Personalization (`--p`, and turn it off in settings), `--weird`, `--exp`, `--q`, `--sv`, `--oref`, `--ow`, `--cref` and `::` weights. Chaos stays at 0 for finals.
 7. **A --no list on every prompt.** It always includes text, letters, words, numbers, logo, watermark. Prints also add glow, gradient, chrome. A photo with a real lamp in it leaves glow out. No generated lettering anywhere: all type is set in layout.
 8. **Three versions per image.** A is the safe read, B the bold joke, C a different take. Each one is complete and ready to copy and paste, one per code block, with no placeholders.
@@ -3346,7 +3347,7 @@ The numbers match the desk&#x27;s list, so a change can name its rule.
 12. **No names in prompts.** No artist, studio, shop or magazine names. Film stocks and camera models may be named as materials, but no brand or logo appears in an image. Adult and fun, never explicit.
 13. **Credit for photo-real period stills.** &quot;Photo illustration: SIDE EYE (made with Midjourney V8.2). Not a historical photograph.&quot; These stills stay out of Sources and are never captioned as archival.
 14. **Links in prompts.** Source or inspiration image URLs go in the prompt: image prompts first, or after `--sref`. Drive links don&#x27;t work in Midjourney.
-15. **Collages for covers, feature images and spread openers.** These are built in layers, never in one prompt. The subject, one animal or one object, runs alone as a real studio photograph on a plain seamless background (white, or mid-gray for a pale subject). Pick the strongest result and refine it with Vary (Subtle) or the same seed. A separate background plate runs as a hand-made mixed-media paper collage: a real photograph printed in flat silkscreen color fields, in black, acid yellow and fluorescent pink, with pink on one object only, torn scraps of completely blank paper inside the picture, and full bleed with no border or frame. The two are layered in layout, with a soft drop shadow on the subject. A cover&#x27;s brush border and ink frame, and all type, are added in layout too.
+15. **Collages for covers, feature images and spread openers.** These are built in layers, never in one prompt. The subject, one animal or one object, runs alone as a real studio photograph on a plain seamless background (white, or mid-gray for a pale subject). Pick the strongest result and refine it with Vary (Subtle) or the same seed. A separate background plate runs as a hand-made mixed-media paper collage: a real photograph printed in flat silkscreen color fields, in black, acid yellow and fluorescent pink, with pink on one object only, torn scraps of completely blank paper inside the picture, and full bleed with no border or frame. The two are layered in layout, with a soft drop shadow on the subject. All type is added in layout too. No collage, cover included, gets a brush border or ink frame.
 
 ### What these rules replaced
 
@@ -3354,7 +3355,8 @@ The numbers match the desk&#x27;s list, so a change can name its rule.
 - **Two prompts per image** (A safer, B bolder) are now three versions, A, B and C (rule 8).
 - **&quot;No generated faces of real people&quot;** (in the art direction skill) is gone. Historical likenesses are fine (rule 10).
 - **Living people in any style, as long as the facts are sourced,** is narrowed to caricature or print only, never photoreal (rule 10).
-- **A frame on every collage plate:** collage backgrounds no longer carry the pink brush border and ink frame. Interior opener plates bleed full with no frame, and only covers get the border and frame, placed in layout (rule 15).
+- **The brush border and ink frame on collages** are gone. No collage gets them, covers included, in Midjourney or in layout (rule 15).
+- **The emu cover as the COLLAGE style reference** (`--sw 30`) is gone (rule 5).
 - **Generated art credit:** photo-real period stills now carry their own credit line (rule 13). Other generated art keeps &quot;Illustration generated with Midjourney and edited by SIDE EYE.&quot;
 
 ### Keeping this section current
@@ -3906,7 +3908,7 @@ VISUALS
 
 MIDJOURNEY (V8.2, standards as of Dec 1, 2026; the Midjourney section of SIDE-EYE-BRAND.md has all 15 rules and wins over older templates and skills)
 - Every prompt ends with --v 8.2 and uses --raw (never --style raw). Stylize: photos --s 50 to 100, prints and illustration --s 100 to 250, never above 300. --hd for full pages, spreads, covers and YouTube hero art.
-- Style references: only SIDE EYE&#x27;s own approved images (RELIEF: the powdered-wig skull print at --sw 60; COLLAGE backgrounds: the approved emu cover at --sw 30). Never --sw without --sref. No moodboards. Off: --p, --weird, --exp, --q, --sv, --oref, --ow, --cref, :: weights. Chaos 0 for finals.
+- Style references: only SIDE EYE&#x27;s own approved images (RELIEF: the powdered-wig skull print at --sw 60). Never --sw without --sref. No moodboards. Off: --p, --weird, --exp, --q, --sv, --oref, --ow, --cref, :: weights. Chaos 0 for finals.
 - Every prompt ends with a --no list including text, letters, words, numbers, logo, watermark (prints add glow, gradient, chrome). No generated lettering; type is set in layout.
 - Three complete, copy-ready versions per image (A safe read, B bold joke, C different take), one per code block, no placeholders.
 - Never looks AI: name the real capture or print process and light source, match camera and film to the year, two or three real imperfections, ordinary people with real skin, off-center cropped framing. No gloss words (photorealistic, cinematic, 8k, masterpiece, ultra realistic, glowing, epic). Photographic stills get no neon or pink.
@@ -3914,7 +3916,7 @@ MIDJOURNEY (V8.2, standards as of Dec 1, 2026; the Midjourney section of SIDE-EY
 - No artist, studio, shop or magazine names in prompts; film stocks and cameras are fine as materials. No brand or logo in an image. Adult and fun, never explicit.
 - Photo-real period stills are credited &quot;Photo illustration: SIDE EYE (made with Midjourney V8.2). Not a historical photograph.&quot;, kept out of Sources and never captioned as archival.
 - Image URLs go in the prompt (image prompts first, or after --sref). Drive links don&#x27;t work in Midjourney.
-- Covers, feature images and spread openers are collages built in layers: the subject alone as a real studio photo on plain seamless white (mid-gray if pale), refined with Vary (Subtle); a separate full-bleed paper-collage background plate in flat silkscreen color (black, acid yellow, fluorescent pink on one object only, torn blank paper scraps, no border or frame); layered in layout with a soft drop shadow. Cover border, frame and all type are added in layout.
+- Covers, feature images and spread openers are collages built in layers: the subject alone as a real studio photo on plain seamless white (mid-gray if pale), refined with Vary (Subtle); a separate full-bleed paper-collage background plate in flat silkscreen color (black, acid yellow, fluorescent pink on one object only, torn blank paper scraps, no border or frame); layered in layout with a soft drop shadow. All type is added in layout. No collage, cover included, gets a brush border or ink frame.
 
 MAGAZINE SOURCES: the Sources and corrections file is always a view-only PDF that readers download from Drive through a Bitly link, matched one to one with the fact-check log. The printed issue has one pointer page to it, never a printed Sources section. Recommended: keep these PDFs in a Drive folder that holds only public files, separate from working docs, and update a PDF with Manage versions &gt; Upload new version so the Bitly link never breaks. Sharing the PDF and making the Bitly link are Heather&#x27;s steps; agents never share files or make links.
 
@@ -4143,7 +4145,7 @@ Pick **one** per image. Midjourney settings for every process are in **Midjourne
 | Process | Use it for | What it looks like |
 | :- | :- | :- |
 | **RELIEF** (house illustration) | Spot art, visual jokes, column art, icons, timeline pins | Thick wobbly black line, pink punchline, pale cyan fills, coarse halftone, speckle, slight misregistration, bare cream paper, one joke, lots of empty space |
-| **COLLAGE** | Covers, section openers, the tabloid poster | Paper ground, one photoreal scene in flat color, neon color fields, brush border and wobbly ink frame, a cut-out hero with big eyes breaking the frame, up to 4 cover lines on torn strips |
+| **COLLAGE** | Covers, section openers, the tabloid poster | Paper ground, one photoreal scene in flat color, neon color fields, a cut-out hero with big eyes breaking in from the edge, no brush border or ink frame, up to 4 cover lines on torn strips |
 | **WOOD TYPE** | Title plates, dividers, Box Score, contents, Case File posters, promo posters | Stacked condensed wood-type caps, rules and stars, uneven inking, one split-fountain blend, a small woodcut picture, cream or kraft stock |
 | **HYBRID** | Openers about a real historical person | Public-domain period figure cut out, black line and halftone with peach skin only, RELIEF hands and props make the point, navy or cream field |
 | **NEWSPRINT** | QUIET pages, Out Back, tabloid interiors | Gray newsprint, soft black, halftone photos. No neon, no collage, no jokes |
@@ -4832,7 +4834,7 @@ The numbers match the desk&#x27;s list, so a change can name its rule.
 2. **Raw, always.** Every prompt uses `--raw`. This replaces `--style raw`, the old V5 to V7 spelling, in the Design System v3 templates.
 3. **Stylize.** Photographs `--s 50` to `--s 100`. Prints and illustration `--s 100` to `--s 250`. Never above 300.
 4. **HD for big art.** Add `--hd` for full pages, spreads, covers and YouTube hero art. HD caps the aspect ratio at 4:1.
-5. **Style references.** Only SIDE EYE&#x27;s own approved images. RELIEF uses the powdered-wig skull print at `--sw 60`. COLLAGE backgrounds use the approved emu cover at `--sw 30`. Never `--sw` without `--sref`. No moodboards.
+5. **Style references.** Only SIDE EYE&#x27;s own approved images. RELIEF uses the powdered-wig skull print at `--sw 60`. Never `--sw` without `--sref`. No moodboards.
 6. **Switched off for house art.** Personalization (`--p`, and turn it off in settings), `--weird`, `--exp`, `--q`, `--sv`, `--oref`, `--ow`, `--cref` and `::` weights. Chaos stays at 0 for finals.
 7. **A --no list on every prompt.** It always includes text, letters, words, numbers, logo, watermark. Prints also add glow, gradient, chrome. A photo with a real lamp in it leaves glow out. No generated lettering anywhere: all type is set in layout.
 8. **Three versions per image.** A is the safe read, B the bold joke, C a different take. Each one is complete and ready to copy and paste, one per code block, with no placeholders.
@@ -4842,7 +4844,7 @@ The numbers match the desk&#x27;s list, so a change can name its rule.
 12. **No names in prompts.** No artist, studio, shop or magazine names. Film stocks and camera models may be named as materials, but no brand or logo appears in an image. Adult and fun, never explicit.
 13. **Credit for photo-real period stills.** &quot;Photo illustration: SIDE EYE (made with Midjourney V8.2). Not a historical photograph.&quot; These stills stay out of Sources and are never captioned as archival.
 14. **Links in prompts.** Source or inspiration image URLs go in the prompt: image prompts first, or after `--sref`. Drive links don&#x27;t work in Midjourney.
-15. **Collages for covers, feature images and spread openers.** These are built in layers, never in one prompt. The subject, one animal or one object, runs alone as a real studio photograph on a plain seamless background (white, or mid-gray for a pale subject). Pick the strongest result and refine it with Vary (Subtle) or the same seed. A separate background plate runs as a hand-made mixed-media paper collage: a real photograph printed in flat silkscreen color fields, in black, acid yellow and fluorescent pink, with pink on one object only, torn scraps of completely blank paper inside the picture, and full bleed with no border or frame. The two are layered in layout, with a soft drop shadow on the subject. A cover&#x27;s brush border and ink frame, and all type, are added in layout too.
+15. **Collages for covers, feature images and spread openers.** These are built in layers, never in one prompt. The subject, one animal or one object, runs alone as a real studio photograph on a plain seamless background (white, or mid-gray for a pale subject). Pick the strongest result and refine it with Vary (Subtle) or the same seed. A separate background plate runs as a hand-made mixed-media paper collage: a real photograph printed in flat silkscreen color fields, in black, acid yellow and fluorescent pink, with pink on one object only, torn scraps of completely blank paper inside the picture, and full bleed with no border or frame. The two are layered in layout, with a soft drop shadow on the subject. All type is added in layout too. No collage, cover included, gets a brush border or ink frame.
 
 ### What these rules replaced
 
@@ -4850,7 +4852,8 @@ The numbers match the desk&#x27;s list, so a change can name its rule.
 - **Two prompts per image** (A safer, B bolder) are now three versions, A, B and C (rule 8).
 - **&quot;No generated faces of real people&quot;** (in the art direction skill) is gone. Historical likenesses are fine (rule 10).
 - **Living people in any style, as long as the facts are sourced,** is narrowed to caricature or print only, never photoreal (rule 10).
-- **A frame on every collage plate:** collage backgrounds no longer carry the pink brush border and ink frame. Interior opener plates bleed full with no frame, and only covers get the border and frame, placed in layout (rule 15).
+- **The brush border and ink frame on collages** are gone. No collage gets them, covers included, in Midjourney or in layout (rule 15).
+- **The emu cover as the COLLAGE style reference** (`--sw 30`) is gone (rule 5).
 - **Generated art credit:** photo-real period stills now carry their own credit line (rule 13). Other generated art keeps &quot;Illustration generated with Midjourney and edited by SIDE EYE.&quot;
 
 ### Keeping this section current
