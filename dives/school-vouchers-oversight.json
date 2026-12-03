@@ -1,0 +1,222 @@
+{
+ "slug": "school-vouchers-oversight",
+ "date": "2026-12-02",
+ "title": "Private School Vouchers Expand Faster Than Oversight Can Follow",
+ "words": 3196,
+ "from": "PRIVATE SCHOOLS THAT COLLECT TAXPAYER DOLLARS ARE BOOMING. HERE’S WHAT TO KNOW.",
+ "bottomLine": "The ProPublica story is less about a few bad actors than about a structural gap: states and now the federal government are subsidizing private schools at scale while accountability, entry screening and anti-discrimination protections lag far behind. The federal tax-credit scholarship taking effect January 1, 2027 would extend this model nationally, making the oversight question a live policy decision for Washington rather than a state-level curiosity. The central judgment is that expansion is outpacing the tools to verify quality, safety and fiscal impact, and that the most defensible federal role is conditioning public money on enforceable safeguards.",
+ "summary": [
+  {
+   "title": "Entry barriers to public funding are alarmingly low",
+   "points": [
+    "ProPublica's test school in Arkansas cost $45 plus a flag and required no state Education Department permission.",
+    "West Virginia required only notifying authorities and showing a high school diploma.",
+    "Arkansas public-funding eligibility is stricter than basic registration, requiring accreditation or progress toward it.",
+    "The 'anyone can open a school' framing overstates how easily a school reaches public money."
+   ],
+   "plain": "Opening a private school can be as easy as filling out a form and paying a small fee. Getting taxpayer money is harder in some states, but the bar is still low."
+  },
+  {
+   "title": "Accountability failures persist after documented abuse",
+   "points": [
+    "Delta Institute founder Mary Morrison was arrested and jailed; the school had collected over $300,000 before EFA payments were suspended.",
+    "Delta reopened as a rebranded operation and payments resumed within two days of suspension, per the reporting.",
+    "ProPublica found no records of a state visit or investigation at the abusive school.",
+    "Florida's Crystal River founder used another person's teaching certificate, which the state called fraud."
+   ],
+   "plain": "When a school hurt kids, the state stopped the money for a little while, but the school was able to come back under another name and keep getting paid."
+  },
+  {
+   "title": "Federal tax credit scales the model without guardrails",
+   "points": [
+    "The Education Freedom Tax Credit (IRC §25F, P.L. 119-21) takes effect January 1, 2027 via a nonrefundable credit.",
+    "Treasury's proposed rules (Oct. 1, 2026) would not let states require recipient schools to meet performance or assessment standards.",
+    "Roughly 30 states have opted in; California and most Democratic governors have not.",
+    "Congressional scoring projects $500 million in year one, rising to $4.4 billion by 2034; other estimates are far higher and unreconciled."
+   ],
+   "plain": "The federal government is starting a new program that sends tax breaks to people who pay for private school. The rules for checking how the money is used are still being written, and right now they are thin."
+  },
+  {
+   "title": "Students with disabilities face exclusion without remedy",
+   "points": [
+    "Private schools are generally not required to admit students with disabilities, and parents report rejections as too costly.",
+    "Advocates argue the federal credit lacks clear anti-discrimination protections for SGO and private-school use.",
+    "The Education Department's Q&A says voucher-program children may still count as parentally placed for IDEA purposes, a live legal dispute.",
+    "Public schools remain the only setting with full IDEA obligations for many families."
+   ],
+   "plain": "A private school can say no to a child with a disability, and the money still goes to that school. Families are left with public school as the only option that has to serve every child."
+  },
+  {
+   "title": "Options for U.S. policymakers and implications for public interest",
+   "points": [
+    "Repeal of the federal credit faces a likely presidential veto; Democrats' realistic lever is reform, such as income targeting and accountability.",
+    "State-level options include mandatory site-visit inspections, abuse-disqualification rules and public reporting of spending and outcomes.",
+    "Fiscal exposure is contested: Arizona's ESA costs far exceeded projections, while EdChoice cites net savings from switchers.",
+    "Ohio's appellate ruling against EdChoice creates a state-specific precedent that does not transfer nationally."
+   ],
+   "plain": "Leaders can't simply stop these programs, but they can attach rules: check schools before money goes out, bar people who hurt children, require public reporting and protect kids with disabilities. The choice is about how strict the rules are, not whether to have any."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "About 30 states run voucher-style programs, and ProPublica counted over 9,600 private schools in 13 analyzed states, up 1,500 in five years. The federal tax credit launches in 2027 and is in a comment period closing in early December."
+  },
+  {
+   "label": "How we got here",
+   "text": "Blaine Amendments, adopted in roughly 37 states, long barred public aid to religious schools, and Supreme Court rulings in Espinoza (2020) and Carson v. Makin (2022) have since weakened them. Segregation-era tuition grants were struck down in the 1960s as evasions of Brown v. Board, a precedent critics invoke today."
+  },
+  {
+   "label": "The politics",
+   "text": "Republicans largely back expansion; Democrats now control Congress and have introduced repeal legislation that is unlikely to survive a veto. Rural Republicans in several states have resisted expansion, and state courts in Ohio and Tennessee are producing split outcomes."
+  },
+  {
+   "label": "The people",
+   "text": "ProPublica's reporters seek to show accountability gaps; state education departments in Arkansas, West Virginia and Florida defend their procedures; Treasury officials and Sen. Bill Cassidy back the federal design; teachers' unions and disability advocates push for limits; EdChoice and American Federation for Children defend choice."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The federal credit starts January 1, 2027, and Treasury's final rule is pending. Key dates include the early-December comment deadline and hearing, the January 1, 2027 state opt-in deadline, and the February 15, 2027 SGO list deadline."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Public support for school choice is high when described (78% of public, per EdChoice, an advocacy-adjacent source) but much lower without description, and public-school communities are divided over closures and funding shifts."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Entry barriers to public funding are alarmingly low",
+   "paragraphs": [
+    "In Arkansas, ProPublica's test school cost $45 to register with the Secretary of State and required no permission from the state Education Department. The outlet's team said the only other requirement was displaying an American flag. In West Virginia, the requirement was simply notifying authorities and showing a high school diploma. For a school seeking to open without public money, these are light conditions, and they show how thin the front door can be.",
+    "The headline overstates how easily a school reaches public funds, though. Arkansas's public-funding eligibility route is separate from basic registration and is stricter. It requires accreditation or progress toward it, so the $45 filing does not by itself unlock taxpayer dollars. The ProPublica test application was declined by the Education Department in October 2026, about five weeks after filing, with the agency saying the outlet \"did not intend to open up a real microschool.\" ProPublica disputes that characterization and calls its application a real attempt to test barriers. The state's reason for the decision is a point of contention, not a settled finding.",
+    "The gap is partly statutory and partly discretionary. In West Virginia, the Education Department said it \"does not approve or deny the operation of microschools for any reason,\" which reflects a legal design rather than a failure to use authority, and the state can defend it on those terms. In Arkansas, the department said \"We don't have rules for opening a private school,\" and the department's role is limited to reviewing applications to its funding program. Arizona's department likewise said \"state law prohibits our department from a role overseeing private schools.\" Where the law assigns no screening role, lax entry is a policy choice, not an agency lapse. Where a funding route exists, however, the state controls the gate, and that is where discretion matters.",
+    "The historical backdrop matters here. Milwaukee's program, begun in 1990 with 341 students in seven private schools, initially required less than the strict standards later applied. Wisconsin added certificate-of-occupancy and financial viability requirements in 2003, and it gave the state superintendent power to withhold payments. Arkansas and West Virginia have moved faster on expansion than on screening, and the federal credit taking effect January 1, 2027 would add a national funding layer without a corresponding entry standard."
+   ],
+   "why": "a $45 registration and a diploma are enough to open a school in some states, and the difference between that and public funding is a discretionary line that policymakers can tighten."
+  },
+  {
+   "title": "Accountability failures persist after documented abuse",
+   "paragraphs": [
+    "Accountability failures persist after documented abuse. In Arkansas, the Delta Institute's founder, Mary \"Tracy\" Morrison, was arrested and jailed for permitting child abuse. The state Education Department halted Education Freedom Account payments the day news of the arrest broke, by which point the school had collected more than $300,000. Enrollment has since fallen to about 60 students, roughly half the prior year's level, according to the Arkansas Times reprint of ProPublica's reporting.",
+    "The pattern that followed is the core concern. Payments to Delta resumed two days after the suspension, according to the reporting, after an assistant commissioner reportedly wrote that the school had \"appropriate safeguards\" and a new board had been formed. ProPublica found no records of a state visit or investigation at the abusive school, which now operates under a different name and remains eligible for public money. When asked whether the department had visited, its response cited that complaints \"often result in a site visit\" without saying how often. Homestead, a second Arkansas school, saw funding suspended after an October visit, and its payments took 10 weeks to resume; Secretary Oliva's letter said its actions had \"jeopardized the welfare of students.\"",
+    "The state's defense is that it acted quickly and in good faith. The department says it has \"addressed\" the Delta suspension \"multiple times,\" that both Delta and Homestead \"worked vigorously\" to be reinstated, and that \"student safety is ADE's number one priority,\" as spokesperson Kaelin Clay put it. It also says it \"does not approve or deny the operation of microschools for any reason,\" a statement that frames its role narrowly. Critics, including the parent who filed a complaint, argue the state's responses were inadequate, and the department has declined to say whether Delta is now under investigation, citing its policy on active matters.",
+    "Context matters here. Arkansas's program has grown quickly, with voucher funding rising from about $300 million to almost $400 million in 2026, so oversight capacity is being asked to keep pace with a fast-expanding system. The Arkansas case also sits within a wider national debate over whether states verify safety at all: Arizona's department says state law bars it from overseeing private schools, and Florida's disclaims jurisdiction over them. Whether Arkansas's reinstatement decisions reflect a sound judgment or a reflexive bias toward keeping schools open remains unresolved in public records."
+   ],
+   "why": "a state that can suspend payments in a day but cannot show it inspected the school that abused children has a verification problem, not just a paperwork one."
+  },
+  {
+   "title": "Federal tax credit scales the model without guardrails",
+   "paragraphs": [
+    "The federal tax credit is the piece of this story that moves the model from states to Washington. It was created by P.L. 119-21, the 2025 reconciliation law, and operates through a nonrefundable tax credit codified as Internal Revenue Code Section 25F. Credits begin with 2027 contributions. Treasury and the IRS issued proposed regulations on October 1, 2026 (IR-2026-117), and comments close in early December. Treasury Secretary Scott Bessent has called it \"America's first nationwide school choice program.\" The mechanics are simple: taxpayers receive a credit for contributions to scholarship-granting organizations, which fund private school tuition. Opt-in is by state. The IRS list shows about 30 states participating, mostly Republican-led, while California and most Democratic governors have not opted in. Pennsylvania Gov. Josh Shapiro has until year-end to decide. Counts from advocacy trackers differ, so the IRS list should be the baseline.",
+    "The accountability design is the weakest part of the rule. Under the proposal, states could not require recipient schools to meet performance standards or take state assessments. The new law assigns the Education Secretary to draft recordkeeping and enforcement rules, but Treasury is writing them. Critics including EdTrust, which called it an \"extremely costly federal voucher program,\" argue that the design leaves oversight to the market. Supporters, including EdChoice, want clear rules and protection for religious school use. Both sides agree the rule as drafted is thin on verification of safety, quality or outcomes, the same gaps ProPublica documented at the state level.",
+    "The cost disagreement is large and unresolved. Congressional scorekeepers project $500 million in tax credits in the first year, rising to $4.4 billion by 2034. K-12 Dive has reported an estimated $26 billion in annual taxpayer contributions. These figures cannot be reconciled from the sources available, and the gap likely reflects different assumptions about participation and about how many students already in private school would switch to the credit. Any figure cited in a briefing should carry its source and assumptions.",
+    "The history and politics matter here. Repeal faces a likely veto from President Trump, and Democrats in Congress lack the votes to override it, so the realistic Democratic lever is reform: income targeting and accountability conditions. Michael Petrilli of the pro-choice Fordham Institute expects the program to \"limp along as is.\" Teachers' unions, through AFT's Randi Weingarten and NEA's Becky Pringle, call it a \"Trojan horse\" for near-universal vouchers. Nearly 30,000 comments were filed on the proposal. Public opinion is supportive when the policy is described, but a 2026 EdChoice poll that favors the idea is an advocacy-adjacent source, and it did not test the trade-offs."
+   ],
+   "why": "a federal credit with no performance, safety or civil-rights conditions would extend to the whole country the verification gap ProPublica found in a handful of states, and Washington would be funding it."
+  },
+  {
+   "title": "Students with disabilities face exclusion without remedy",
+   "paragraphs": [
+    "Private schools that take public money are generally not required to admit students with disabilities. ProPublica reports that parents often hear rejections framed as too costly or too complex. That gap is the clearest equity problem in the story, because it sends the families with the greatest needs back toward public schools while the public money follows the students to private ones.",
+    "The legal question is narrower than the policy question, and the two sides read it differently. The Council of Parent Attorneys and Advocates, led by Denise Marshall, says most private schools will not admit students with disabilities and that the federal tax credit contains no clear anti-discrimination protection for scholarship-granting organizations or private schools. The Education Law Center and The Arc make a similar argument. On the federal rule, they say IDEA obligations do not follow the child into a private setting. That is accurate as far as it goes. But the Education Department's question-and-answer guidance says children in voucher programs may still be treated as parentally placed for IDEA purposes, meaning local districts must keep counting them and offering equitable services. Advocates' \"no protection\" framing leaves that out, and the department's reading leaves open how much of that obligation is enforced in practice. Whether the current rules give families a remedy is unresolved, and it should be checked before anyone describes the gap as total.",
+    "The history matters here. Vouchers and tuition grants have a long record of being used to decide who gets in and who does not. In the 1950s and 1960s, some Southern states funded tuition grants to evade desegregation, and federal courts rejected them in decisions between 1964 and 1969, starting with Griffin v. Prince Edward County in 1964. The current debate over exclusion is a modern version of the same question. The Supreme Court's religious-school decisions, including Espinoza in 2020, have pushed states to fund more private schools, not to require them to serve every student. The Court has not yet tied a participation rule to disability access.",
+    "The politics are split along familiar lines. Supporters, including the American Federation for Children and EdChoice, argue vouchers help families of children with special needs find options, and that the market will respond. Critics, including EdTrust and the teachers' unions, argue public money should not buy admission rights private schools are free to decline. Congress is now controlled by Democrats after the November 2026 midterms, but a repeal bill faces a likely veto, so any near-term change would have to come through conditions on funding or new rules."
+   ],
+   "why": "a public subsidy that lets schools decline the students who cost the most to educate shifts those costs back onto the public schools that cannot decline them."
+  },
+  {
+   "title": "Options for U.S. policymakers and implications for public interest",
+   "paragraphs": [
+    "Federal options fall into three tiers by feasibility. The least costly to Washington is conditioning participation in the federal tax credit on safeguards: entry screening, abuse-disqualification rules, mandatory site visits and public reporting of spending and outcomes. Treasury's proposed rule, which closes its comment period in early December, currently bars states from requiring recipient schools to meet performance or assessment standards, so a final rule that permits such conditions would be the cheapest real change. The second tier is income targeting and disability protections written into the credit itself, which Democrats can push for but which Republicans controlling the White House are unlikely to accept without a fight. The most ambitious option, repeal, faces a near-certain veto, and even a Democratic Congress lacks the votes to override it, so Petrilli's expectation that the program will \"limp along as is\" looks like the realistic baseline.",
+    "The conditions most defensible on federal money are the ones that tie eligibility to verifiable facts: criminal and licensing background checks for owners and staff, a requirement that schools that lose state eligibility for abuse cannot reopen under a new name with the same funding, and documented compliance with federal civil-rights law, including disability access. Each of these has bipartisan appeal in the abstract. The difficulty is enforcement. Arkansas and West Virginia say they do not approve or deny microschools, Florida disclaims jurisdiction over private schools, and Arizona's department says state law bars it from overseeing them. Federal conditions only matter if someone is funded to check them.",
+    "The trade-offs are real and cut in several directions. Stronger screening and reporting protect children and taxpayers but raise administrative cost and may deter small, legitimate operators, which is the core of the choice argument. Cost is the least settled variable. Arizona's universal program ran far above its original fiscal note, while EdChoice reports net short-run savings after counting students who switched from public schools; neither side has a shared method, so Washington should demand that states report switcher data before expanding further. Choice advocates are right that most private schools are not the outliers ProPublica spotlights, and critics are right that the outliers are exactly where public money has been lost. Ohio's appellate ruling against EdChoice rests on that state's \"thorough and efficient\" clause and does not carry to other states.",
+    "Timing makes this a decision point rather than a debate. The credit takes effect January 1, 2027, and opt-in decisions by states, including California and Pennsylvania, are still pending, so the rules Treasury finalizes will shape the program before most states have finished deciding. Waiting for a national consensus on accountability would mean the scale-up happens first and the safeguards second."
+   ],
+   "why": "a federal subsidy that reaches millions of children without enforceable safeguards on entry, safety, disability access and cost would make the failures documented in Arkansas, Florida and Arizona a national feature rather than a state-level exception."
+  }
+ ],
+ "watch": [
+  "December 1, 2026: comment deadline on Treasury/IRS proposed rules; December 15 public hearing.",
+  "January 1, 2027: state opt-in deadline for the federal tax credit, including California's decision.",
+  "Early 2027: Ohio Supreme Court handling of the state's appeal of the EdChoice ruling.",
+  "February 15, 2027: SGO list deadline, after which states without qualifying organizations lose the credit.",
+  "Any state or federal investigation response to the Arkansas and West Virginia findings, which had not been confirmed as of this briefing."
+ ],
+ "sources": [
+  "Hope Scholarship > Home > About > FAQ",
+  "The Hope Scholarship Parent Handbook Updated: June 25, 2026",
+  "Email from West Virginia State Treasurer's Office",
+  "4/20/2026 1 A program of the West Virginia State Treasurer’s Office",
+  "Volume 5, Issue 3| March 2026 Free Dual Credit Opportunities for Hope",
+  "Article 31. Hope Scholarship Program.",
+  "The Hope Scholarship Education Service Provider Handbook",
+  "Blaine Amendment",
+  "Blaine Amendments",
+  "Blaine Amendments and the Judiciary: An Analysis of Government Aid to Religious Schools",
+  "School Choice The Blaine Amendments & Anti-Catholicism U . S . C O M M I S S I",
+  "ZELMAN V. SIMMONS-HARRIS",
+  "ZELMAN, SUPERINTENDENT OF PUBLIC INSTRUCTION OF OHIO, ET AL. v. SIMMONS-HARRIS ET AL.",
+  "Espinoza v. Montana Department of Revenue",
+  "Office of Public Affairs",
+  "Espinoza v. Montana Department of Revenue (2020)",
+  "Federal Tax Credit Scholarship Program Included in P.L. 119-21, the FY2025 Reconciliation Law",
+  "The Trump administration advances the establishment of America’s first nationwide school choice program",
+  "June 20, 2025 The Honorable Linda McMahon Secretary",
+  "Public accountability & private-school choice A policy toolkit from",
+  "What's the Place of Accountability in School Voucher Programs?",
+  "More than half the U.S. States signed up to participate in the federal scholarship tax credit program enacted under the One, Big, Beautiful Bill",
+  "400 MARYLAND AVE. S.W., WASHINGTON, DC 20202-2800 www.ed.gov",
+  "Texas Private Schools, Set to Receive Voucher Money, Hire Relatives and Enrich Insiders — ProPublica",
+  "Barns, Go-Karts and Strip Malls: The Wild West of Private Schools That Collect Taxpayer Dollars",
+  "US voucher programmes: private-school growth and oversight",
+  "From The Statehouse to the Schoolhouse, Volume 482 (February 8th, 2024) « Clermont County Democratic Party",
+  "This Private School Had Students Scrub Floors and Attack a Fellow Classmate. The State Still Funds It.",
+  "Texas Islamic Private Schools Allege Discrimination Delayed Participation in Voucher Program — ProPublica",
+  "School Vouchers Are Fueling a Private School Boom",
+  "Some Texas private schools hire relatives and enrich insiders. Soon they can do it with taxpayer money. - The Texas Tribune",
+  "‘Quasi-public’ private schools have scant accountability; 100% of students get tuition vouchers",
+  "Private Schools Where 100% of Students Use Vouchers Barely Face Any Oversight — ProPublica",
+  "We’re reporters, not teachers. We were able to start private schools anyway - Salon.com",
+  "Here’s How Easy It Was for Journalists to Start Two Private Schools — ProPublica",
+  "Arkansas Knew This Private School Harmed Students but Kept Sending Funds — ProPublica"
+ ],
+ "links": [
+  "https://www.propublica.org/article/private-schools-vouchers-takeaways",
+  "https://hopescholarshipwv.gov/Home/About/FAQ",
+  "https://hopescholarshipwv.gov/Portals/HopeScholarship/content/Documents/Hope%20Parent%20Handbook.pdf?ver=djHEOLaJGId1KAIsBn_68A%3D%3D",
+  "https://hopescholarshipwv.gov/LinkClick.aspx?fileticket=nsnK8zHs53g%3D&tabid=334&portalid=7&mid=2293",
+  "https://hopescholarshipwv.gov/Portals/HopeScholarship/content/Documents/Hope%20Scholarship%20101%20-%204.16.26%20Lunch%20and%20Learn%20Webinar.pdf",
+  "https://hopescholarshipwv.gov/Portals/HopeScholarship/content/Newsletters/Hope%20Scholarship%20Newsletter%203-13-2026.pdf?ver=YM_tt_c37fl527I9oYNF6w%3D%3D",
+  "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb600+intr.htm&yr=2026&sesstype=RS&i=600",
+  "https://hopescholarshipwv.gov/Portals/HopeScholarship/content/Documents/Forms/ESP/WV%20Hope%20Service%20Providers%20Handbook.pdf",
+  "https://en.wikipedia.org/wiki/Blaine_Amendment",
+  "https://firstamendment.mtsu.edu/article/blaine-amendments/",
+  "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=10414&context=etd",
+  "https://www.usccr.gov/files/pubs/docs/BlaineReport.pdf",
+  "https://www.law.cornell.edu/supct/html/00-1751.ZS.html",
+  "https://www.law.cornell.edu/supremecourt/text/536/639",
+  "https://en.wikipedia.org/wiki/Espinoza_v._Montana_Department_of_Revenue",
+  "https://justice.gov/opa/pr/attorney-general-william-p-barrs-statement-supreme-courts-ruling-espinoza-v-montana",
+  "https://firstamendment.mtsu.edu/article/espinoza-v-montana-department-of-revenue/",
+  "https://www.congress.gov/crs-product/R48724",
+  "https://www.irs.gov/newsroom/the-trump-administration-advances-the-establishment-of-americas-first-nationwide-school-choice-program",
+  "https://democrats-edworkforce.house.gov/imo/media/doc/scott_sanders_comment_letter_to_mcmahon_on_ed_priorities.pdf",
+  "https://files.eric.ed.gov/fulltext/ED560013.pdf",
+  "https://files.eric.ed.gov/fulltext/ED504651.pdf",
+  "https://www.irs.gov/newsroom/more-than-half-the-us-states-signed-up-to-participate-in-the-federal-scholarship-tax-credit-program-enacted-under-the-one-big-beautiful-bill",
+  "https://www.azed.gov/sites/default/files/2023/07/QA_on_Private_Schools_02-28-2022.pdf",
+  "https://www.propublica.org/article/texas-vouchers-private-schools-conflicts-of-interest",
+  "https://propublica.org/article/private-schools-vouchers-growth-florida-arizona-west-virginia?amp=&amp=&amp=",
+  "https://news.linxi.com.au/news/us-voucher-expansion-puts-private-school-oversight-under-scrutiny",
+  "https://clermontdems.org/2024/from-the-statehouse-to-the-schoolhouse-volume-482-february-8th-2024/",
+  "https://www.propublica.org/article/arkansas-private-schools-vouchers-delta-institute-developing-brain-autism-harm",
+  "https://www.propublica.org/article/islamic-private-schools-texas-vouchers-sam-westrop",
+  "https://www.governing.com/policy/school-vouchers-are-fueling-a-private-school-boom",
+  "https://www.texastribune.org/2025/08/13/texas-vouchers-private-schools-conflicts/",
+  "https://www.yahoo.com/news/politics/articles/quasi-public-private-schools-scant-205202366.html",
+  "https://www.propublica.org/article/private-schools-vouchers-wisconsin-atlas-preparatory",
+  "https://www.salon.com/2026/10/04/were-reporters-not-teachers-we-were-able-to-start-private-schools-anyway-partner/",
+  "https://www.propublica.org/article/propublica-private-schools-arkansas-west-virginia-north-carolina",
+  "https://www.propublica.org/article/arksansas-private-schools-vouchers-delta-institute-developing-brain-autism-harm"
+ ]
+}
