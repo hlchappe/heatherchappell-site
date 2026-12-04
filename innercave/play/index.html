@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<script>
+/* Layout fix 2026-12-02: inside the Toy Box frame, iPhone Safari still reports the whole screen's
+   top safe area, which pushed the toy's top parts down (and the cave's buttons off the bottom). When framed, the Toy Box bar already
+   clears the top, so the toy drops its own top inset. Opened on its own, it keeps it. */
+try { if (window.frameElement) document.documentElement.classList.add('framed'); } catch (e) {}
+</script>
+<title>Inner cave + The dark tower v3 · toy r2</title>
+<style>
+  /* TOY · round 2 · v3 · placeholder diagram, no art */
+  :root { --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); }
+  :root.framed { --sat:0px; }
+  :root { --bg:#0c0b10; --ink:#ece6da; --dim:#7d776d; --line:#2a2730; --btn:#18161d;
+          --a0:#e9b44c; --a1:#5fa8d3; --a2:#d98fc0; --a3:#7fc8a9; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.35 Georgia, 'Times New Roman', serif; overflow:hidden; -webkit-user-select:none; user-select:none; }
+  .wrap { height:100%; display:grid; grid-template-rows:auto 1fr auto auto auto; grid-template-columns:1fr; }
+  .room { margin:0 12px; padding:8px 12px; border:1px solid var(--line); border-radius:10px; background:rgba(24,22,29,.7); font-size:13.5px; line-height:1.35; display:flex; gap:10px; align-items:flex-start; transition:opacity .5s; max-height:38vh; overflow:auto; }
+  .room[hidden] { display:none; }
+  .room dl { margin:0; display:grid; grid-template-columns:auto 1fr; gap:2px 10px; flex:1; min-width:0; }
+  .room dt { color:var(--dim); font:11px/1.6 system-ui, sans-serif; letter-spacing:.06em; text-transform:uppercase; }
+  .room dd { margin:0; }
+  .room .shadow { flex:0 0 84px; }
+  .room .shadow svg { width:84px; height:84px; display:block; }
+  .room i.w, .ways .w { text-decoration-line:underline; text-decoration-thickness:1.5px; text-underline-offset:4px; }
+  @media (min-width:860px) and (min-height:520px) {
+    .wrap { grid-template-columns:1fr 360px; grid-template-rows:auto 1fr auto auto; }
+    .tag { grid-column:1 / 3; }
+    .stage { grid-column:1; grid-row:2 / 5; }
+    .room { grid-column:2; grid-row:2; align-self:start; margin:12px 12px 0 0; max-height:none; }
+    .voice { grid-column:2; grid-row:3; }
+    .ways { grid-column:2; grid-row:4; }
+  }
+  .sheet { position:fixed; inset:calc(34px + var(--sat)) 8px calc(8px + var(--sab)) 8px; background:var(--btn); border:1px solid var(--line); border-radius:12px; padding:14px 16px; overflow:auto; z-index:3; font-size:14px; }
+  .sheet[hidden] { display:none; }
+  .sheet h2 { font:600 13px/1.4 system-ui, sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); margin:14px 0 6px; }
+  .sheet h2:first-of-type { margin-top:4px; }
+  .sheet ol { margin:0; padding-left:26px; }
+  .sheet li { margin:2px 0; }
+  .sheet .rec { margin:0 0 10px; }
+  .sheet .rec b { font:600 11px system-ui, sans-serif; color:var(--dim); letter-spacing:.06em; }
+  .sheet .close { position:sticky; top:0; float:right; }
+  .sheet p { color:var(--dim); font:12px/1.45 system-ui, sans-serif; }
+  .sheet .big { color:var(--ink); font:italic 22px/1.3 Georgia, serif; margin:4px 0 2px; }
+  .sheet .map { width:100%; max-width:560px; display:block; margin:4px 0 12px; }
+  .sheet .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:8px 0; }
+  .sheet .key span { margin-right:12px; }
+  .tag { padding:calc(8px + var(--sat)) 10px 0; color:var(--dim); font:11px/1 system-ui, sans-serif; letter-spacing:.08em; display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .tag b { color:var(--ink); font-weight:600; letter-spacing:.04em; }
+  /* The canvas sits inside .stage so its pixel size never feeds back into the grid (iPhone Safari let it push the bottom rows off screen). */
+  .stage { position:relative; min-height:0; min-width:0; overflow:hidden; }
+  canvas { position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:none; }
+  .voice { text-align:center; font-size:22px; font-style:italic; min-height:34px; padding:2px 16px; transition:opacity .4s; }
+  .ways { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; padding:8px 12px calc(12px + var(--sab)); }
+  .ways button, .small { background:var(--btn); color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:10px 16px; font:inherit; font-size:16px; cursor:pointer; }
+  .ways button { padding:6px 14px 7px; line-height:1.2; }
+  .ways button small { display:block; font:11.5px/1.3 system-ui, sans-serif; color:var(--dim); }
+  .ways button.hint { box-shadow:0 0 0 2px var(--ink); }
+  .ways button.lookb { border-style:dashed; color:var(--dim); }
+  .ways button:disabled { opacity:.3; cursor:default; }
+  .ways button:focus-visible, .small:focus-visible { outline:2px solid var(--ink); }
+  .small { font:12px/1 system-ui, sans-serif; padding:5px 10px; }
+  .small.on { border-color:var(--ink); }
+  .knobs { position:fixed; top:calc(34px + var(--sat)); right:8px; background:var(--btn); border:1px solid var(--line); border-radius:10px; padding:10px; display:grid; gap:6px; font:12px system-ui, sans-serif; width:250px; z-index:2; max-height:80vh; overflow:auto; }
+  .knobs[hidden] { display:none; }
+  .knobs label { display:grid; grid-template-columns:1fr 90px; gap:6px; align-items:center; }
+  .knobs input { width:90px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tag"><span>TOY · ROUND 2 · INNER CAVE + THE DARK TOWER V3 · <b id="floor">FLOOR 1</b> · <b id="score">0 TURNS</b></span><span style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><button class="small" id="rt" aria-expanded="true">room</button><button class="small" id="rec">record</button><button class="small" id="lists">lists</button><button class="small" id="kt" aria-expanded="false">knobs</button><button class="small" id="restart">Restart</button></span></div>
+  <div class="stage"><canvas id="c" aria-label="Diagram of the cave lattice"></canvas></div>
+  <div class="room" id="room" aria-live="polite"><div class="shadow" id="shadow"></div><dl id="roomText"></dl></div>
+  <div class="voice" id="voice" aria-live="polite"></div>
+  <div class="ways" id="ways"></div>
+</div>
+<div class="knobs" id="knobs" hidden></div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-label="Record, lists or map"><button class="small close" id="sheetClose">close</button><div id="sheetBody"></div></div>
+<script>
+// ---- Tuning knobs ----
+const KNOBS = {
+  size: 4,          // rooms along each of the four ways (size^4 rooms)
+  extra: 0.3,       // share of extra passages beyond one guaranteed route (lower = more dead ends, like walls)
+  lanterns: 4,      // dark lanterns on each floor
+  lanternGap: 4,    // lanterns are at least this many steps apart
+  blinding: 1,      // 1 = lighting a lantern gives you a free move before the pursuer moves
+  loseAfter: 5,     // NEW: the pursuer loses track of you after this many turns of following you
+  sight: 1,         // NEW: ending your move this many rooms from it (or closer) keeps it on you, or wakes it if it lost you; 0 = never
+  trailChance: 0.15,// NEW: when it has lost you and wanders into a room you passed through, the chance it picks your trail back up
+  seeLost: 0,       // NEW: 1 = you still see it after it loses you; 0 = hidden, so you can stumble into it
+  look: 1,          // NEW: 1 = the "look around" action is there
+  lookWay: 4,       // NEW: odds that looking shows which way out leads closer to the stair
+  lookCount: 3,     // NEW: odds that looking tells how many rooms to the stair
+  lookNoise: 3,     // NEW: odds that looking makes a noise and puts it on your trail
+  alertTurns: 3,    // NEW: a noise puts it on your trail for this many turns
+  hereSpan: 0.5,    // NEW: share of the Here list one floor uses (lower = objects change more slowly; 1 = as v2)
+  hereBlend: 1,     // NEW: 1 = between two objects a room holds both, so things fade in and out; 0 = as v2
+  warmer: 0,        // Warmer/Colder after each move (v2 had it on; off now because looking around does that job)
+  surgeEvery: 0,    // every Nth turn a following pursuer moves twice; 0 = never (v2 had 4)
+  jump: 0,          // 1 = on surge turns it jumps to the dark lantern nearest you instead
+  seePursuer: 1,    // 1 = always see it while it follows you; 0 = only when it is 3 or fewer rooms away
+  pursuerStart: 6,  // the pursuer starts at least this many rooms from you
+  floors: 1,        // 1 = reaching the stair takes you up a floor with one thing added; 0 = a new cave on the same floor
+  rotateEvery: 4,   // the lattice turns a quarter-turn on an axis every N moves (0 = never)
+  turn: 0.05        // slow drift of the diagram (0 = still)
+};
+// ----------------------
+// ---- Room words (edit these lists freely) ----
+// Each list runs like a gradient: words next to each other should feel alike,
+// because neighbouring rooms pick neighbouring words. Add, remove or reorder lines;
+// any length works. The lists button shows them all while you play.
+// Four lines here are Edwin's own examples from his note (fossilized birds, bankers boxes, chirps and squawks, moist ozone). Shown without a label since 2026-12-02.
+const WORDS = {
+  walls: [
+    'black basalt, cold and sweating',
+    'speckled granite',
+    'red sandstone in thin layers',
+    'chalk that comes off on your sleeve',
+    'limestone flowstone, like poured wax',
+    'packed shells, millions of them',
+    'densely packed fossilized birds that watch you',
+    'old bone, smooth as soap',
+    'something like fingernail, faintly ridged',
+    'root-laced clay',
+    'thick wet moss',
+    'peat, springy underfoot',
+    'cork, warm to the touch',
+    'pressed leaves, layered like a book',
+    'the inside of a ship’s hull',
+    'plaster with a wallpaper of roses',
+    'bricked-in library shelves',
+    'folded newspaper, tightly packed',
+    'wet cardboard that holds anyway',
+    'bottle-green glass',
+    'a lattice of copper pipe',
+    'warm pool tile',
+    'old screens showing snow',
+    'something that only looks like wall while you look at it'
+  ],
+  here: [
+    'a ring of pebbles',
+    'a crystal the size of a fist',
+    'a puddle holding a star',
+    'a nest of small, tidy skulls',
+    'one dry feather',
+    'a snakeskin folded like a letter',
+    'mushrooms standing in a row',
+    'a bird’s egg, still warm',
+    'a jar of fireflies',
+    'a rocking chair, still rocking',
+    'a kettle on a cold stove',
+    'a coat on a hook, your size',
+    'wet umbrellas, nobody under them',
+    'bankers boxes full of childhood drawings, surprisingly well preserved',
+    'birthday cards, none of them signed',
+    'a school desk with your initials',
+    'a radio between stations',
+    'a phone off the hook',
+    'a slide projector showing blank slides',
+    'a mirror turned to face the wall',
+    'a door in the floor, painted shut',
+    'a lantern-shaped absence',
+    'nothing, arranged carefully'
+  ],
+  sound: [
+    'stone settling far below',
+    'a drip keeping time',
+    'grit sifting down',
+    'wind on one low note',
+    'faint chirps and squawks echo',
+    'wings, or pages',
+    'small scratching that stops when you listen',
+    'a heartbeat that isn’t yours',
+    'breathing in the walls',
+    'rain on leaves you can’t see',
+    'a creek just out of reach',
+    'a chair creaking under no one',
+    'a kettle starting to sing',
+    'a clock in another room',
+    'children counting to ten',
+    'a pencil on paper',
+    'a cassette rewinding',
+    'a faint dial tone',
+    'static that almost says a word',
+    'a fluorescent hum',
+    'a choir holding one chord',
+    'your own footsteps, a moment late',
+    'a silence with a shape',
+    'a sound just ending'
+  ],
+  smell: [
+    'cold wet stone',
+    'struck flint',
+    'chalk dust',
+    'salt and old shells',
+    'moist ozone; a breeze sets the dust swirling',
+    'feathers and straw',
+    'turned earth after rain',
+    'mushrooms and leaf rot',
+    'pine sap',
+    'a cedar closet',
+    'woodsmoke in wool',
+    'burnt toast',
+    'kettle steam',
+    'crayons and paste',
+    'pencil shavings',
+    'old paperbacks',
+    'warm photocopies',
+    'a basement freezer',
+    'hot dust on a radiator',
+    'a toy train’s motor',
+    'pool chlorine',
+    'a perfume you almost know',
+    'snow before it falls',
+    'nothing, and then oranges'
+  ],
+  // how you pass between two rooms: [the kind of passage, how it goes]. The way in and the way back out always match.
+  // The first part is the short name shown on the buttons.
+  ways: [
+    ['a walk', 'easy, on a gentle slope'],
+    ['a stoop', 'under a low lintel'],
+    ['steps', 'worn into dishes'],
+    ['a ramp', 'of packed sand'],
+    ['a ladder', 'of roots'],
+    ['a chimney', 'climbed with your back to one wall'],
+    ['a crawl', 'on hands and knees'],
+    ['a squeeze', 'sideways, breath held'],
+    ['a slide', 'down polished rock'],
+    ['a wade', 'ankle-deep'],
+    ['a swim', 'under a low ceiling'],
+    ['a doorway', 'with no door'],
+    ['a hallway', 'carpeted'],
+    ['a stairwell', 'that smells of school'],
+    ['a dumbwaiter', 'cramped and dry'],
+    ['a closet', 'with a back that opens'],
+    ['a tunnel', 'of coats'],
+    ['a mirror', 'you step through'],
+    ['a step', 'longer than it looks'],
+    ['a blink', 'and you’re through']
+  ]
+};
+const ROOM_LABELS = { walls: 'Walls', here: 'Here', sound: 'Sound', smell: 'Smell', ways: 'Ways' };
+// The line from the room's shadow for each pair of ways (rise/sink, left/right, near/far, in/out).
+// Any of: solid, dashed, dotted, double, wavy. The first way of a pair ends in a filled dot, the second in an open one.
+const LINE_STYLES = ['solid', 'dashed', 'dotted', 'wavy'];
+// ----------------------
+const WAYS = [['rise', 'sink'], ['left', 'right'], ['near', 'far'], ['in', 'out']];
+const COLS = ['--a0', '--a1', '--a2', '--a3'].map((v, i) => getComputedStyle(document.documentElement).getPropertyValue(v).trim() || ['#e9b44c', '#5fa8d3', '#d98fc0', '#7fc8a9'][i]);
+const LANTERN = '#ffd47a';
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+const voiceEl = document.getElementById('voice'), waysEl = document.getElementById('ways'), floorEl = document.getElementById('floor'), scoreEl = document.getElementById('score');
+
+// ---------- the cave: a 4-way lattice with some passages open ----------
+const key = p => p.join(',');
+const unkey = k => k.split(',').map(Number);
+const dist = (a, b) => a.reduce((s, v, i) => s + Math.abs(v - b[i]), 0);
+let N, rooms, open;
+const inside = p => p.every(v => v >= 0 && v < N);
+const edgeKey = (a, b) => { const ka = key(a), kb = key(b); return ka < kb ? ka + '|' + kb : kb + '|' + ka; };
+function neighbours(p) { const out = []; for (let i = 0; i < 4; i++) for (const s of [-1, 1]) { const q = p.slice(); q[i] += s; if (inside(q)) out.push(q); } return out; }
+function openNeighbours(p) { return neighbours(p).filter(q => open.has(edgeKey(p, q))); }
+function exits(p) {
+  const out = [];
+  for (let i = 0; i < 4; i++) for (const [j, s] of [[0, 1], [1, -1]]) {
+    const q = p.slice(); q[i] += s;
+    if (inside(q) && open.has(edgeKey(p, q))) out.push({ axis: i, sign: s, word: WAYS[i][j], to: q });
+  }
+  return out;
+}
+// steps through open passages from `from` to every room, with the way back
+function bfs(from) {
+  const d = new Map([[key(from), 0]]), prev = new Map(), q = [from];
+  for (let h = 0; h < q.length; h++) {
+    const cur = q[h], kc = key(cur);
+    for (const n of openNeighbours(cur)) { const kn = key(n); if (!d.has(kn)) { d.set(kn, d.get(kc) + 1); prev.set(kn, kc); q.push(n); } }
+  }
+  return { d, prev };
+}
+function firstStep(from, to, prev) { // first room on the shortest way from `from` to `to`
+  let k = key(to), fk = key(from);
+  if (k === fk) return null;
+  while (prev.get(k) !== fk) { k = prev.get(k); if (k === undefined) return null; }
+  return unkey(k);
+}
+
+// ---------- game state ----------
+let floorNo = 1, bestTurns = 0;
+let pos, stair, lanterns, pursuers, trail, trailSet, seenEdges, moves, turns, state, lastDist, t = 0, R, spin = null;
+let run = null, floorRec = null, hint = null;
+const stats = { lost: 0, trail: 0, noticed: 0, way: 0, count: 0, noise: 0, stumble: 0, wanderedIn: 0, chased: 0 }; // for testing
+try { bestTurns = +localStorage.getItem('r2v3-ictdt-bestturns') || 0; } catch (e) {}
+const rnd = n => Math.floor(Math.random() * n);
+
+function build(fl, fresh) {
+  floorNo = fl; N = KNOBS.size; state = 'play'; moves = 0; turns = 0; hint = null;
+  if (fresh || !run) { run = { turns: 0, floors: [] }; record = []; }
+  rooms = [];
+  for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) for (let c = 0; c < N; c++) for (let d = 0; d < N; d++) rooms.push([a, b, c, d]);
+  open = new Set();
+  const seen = new Set([key(rooms[0])]), stack = [rooms[0]];
+  while (stack.length) {
+    const cur = stack[stack.length - 1];
+    const nb = neighbours(cur).filter(p => !seen.has(key(p)));
+    if (!nb.length) { stack.pop(); continue; }
+    const nx = nb[rnd(nb.length)];
+    open.add(edgeKey(cur, nx)); seen.add(key(nx)); stack.push(nx);
+  }
+  for (const r of rooms) for (const n of neighbours(r)) if (Math.random() < KNOBS.extra / 2) open.add(edgeKey(r, n));
+  pos = [0, 0, 0, 0];
+  const mid = Math.floor((N - 1) / 2) + (N % 2 ? 0 : 1);
+  stair = [mid, mid, mid, mid].map((v, i) => (i % 2 ? v : N - 1 - v));
+  if (key(stair) === key(pos)) stair = [N - 1, N - 1, N - 1, N - 1];
+  // lanterns: far from each other, not at the start or the stair
+  lanterns = [];
+  for (let gap = KNOBS.lanternGap; lanterns.length < KNOBS.lanterns && gap >= 1; gap--) {
+    for (let guard = 0; guard < 3000 && lanterns.length < KNOBS.lanterns; guard++) {
+      const r = rooms[rnd(rooms.length)];
+      if (dist(r, pos) < 3 || key(r) === key(stair) || lanterns.some(l => dist(l.p, r) < gap || key(l.p) === key(r))) continue;
+      lanterns.push({ p: r, lit: false, at: -9, phase: Math.random() * 6 });
+    }
+  }
+  // pursuers: floors 3, 5, 7... add one more. Each starts on your trail, then loses it.
+  const count = KNOBS.floors ? 1 + Math.floor((fl - 1) / 2) : 1;
+  const fromYou = bfs(pos).d;
+  let far = rooms.filter(r => (fromYou.get(key(r)) || 0) >= KNOBS.pursuerStart && key(r) !== key(stair));
+  if (!far.length) far = rooms.filter(r => key(r) !== key(pos));
+  pursuers = [];
+  for (let i = 0; i < count && far.length; i++) { const j = rnd(far.length); pursuers.push({ p: far[j], hop: -9, track: loseFor(), lastSeen: null }); far.splice(j, 1); }
+  trail = [pos.slice()]; trailSet = new Set([key(pos)]); seenEdges = new Set();
+  floorRec = { fl, N, trail, looks: [], start: pos.slice(), stair: stair.slice(), lanterns: lanterns.map(l => l.p), turns: 0, end: '', at: null, open };
+  run.floors.push(floorRec);
+  buildFields();
+  R = I4(); spin = null;
+  lastDist = dist(pos, stair);
+  updateTag();
+  say(floorNo === 1 ? 'Dark.' : 'Up.');
+  noteRoom('');
+  renderWays();
+}
+// each new floor adds one thing: odd floors add a pursuer (see build); even floors make it follow one turn longer
+// (or, if surges are on, surge one turn sooner, as in v2)
+function surgeEvery() { const s = KNOBS.surgeEvery; if (!s) return 0; return KNOBS.floors ? Math.max(2, s - Math.floor(floorNo / 2)) : s; }
+function loseFor() { return KNOBS.loseAfter + (KNOBS.floors && !KNOBS.surgeEvery ? Math.floor(floorNo / 2) : 0); }
+function updateTag() {
+  floorEl.textContent = 'FLOOR ' + floorNo;
+  scoreEl.textContent = run.turns + (run.turns === 1 ? ' TURN' : ' TURNS') + (bestTurns ? ' · BEST ' + Math.max(bestTurns, run.turns) : '');
+}
+function tick() { run.turns++; floorRec.turns++; updateTag(); }
+
+function pursuerIn(p) { return pursuers.find(u => key(u.p) === key(p)); }
+function pursuerAt(p) { return !!pursuerIn(p); }
+// can you see it? While it follows you, yes (or only when close, with seePursuer 0). Once it has lost you, only with seeLost.
+function visible(u, youD) {
+  if (state !== 'play') return true;
+  if (u.track > 0) { if (KNOBS.seePursuer) return true; youD = youD || bfs(pos).d; return (youD.get(key(u.p)) ?? 99) <= 3; }
+  return !!KNOBS.seeLost;
+}
+function say(text) { voiceEl.style.opacity = 0; setTimeout(() => { voiceEl.textContent = text; voiceEl.style.opacity = 1; }, 120); }
+function waysWord(n) { return n + (n === 1 ? ' way' : ' ways'); }
+function lineCss(axis) { return 'text-decoration-color:' + COLS[axis] + ';text-decoration-style:' + (LINE_STYLES[axis] || 'solid'); }
+function renderWays() {
+  showRoom();
+  waysEl.innerHTML = '';
+  if (state !== 'play') {
+    const b = document.createElement('button');
+    if (state === 'up') { b.textContent = 'Climb'; b.onclick = () => build(floorNo + (KNOBS.floors ? 1 : 0), false); }
+    else {
+      b.textContent = 'Again'; b.onclick = () => { sheet.hidden = true; build(1, true); };
+      const m = document.createElement('button'); m.textContent = 'Map'; m.onclick = () => openSheet('map');
+      waysEl.appendChild(m);
+    }
+    waysEl.appendChild(b); return;
+  }
+  const youD = bfs(pos).d;
+  for (const ex of exits(pos)) {
+    seenEdges.add(edgeKey(pos, ex.to));
+    const b = document.createElement('button'), n = exits(ex.to).length, name = wayName(pos, ex.to);
+    b.innerHTML = '<span class="w" style="' + lineCss(ex.axis) + '">' + esc(ex.word) + '</span><small>' + esc(name) + ' · ' + waysWord(n) + '</small>';
+    b.setAttribute('aria-label', ex.word + ', ' + name + ', ' + waysWord(n) + ' out of the next room');
+    b.style.borderColor = COLS[ex.axis];
+    const u = pursuerIn(ex.to);
+    b.disabled = !!(u && visible(u, youD));
+    if (hint === key(ex.to)) b.classList.add('hint');
+    b.onclick = () => go(ex);
+    waysEl.appendChild(b);
+  }
+  if (KNOBS.look) {
+    const b = document.createElement('button');
+    b.className = 'lookb'; b.innerHTML = 'look around<small>one turn</small>';
+    b.onclick = () => lookAround();
+    waysEl.appendChild(b);
+  }
+}
+const EVENT_WORDS = { lost: 'It has lost you.', trail: 'It has your trail.', heard: 'It hears you.' };
+function voiceFor(first, ev) {
+  let e = '';
+  if (ev.includes('trail')) e = EVENT_WORDS.trail; else if (ev.includes('lost')) e = EVENT_WORDS.lost;
+  return [first, e].filter(Boolean).join(' ');
+}
+
+function go(ex) {
+  if (state !== 'play') return;
+  const u0 = pursuerIn(ex.to);
+  if (u0 && visible(u0)) return;
+  const by = wayBetween(pos, ex.to);
+  pos = ex.to; moves++; trail.push(pos.slice()); trailSet.add(key(pos)); hint = null;
+  tick();
+  noteRoom(by);
+  if (KNOBS.rotateEvery && moves % KNOBS.rotateEvery === 0) startSpin();
+  if (u0) { stats.stumble++; caught(u0); return; } // you walked into it in the dark
+  const d = dist(pos, stair);
+  if (d === 0) { reachStair(); return; }
+  // light a dark lantern by stepping on it
+  const l = lanterns.find(l => !l.lit && key(l.p) === key(pos));
+  let free = false;
+  if (l) { l.lit = true; l.at = t; if (KNOBS.blinding) free = true; }
+  if (free) { say('Light.'); lastDist = d; renderWays(); return; } // blinding: you move again before it does
+  turns++;
+  const ev = pursue();
+  if (state === 'caught') return;
+  const plain = l ? 'Light.' : KNOBS.warmer ? (d < lastDist ? 'Warmer.' : d > lastDist ? 'Colder.' : 'Same.') : '';
+  say(voiceFor(plain, ev));
+  lastDist = d;
+  renderWays();
+}
+// look around: spend a turn in this room and learn something, or make a noise
+function lookAround() {
+  if (state !== 'play') return;
+  tick(); floorRec.looks.push(pos.slice());
+  const w = [Math.max(0, KNOBS.lookWay), Math.max(0, KNOBS.lookCount), Math.max(0, KNOBS.lookNoise)];
+  let r = Math.random() * (w[0] + w[1] + w[2] || 1), kind = 'way';
+  if (r >= w[0]) { r -= w[0]; kind = r < w[1] ? 'count' : 'noise'; }
+  let first = '';
+  const ev = [];
+  if (kind === 'way') {
+    stats.way++;
+    const nx = firstStep(pos, stair, bfs(pos).prev), ex = nx && exits(pos).find(e => key(e.to) === key(nx));
+    hint = ex ? key(ex.to) : null; first = ex ? 'Closer: ' + ex.word + '.' : 'Nothing.';
+  } else if (kind === 'count') {
+    stats.count++;
+    const d = bfs(pos).d.get(key(stair)); first = 'Stair: ' + d + (d === 1 ? ' room.' : ' rooms.');
+  } else {
+    stats.noise++; first = 'Noise.';
+    for (const u of pursuers) { if (u.track <= 0) { ev.push('heard'); stats.trail++; } u.track = Math.max(u.track, KNOBS.alertTurns); }
+  }
+  turns++;
+  const more = pursue();
+  if (state === 'caught') return;
+  say(ev.includes('heard') ? first + ' ' + EVENT_WORDS.heard : voiceFor(first, more));
+  renderWays();
+}
+function reachStair() {
+  state = 'up'; floorRec.end = 'up'; floorRec.at = pos.slice();
+  say(KNOBS.floors ? 'A stair.' : 'Here.');
+  renderWays();
+}
+// the pursuer, while on your trail, is drawn to whatever is nearest by passages: you, or a lit lantern (a tie goes to you).
+// After loseAfter turns it loses you and wanders. You can stumble into it then, or it into you.
+function pursue() {
+  const ev = [];
+  const se = surgeEvery();
+  const surge = se > 0 && turns % se === 0;
+  const youD = bfs(pos).d;
+  for (const u of pursuers) {
+    const du = youD.get(key(u.p)) ?? 1e9;
+    if (KNOBS.sight && du <= KNOBS.sight) {
+      if (u.track <= 0) { u.track = loseFor(); ev.push('trail'); stats.noticed++; continue; } // it notices you and turns your way
+      u.track = Math.max(u.track, loseFor());
+    }
+    if (u.track > 0) {
+      if (chase(u, surge)) return ev;
+      u.track--;
+      if (u.track <= 0) { u.lastSeen = u.p; ev.push('lost'); stats.lost++; }
+    } else {
+      if (wander(u)) return ev;
+      if (trailSet.has(key(u.p)) && Math.random() < KNOBS.trailChance) { u.track = loseFor(); ev.push('trail'); stats.trail++; }
+    }
+  }
+  return ev;
+}
+function chase(u, surge) {
+  if (surge && KNOBS.jump) {
+    const dark = lanterns.filter(l => !l.lit && !pursuerAt(l.p) && key(l.p) !== key(pos));
+    if (dark.length) {
+      const fromYou = bfs(pos).d;
+      dark.sort((a, b) => (fromYou.get(key(a.p)) ?? 99) - (fromYou.get(key(b.p)) ?? 99));
+      u.from = u.p; u.p = dark[0].p; u.hop = t; return false;
+    }
+  }
+  const steps = surge ? 2 : 1;
+  for (let s = 0; s < steps; s++) {
+    const { d, prev } = bfs(u.p);
+    let target = pos, td = d.get(key(pos)) ?? 1e9;
+    for (const l of lanterns) if (l.lit) { const ld = d.get(key(l.p)) ?? 1e9; if (ld < td) { td = ld; target = l.p; } }
+    if (td >= 1e9) break;
+    const nx = firstStep(u.p, target, prev);
+    if (!nx || pursuers.some(o => o !== u && key(o.p) === key(nx))) break;
+    u.from = u.p; u.p = nx; u.hop = t;
+    if (key(nx) === key(pos)) { stats.chased++; caught(u); return true; }
+    const hit = lanterns.find(l => l.lit && key(l.p) === key(nx));
+    if (hit) { hit.lit = false; hit.at = t; break; } // it puts the lantern out and stops there
+  }
+  return false;
+}
+function wander(u) {
+  let opts = openNeighbours(u.p).filter(q => !pursuers.some(o => o !== u && key(o.p) === key(q)));
+  if (opts.length > 1 && u.from) opts = opts.filter(q => key(q) !== key(u.from)) ; // it rarely doubles back
+  if (!opts.length) return false;
+  const nx = opts[rnd(opts.length)];
+  u.from = u.p; u.p = nx; u.hop = t;
+  if (key(nx) === key(pos)) { stats.wanderedIn++; caught(u); return true; }
+  return false;
+}
+function caught(u) {
+  state = 'caught'; u.track = Math.max(1, u.track);
+  floorRec.end = 'caught'; floorRec.at = pos.slice();
+  if (run.turns > bestTurns) { bestTurns = run.turns; try { localStorage.setItem('r2v3-ictdt-bestturns', String(bestTurns)); } catch (e) {} }
+  updateTag(); say('Caught.'); renderWays();
+  setTimeout(() => { if (state === 'caught') openSheet('map'); }, 900);
+}
+
+// ---------- the diagram ----------
+const I4 = () => [0, 1, 2, 3].map(i => [0, 1, 2, 3].map(j => (i === j ? 1 : 0)));
+function planeRot(i, j, a) { const M = I4(); M[i][i] = Math.cos(a); M[j][j] = Math.cos(a); M[i][j] = -Math.sin(a); M[j][i] = Math.sin(a); return M; }
+function mul(A, B) { return A.map((row, i) => B[0].map((_, j) => row.reduce((s, v, k) => s + v * B[k][j], 0))); }
+function orient() {
+  if (!spin) return R;
+  const k = Math.min(1, (t - spin.t0) / spin.dur), e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+  return mul(planeRot(spin.i, spin.j, spin.sign * Math.PI / 2 * e), R);
+}
+function startSpin() {
+  if (spin) R = mul(planeRot(spin.i, spin.j, spin.sign * Math.PI / 2), R);
+  const i = rnd(4); let j = rnd(3); if (j >= i) j++;
+  spin = { i, j, sign: Math.random() < 0.5 ? -1 : 1, t0: t, dur: 1.4 };
+}
+function basis(a) {
+  if (a === undefined) a = t * KNOBS.turn;
+  return [0, 1, 2, 3].map(i => { const ang = a + i * Math.PI / 4 + (i === 3 ? 0.15 * Math.sin(a * 2) : 0); const len = 1 - i * 0.12; return [Math.cos(ang) * len, Math.sin(ang) * len]; });
+}
+function project(p, B, s, cx, cy) {
+  const M = orient(), c = p.map(v => v - (N - 1) / 2);
+  let x = 0, y = 0;
+  for (let i = 0; i < 4; i++) { const v = M[i][0] * c[0] + M[i][1] * c[1] + M[i][2] * c[2] + M[i][3] * c[3]; x += B[i][0] * v; y += B[i][1] * v; }
+  return [cx + x * s, cy + y * s];
+}
+function glow(x, y, r, col, a) { const g = ctx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.globalAlpha = a; ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); ctx.globalAlpha = 1; }
+function draw() {
+  const W = cv.clientWidth, H = cv.clientHeight, dpr = Math.min(2, devicePixelRatio || 1);
+  if (!W || !H) return;
+  if (cv.width !== W * dpr || cv.height !== H * dpr) { cv.width = W * dpr; cv.height = H * dpr; }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  const B = basis(), s = Math.min(W, H) / (N * 1.9), cx = W / 2, cy = H / 2;
+  const P = p => project(p, B, s, cx, cy);
+  ctx.fillStyle = 'rgba(236,230,218,.16)';
+  for (const r of rooms) { const [x, y] = P(r); ctx.fillRect(x - 1, y - 1, 2, 2); }
+  ctx.lineWidth = 1;
+  for (const e of seenEdges) {
+    const [a, b] = e.split('|').map(unkey), axis = a.findIndex((v, i) => v !== b[i]);
+    const [x1, y1] = P(a), [x2, y2] = P(b);
+    ctx.strokeStyle = COLS[axis]; ctx.globalAlpha = 0.35; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+  ctx.strokeStyle = 'rgba(236,230,218,.75)'; ctx.lineWidth = 2; ctx.beginPath();
+  trail.forEach((p, i) => { const [x, y] = P(p); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke();
+  const youD = bfs(pos).d;
+  if (state === 'play') for (const ex of exits(pos)) {
+    const [x1, y1] = P(pos), [x2, y2] = P(ex.to), u = pursuerIn(ex.to), blocked = u && visible(u, youD);
+    ctx.strokeStyle = COLS[ex.axis]; ctx.lineWidth = hint === key(ex.to) ? 5 : 3; ctx.globalAlpha = blocked ? 0.25 : 1;
+    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+    ctx.fillStyle = COLS[ex.axis]; ctx.font = 'italic 13px Georgia, serif';
+    ctx.fillText(ex.word, x2 + (x2 - x1) * 0.25 - 10, y2 + (y2 - y1) * 0.25 + 4); ctx.globalAlpha = 1;
+  }
+  // lanterns: dark ones blink faintly so you can aim for them; lit ones burn steady and wide
+  for (const l of lanterns) {
+    const [x, y] = P(l.p);
+    if (l.lit) {
+      const k = Math.min(1, (t - l.at) / 0.8);
+      if (k < 1) { ctx.strokeStyle = LANTERN; ctx.globalAlpha = 1 - k; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(x, y, 8 + 40 * k, 0, Math.PI * 2); ctx.stroke(); ctx.globalAlpha = 1; }
+      glow(x, y, 34 + 3 * Math.sin(t * 2 + l.phase), LANTERN, 0.55);
+      ctx.fillStyle = '#fff3d0'; ctx.beginPath(); ctx.arc(x, y, 4.5, 0, Math.PI * 2); ctx.fill();
+    } else {
+      const on = 0.5 + 0.5 * Math.sin(t * 3 + l.phase);
+      glow(x, y, 10 + 6 * on, LANTERN, 0.25 + 0.4 * on);
+      ctx.strokeStyle = LANTERN; ctx.globalAlpha = 0.8; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y, 4, 0, Math.PI * 2); ctx.stroke(); ctx.globalAlpha = 1;
+    }
+  }
+  if (state === 'up') {
+    const [gx, gy] = P(stair); ctx.strokeStyle = '#ece6da'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(gx, gy, 9 + Math.sin(t * 3) * 2, 0, Math.PI * 2); ctx.stroke();
+  }
+  // the pursuer: a hole in the light, rimmed dull red. It glides between rooms.
+  // Once it has lost you it is hidden; a faint ring stays where you last saw it.
+  let nearest = 99;
+  for (const u of pursuers) {
+    const du = youD.get(key(u.p)) ?? 99;
+    if (u.track <= 0 && u.lastSeen && state === 'play') {
+      const [lx, ly] = P(u.lastSeen);
+      ctx.strokeStyle = 'rgba(190,40,40,.35)'; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(lx, ly, 11, 0, Math.PI * 2); ctx.stroke();
+    }
+    if (!visible(u, youD)) continue;
+    if (u.track > 0) nearest = Math.min(nearest, du);
+    let [x, y] = P(u.p);
+    if (u.from && t - u.hop < 0.35) { const [fx, fy] = P(u.from), k = (t - u.hop) / 0.35; x = fx + (x - fx) * k; y = fy + (y - fy) * k; }
+    const pulse = 0.5 + 0.5 * Math.sin(t * 2.2), dimmed = u.track <= 0 && state === 'play' ? 0.4 : 1;
+    glow(x, y, 26 + 4 * pulse, 'rgba(150,24,24,.9)', 0.55 * dimmed);
+    ctx.globalAlpha = dimmed; ctx.fillStyle = '#050407'; ctx.beginPath(); ctx.arc(x, y, 9, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = 'rgba(190,40,40,.8)'; ctx.lineWidth = 1.5; ctx.stroke(); ctx.globalAlpha = 1;
+  }
+  // you: a point of light, not an avatar
+  const [px, py] = P(pos);
+  glow(px, py, 16, 'rgba(255,248,230,1)', 1);
+  // danger: the edges darken red when a pursuer on your trail is two rooms away or less
+  const danger = state === 'caught' ? 1 : nearest <= 2 ? (nearest === 1 ? 0.8 : 0.45) : 0;
+  if (danger) {
+    const v = ctx.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.3, W / 2, H / 2, Math.max(W, H) * 0.75);
+    v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(120,10,10,' + (danger * (0.6 + 0.4 * Math.sin(t * 5))) + ')');
+    ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
+  }
+}
+let last = performance.now();
+function frame(now) {
+  t += Math.min(0.05, (now - last) / 1000); last = now;
+  if (spin && t - spin.t0 >= spin.dur) { R = orient(); spin = null; }
+  draw(); requestAnimationFrame(frame);
+}
+cv.addEventListener('pointerdown', e => {
+  if (state !== 'play') return;
+  const r = cv.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+  const W = cv.clientWidth, H = cv.clientHeight, B = basis(), s = Math.min(W, H) / (N * 1.9);
+  let bestEx = null, bd = 40;
+  for (const ex of exits(pos)) { const [x, y] = project(ex.to, B, s, W / 2, H / 2); const d = Math.hypot(x - mx, y - my); if (d < bd) { bd = d; bestEx = ex; } }
+  if (bestEx) go(bestEx);
+});
+
+// ---------- room words: a smooth field across the lattice, so the cave changes gradually ----------
+// For each list, every room gets a value from a random tilt across the four directions plus a little
+// noise, ranked into the list. Neighbouring rooms get neighbouring words. A new floor gets new tilts.
+// The Here list uses only part of the list per floor (hereSpan), so objects change more slowly.
+let fields = {}, record = [];
+const roomEl = document.getElementById('room'), roomText = document.getElementById('roomText'), shadowEl = document.getElementById('shadow');
+function makeField(list, noise, span) {
+  const w = [0, 1, 2, 3].map(() => Math.random() * 2 - 1);
+  if (w.every(v => Math.abs(v) < 0.2)) w[rnd(4)] = 1;
+  const raw = rooms.map(r => ({ k: key(r), v: r.reduce((s, x, i) => s + w[i] * x / Math.max(1, N - 1), 0) + (Math.random() - 0.5) * noise }));
+  raw.sort((a, b) => a.v - b.v);
+  const L = Math.max(1, list.length), m = new Map();
+  span = Math.max(0.05, Math.min(1, span || 1));
+  const off = Math.random() * (1 - span) * (L - 1);
+  raw.forEach((o, i) => m.set(o.k, off + i / Math.max(1, raw.length - 1) * span * (L - 1))); // a float index into the list
+  return m;
+}
+function buildFields() {
+  fields = {};
+  for (const c of Object.keys(ROOM_LABELS)) fields[c] = makeField(WORDS[c] || [], 0.2, c === 'here' ? KNOBS.hereSpan : 1);
+}
+function clampI(list, f) { return Math.max(0, Math.min(list.length - 1, f)); }
+function wordAt(c, p) {
+  const list = WORDS[c] || []; if (!list.length) return '';
+  const f = fields[c].get(key(p)) ?? 0;
+  if (c === 'here' && KNOBS.hereBlend) { // between two objects, the room holds both: things fade in and out
+    const i = clampI(list, Math.floor(f)), fr = f - Math.floor(f);
+    if (fr < 0.3 || i >= list.length - 1) return list[i];
+    if (fr > 0.7) return list[i + 1];
+    return list[i] + ', and ' + list[i + 1];
+  }
+  return list[clampI(list, Math.round(f))];
+}
+// the passage between two rooms: one value from both ends, so in and out always match
+function wayAt(a, b) {
+  const list = WORDS.ways || []; if (!list.length) return null;
+  const f = ((fields.ways.get(key(a)) ?? 0) + (fields.ways.get(key(b)) ?? 0)) / 2;
+  const w = list[clampI(list, Math.round(f))];
+  return Array.isArray(w) ? w : [String(w), ''];
+}
+function wayName(a, b) { const w = wayAt(a, b); return w ? w[0] : ''; }
+function wayBetween(a, b) { const w = wayAt(a, b); return w ? w[0] + (w[1] ? ', ' + w[1] : '') : ''; }
+function cap(s) { return s ? s[0].toUpperCase() + s.slice(1) : s; }
+function esc(s) { return String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]); }
+function describe(p) {
+  const l = lanterns.find(l => key(l.p) === key(p));
+  let here = wordAt('here', p);
+  if (l) here += l.lit ? '; a lantern, burning' : '; a dark lantern';
+  if (key(p) === key(stair) && state === 'up') here += '; a stair going up';
+  return { walls: wordAt('walls', p), here, sound: wordAt('sound', p), smell: wordAt('smell', p) };
+}
+
+// ---------- the room's shadow: a shape with one side per way out (1 or 2 ways: a circle) ----------
+// From each corner a line goes out for each way. The line's kind shows which pair it belongs to
+// (LINE_STYLES); the first way of a pair ends in a filled dot, the second in an open one.
+// The two ways of one pair sit across the shape from each other where they can.
+function shadowOrder(ex) {
+  const both = [0, 1, 2, 3].filter(a => ex.some(e => e.axis === a && e.sign > 0) && ex.some(e => e.axis === a && e.sign < 0));
+  const plus = both.map(a => ex.find(e => e.axis === a && e.sign > 0)), minus = both.map(a => ex.find(e => e.axis === a && e.sign < 0));
+  const single = ex.filter(e => !both.includes(e.axis)), h = Math.ceil(ex.length / 2);
+  return plus.concat(single.slice(0, h - plus.length), minus, single.slice(h - plus.length));
+}
+function styledLine(x1, y1, x2, y2, style, col) {
+  const base = ' stroke="' + col + '" fill="none" stroke-linecap="round"';
+  const f = v => v.toFixed(1);
+  if (style === 'dashed') return '<line x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '" stroke-width="2" stroke-dasharray="4.5 3"' + base + '/>';
+  if (style === 'dotted') return '<line x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '" stroke-width="2.6" stroke-dasharray="0.1 4.2"' + base + '/>';
+  const dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy) || 1, nx = -dy / len, ny = dx / len;
+  if (style === 'double') {
+    let s = '';
+    for (const o of [-1.7, 1.7]) s += '<line x1="' + f(x1 + nx * o) + '" y1="' + f(y1 + ny * o) + '" x2="' + f(x2 + nx * o) + '" y2="' + f(y2 + ny * o) + '" stroke-width="1.1"' + base + '/>';
+    return s;
+  }
+  if (style === 'wavy') {
+    const pts = [];
+    for (let i = 0; i <= 16; i++) { const k = i / 16, o = Math.sin(k * Math.PI * 4) * 2.2; pts.push(f(x1 + dx * k + nx * o) + ',' + f(y1 + dy * k + ny * o)); }
+    return '<polyline points="' + pts.join(' ') + '" stroke-width="1.6"' + base + '/>';
+  }
+  return '<line x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '" stroke-width="2"' + base + '/>';
+}
+const SHAPE_NAMES = { 1: 'circle', 2: 'circle', 3: 'triangle', 4: 'square', 5: 'pentagon', 6: 'hexagon', 7: 'heptagon', 8: 'octagon' };
+function shadowSVG(ex) {
+  const S = 96, c = S / 2, r = 21, L = 18, n = ex.length;
+  const order = shadowOrder(ex);
+  const start = n >= 3 && n % 2 === 0 ? -90 + 180 / n : -90; // squares and hexagons sit flat
+  const corners = order.map((e, i) => { const a = (start + i * 360 / Math.max(1, n)) * Math.PI / 180; return [Math.cos(a), Math.sin(a)]; });
+  let shape;
+  if (n <= 2) shape = '<circle cx="' + c + '" cy="' + c + '" r="' + r + '"';
+  else shape = '<polygon points="' + corners.map(([x, y]) => (c + x * r).toFixed(1) + ',' + (c + y * r).toFixed(1)).join(' ') + '"';
+  let s = '<svg viewBox="0 0 ' + S + ' ' + S + '" role="img" aria-label="Room shadow: ' + (SHAPE_NAMES[n] || n + ' sides') + ', ' + waysWord(n) + ' out">';
+  s += '<defs><filter id="shBlur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter></defs>';
+  s += shape + ' fill="#000" opacity=".75" filter="url(#shBlur)"/>';
+  s += shape + ' fill="rgba(0,0,0,.35)" stroke="rgba(236,230,218,.16)" stroke-width="1"/>';
+  order.forEach((e, i) => {
+    const [x, y] = corners[i], col = COLS[e.axis];
+    const x1 = c + x * r, y1 = c + y * r, x2 = c + x * (r + L), y2 = c + y * (r + L);
+    s += styledLine(x1, y1, x2, y2, LINE_STYLES[e.axis] || 'solid', col);
+    s += '<circle cx="' + x2.toFixed(1) + '" cy="' + y2.toFixed(1) + '" r="2.6" ' + (e.sign > 0 ? 'fill="' + col + '"' : 'fill="#18161d" stroke="' + col + '" stroke-width="1.3"') + '/>';
+  });
+  return s + '</svg>';
+}
+function showRoom() {
+  const d = describe(pos);
+  let h = '';
+  for (const c of ['walls', 'here', 'sound', 'smell']) h += '<dt>' + ROOM_LABELS[c] + '</dt><dd>' + esc(cap(d[c])) + '</dd>';
+  const ex = exits(pos);
+  if (state === 'play') {
+    h += '<dt>' + ROOM_LABELS.ways + '</dt><dd>' + (ex.length ? ex.map(e => '<i class="w" style="color:' + COLS[e.axis] + ';' + lineCss(e.axis) + '">' + esc(e.word) + '</i>: ' + esc(wayBetween(pos, e.to)) + ' · ' + waysWord(exits(e.to).length)).join('<br>') : 'none') + '</dd>';
+  }
+  const sh = shadowSVG(ex);
+  if (roomText.innerHTML === h && shadowEl.dataset.k === key(pos)) return;
+  roomEl.style.opacity = 0;
+  setTimeout(() => { roomText.innerHTML = h; shadowEl.innerHTML = sh; shadowEl.dataset.k = key(pos); roomEl.style.opacity = 1; }, 150);
+}
+function noteRoom(cameBy) { record.push(Object.assign({ floor: floorNo, by: cameBy || '' }, describe(pos))); }
+
+// ---------- the map of your whole way, shown when you are caught ----------
+// "grid": the four ways laid out as small grids inside a big grid (see the note in the map sheet)
+// "lattice": the same picture as the main diagram, held still.
+let mapLayout = 'grid';
+function mapSVG(fr, layout) {
+  const n = fr.N, all = [];
+  for (let a = 0; a < n; a++) for (let b = 0; b < n; b++) for (let c = 0; c < n; c++) for (let d = 0; d < n; d++) all.push([a, b, c, d]);
+  let P, W, H;
+  const pad = 26;
+  if (layout === 'lattice') {
+    const B = basis(0), raw = p => { let x = 0, y = 0; for (let i = 0; i < 4; i++) { const v = p[i] - (n - 1) / 2; x += B[i][0] * v; y += B[i][1] * v; } return [x, y]; };
+    const pts = all.map(raw), xs = pts.map(q => q[0]), ys = pts.map(q => q[1]);
+    const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), sc = 330 / Math.max(x1 - x0, y1 - y0, 0.001);
+    W = (x1 - x0) * sc + pad * 2; H = (y1 - y0) * sc + pad * 2;
+    P = p => { const [x, y] = raw(p); return [pad + (x - x0) * sc, pad + (y - y0) * sc]; };
+  } else {
+    // across: rise/sink inside each small grid, in/out from small grid to small grid; down: near/far inside, left/right between
+    const C = 18;
+    P = p => [pad + (p[0] + p[3] * (n + 1)) * C, pad + (p[2] + p[1] * (n + 1)) * C];
+    W = H = pad * 2 + (n - 1) * (n + 2) * C;
+  }
+  const f = v => v.toFixed(1);
+  let s = '<svg class="map" viewBox="0 0 ' + f(W) + ' ' + f(H) + '" role="img" aria-label="Map of floor ' + fr.fl + '">';
+  if (layout !== 'lattice') {
+    for (let b = 0; b < n; b++) for (let d = 0; d < n; d++) { const [x, y] = P([0, b, 0, d]); s += '<rect x="' + f(x - 9) + '" y="' + f(y - 9) + '" width="' + ((n - 1) * 18 + 18) + '" height="' + ((n - 1) * 18 + 18) + '" rx="6" fill="rgba(236,230,218,.035)"/>'; }
+  }
+  for (const p of all) { const [x, y] = P(p); s += '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="1.3" fill="rgba(236,230,218,.2)"/>'; }
+  // moves in order: older ones faint, newer ones bright; passages used again get thicker
+  const used = new Map(), tr = fr.trail, m = Math.max(1, tr.length - 1);
+  for (let i = 1; i < tr.length; i++) {
+    const a = tr[i - 1], b = tr[i], ek = edgeKey(a, b), axis = a.findIndex((v, j) => v !== b[j]);
+    used.set(ek, (used.get(ek) || 0) + 1);
+    const [lo, hi] = key(a) < key(b) ? [a, b] : [b, a], [x1, y1] = P(lo), [x2, y2] = P(hi);
+    const op = (0.25 + 0.75 * i / m).toFixed(2), wd = (1.3 + 0.9 * (used.get(ek) - 1)).toFixed(1);
+    const far = layout !== 'lattice' && (axis === 1 || axis === 3); // long jumps between small grids bow out as curves
+    const dash = LINE_STYLES[axis] === 'dashed' ? ' stroke-dasharray="5 3"' : LINE_STYLES[axis] === 'dotted' ? ' stroke-dasharray="0.1 3.5"' : '';
+    if (far) { const mx = (x1 + x2) / 2 + (axis === 3 ? 0 : -14), my = (y1 + y2) / 2 + (axis === 3 ? -14 : 0); s += '<path d="M' + f(x1) + ',' + f(y1) + ' Q' + f(mx) + ',' + f(my) + ' ' + f(x2) + ',' + f(y2) + '" fill="none" stroke="' + COLS[axis] + '" stroke-width="' + wd + '" stroke-linecap="round" opacity="' + op + '"' + dash + '/>'; }
+    else s += '<line x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '" stroke="' + COLS[axis] + '" stroke-width="' + wd + '" stroke-linecap="round" opacity="' + op + '"' + dash + '/>';
+  }
+  const visited = new Set(tr.map(key));
+  for (const k of visited) { const [x, y] = P(unkey(k)); s += '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="2.4" fill="#ece6da"/>'; }
+  for (const l of fr.lanterns) { const [x, y] = P(l); s += '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="3.2" fill="none" stroke="' + LANTERN + '" stroke-width="1.2"/>'; }
+  for (const k of new Set(fr.looks.map(key))) { const [x, y] = P(unkey(k)); s += '<rect x="' + f(x - 4.5) + '" y="' + f(y - 4.5) + '" width="9" height="9" fill="none" stroke="#7d776d" stroke-width="1"/>'; }
+  const label = (p, text, dy) => { const [x, y] = P(p); return '<text x="' + f(x + 8) + '" y="' + f(y + (dy || -7)) + '" font-size="10" font-family="system-ui, sans-serif" fill="#ece6da">' + text + '</text>'; };
+  { const [x, y] = P(fr.start); s += '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="6" fill="none" stroke="#ece6da" stroke-width="1.5"/>' + label(fr.start, 'start'); }
+  { const [x, y] = P(fr.stair); s += '<path d="M' + f(x) + ',' + f(y - 7) + ' L' + f(x + 7) + ',' + f(y) + ' L' + f(x) + ',' + f(y + 7) + ' L' + f(x - 7) + ',' + f(y) + 'Z" fill="none" stroke="#ece6da" stroke-width="1.3"/>' + label(fr.stair, fr.end === 'up' ? 'stair, up' : 'stair', 12); }
+  if (fr.end === 'caught' && fr.at) { const [x, y] = P(fr.at); s += '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="7" fill="#050407" stroke="rgba(190,40,40,.95)" stroke-width="2"/>' + label(fr.at, 'caught'); }
+  return s + '</svg>';
+}
+
+// the sheet: the record of rooms you passed through, the word lists, or the map
+const sheet = document.getElementById('sheet'), sheetBody = document.getElementById('sheetBody');
+function openSheet(which) {
+  let h = '';
+  if (which === 'map') {
+    h += '<p class="big">' + (state === 'caught' ? 'Caught after ' : 'So far: ') + run.turns + (run.turns === 1 ? ' turn.' : ' turns.') + '</p>';
+    h += '<p>Best: ' + Math.max(bestTurns, run.turns) + ' turns without being caught. ' + run.floors.length + (run.floors.length === 1 ? ' floor.' : ' floors.') + '</p>';
+    h += '<div class="row"><button class="small" id="again2">Play again</button><span style="flex:1"></span><button class="small' + (mapLayout === 'grid' ? ' on' : '') + '" data-lay="grid">grid</button><button class="small' + (mapLayout === 'lattice' ? ' on' : '') + '" data-lay="lattice">as drawn</button></div>';
+    h += '<p class="key">' + WAYS.map((w, i) => '<span class="w" style="color:' + COLS[i] + ';text-decoration-line:underline;text-underline-offset:4px;' + lineCss(i) + '">' + w[0] + ' · ' + w[1] + '</span>').join(' ') + '</p>';
+    h += '<p>Every room you passed through, in order: faint lines are early, bright ones late, thick ones used more than once. Squares are where you looked around; yellow rings are lanterns.' + (mapLayout === 'grid' ? ' Rise and sink run across inside each small grid, near and far run down; in and out jump between small grids across, left and right jump down.' : '') + '</p>';
+    for (const fr of run.floors) {
+      h += '<h2>Floor ' + fr.fl + ' · ' + fr.turns + (fr.turns === 1 ? ' turn' : ' turns') + (fr.end === 'up' ? ' · up the stair' : fr.end === 'caught' ? ' · caught' : '') + '</h2>' + mapSVG(fr, mapLayout);
+    }
+  } else if (which === 'record') {
+    h += '<h2>The record</h2><p>Every room you have passed through since Restart, in order.</p>';
+    if (!record.length) h += '<p>Nothing yet.</p>';
+    let fl = 0, n = 0;
+    for (const r of record) {
+      if (r.floor !== fl) { fl = r.floor; n = 0; h += '<h2>Floor ' + fl + '</h2>'; }
+      n++;
+      h += '<div class="rec"><b>' + n + (r.by ? ' · BY ' + esc(r.by.toUpperCase()) : '') + '</b><br>' + esc(cap(r.walls)) + '. ' + esc(cap(r.here)) + '. ' + esc(cap(r.sound)) + '. ' + esc(cap(r.smell)) + '.</div>';
+    }
+  } else {
+    h += '<h2>Word lists</h2><p>The cave draws from these lists. They live at the top of index.html (WORDS). Words next to each other should feel alike, because neighbouring rooms use neighbouring words.</p>';
+    for (const c of Object.keys(ROOM_LABELS)) {
+      h += '<h2>' + ROOM_LABELS[c] + '</h2><ol>' + (WORDS[c] || []).map(w => '<li>' + esc(Array.isArray(w) ? w[0] + ' — ' + w[1] : w) + '</li>').join('') + '</ol>';
+    }
+  }
+  sheetBody.innerHTML = h; sheet.hidden = false; sheet.scrollTop = 0;
+  if (which === 'map') {
+    document.getElementById('again2').onclick = () => { sheet.hidden = true; build(1, true); };
+    sheetBody.querySelectorAll('[data-lay]').forEach(b => { b.onclick = () => { mapLayout = b.dataset.lay; openSheet('map'); }; });
+  }
+}
+document.getElementById('rec').onclick = () => openSheet('record');
+document.getElementById('lists').onclick = () => openSheet('lists');
+document.getElementById('sheetClose').onclick = () => { sheet.hidden = true; };
+const rt = document.getElementById('rt');
+function setPane(on) { roomEl.hidden = !on; rt.setAttribute('aria-expanded', String(on)); try { localStorage.setItem('r2-ictdt-pane', on ? '1' : '0'); } catch (e) {} }
+rt.onclick = () => setPane(roomEl.hidden);
+try { if (localStorage.getItem('r2-ictdt-pane') === '0') setPane(false); } catch (e) {}
+
+document.getElementById('restart').onclick = () => { sheet.hidden = true; build(1, true); };
+window.addEventListener('keydown', e => { const n = parseInt(e.key, 10); const bs = waysEl.querySelectorAll('button'); if (n >= 1 && n <= bs.length) bs[n - 1].click(); else if ((e.key === 'l' || e.key === ' ') && KNOBS.look && state === 'play') { e.preventDefault(); lookAround(); } });
+
+const kp = document.getElementById('knobs'), kt = document.getElementById('kt');
+const RANGES = { size: [3, 5, 1], extra: [0, 1, 0.05], lanterns: [0, 8, 1], lanternGap: [1, 8, 1], blinding: [0, 1, 1], loseAfter: [1, 15, 1], sight: [0, 3, 1], trailChance: [0, 1, 0.05], seeLost: [0, 1, 1], look: [0, 1, 1], lookWay: [0, 10, 1], lookCount: [0, 10, 1], lookNoise: [0, 10, 1], alertTurns: [0, 10, 1], hereSpan: [0.1, 1, 0.05], hereBlend: [0, 1, 1], warmer: [0, 1, 1], surgeEvery: [0, 10, 1], jump: [0, 1, 1], seePursuer: [0, 1, 1], pursuerStart: [2, 10, 1], floors: [0, 1, 1], rotateEvery: [0, 10, 1], turn: [0, 0.5, 0.01] };
+const REBUILD = ['size', 'extra', 'lanterns', 'lanternGap', 'pursuerStart', 'floors', 'hereSpan'];
+for (const k in RANGES) {
+  const [mn, mx, st] = RANGES[k];
+  const l = document.createElement('label');
+  l.innerHTML = '<span>' + k + ' <b id="v-' + k + '">' + KNOBS[k] + '</b></span><input id="k-' + k + '" type="range" min="' + mn + '" max="' + mx + '" step="' + st + '" value="' + KNOBS[k] + '">';
+  kp.appendChild(l);
+  l.querySelector('input').oninput = ev => { KNOBS[k] = +ev.target.value; document.getElementById('v-' + k).textContent = KNOBS[k]; if (REBUILD.includes(k)) build(1, true); else if (state === 'play') renderWays(); };
+}
+kt.onclick = () => { kp.hidden = !kp.hidden; kt.setAttribute('aria-expanded', String(!kp.hidden)); };
+
+build(1, true); requestAnimationFrame(frame);
+</script>
+</body>
+</html>
