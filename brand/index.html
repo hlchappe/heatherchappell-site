@@ -1690,8 +1690,8 @@ summary{cursor:pointer; font-size:14px; color:var(--accent); min-height:32px; di
 <li><strong>Approve the co-brand numbers</strong> above (the 9-unit rule, 1.5X gaps, half-size sponsor). Approved by Heather on 2026-11-24, as written.</li>
 </ol></section>
 <section id="midjourney" class="sec"><p class="eyebrow">Section 11</p><h2>Midjourney</h2><p>The house rules for every SIDE EYE image or clip made in Midjourney: magazine art, covers, YouTube art and video illustrations. Where they disagree with an older template, doc or skill, these rules win.</p>
-<p><strong>Standards as of:</strong> December 1, 2026 · <strong>Model:</strong> Midjourney V8.2 · <strong>Owner:</strong> the SIDE EYE Midjourney desk</p>
-<p>The desk keeps the full how-to, with worked prompts, in the playbook "SIDE EYE Midjourney V8.2 Playbook — Never Looks AI", in Heather's Drive (not shared). Ask the desk for it.</p>
+<p><strong>Standards as of:</strong> December 4, 2026 · <strong>Model:</strong> Midjourney V8.2 · <strong>Owner:</strong> the SIDE EYE Midjourney desk</p>
+<p><strong>The current standard</strong> is the Google Doc <a href="https://docs.google.com/document/d/16nmK9UuLam-DlhLA8DpdgsGzGcO3R8XgDalQsCwIJbA/edit">SIDE EYE Midjourney V8.2 Best-Practices Standard v1.0</a> (created December 4, 2026), in Heather's Drive (not shared). It is the source of truth for how SIDE EYE writes Midjourney prompts. Where an older rule disagrees, the standard wins. The desk's playbook, "SIDE EYE Midjourney V8.2 Playbook — Never Looks AI" (v1.3 on), applies it to the house styles with worked prompts. Ask the desk for either.</p>
 <h3 id="midjourney--the-rules">The rules</h3>
 <p>The numbers match the desk's list, so a change can name its rule.</p>
 <ol>
@@ -1710,6 +1710,8 @@ summary{cursor:pointer; font-size:14px; color:var(--accent); min-height:32px; di
 <li><strong>Credit for photo-real period stills.</strong> "Photo illustration: SIDE EYE (made with Midjourney V8.2). Not a historical photograph." These stills stay out of Sources and are never captioned as archival.</li>
 <li><strong>Links in prompts.</strong> Source or inspiration image URLs go in the prompt: image prompts first, or after <code>--sref</code>. Drive links don't work in Midjourney.</li>
 <li><strong>Collages for covers, feature images and spread openers.</strong> These are built in layers, never in one prompt. The subject, one animal or one object, runs alone as a real studio photograph on a plain seamless background (white, or mid-gray for a pale subject). Pick the strongest result and refine it with Vary (Subtle) or the same seed. A separate background plate runs as a hand-made mixed-media paper collage: a real photograph printed in flat silkscreen color fields, in black, acid yellow and fluorescent pink, with pink on one object only, torn scraps of completely blank paper inside the picture, and full bleed with no border or frame. The two are layered in layout, with a soft drop shadow on the subject. All type is added in layout too. No collage, cover included, gets a brush border or ink frame.</li>
+<li><strong>Short prompts.</strong> Write plain sentences, not keyword lists. One to three sentences, subject first, about 30 to 80 words of description. Parameters go last. If a prompt needs more, it probably has two subjects and should be two layers.</li>
+<li><strong>Print ratios.</strong> Cover or full page with bleed (8.75 x 11.25 in): <code>--ar 7:9</code>. Full page, trim only (8.5 x 11 in): <code>--ar 17:22</code>.</li>
 </ol>
 <h3 id="midjourney--what-these-rules-replaced">What these rules replaced</h3>
 <ul>
@@ -1719,6 +1721,8 @@ summary{cursor:pointer; font-size:14px; color:var(--accent); min-height:32px; di
 <li><strong>Living people in any style, as long as the facts are sourced,</strong> is narrowed to caricature or print only, never photoreal (rule 10).</li>
 <li><strong>The brush border and ink frame on collages</strong> are gone. No collage gets them, covers included, in Midjourney or in layout (rule 15).</li>
 <li><strong>The emu cover as the COLLAGE style reference</strong> (<code>--sw 30</code>) is gone (rule 5).</li>
+<li><strong>Long, detailed prompts</strong> (the desk's old limit of about 1,000 characters) are now 30 to 80 words of description, one subject per prompt (rule 16).</li>
+<li><strong>Covers and full pages at <code>--ar 17:22</code></strong> are now <code>--ar 7:9</code>, which includes the bleed. 17:22 stays only for trim-only art (rule 17).</li>
 <li><strong>Generated art credit:</strong> photo-real period stills now carry their own credit line (rule 13). Other generated art keeps "Illustration generated with Midjourney and edited by SIDE EYE."</li>
 </ul>
 <h3 id="midjourney--keeping-this-section-current">Keeping this section current</h3>
@@ -2355,7 +2359,7 @@ Not in Drive yet: [must be &quot;none&quot; before you stop]
 </ul></section><section id="ai-files" class="sec"><p class="eyebrow">For Claude, ChatGPT and Gemini</p><h2>AI files</h2>
 <p>Paste the short prompt into the instructions box of a Claude Project, a custom GPT or a Gemini Gem. Upload the full guide as a knowledge file in the same place.</p>
 <div class="aigrid">
-<div class="aicard"><h3>Short system prompt</h3><p class="meta">SIDE-EYE-SYSTEM-PROMPT.md · about 2398 words</p>
+<div class="aicard"><h3>Short system prompt</h3><p class="meta">SIDE-EYE-SYSTEM-PROMPT.md · about 2481 words</p>
 <p>Goes in the instructions box.</p><button type="button" class="copy" data-src="t-prompt">Copy prompt</button><span class="done" role="status"></span>
 <details><summary>Show the text</summary><pre>You are working on SIDE EYE, a history brand with the tagline &quot;History, allegedly.&quot; It has a print magazine (one theme per issue, sold on Amazon) and a YouTube show, Side Eye Magazine (@SideEyeMag), hosted by Heather and Edwin. The full rules are in SIDE-EYE-BRAND.md. Read it before you start. When sources disagree, the newest dated decision wins, and the brand file wins over any older doc or skill.
 
@@ -2407,7 +2411,9 @@ VISUALS
 - Screen-printed merch: Side Eye Pink is PANTONE 806 C (fluorescent) when the printer can do it, PANTONE 232 C as backup. Never spot colors on the magazine (Amazon prints CMYK only).
 - Logo motion: the approved SIDE EYE logo animation is the iris slide (the iris slides right into its glance in 0.6 s, then holds; reverse eye on a dark field). The glancing eye on heatherchappell.com is Heather&#x27;s personal branding, never SIDE EYE. Never invent new logo motion; propose it to Heather first.
 
-MIDJOURNEY (V8.2, standards as of Dec 1, 2026; the Midjourney section of SIDE-EYE-BRAND.md has all 15 rules and wins over older templates and skills)
+MIDJOURNEY (V8.2, standards as of Dec 4, 2026; the Midjourney section of SIDE-EYE-BRAND.md has all 17 rules and wins over older templates and skills. The current standard is the Google Doc SIDE EYE Midjourney V8.2 Best-Practices Standard v1.0 in Heather&#x27;s Drive; where an older rule disagrees, it wins)
+- Prompts are plain sentences, not keyword lists: one to three sentences, subject first, about 30 to 80 words of description, parameters last. More than that usually means two subjects, so make two layers.
+- Print ratios: cover or full page with bleed (8.75 x 11.25 in) --ar 7:9; full page, trim only (8.5 x 11 in) --ar 17:22.
 - Every prompt ends with --v 8.2 and uses --raw (never --style raw). Stylize: photos --s 50 to 100, prints and illustration --s 100 to 250, never above 300. --hd for full pages, spreads, covers and YouTube hero art.
 - Style references: only SIDE EYE&#x27;s own approved images (RELIEF: the powdered-wig skull print at --sw 60). Never --sw without --sref. No moodboards. Off: --p, --weird, --exp, --q, --sv, --oref, --ow, --cref, :: weights. Chaos 0 for finals.
 - Every prompt ends with a --no list including text, letters, words, numbers, logo, watermark (prints add glow, gradient, chrome). No generated lettering; type is set in layout.
@@ -2446,7 +2452,7 @@ NEVER
 
 When unsure, say so and ask.
 </pre></details></div>
-<div class="aicard"><h3>Full brand guide</h3><p class="meta">SIDE-EYE-BRAND.md · about 18,892 words</p>
+<div class="aicard"><h3>Full brand guide</h3><p class="meta">SIDE-EYE-BRAND.md · about 19,048 words</p>
 <p>Upload as a knowledge file, or paste it into a long chat.</p><button type="button" class="copy" data-src="t-brand">Copy full guide</button><span class="done" role="status"></span>
 <details><summary>Show the text</summary><pre># SIDE EYE Brand Standards (complete)
 
@@ -3325,9 +3331,9 @@ These change the mark or the system, so they wait for Heather. Only the items ma
 
 The house rules for every SIDE EYE image or clip made in Midjourney: magazine art, covers, YouTube art and video illustrations. Where they disagree with an older template, doc or skill, these rules win.
 
-**Standards as of:** December 1, 2026 · **Model:** Midjourney V8.2 · **Owner:** the SIDE EYE Midjourney desk
+**Standards as of:** December 4, 2026 · **Model:** Midjourney V8.2 · **Owner:** the SIDE EYE Midjourney desk
 
-The desk keeps the full how-to, with worked prompts, in the playbook &quot;SIDE EYE Midjourney V8.2 Playbook — Never Looks AI&quot;, in Heather&#x27;s Drive (not shared). Ask the desk for it.
+**The current standard** is the Google Doc [SIDE EYE Midjourney V8.2 Best-Practices Standard v1.0](https://docs.google.com/document/d/16nmK9UuLam-DlhLA8DpdgsGzGcO3R8XgDalQsCwIJbA/edit) (created December 4, 2026), in Heather&#x27;s Drive (not shared). It is the source of truth for how SIDE EYE writes Midjourney prompts. Where an older rule disagrees, the standard wins. The desk&#x27;s playbook, &quot;SIDE EYE Midjourney V8.2 Playbook — Never Looks AI&quot; (v1.3 on), applies it to the house styles with worked prompts. Ask the desk for either.
 
 ### The rules
 
@@ -3348,6 +3354,8 @@ The numbers match the desk&#x27;s list, so a change can name its rule.
 13. **Credit for photo-real period stills.** &quot;Photo illustration: SIDE EYE (made with Midjourney V8.2). Not a historical photograph.&quot; These stills stay out of Sources and are never captioned as archival.
 14. **Links in prompts.** Source or inspiration image URLs go in the prompt: image prompts first, or after `--sref`. Drive links don&#x27;t work in Midjourney.
 15. **Collages for covers, feature images and spread openers.** These are built in layers, never in one prompt. The subject, one animal or one object, runs alone as a real studio photograph on a plain seamless background (white, or mid-gray for a pale subject). Pick the strongest result and refine it with Vary (Subtle) or the same seed. A separate background plate runs as a hand-made mixed-media paper collage: a real photograph printed in flat silkscreen color fields, in black, acid yellow and fluorescent pink, with pink on one object only, torn scraps of completely blank paper inside the picture, and full bleed with no border or frame. The two are layered in layout, with a soft drop shadow on the subject. All type is added in layout too. No collage, cover included, gets a brush border or ink frame.
+16. **Short prompts.** Write plain sentences, not keyword lists. One to three sentences, subject first, about 30 to 80 words of description. Parameters go last. If a prompt needs more, it probably has two subjects and should be two layers.
+17. **Print ratios.** Cover or full page with bleed (8.75 x 11.25 in): `--ar 7:9`. Full page, trim only (8.5 x 11 in): `--ar 17:22`.
 
 ### What these rules replaced
 
@@ -3357,6 +3365,8 @@ The numbers match the desk&#x27;s list, so a change can name its rule.
 - **Living people in any style, as long as the facts are sourced,** is narrowed to caricature or print only, never photoreal (rule 10).
 - **The brush border and ink frame on collages** are gone. No collage gets them, covers included, in Midjourney or in layout (rule 15).
 - **The emu cover as the COLLAGE style reference** (`--sw 30`) is gone (rule 5).
+- **Long, detailed prompts** (the desk&#x27;s old limit of about 1,000 characters) are now 30 to 80 words of description, one subject per prompt (rule 16).
+- **Covers and full pages at `--ar 17:22`** are now `--ar 7:9`, which includes the bleed. 17:22 stays only for trim-only art (rule 17).
 - **Generated art credit:** photo-real period stills now carry their own credit line (rule 13). Other generated art keeps &quot;Illustration generated with Midjourney and edited by SIDE EYE.&quot;
 
 ### Keeping this section current
@@ -3906,7 +3916,9 @@ VISUALS
 - Screen-printed merch: Side Eye Pink is PANTONE 806 C (fluorescent) when the printer can do it, PANTONE 232 C as backup. Never spot colors on the magazine (Amazon prints CMYK only).
 - Logo motion: the approved SIDE EYE logo animation is the iris slide (the iris slides right into its glance in 0.6 s, then holds; reverse eye on a dark field). The glancing eye on heatherchappell.com is Heather&#x27;s personal branding, never SIDE EYE. Never invent new logo motion; propose it to Heather first.
 
-MIDJOURNEY (V8.2, standards as of Dec 1, 2026; the Midjourney section of SIDE-EYE-BRAND.md has all 15 rules and wins over older templates and skills)
+MIDJOURNEY (V8.2, standards as of Dec 4, 2026; the Midjourney section of SIDE-EYE-BRAND.md has all 17 rules and wins over older templates and skills. The current standard is the Google Doc SIDE EYE Midjourney V8.2 Best-Practices Standard v1.0 in Heather&#x27;s Drive; where an older rule disagrees, it wins)
+- Prompts are plain sentences, not keyword lists: one to three sentences, subject first, about 30 to 80 words of description, parameters last. More than that usually means two subjects, so make two layers.
+- Print ratios: cover or full page with bleed (8.75 x 11.25 in) --ar 7:9; full page, trim only (8.5 x 11 in) --ar 17:22.
 - Every prompt ends with --v 8.2 and uses --raw (never --style raw). Stylize: photos --s 50 to 100, prints and illustration --s 100 to 250, never above 300. --hd for full pages, spreads, covers and YouTube hero art.
 - Style references: only SIDE EYE&#x27;s own approved images (RELIEF: the powdered-wig skull print at --sw 60). Never --sw without --sref. No moodboards. Off: --p, --weird, --exp, --q, --sv, --oref, --ow, --cref, :: weights. Chaos 0 for finals.
 - Every prompt ends with a --no list including text, letters, words, numbers, logo, watermark (prints add glow, gradient, chrome). No generated lettering; type is set in layout.
@@ -4822,9 +4834,9 @@ These change the mark or the system, so they wait for Heather. Only the items ma
 
 The house rules for every SIDE EYE image or clip made in Midjourney: magazine art, covers, YouTube art and video illustrations. Where they disagree with an older template, doc or skill, these rules win.
 
-**Standards as of:** December 1, 2026 · **Model:** Midjourney V8.2 · **Owner:** the SIDE EYE Midjourney desk
+**Standards as of:** December 4, 2026 · **Model:** Midjourney V8.2 · **Owner:** the SIDE EYE Midjourney desk
 
-The desk keeps the full how-to, with worked prompts, in the playbook &quot;SIDE EYE Midjourney V8.2 Playbook — Never Looks AI&quot;, in Heather&#x27;s Drive (not shared). Ask the desk for it.
+**The current standard** is the Google Doc [SIDE EYE Midjourney V8.2 Best-Practices Standard v1.0](https://docs.google.com/document/d/16nmK9UuLam-DlhLA8DpdgsGzGcO3R8XgDalQsCwIJbA/edit) (created December 4, 2026), in Heather&#x27;s Drive (not shared). It is the source of truth for how SIDE EYE writes Midjourney prompts. Where an older rule disagrees, the standard wins. The desk&#x27;s playbook, &quot;SIDE EYE Midjourney V8.2 Playbook — Never Looks AI&quot; (v1.3 on), applies it to the house styles with worked prompts. Ask the desk for either.
 
 ### The rules
 
@@ -4845,6 +4857,8 @@ The numbers match the desk&#x27;s list, so a change can name its rule.
 13. **Credit for photo-real period stills.** &quot;Photo illustration: SIDE EYE (made with Midjourney V8.2). Not a historical photograph.&quot; These stills stay out of Sources and are never captioned as archival.
 14. **Links in prompts.** Source or inspiration image URLs go in the prompt: image prompts first, or after `--sref`. Drive links don&#x27;t work in Midjourney.
 15. **Collages for covers, feature images and spread openers.** These are built in layers, never in one prompt. The subject, one animal or one object, runs alone as a real studio photograph on a plain seamless background (white, or mid-gray for a pale subject). Pick the strongest result and refine it with Vary (Subtle) or the same seed. A separate background plate runs as a hand-made mixed-media paper collage: a real photograph printed in flat silkscreen color fields, in black, acid yellow and fluorescent pink, with pink on one object only, torn scraps of completely blank paper inside the picture, and full bleed with no border or frame. The two are layered in layout, with a soft drop shadow on the subject. All type is added in layout too. No collage, cover included, gets a brush border or ink frame.
+16. **Short prompts.** Write plain sentences, not keyword lists. One to three sentences, subject first, about 30 to 80 words of description. Parameters go last. If a prompt needs more, it probably has two subjects and should be two layers.
+17. **Print ratios.** Cover or full page with bleed (8.75 x 11.25 in): `--ar 7:9`. Full page, trim only (8.5 x 11 in): `--ar 17:22`.
 
 ### What these rules replaced
 
@@ -4854,6 +4868,8 @@ The numbers match the desk&#x27;s list, so a change can name its rule.
 - **Living people in any style, as long as the facts are sourced,** is narrowed to caricature or print only, never photoreal (rule 10).
 - **The brush border and ink frame on collages** are gone. No collage gets them, covers included, in Midjourney or in layout (rule 15).
 - **The emu cover as the COLLAGE style reference** (`--sw 30`) is gone (rule 5).
+- **Long, detailed prompts** (the desk&#x27;s old limit of about 1,000 characters) are now 30 to 80 words of description, one subject per prompt (rule 16).
+- **Covers and full pages at `--ar 17:22`** are now `--ar 7:9`, which includes the bleed. 17:22 stays only for trim-only art (rule 17).
 - **Generated art credit:** photo-real period stills now carry their own credit line (rule 13). Other generated art keeps &quot;Illustration generated with Midjourney and edited by SIDE EYE.&quot;
 
 ### Keeping this section current
