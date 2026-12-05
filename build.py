@@ -139,7 +139,7 @@ for _p in sorted(set(['/'] + list(PRERENDERED))):
 # SEO: sitemaps (with image + video extensions) and llms.txt / llms-full.txt
 from seo.sitemap import write_sitemaps
 import seo.prerender as _pr
-write_sitemaps(D, sorted(set(['/'] + list(PRERENDERED))), json.loads(cfg), dv, images=getattr(_pr, 'LAST_IMAGES', {}))
+write_sitemaps(D, sorted(set(['/', '/edwingalloway/', '/innercave/', '/refraction/'] + list(PRERENDERED))), json.loads(cfg), dv, images=getattr(_pr, 'LAST_IMAGES', {}))
 import subprocess, sys
 subprocess.run([sys.executable, '-I', str(D / 'seo' / 'gen_llms.py')], check=True)
 print('sitemap + llms files written')

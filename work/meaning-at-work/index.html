@@ -99,13 +99,20 @@ nav.top ul a:hover,nav.top ul a.on{border-color:var(--pink);color:var(--pink)}
 .cab .meta{display:flex;justify-content:space-between;align-items:center;font:700 12px/1 var(--mono);text-transform:uppercase;margin-top:auto}
 .cab .play{background:var(--ink);color:var(--paper);padding:10px 12px;border-radius:4px}
 .games .egg{color:#9c9385;margin-top:28px}
-/* more games: Edwin Galloway's games, linked to their own pages (/innercave/, /refraction/) */
+/* (old) more games: Edwin Galloway's games, linked to their own pages (/innercave/, /refraction/) */
 .mg{margin-top:clamp(40px,5vw,64px);padding-top:clamp(22px,3vw,32px);border-top:3px dashed #3a3632}
 .mg-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:0 0 22px}
 .mg-head h3{font-size:clamp(26px,3.4vw,38px);text-transform:uppercase;color:var(--paper)}
 .mg-head p{margin:0;font:700 13px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--yel)}
 a.cab{text-decoration:none}
 a.cab .play{white-space:nowrap}
+
+/* link to Edwin Galloway's games site (/edwingalloway/): deliberately not a game cabinet */
+.eg-link{display:flex;align-items:center;gap:16px 20px;flex-wrap:wrap;margin-top:clamp(36px,5vw,56px);padding:20px 24px;border:1px solid #3a3632;border-radius:16px;background:#0e0d12;color:#ece6da;text-decoration:none;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;transition:border-color .15s}
+.eg-link:hover{border-color:#e9b44c}
+.eg-dot{flex:none;width:16px;height:16px;border-radius:50%;border:3px solid #e9b44c;box-shadow:0 0 14px rgba(233,180,76,.6)}
+.eg-tx{flex:1 1 300px;color:#b9b2a6}.eg-tx b{color:#ece6da;font-weight:600}
+.eg-go{flex:none;font:600 14px/1 system-ui,sans-serif;background:#ece6da;color:#0e0d12;padding:12px 18px;border-radius:999px}
 
 /* modal */
 dialog.arcade{border:0;padding:0;background:transparent;max-width:min(960px,96vw);width:100%;color:var(--paper)}
@@ -590,21 +597,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
    <div class="ghead"><h2 id="gh">THE SIDE-EYE ARCADE</h2><p>Four games about the face you make when somebody says something ridiculous. No sign-up, no download, nobody asking to circle back. High scores run on the honor system. The Department is watching the honor system.</p></div>
    <div class="cabs" id="cabs"><div class="cabw"><button class="cab" style="--c:#FF2E88" data-g="caught" aria-label="Play DON&#39;T GET CAUGHT"><span class="scr"></span><h3>DON&#39;T GET CAUGHT</h3><p>Hold the side eye. Let go before they look.</p><span class="meta"><span>Best: <span data-best="caught">—</span></span><span class="play">▶ Play</span></span></button><a class="cablink" href="/games/caught/">How to play DON&#39;T GET CAUGHT →</a></div><div class="cabw"><button class="cab" style="--c:#19C2B0" data-g="buzzword" aria-label="Play BUZZWORD INVADERS"><span class="scr"></span><h3>BUZZWORD INVADERS</h3><p>Defend your calendar from descending jargon with one withering look.</p><span class="meta"><span>Best: <span data-best="buzzword">—</span></span><span class="play">▶ Play</span></span></button><a class="cablink" href="/games/buzzword/">How to play BUZZWORD INVADERS →</a></div><div class="cabw"><button class="cab" style="--c:#FFE14D" data-g="allegedly" aria-label="Play ALLEGEDLY"><span class="scr"></span><h3>ALLEGEDLY</h3><p>Side-eye the myths. Nod at the facts.</p><span class="meta"><span>Best: <span data-best="allegedly">—</span></span><span class="play">▶ Play</span></span></button><a class="cablink" href="/games/allegedly/">How to play ALLEGEDLY →</a></div><div class="cabw"><button class="cab" style="--c:#F3ECDF" data-g="sommelier" aria-label="Play SIDE-EYE SOMMELIER"><span class="scr"></span><h3>SIDE-EYE SOMMELIER</h3><p>Pair the offense with the correct vintage of side-eye.</p><span class="meta"><span>Best: <span data-best="sommelier">—</span></span><span class="play">▶ Play</span></span></button><a class="cablink" href="/games/sommelier/">How to play SIDE-EYE SOMMELIER →</a></div></div>
-   <div class="mg" aria-labelledby="mgh">
-    <div class="mg-head"><h3 id="mgh">More games</h3><p>Games by Edwin Galloway</p></div>
-    <div class="cabs">
-     <div class="cabw"><a class="cab" style="--c:#e9b44c" href="/innercave/">
-      <span class="scr"><svg viewBox="0 0 100 75" aria-hidden="true"><g fill="#e9b44c"><circle cx="20" cy="20" r="1.6" opacity=".55"/><circle cx="35" cy="14" r="1.6" opacity=".55"/><circle cx="50" cy="22" r="1.6" opacity=".55"/><circle cx="65" cy="15" r="1.6" opacity=".55"/><circle cx="80" cy="24" r="1.6" opacity=".55"/><circle cx="26" cy="36" r="1.6" opacity=".55"/><circle cx="42" cy="32" r="1.6" opacity=".55"/><circle cx="58" cy="38" r="1.6" opacity=".55"/><circle cx="74" cy="34" r="1.6" opacity=".55"/><circle cx="18" cy="52" r="1.6" opacity=".55"/><circle cx="34" cy="50" r="1.6" opacity=".55"/><circle cx="50" cy="56" r="1.6" opacity=".55"/><circle cx="66" cy="50" r="1.6" opacity=".55"/><circle cx="82" cy="54" r="1.6" opacity=".55"/><circle cx="40" cy="64" r="1.6" opacity=".55"/><circle cx="60" cy="66" r="1.6" opacity=".55"/></g><path d="M42 32 L58 38 L66 50" stroke="#e9b44c" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="42" cy="32" r="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="74" cy="34" r="4" fill="none" stroke="#e0503c" stroke-width="1.6"/></svg></span>
-      <h3>Inner Cave + The Dark Tower</h3><p>Rooms folded through more directions than you have names for, and something on your trail.</p>
-      <span class="meta"><span>Edwin Galloway</span><span class="play">▶ Play</span></span>
-     </a></div>
-     <div class="cabw"><a class="cab" style="--c:#c9b6f2" href="/refraction/">
-      <span class="scr"><svg viewBox="0 0 100 75" aria-hidden="true"><rect width="100" height="75" fill="#100d1c"/><path d="M0 22 Q25 14 50 22 T100 22" stroke="#9b93b3" stroke-width="1.4" fill="none"/><path d="M0 40 Q25 48 50 40 T100 40" stroke="#9b93b3" stroke-width="1.4" fill="none" opacity=".7"/><path d="M0 58 Q25 50 50 58 T100 58" stroke="#9b93b3" stroke-width="1.4" fill="none" opacity=".5"/><circle cx="30" cy="38" r="6" fill="none" stroke="#f0bd57" stroke-width="2.4"/><rect x="62" y="13" width="7" height="11" rx="2" fill="#86e0bd"/><circle cx="72" cy="58" r="4" fill="#cfc7e0"/></svg></span>
-      <h3>Refraction</h3><p>A violet field seen through moving water. You steer only the currents.</p>
-      <span class="meta"><span>Edwin Galloway</span><span class="play">▶ Play</span></span>
-     </a></div>
-    </div>
-   </div>
+   <a class="eg-link" href="/edwingalloway/">
+    <span class="eg-dot" aria-hidden="true"></span>
+    <span class="eg-tx"><b>Edwin Galloway makes games too.</b> Quieter, stranger ones, designed around the player. My co-host's studio is next door.</span>
+    <span class="eg-go">Visit Edwin's games →</span>
+   </a>
    <p class="egg">No coworkers, dinner guests, or historical figures were harmed in the making of these games. Several were judged. Current Side-Eye Index: 8.6 on the Dolly Scale, up 0.4 since the last all-hands.</p>
   </div>
  </section>
