@@ -67,6 +67,13 @@ heatherchappell.com has four free, funny browser games about office life, work c
 
 ## Deep Dives by topic
 
+### Cybersecurity
+
+- [All Cybersecurity Deep Dives](https://heatherchappell.com/deep-dives/topic/cybersecurity/)
+- [Unattributed AI-Driven Intrusions Expose Federal Cyber Gaps](https://heatherchappell.com/deep-dives/ai-federal-intrusions/): 2026-12-04. The reported breaches of CIA-linked, FBI and USDA systems are best understood as a test of how AI tools have lowered the cost of intrusion against U.S. government networks. Attribution to China rests on anonymous officials and tool-based inference, not on any named agency, so the story's policy weight is larger than its confirmed facts. The core U.S. interest at stake is credibility: of its own defenses, of its attribution claims, and of its ability to act on them while managing a fragile trade relationship with Beijing.
+- [FBI Criminal Database Breach: Unconfirmed, Politicized, and Unresolved](https://heatherchappell.com/deep-dives/fbi-database-breach/): 2026-11-21. Credibly sourced but officially unconfirmed; the scope, entry point and attacker remain unknown.
+- [NCIC Intrusion: Unconfirmed Breach, Real Accuracy Risk](https://heatherchappell.com/deep-dives/ncic-intrusion/): 2026-11-21. The gravest risk is corrupted or unreliable records rather than mere exposure.
+
 ### Government
 
 - [All Government Deep Dives](https://heatherchappell.com/deep-dives/topic/government/)
@@ -101,12 +108,6 @@ heatherchappell.com has four free, funny browser games about office life, work c
 - [All Markets Deep Dives](https://heatherchappell.com/deep-dives/topic/markets/)
 - [Nvidia's SEC Probe Tests Market Trust in the AI Boom](https://heatherchappell.com/deep-dives/nvidia-sec-probe/): 2026-11-22. The reported SEC accounting inquiry into Nvidia is, on current evidence, an unconfirmed investigation that has been priced into a sharp, partly unrelated selloff rather than proof of fraud. Its real significance is what it exposes: heavy retail and pension exposure to a handful of AI stocks, and a leadership vacuum that concentrates financial oversight in an interim CEO who is also CFO.
 - [Market Correction Driven by AI Doubt; Export Policy Stays Put](https://heatherchappell.com/deep-dives/market-correction/): 2026-11-21. A confidence break in the AI trade, layered on a Bitcoin slide with disputed causes, rather than a clean policy shock.
-
-### Cybersecurity
-
-- [All Cybersecurity Deep Dives](https://heatherchappell.com/deep-dives/topic/cybersecurity/)
-- [FBI Criminal Database Breach: Unconfirmed, Politicized, and Unresolved](https://heatherchappell.com/deep-dives/fbi-database-breach/): 2026-11-21. Credibly sourced but officially unconfirmed; the scope, entry point and attacker remain unknown.
-- [NCIC Intrusion: Unconfirmed Breach, Real Accuracy Risk](https://heatherchappell.com/deep-dives/ncic-intrusion/): 2026-11-21. The gravest risk is corrupted or unreliable records rather than mere exposure.
 
 ## Profiles and products
 

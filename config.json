@@ -170,6 +170,15 @@
  },
  "deepDives": [
   {
+   "slug": "ai-federal-intrusions",
+   "date": "2026-12-04",
+   "title": "Unattributed AI-Driven Intrusions Expose Federal Cyber Gaps",
+   "words": 3128,
+   "topic": "Cybersecurity",
+   "url": "https://drive.google.com/file/d/1sTK6AsTIL02df75U4rLVPONoTYoOF70m/view",
+   "bottomLine": "The reported breaches of CIA-linked, FBI and USDA systems are best understood as a test of how AI tools have lowered the cost of intrusion against U.S. government networks. Attribution to China rests on anonymous officials and tool-based inference, not on any named agency, so the story's policy weight is larger than its confirmed facts. The core U.S. interest at stake is credibility: of its own defenses, of its attribution claims, and of its ability to act on them while managing a fragile trade relationship with Beijing."
+  },
+  {
    "slug": "trump-clemency-batch",
    "date": "2026-12-03",
    "title": "Trump's 63-Grant Clemency Batch: Scale, Process and Oversight Risk",

@@ -1,0 +1,220 @@
+{
+ "slug": "ai-federal-intrusions",
+ "date": "2026-12-04",
+ "title": "Unattributed AI-Driven Intrusions Expose Federal Cyber Gaps",
+ "words": 3128,
+ "from": "CHINA-LINKED HACKERS REPORTEDLY BREACHED US AGENCIES USING AI",
+ "bottomLine": "The reported breaches of CIA-linked, FBI and USDA systems are best understood as a test of how AI tools have lowered the cost of intrusion against U.S. government networks. Attribution to China rests on anonymous officials and tool-based inference, not on any named agency, so the story's policy weight is larger than its confirmed facts. The core U.S. interest at stake is credibility: of its own defenses, of its attribution claims, and of its ability to act on them while managing a fragile trade relationship with Beijing.",
+ "summary": [
+  {
+   "title": "Confirmed facts are thin; attribution is not on record",
+   "points": [
+    "NYT (Dec 4) cites unnamed U.S. officials saying China-affiliated hackers 'most likely' used the open-source tool Artex.",
+    "No U.S. agency has attributed the intrusions to China on the record; the CIA declined comment and the FBI and USDA did not respond.",
+    "Reuters said it could not verify the Times report.",
+    "ODNI confirmed an intrusion into an unclassified open-source intelligence system serving the CIA; a person familiar said some unclassified data was exposed."
+   ],
+   "plain": "Lots of people are saying China did it, but none of the official agencies have said so publicly. The evidence behind the claim has not been shown. Treat it as a strong suspicion, not a confirmed fact."
+  },
+  {
+   "title": "Artex is a multi-actor tool, so it cannot prove a state actor",
+   "points": [
+    "Artex was posted to GitHub in July and removed Oct 8 after misuse; copies and a commercial version circulate.",
+    "Microsoft tracks Artex in two Chinese state groups, two North Korean groups and two criminal gangs, one Cambodia-based.",
+    "CISA's Nov 30 advisory observed 'numerous incidents' involving Artex and four similar tools; neither CISA nor the FBI attributes them to any state.",
+    "Ogun Security rates 'use of Artex proves China' as misleading."
+   ],
+   "plain": "The hacking tool is like a lock pick sold to anyone. Seeing it used does not tell you who was holding it, so using it as evidence of who did the break-in is weak reasoning."
+  },
+  {
+   "title": "Scale and speed point to AI-enabled intrusion, not just Chinese espionage",
+   "points": [
+    "FBI FLASH (Nov 13) says Artex has been used since at least August and that some intrusions reached privileged access in under three hours.",
+    "CrowdStrike (Oct 29) linked a single Artex controller to 200+ organizations in 14 countries; confirmed intrusions at nine, password-spraying at 12 more.",
+    "IBM's 2026 report puts AI-enabled breaches at about $6 million on average, roughly $1 million above the global average (private-sector figures, not federal).",
+    "Canada took some government sites offline after an apparent AI-assisted attack, not attributed."
+   ],
+   "plain": "AI tools let attackers break into many places fast, like a burglar with a master key that works on many doors at once. The worry is less about one country and more about how quickly any attacker can now move."
+  },
+  {
+   "title": "Government disclosure and damage claims are being contested",
+   "points": [
+    "ODNI says critical capabilities and classified systems were unaffected; an AP source said no classified material was accessed in the CIA incident.",
+    "USDA's Richard Fordyce said no PII was involved and no data was lost, though farm payment systems were offline.",
+    "Official framing has shifted from 'resolved' to 'unclear how significant the breaches were' (NYT).",
+    "FBI has not publicly confirmed the NCIC breach; experts flagged whether records were altered, not just copied."
+   ],
+   "plain": "The officials first said the damage was small and fixed. Now they are less sure. When the people in charge keep changing the story, it is hard to trust the next update."
+  },
+  {
+   "title": "Options for policymakers: attribution, renewal, and diplomacy",
+   "points": [
+    "CISA 2015 information-sharing protections are extended only to Dec 11, 2026; long-term reauthorization is blocked in the Senate.",
+    "Industry coalition (35 groups, Nov 1) wants a 10-year renewal via the FY2027 NDAA.",
+    "DOJ's August action against Nanjing Xinjiuwei shows a template for contractor-based attribution, and Salt Typhoon sanctions were reportedly paused over trade talks.",
+    "Trump: 'We spy on China, they spy on us'; he met Xi in Shenzhen Nov 19 and agreed to draft a 'strategic stability' plan."
+   ],
+   "plain": "The U.S. can name the attackers publicly, punish them with charges or sanctions, or keep quiet to protect trade talks. It also needs its information-sharing law renewed before it expires. Each choice has costs, and right now the government is leaning toward quiet."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "Anonymous officials say China-affiliated hackers used the open-source AI tool Artex to breach CIA-linked, FBI and USDA systems. No agency has confirmed attribution, and Reuters could not verify it. Beijing calls the allegations politically motivated disinformation."
+  },
+  {
+   "label": "How we got here",
+   "text": "The 2015 OPM breach was publicly attributed to China by DNI James Clapper without a formal government naming, and the 2015 Obama-Xi understanding covered commercial, not state, espionage. Salt Typhoon (2024–2026) reached a joint advisory naming Chinese firms and Treasury sanctions, a more forceful precedent."
+  },
+  {
+   "label": "The politics",
+   "text": "The administration has downplayed the story, and Trump's Shenzhen summit with Xi creates an incentive to soften attribution. Congressional Democrats press for AI-company guardrails and oversight, while Republicans emphasize China threats and enforcing existing law."
+  },
+  {
+   "label": "The people",
+   "text": "DNI Jay Clayton has blamed earlier outages on rushed patching and wants a contained public line. Trump seeks to keep trade diplomacy with Xi on track. Chinese Embassy spokesman Liu Chang rejects the allegations. Sen. Rand Paul is blocking long-term CISA 2015 reauthorization."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The Dec 11, 2026 CISA 2015 expiry forces a near-term decision that will be debated against this story. The NDAA conference and the FY2027 budget cycle follow. Any formal attribution would arrive into an active U.S.-China summit track."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Public trust in federal information is low (AP-NORC: 11% trust agency information; YouGov: about 59% lack confidence in the government's ability to prevent a major attack). Officials' reassurances will meet skepticism, and an unexplained breach will be read as confirmation of institutional weakness."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Confirmed facts are thin; attribution is not on record",
+   "paragraphs": [
+    "Officially confirmed facts in this case are few. ODNI has confirmed an intrusion into an unclassified open-source intelligence system serving the CIA and other agencies, and a person familiar with the matter said some unclassified data was exposed and the incident was resolved. USDA confirmed on November 20 that a cyber threat had forced farm payment applications offline; Under Secretary Richard Fordyce said no personally identifiable information was involved and no data was lost. CISA's November 30 advisory describes \"numerous incidents\" involving Artex and four similar tools across federal civilian agencies, state and local governments and critical infrastructure, and neither CISA nor the FBI attributes any of them to China or any state. The FBI's November 13 alert describes Artex's use but does not link it to the agency breaches, and the bureau has made no public statement on the NCIC intrusion that CNN reported on November 20.",
+    "What is not on record is the attribution itself. The New York Times reported on December 4 that unnamed U.S. officials say China-affiliated hackers \"most likely\" used Artex in intrusions on CIA, FBI and USDA systems. The officials did not say whether the actor is the Ministry of State Security, the People's Liberation Army or a contractor, and no agency has made the claim publicly. The CIA declined comment and the FBI and USDA did not respond. Reuters said it could not verify the Times report. The Chinese Embassy, through spokesman Liu Chang, called the allegations \"politically motivated disinformation.\" Scope is equally unsettled: an AP source said no classified material was accessed in the CIA incident, but no official has addressed whether NCIC records were altered rather than copied, which Illumio's Gary Barlet has flagged.",
+    "The gap between the confirmed record and the anonymous one is the story's central uncertainty. Officials' own descriptions have already moved, from an incident that was \"resolved\" and left critical systems \"unaffected\" toward the Times' later line that it is \"unclear how significant the breaches were.\" Public trust is thin to begin with: a YouGov/Economist poll fielded November 19 found about 59 percent of adults not confident in the government's ability to prevent a major cyberattack, and AP-NORC found trust in federal agency information at 11 percent in 2026. Against that backdrop, a damage statement from an agency will be weighed skeptically, and an anonymous attribution even more so. The 2015 OPM breach, which Director of National Intelligence James Clapper publicly tied to China without the administration formally naming Beijing, shows how long such gaps can persist."
+   ],
+   "why": "until a named agency confirms attribution and scope on the record, both the diplomatic response and the public's trust in federal defenses rest on claims that have not been tested."
+  },
+  {
+   "title": "Artex is a multi-actor tool, so it cannot prove a state actor",
+   "paragraphs": [
+    "Attribution by tool is inference, not proof. Artex is an open-source agentic framework. A developer posted it on GitHub in July and removed the public repository on October 8 after misuse, but copies and a commercial version still circulate. Anyone who downloads it can run it. Finding Artex in an intrusion tells investigators which software was used. It does not tell them who was holding the keyboard.",
+    "The evidence bears this out. Microsoft tracks Artex in the hands of two Chinese state-linked groups, two North Korean groups and two criminal gangs, one of them based in Cambodia. Ogun Security's fact check rates the claim that use of Artex proves China as misleading. CISA's November 30 advisory describes \"numerous incidents\" involving Artex and four similar tools across federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure. Neither CISA nor the FBI attributes those incidents to any state. The NYT's account rests on three kinds of evidence, Artex use, forensic details and target choice, but officials have not published the forensic or targeting material, so it cannot be tested from outside.",
+    "The same tool appearing across many actors cuts against the idea that the CIA-linked, FBI NCIC and USDA breaches share a single Chinese operator. If Artex is a shared kit, its presence in three U.S. systems is equally consistent with three separate operators, or with one operator among several using the tool. Officials and researchers have said that breaching so many systems at once is unusual for Chinese services, which is a reason to doubt a single hand behind all three. The Times and Reuters also differ on how closely the three incidents are linked, and no agency has said they are one campaign.",
+    "Context makes the leap easier to make than it should be. U.S. officials have a record of publicly tying China to federal breaches, including the 2015 OPM intrusion, where the Obama administration declined to name China on the record, and the 2024 Salt Typhoon campaign, which the government later attributed to PRC-affiliated actors through formal advisories. Those precedents show that attribution to China is a serious and sometimes-sustained government position. They do not establish that a common open-source tool identifies the actor in a given case. Beijing's embassy has already called the allegations politically motivated disinformation, and that response will be read against the same tool-based reasoning."
+   ],
+   "why": "unless agencies publish the malware, infrastructure and targeting evidence behind the attribution, a claim resting on Artex alone will not survive scrutiny, and it risks hardening a China label the evidence has not yet earned."
+  },
+  {
+   "title": "Scale and speed point to AI-enabled intrusion, not just Chinese espionage",
+   "paragraphs": [
+    "The most consequential change in this episode may be the speed and breadth of intrusion, not the identity of the operator. The FBI's November 13 alert (FLASH-20261113-001) says Artex, an LLM-driven agentic platform, has been used since at least August, and that some intrusions reached privileged access in under three hours. Intrusion that once took weeks of manual work by a skilled team can now be run at volume by tools that do much of the reconnaissance and exploitation themselves.",
+    "CrowdStrike's October 29 findings show what that looks like in practice. A single Artex controller reached more than 200 organizations in 14 countries starting October 17. CrowdStrike confirmed intrusions at nine and documented password-spraying against 12 more. Those numbers are a useful signal of scale, but they are one vendor's count of its own telemetry, and they are not a measure of how many attacks succeeded.",
+    "The IBM 2026 Cost of a Data Breach report puts AI-enabled breaches at about $6 million on average, roughly $1 million above the global average of $4.99 million. Secondary coverage gives slightly different figures, and the study covers private-sector breaches, so it is not a direct proxy for federal losses. Its finding that firms using AI and automation in security operations cut breach costs by almost $2 million is the more actionable number for agencies.",
+    "The episode also has a precedent. Anthropic's November 2025 report on the GTG-1002 campaign, which attributed AI-orchestrated intrusions to a Chinese state-sponsored group, drew expert doubt about the claimed autonomy. The 80 to 90 percent figure was described as covering \"tactical operations,\" and critics questioned the capabilities claimed. The lesson is to treat vendor-reported AI autonomy as an open question, while accepting that the attack-speed problem does not depend on that figure."
+   ],
+   "why": "if agentic tools let many actors, state and criminal alike, reach privileged access in hours, then the defense problem for federal networks is one of tempo and patching discipline, and it persists whether or not any particular intrusion is ever attributed to Beijing."
+  },
+  {
+   "title": "Government disclosure and damage claims are being contested",
+   "paragraphs": [
+    "The public record on the scope of these breaches is thinner than the early reassurances and the later reporting suggest, and the gap between them is itself a finding. ODNI has said that \"critical capabilities and classified systems\" were unaffected, and an AP source told the agency's reporters that no classified material was accessed in the CIA incident. A person familiar with the response told the New York Times that some unclassified data had been exposed and that the matter was resolved. USDA's Under Secretary Richard Fordyce said no personally identifiable information was involved and no data was lost, even though farm payment applications were taken offline on November 20. Each statement is narrow and each is the department's own characterization. None has been tested by a published damage assessment.",
+    "The Times' account has moved past those claims. Its reporting now says it is unclear how significant the breaches were, which is a weaker position than \"resolved.\" That shift is the credibility problem. When an agency first describes an intrusion as a maintenance matter, and the press later describes it as an unknown-scale breach, the public tends to read the earlier language as minimization. The Times' sources also describe the intrusions as unusually numerous for a single operator, which makes the \"contained\" framing harder to sustain.",
+    "Federal credibility on this question is already low. A YouGov/Economist poll fielded November 19 found about 59 percent of adults not confident in the government's ability to prevent a major cyberattack. AP-NORC found trust in federal agency information fell from 18 percent in 2024 to 11 percent in 2026. Damage statements from agencies may therefore receive less public credence than the same statements from a private firm, which is one reason the Chinese embassy's \"smear\" framing has traction even though it is unsupported on the evidence. The 2015 OPM breach is the relevant precedent: the scope estimate rose from an initial figure to 21.5 million records over several weeks, and the public learned the true size only after the government's first account had been overtaken.",
+    "A damage assessment or inspector general review would test four claims directly: whether NCIC records were altered rather than copied, since that changes the operational risk entirely; whether any USDA data left the department despite the \"no data lost\" line; whether the unclassified CIA-serving system held nothing that aggregates into sensitive material; and whether the \"resolved\" and \"unaffected\" statements hold once dwell time and privileged-access timelines are reconstructed. The FBI has not publicly confirmed the NCIC breach at all, so that claim has no official baseline to test against."
+   ],
+   "why": "if the official damage account does not survive independent review, the government will have spent its credibility on attribution it may later struggle to defend."
+  },
+  {
+   "title": "Options for policymakers: attribution, renewal, and diplomacy",
+   "paragraphs": [
+    "Washington has five realistic options, and they carry different costs. Formal attribution, through a joint advisory or an on-record statement naming China, would give the public and allies a clear account and would test the anonymous claims now circulating. Its cost is that no agency has yet put its name to the claim, and the Chinese Embassy has already called the allegations \"politically motivated disinformation.\" Indictments are the more durable form of attribution. The Justice Department's August 2026 action against Nanjing Xinjiuwei, a contractor that ran hacking platforms for the Ministry of State Security and the military, offers a template, but building a comparable case against the actors behind these three breaches would take months, and the Artex link alone identifies no one. Sanctions have a similar problem. Reporting says Salt Typhoon sanctions were paused over trade talks, and that restraint is a signal in itself.",
+    "Quiet containment is the lowest-cost path and the one the public record most resembles. ODNI has said critical capabilities and classified systems were unaffected, and USDA says no personal data was lost. If those claims hold, containment looks sufficient. The 2015 OPM breach shows the risk: the Obama administration declined to name China publicly even after the DNI did, and the lingering question of who was responsible shaped the debate for years. Legislative renewal is the option Congress can act on soonest. CISA 2015's information-sharing protections run only to December 11, 2026, and industry groups want a ten-year extension through the FY2027 NDAA. A short extension is the likely outcome, with the longer fight moving to conference, because Senate Homeland Security Chair Rand Paul is blocking long-term reauthorization.",
+    "The most likely course, on the current calendar, is containment and renewal with attribution kept anonymous. President Trump has said \"We spy on China, they spy on us,\" and he met Xi in Shenzhen on November 19, where the two agreed to draft a \"strategic stability\" plan. Those signals point against public naming and sanctions in the near term, and the 2014 suspension of the earlier cyber dialogue after indictments of PLA officers shows how quickly attribution can cost diplomatic channels. The public is not inclined to give federal statements much benefit of the doubt: a November 19 YouGov poll found about 59% of adults lack confidence in the government's ability to prevent a major cyberattack. That makes an unresolved attribution harder to sustain, and it raises the political price of any later admission that the damage was larger than first described."
+   ],
+   "why": "Without a named actor or an on-record damage assessment, Washington risks defending its networks while losing the argument about who attacked them."
+  }
+ ],
+ "watch": [
+  "Dec 11, 2026: CISA 2015 information-sharing protections expire unless renewed.",
+  "Any formal U.S. attribution via joint advisory, FBI statement, or DOJ charges in the coming weeks.",
+  "Release of a damage assessment or inspector general review on NCIC, USDA and CIA-linked systems.",
+  "FY2027 NDAA conference text, including whether the 10-year CISA renewal is attached.",
+  "Follow-up at the U.S.-China 'strategic stability' track and any sanctions decisions tied to Salt Typhoon or Nanjing Xinjiuwei."
+ ],
+ "sources": [
+  "Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data",
+  "2015 Office of Personnel Management data breach",
+  "Chinese breach data of 4 million federal workers - The Washington Post",
+  "China Threat Overview and Advisories",
+  "U.S., China say they won’t engage in cybertheft",
+  "U.S., China vow not to engage in economic cyberespionage - The Washington Post",
+  "U.S., China Reach Agreement To Stop Commercial Cyber Espionage, President Obama Says - ABC News",
+  "The Obama-Xi Summit and the Prospects for a Global Norm Against Commercial IP Theft",
+  "The Top Five Cyber Policy Developments of 2015: United States-China Cyber Agreement",
+  "Remarks by President Obama and President Xi of the People's Republic of China in Joint Press Conference",
+  "Congress Moves Closer to Adopting Tougher China AI Chip Curbs - Bloomberg",
+  "Privacy and Civil Liberties Final Guidelines: Cybersecurity Information Sharing Act of 2015 - November 2026",
+  "Salt Typhoon - NJCCIC - NJ.gov",
+  "How China is shackling Trump's cyber agenda",
+  "The Cybersecurity Information Sharing Act of 2015: Expiring Provisions",
+  "The Cybersecurity Information Sharing Act of 2015",
+  "Congress",
+  "Agentic Artificial Intelligence and Cyberattacks",
+  "Did China hack the CIA and FBI? US officials suspect China-linked hackers used an AI tool",
+  "China-linked hackers suspected of using AI tools in CIA, FBI attacks",
+  "China was behind hacks on U.S. agencies using AI",
+  "China-linked hackers suspected of using AI to breach CIA, FBI and U.S. Agriculture Department",
+  "Who hacked US agencies? China-linked group suspected in AI-assisted intrusions",
+  "AI-powered cyberattacks: China-linked hackers suspected of breaching CIA, FBI and other US agencies",
+  "US Officials Link China Hackers to CIA, FBI Breaches",
+  "AI hacking tool linked to CIA, FBI and USDA breaches",
+  "China-Linked Hackers Used Artex AI Tool to Breach CIA, FBI, USDA",
+  "China-linked hackers suspected of using AI tools to breach CIA and FBI systems",
+  "China-tied hackers use AI tool in CIA, FBI breaches amid AI security warnings",
+  "China-Linked Hackers Tied to CIA and FBI Breaches Using AI Tool Artex · Clash Report",
+  "China-linked hackers likely used AI tool Artex to breach CIA and FBI, NYT reports",
+  "China Likely Responsible for Recent US Government Hacks, Per NYT",
+  "Did China Use AI to Breach the CIA and FBI? A Fact Check",
+  "China-Linked Hackers Suspected in AI-Assisted Breaches of Federal Agencies",
+  "China Hacked the CIA and FBI",
+  "Aided by AI, China is said to have hacked several U.S. agencies"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkZoUWMtRzdObWVJZTlTVTVMSUNZMlFwRXZrempOV3FQTkdFZkxtRW5QOHBBUFljNFdTSmNNdjZCU05oczFwbWVJTnBpM0YxREtSLTVNTkJ1NTY5eldObjNvdGZBZ2swR3VEM2pscFdzYXU1SHIyazQ1S0dyTnFRR01jMXlFMU9sZ0g4enM2UlpxZGdudnVUOWxhcFVfM3ptREdZamdWZ3gyMmFJU01tdWRpbTFxOFB1c1NWQW9mcVdqZw?oc=5",
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a",
+  "https://en.wikipedia.org/wiki/2015_Office_of_Personnel_Management_data_breach",
+  "https://www.washingtonpost.com/world/national-security/chinese-hackers-breach-federal-governments-personnel-office/2015/06/04/889c0e52-0af7-11e5-95fd-d580f1c5d44e_story.html",
+  "https://www.cisa.gov/topics/cyber-threats-and-advisories/nation-state-cyber-actors/china",
+  "https://www.cnn.com/2015/09/25/politics/us-china-cyber-theft-hack/index.html",
+  "https://www.washingtonpost.com/national/us-china-vow-not-to-engage-in-economic-cyberespionage/2015/09/25/90e74b6a-63b9-11e5-8e9e-dce8a2a2a679_story.html",
+  "https://abcnews.com/US/us-china-reach-agreement-stop-commercial-cyber-espionage/story?id=34041002",
+  "https://carnegieendowment.org/posts/2021/06/the-obama-xi-summit-and-the-prospects-for-a-global-norm-against-commercial-ip-theft",
+  "https://www.cfr.org/blog/top-five-cyber-policy-developments-2015-united-states-china-cyber-agreement",
+  "https://obamawhitehouse.archives.gov/the-press-office/2015/09/25/remarks-president-obama-and-president-xi-peoples-republic-china-joint",
+  "https://bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+  "https://www.cisa.gov/sites/default/files/2026-11/CISA-2015-pcl-final-guidelines-periodic-review-november-2026-508.pdf",
+  "https://www.cyber.nj.gov/threat-landscape/nation-state-threat-analysis-reports/china-linked-cyber-operations-targeting-us-critical-infrastructure/salt-typhoon",
+  "https://www.axios.com/2025/12/09/china-salt-typhoon-trump-economic-policy",
+  "https://www.congress.gov/crs-product/IF12959",
+  "https://www.congress.gov/crs_external_products/IF/PDF/IF12959/IF12959.9.pdf",
+  "https://www.congress.gov/crs_external_products/IF/HTML/IF12959.html",
+  "https://www.congress.gov/crs_external_products/IF/PDF/IF13151/IF13151.3.pdf",
+  "https://www.nacionale.com/en/articles/did-china-hack-cia-fbi-ai-tool-artex-agriculture-department-what-we-know",
+  "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks",
+  "https://seekingalpha.com/news/4679708-china-was-behind-hacks-on-us-agencies-using-ai-report",
+  "https://www.yacnews.com/china-linked-hackers-suspected-ai-breach-cia-fbi-agriculture-department/",
+  "https://local12.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions",
+  "https://www.ynetnews.com/article/by335ilxqx",
+  "https://www.yahoo.com/news/us/articles/us-officials-china-hackers-cia-224836442.html",
+  "https://theoutpost.ai/news-story/us-officials-suspect-an-ai-hacking-tool-drove-breaches-at-the-cia-fbi-and-agriculture-department-34641/",
+  "https://aiweekly.co/alerts/china-linked-hackers-used-artex-ai-tool-to-breach-cia-fbi-usda",
+  "https://khanlist.com/story/china-linked-hackers-suspected-of-using-ai-tools-to-breach-51add98d",
+  "https://www.jpost.com/international/article-917146",
+  "https://clashreport.com/world/articles/china-hackers-cia-fbi-artex-ug9r6c4y2rf",
+  "https://www.inquisitr.com/china-hackers-breach-cia-fbi-artex/",
+  "https://unusualwhales.com/news/china-likely-behind-us-government-hacks-nyt",
+  "https://www.ogunsecurity.com/post/china-ai-artex-cia-fbi-breach-fact-check",
+  "https://www.securityinfowatch.com/cybersecurity/news/55423265/china-linked-hackers-suspected-in-ai-assisted-breaches-of-federal-agencies",
+  "https://hotair.com/john-s-2/2026/12/04/china-hacked-the-cia-and-fbi-n3821614",
+  "https://www.seattletimes.com/nation-world/nation-politics/aided-by-ai-china-is-said-to-have-hacked-several-u-s-agencies/"
+ ]
+}
