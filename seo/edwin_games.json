@@ -1,0 +1,60 @@
+{
+ "games": [
+  {
+   "slug": "innercave",
+   "accent": "amber",
+   "category": "Exploration · pursuit",
+   "title": "Inner Cave + The Dark Tower",
+   "title_main": "Inner Cave",
+   "title_sub": "+ The Dark Tower",
+   "card": "Rooms folded through more directions than you have names for. Something follows you, loses you, and keeps looking. Every room has walls, a thing, a sound and a smell, and they shift as you go.",
+   "how": [
+    "Tap a way out to move: rise, sink, in, out.",
+    "Spend a turn to look around for a clue.",
+    "Last as many turns as you can, then see the map of your run."
+   ],
+   "how_short": "Tap a way out to move. Look around to spend a turn on a clue. Last as many turns as you can.",
+   "description": "Inner Cave + The Dark Tower, a free game by Edwin Galloway: rooms folded through more directions than you have names for, and something on your trail.",
+   "intro": [
+    "Rooms folded through more directions than you have names for. Rise and sink. Left and right. Near and far. In and out.",
+    "Walls of fossilized birds that watch you. A jar of fireflies. A breeze that smells like rain before it comes.",
+    "Something follows. Then it loses you, and goes dark, and now you are both wandering.",
+    "Sometimes the way closer is to go farther away first. The place will not explain itself. When it finds you, you see the shape of where you have been, and start to wonder about next time."
+   ],
+   "image": "edwingalloway/img/innercave.jpg",
+   "image_alt": "Inner Cave: a dark field of dim lanterns, your light, the way out, and a red pursuer, with a panel describing the room's walls, sounds and smells",
+   "question": "Will being pursued through a confusing place be frustrating or fun?",
+   "year": 2026
+  },
+  {
+   "slug": "refraction",
+   "accent": "violet",
+   "category": "Physics · calm",
+   "title": "Refraction",
+   "title_main": "Refraction",
+   "title_sub": "",
+   "card": "A violet field seen through moving water. You never touch the things in it. You steer the currents, and the rings, bottles and stones find their own way.",
+   "how": [
+    "Drag sideways in one of three currents.",
+    "Watch the water bend your view of everything under it.",
+    "Guide the rings home. Still the water when you need to think."
+   ],
+   "how_short": "Press inside a current and drag sideways to steer it. Let go and it keeps flowing.",
+   "description": "Refraction, a free game by Edwin Galloway: a violet field seen through moving water, where you steer only the currents.",
+   "intro": [
+    "A violet field, seen through moving water. Everything sits a little to one side of where it seems to be.",
+    "You cannot touch anything. You can only lean on the currents, and let the rings and bottles and stones find their own way: up into a fast stream, onto a hoop, into a dock, down into a pocket.",
+    "Small things answer back. Yes. Verily. Bingo. Sublime.",
+    "Nothing ends, and nothing keeps count. Stay as long as it feels good to be almost in control."
+   ],
+   "image": "edwingalloway/img/refraction.jpg",
+   "image_alt": "Refraction: a violet field seen through moving water, with three currents, floating bottles, stones and golden rings",
+   "question": "Can it be fun to control something while your view of it keeps shifting?",
+   "year": 2026
+  }
+ ],
+ "workshop": [
+  "Can you cross something enormous by moving the light instead of yourself?",
+  "Is reading a hidden structure fun as a solitaire you set up and solve again and again?"
+ ]
+}

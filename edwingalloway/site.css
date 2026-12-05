@@ -41,17 +41,26 @@ h1{font-size:clamp(40px,7vw,84px);line-height:1.02;max-width:14ch;text-wrap:bala
 .gtx{padding:clamp(4px,1.5vw,16px) clamp(6px,2vw,22px) clamp(10px,2vw,20px) 0}
 .game:nth-child(even) .gtx{padding-left:clamp(6px,2vw,22px);padding-right:0}
 .gtx .q{font:500 13px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
-.g-amber .q{color:var(--amber)}.g-violet .q{color:var(--violet)}
+.g-amber .q{color:var(--amber)}.g-violet .q{color:var(--violet)}.g-mint .q{color:var(--mint)}
 .gtx h2{font-size:clamp(28px,3.6vw,40px);line-height:1.08}
 .gtx p{margin:14px 0 0;color:#cfc8bb}
 .how{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px;font-size:15px;color:var(--dim)}
 .how li{display:flex;gap:10px}.how li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:currentColor;margin-top:.62em;opacity:.7}
-.g-amber .how li::before{color:var(--amber)}.g-violet .how li::before{color:var(--violet)}
+.g-amber .how li::before{color:var(--amber)}.g-violet .how li::before{color:var(--violet)}.g-mint .how li::before{color:var(--mint)}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font:600 15px/1 var(--sans);text-decoration:none;border:1px solid var(--line);transition:background .15s,color .15s,border-color .15s}
 .btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn.solid:hover{background:var(--amber);border-color:var(--amber)}
 .btn.ghost:hover{border-color:var(--ink)}
+
+/* many games: first one featured, the rest in a two-column grid with the picture on top */
+.games.many{grid-template-columns:1fr 1fr}
+.games.many .game{grid-template-columns:1fr;align-items:start}
+.games.many .game .shot{order:0}
+.games.many .game .gtx{padding:4px 8px 12px}
+.games.many .game:first-child{grid-column:1/-1;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center}
+.games.many .game:first-child .gtx{padding:clamp(4px,1.5vw,16px) clamp(6px,2vw,22px) clamp(10px,2vw,20px) 0}
+@media (max-width:860px){.games.many{grid-template-columns:1fr}.games.many .game:first-child{grid-template-columns:1fr}.games.many .game:first-child .gtx{padding:4px 8px 12px}}
 
 /* sections */
 .sec{border-top:1px solid var(--line);padding:clamp(56px,8vw,104px) 0}
