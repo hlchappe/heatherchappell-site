@@ -1,0 +1,1198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+/* Layout fix (2026-12-02 pattern): inside the Toy Box frame, iPhone Safari reports the whole screen's
+   top safe area; when framed, drop the toy's own top inset. Opened on its own, it keeps it. */
+try { if (window.frameElement) document.documentElement.classList.add('framed'); } catch (e) {}
+</script>
+<title>The life of the fields · v3</title>
+<style>
+  /* TOY · round 3 v3 · the life of the fields: insects, weather that changes the ground, the naturalist's walk, an atlas · drawn in code, no art */
+  :root { --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); --sal:env(safe-area-inset-left,0px); --sar:env(safe-area-inset-right,0px); }
+  :root.framed { --sat:0px; }
+  :root { --ink:#2e3a2f; --dim:#6b7867; --paper:#f1ede2; --line:#d3cab6; --accent:#9b3f63; --btn:#fffaf0; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; }
+  body { background:var(--paper); color:var(--ink); font:14px/1.35 Georgia, 'Times New Roman', serif;
+    display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto minmax(0,1fr) auto;
+    height:100vh; height:100dvh; overflow:hidden; padding:var(--sat) var(--sar) 0 var(--sal);
+    transition:background-color 3s ease; -webkit-tap-highlight-color:transparent; }
+  button { font:inherit; color:var(--ink); }
+  header { padding:8px 12px 4px; display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; }
+  h1 { font-size:16px; margin:0; font-weight:normal; font-style:italic; }
+  #place { font-size:13px; color:var(--dim); }
+  .ver { font:600 10px system-ui, sans-serif; font-style:normal; letter-spacing:.06em; color:var(--dim); border:1px solid var(--line); border-radius:6px; padding:0 4px; vertical-align:2px; }
+  #seasonNo { margin-left:auto; font:12px system-ui, sans-serif; color:var(--dim); }
+  .chips { display:flex; gap:6px; width:100%; margin-top:4px; }
+  .chip { flex:1 1 0; min-width:0; border:1px solid var(--line); border-radius:9px; padding:3px 8px; background:rgba(255,250,240,.6);
+    font:13px system-ui, sans-serif; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; transition:background-color .6s; }
+  .chip b { display:block; font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); font-weight:600; }
+  .chip.lit { background:rgba(255,246,214,.95); }
+  .fieldbox { position:relative; min-height:0; overflow:hidden; margin:2px 8px; border-radius:16px; background:rgba(255,255,255,.22); }
+  .fieldbox svg { position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:manipulation; user-select:none; -webkit-user-select:none; }
+  .light, .wx { position:absolute; inset:0; pointer-events:none; }
+  .light { background:radial-gradient(circle at center, rgba(255,246,212,.55), rgba(255,246,212,0) 32%); background-size:220% 220%;
+    animation:drift 95s ease-in-out infinite alternate; opacity:.8; }
+  @keyframes drift { 0% { background-position:0% 10%; } 50% { background-position:100% 45%; } 100% { background-position:35% 100%; } }
+  .wx { opacity:0; transition:opacity 4s ease; }
+  .wx.wet { opacity:1; background:repeating-linear-gradient(102deg, rgba(0,0,0,0) 0 22px, rgba(80,112,134,.09) 22px 23px); background-size:300% 300%; animation:rain 30s linear infinite; }
+  @keyframes rain { from { background-position:0 0; } to { background-position:-120px 420px; } }
+  .wx.meadow { opacity:1; background:radial-gradient(130% 70% at 50% -10%, rgba(255,214,110,.2), rgba(255,214,110,0) 65%); animation:breathe 11s ease-in-out infinite alternate; }
+  @keyframes breathe { from { opacity:.55; } to { opacity:1; } }
+  .wx.wood { opacity:1; background:radial-gradient(circle at 20% 30%, rgba(40,80,40,.07), rgba(40,80,40,0) 18%), radial-gradient(circle at 70% 60%, rgba(40,80,40,.07), rgba(40,80,40,0) 16%), radial-gradient(circle at 45% 85%, rgba(40,80,40,.06), rgba(40,80,40,0) 14%);
+    background-size:160% 160%; animation:drift 60s ease-in-out infinite alternate; }
+  .wx.rock { opacity:1; background:linear-gradient(180deg, rgba(255,255,255,.22), rgba(255,255,255,0) 45%); }
+  .fieldbox.frost::after { content:''; position:absolute; inset:0; pointer-events:none; border-radius:16px;
+    box-shadow:inset 0 0 46px 12px rgba(205,228,246,.85); animation:frostfade 7s ease-out forwards; }
+  @keyframes frostfade { 0% { opacity:0; } 15% { opacity:1; } 100% { opacity:0; } }
+  /* the field's own marks */
+  .tg { fill:none; stroke:var(--accent); stroke-width:.85; animation:pulse 2.6s ease-in-out infinite; pointer-events:none; }
+  .tg.chance { stroke-dasharray:1.5 1.2; }
+  .tg.pol { stroke:#6a4f9a; }
+  .tg.new { stroke:#2f6f73; }
+  .tg.bug { stroke:#8a5a1e; }
+  .tg.harm { stroke-dasharray:.6 1.4; }
+  .walkpath { fill:none; stroke:#2e3a2f; stroke-opacity:.35; stroke-width:.55; stroke-dasharray:1 1.2; stroke-linecap:round; pointer-events:none; }
+  .walker, .bugmark { pointer-events:none; }
+  /* the atlas */
+  #atlasMap { width:100%; height:auto; max-height:52vh; display:block; margin:4px 0 8px; }
+  #atlasMap .af { cursor:pointer; }
+  .atlasnote { font-size:13px; color:var(--dim); }
+  .smallbtn { border:1px solid var(--line); background:var(--btn); border-radius:999px; padding:6px 12px; min-height:36px; cursor:pointer; font:13px system-ui, sans-serif; }
+  .smallbtn.sure { background:#f3d6dc; border-color:var(--accent); }
+  @keyframes pulse { 0%,100% { opacity:.5; } 50% { opacity:1; } }
+  .fresh { transform-box:fill-box; transform-origin:center; animation:grow .9s ease-out both; }
+  @keyframes grow { from { transform:scale(.15); opacity:0; } to { transform:scale(1); opacity:1; } }
+  .hx { cursor:pointer; }
+  .ended .tg { display:none; }
+  footer { padding:6px 12px calc(10px + var(--sab)); display:grid; gap:6px; }
+  #prompt { margin:0; min-height:2.7em; font-size:14px; }
+  #prompt .res { display:block; font-style:italic; color:var(--dim); font-size:13px; }
+  #strip { display:flex; gap:6px; overflow-x:auto; padding-bottom:2px; scrollbar-width:thin; min-height:34px; }
+  #strip:empty { display:none; }
+  .sp { flex:0 0 auto; display:flex; align-items:center; gap:5px; border:1px solid var(--line); background:var(--btn); border-radius:999px; padding:4px 10px 4px 5px; font:13px system-ui, sans-serif; cursor:pointer; min-height:32px; }
+  .sp .dot { width:20px; height:20px; border-radius:50%; color:#fff; font:bold 11px/20px Georgia, serif; text-align:center; }
+  .sp.on { border-color:var(--accent); box-shadow:0 0 0 1.5px var(--accent) inset; }
+  .sp.none { opacity:.42; }
+  .row { display:flex; gap:6px; }
+  .row button { border:1px solid var(--line); background:var(--btn); border-radius:999px; min-height:44px; padding:8px 12px; cursor:pointer; font:14px system-ui, sans-serif; white-space:nowrap; }
+  .row button:focus-visible, .sp:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
+  @media (max-width:420px) { .row button { padding:8px 10px; font-size:13.5px; } .tab { padding:6px 9px; } .loghead h2 { font-size:14.5px; } }
+  #primary { flex:1 1 auto; background:#e7d9a8; border-color:#cdb974; font-weight:600; }
+  #newBtn.sure { background:#f3d6dc; border-color:var(--accent); }
+  #endcard { display:none; }
+  .ended #endcard { display:block; }
+  .ended .play { display:none !important; }
+  #endcard h2 { margin:2px 0 2px; font-size:19px; font-weight:normal; font-style:italic; }
+  #endcard p { margin:0 0 8px; color:var(--dim); font-size:14px; }
+  #endcard #endInspect { font-style:italic; min-height:1.4em; }
+  .ended .chips { display:none; }
+  /* the naturalist's log: a sheet on a phone, a column on a laptop */
+  aside { position:fixed; left:0; right:0; bottom:0; height:80%; height:80dvh; z-index:5; background:#fbf8ef; border-top:1px solid var(--line);
+    border-radius:16px 16px 0 0; box-shadow:0 -8px 30px rgba(40,50,40,.18); transform:translateY(105%); transition:transform .35s ease;
+    display:grid; grid-template-rows:auto minmax(0,1fr); padding:0 var(--sar) var(--sab) var(--sal); }
+  aside.open { transform:translateY(0); }
+  .loghead { display:flex; align-items:center; gap:6px; padding:10px 12px 6px; border-bottom:1px solid var(--line); }
+  .loghead h2 { margin:0 auto 0 0; font-size:16px; font-weight:normal; font-style:italic; }
+  .tab { border:1px solid var(--line); background:var(--btn); border-radius:999px; padding:6px 12px; min-height:36px; cursor:pointer; font:13px system-ui, sans-serif; }
+  .tab.on { background:#e7d9a8; border-color:#cdb974; }
+  #logClose { border:none; background:none; font-size:24px; line-height:1; padding:4px 8px; min-height:40px; cursor:pointer; }
+  .logbody { overflow-y:auto; padding:8px 14px 16px; -webkit-overflow-scrolling:touch; }
+  .logbody p { margin:0 0 6px; font-size:14px; }
+  .logbody .s { margin-top:12px; font:600 11px system-ui, sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+  .logbody .k-born, .logbody .k-hybrid, .logbody .k-new { color:#24524f; }
+  .logbody .k-take { color:#7b3552; }
+  .logbody .k-ground { color:#6a5a2a; }
+  .logbody .k-bug { color:#7a4d12; }
+  .logbody .k-found { color:#3d4a6a; }
+  .spe { display:grid; grid-template-columns:26px minmax(0,1fr); gap:2px 8px; padding:7px 0; border-bottom:1px dotted var(--line); font-size:13.5px; }
+  .spe .dot { width:24px; height:24px; border-radius:50%; color:#fff; font:bold 12px/24px Georgia, serif; text-align:center; grid-row:span 3; }
+  .spe i { color:var(--dim); }
+  .spe .gone { color:var(--dim); }
+  @media (min-width:880px) {
+    body { grid-template-columns:minmax(0,1fr) 360px; }
+    aside { position:static; transform:none; height:auto; grid-column:2; grid-row:1 / 4; border-radius:0; border-top:none; border-left:1px solid var(--line); box-shadow:none; padding:var(--sat) 0 var(--sab) 0; transition:none; }
+    #logBtn, #logClose { display:none; }
+    header, footer { padding-left:16px; padding-right:16px; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    .light, .wx, .tg, .fresh { animation:none !important; }
+    .fieldbox.frost::after { animation:none; opacity:.6; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>The life of the fields <span class="ver">v3</span></h1><span id="place"></span><span id="seasonNo"></span>
+  <div class="chips">
+    <div class="chip" id="cWarm"><b>Warmth</b><span>–</span></div>
+    <div class="chip" id="cWeather"><b>Weather</b><span>–</span></div>
+    <div class="chip" id="cWild"><b>Wild</b><span>–</span></div>
+  </div>
+</header>
+<div class="fieldbox" id="fieldbox">
+  <svg id="field" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The field"></svg>
+  <div class="light"></div>
+  <div class="wx" id="wx"></div>
+</div>
+<footer id="foot">
+  <p id="prompt" class="play" aria-live="polite"></p>
+  <div id="strip" class="play"></div>
+  <div class="row play">
+    <button id="primary" type="button">Roll the season</button>
+    <button id="logBtn" type="button">Log</button>
+    <button id="restBtn" type="button">Rest</button>
+    <button id="newBtn" type="button">Walk on</button>
+  </div>
+  <div id="endcard">
+    <h2 id="endTitle"></h2>
+    <p id="endStats"></p>
+    <p id="endInspect">Tap any hex to see what grows there.</p>
+    <div class="row" style="flex-wrap:wrap">
+      <button id="endLog" type="button">Read the log</button>
+      <button id="savePic" type="button">Save picture</button>
+      <button id="keepBtn" type="button">Keep tending</button>
+      <button id="newBtn2" type="button">Walk on</button>
+    </div>
+  </div>
+</footer>
+<aside id="log" aria-label="Naturalist's log">
+  <div class="loghead">
+    <h2>Naturalist's log</h2>
+    <button class="tab on" id="tabLog" type="button">Days</button>
+    <button class="tab" id="tabSp" type="button">Species</button>
+    <button class="tab" id="tabAt" type="button">Atlas</button>
+    <button id="logClose" type="button" aria-label="Close the log">×</button>
+  </div>
+  <div class="logbody" id="logBody"></div>
+</aside>
+<script>
+/* ---------- the rules (pure; no page needed, so they can be run headless) ---------- */
+var LF = (function () {
+  'use strict';
+  var rnd = Math.random;
+  function setRng(f) { rnd = f; }
+  function d6() { return 1 + Math.floor(rnd() * 6); }
+  function pick(a) { return a[Math.floor(rnd() * a.length)]; }
+
+  var W = 7, H = 6, N = W * H, R = 10, SQ = Math.sqrt(3), M = 1.5;
+  var VW = SQ * R * (W + 0.5) + 2 * M, VH = R * (1.5 * (H - 1) + 2) + 2 * M;
+  var GROUNDS = ['meadow', 'wood', 'wet', 'rock'];
+  var GLYPH = { meadow: '"', wood: '♣', wet: '~', rock: '^', any: '✱' };
+  var WILDNAME = { R: 'Burrowers', W: 'Seed wind', N: 'Newcomer', P: 'Pollinator', B: 'Bloom', F: 'Frost', I: 'Insects', '·': 'Calm' };
+  var WILDLINE = { R: 'burrowers are at work', W: 'a seed wind is blowing', N: 'something new is on its way', P: 'a pollinator is about', B: 'everything blooms', F: 'frost is coming', I: 'small wings are about', '·': 'a calm season' };
+  var MADE = { burrowers: 'turned by burrowers', rain: 'changed by rain', sun: 'dried by the sun', gale: 'opened by a gale', damp: 'covered by moss' };
+
+  /* hex field: pointy-top, odd rows shifted right */
+  var CUBE = [[1, -1, 0], [1, 0, -1], [0, 1, -1], [-1, 1, 0], [-1, 0, 1], [0, -1, 1]];
+  function toCube(i) { var c = i % W, r = (i - c) / W, x = c - (r - (r & 1)) / 2; return [x, -x - r, r]; }
+  function fromCube(x, y, z) { var r = z, c = x + (z - (z & 1)) / 2; return (r < 0 || r >= H || c < 0 || c >= W) ? -1 : r * W + c; }
+  var NB = [], NB2 = [];
+  for (var i = 0; i < N; i++) {
+    var q = toCube(i); NB[i] = []; NB2[i] = [];
+    for (var k = 0; k < 6; k++) {
+      var d = CUBE[k];
+      var a = fromCube(q[0] + d[0], q[1] + d[1], q[2] + d[2]); if (a >= 0) NB[i].push(a);
+      var b = fromCube(q[0] + 2 * d[0], q[1] + 2 * d[1], q[2] + 2 * d[2]); if (b >= 0) NB2[i].push(b);
+    }
+  }
+  function isEdge(i) { var c = i % W, r = (i - c) / W; return c === 0 || r === 0 || c === W - 1 || r === H - 1; }
+  function center(i) { var c = i % W, r = (i - c) / W; return [SQ * R * (c + 0.5 * (r & 1)) + SQ * R / 2 + M, 1.5 * R * r + R + M]; }
+  function dist(a, b) { var A = toCube(a), B = toCube(b); return Math.max(Math.abs(A[0] - B[0]), Math.abs(A[1] - B[1]), Math.abs(A[2] - B[2])); }
+  function cubeRound(x, y, z) {
+    var rx = Math.round(x), ry = Math.round(y), rz = Math.round(z), dx = Math.abs(rx - x), dy = Math.abs(ry - y), dz = Math.abs(rz - z);
+    if (dx > dy && dx > dz) rx = -ry - rz; else if (dy > dz) ry = -rx - rz; else rz = -rx - ry;
+    return fromCube(rx, ry, rz);
+  }
+  // the hexes on a straight walk from a to b
+  function hexLine(a, b) {
+    var A = toCube(a), B = toCube(b), n = dist(a, b), out = [];
+    for (var k = 0; k <= n; k++) {
+      var t = n ? k / n : 0, h = cubeRound(A[0] + (B[0] - A[0]) * t + 1e-6, A[1] + (B[1] - A[1]) * t + 2e-6, A[2] + (B[2] - A[2]) * t - 3e-6);
+      if (h >= 0 && out[out.length - 1] !== h) out.push(h);
+    }
+    if (out[out.length - 1] !== b) out.push(b);
+    return out;
+  }
+
+  /* the three hex flowers from the paper game, stepped by one die: 1 up 2 up-right 3 down-right 4 down 5 down-left 6 up-left */
+  var FCELLS = [];
+  [[-2, [-2, 0, 2]], [-1, [-3, -1, 1, 3]], [0, [-4, -2, 0, 2, 4]], [1, [-3, -1, 1, 3]], [2, [-2, 0, 2]]].forEach(function (col) {
+    col[1].forEach(function (r) { FCELLS.push(col[0] + ',' + r); });
+  });
+  var WARM = [2, 3, 4, 1, 1, 2, 3, 0, 1, 2, 3, 2, 1, 2, 3, 3, 2, 3, 4];
+  var WEATHER = ['wet', 'wood', 'meadow', 'rock', 'any', 'any', 'rock', 'meadow', 'meadow', 'any', 'rock', 'wet', 'wood', 'wood', 'wet', 'wood', 'wet', 'rock', 'meadow'];
+  var WILD = 'RWNPBI·FP·PBNIWFRIP'.split('');   // v3: three calm cells became Insects
+  var STEP = { 1: [0, -2], 2: [1, -1], 3: [1, 1], 4: [0, 2], 5: [-1, 1], 6: [-1, -1] };
+  function stepCoin(p) { var s = STEP[d6()], n = [p[0] + s[0], p[1] + s[1]]; return FCELLS.indexOf(n.join(',')) >= 0 ? n : [0, 0]; }
+  function fval(table, p) { return table[FCELLS.indexOf(p.join(','))]; }
+
+  /* names */
+  var ADJ = [['pale', 'pallida'], ['dusky', 'fusca'], ['little', 'minor'], ['tall', 'alta'], ['creeping', 'repens'], ['silver', 'argentea'],
+    ['freckled', 'maculata'], ['nodding', 'nutans'], ['woolly', 'lanata'], ['bright', 'lucida'], ['shy', 'timida'], ['late', 'serotina'],
+    ['early', 'praecox'], ['starry', 'stellata'], ['whiskered', 'barbata'], ['downy', 'pubescens'], ['ruddy', 'rubella'], ['golden', 'aurea'],
+    ['dwarf', 'nana'], ['sweet', 'dulcis'], ['wavy', 'undulata'], ['ash-grey', 'cinerea'], ['blushing', 'rosea'], ['hoary', 'incana'],
+    ['wandering', 'vaga'], ['lonely', 'solitaria'], ['hairy', 'hirta'], ['slender', 'gracilis'], ['common', 'vulgaris'], ['marbled', 'marmorata']];
+  var NOUN = { meadow: ['clover', 'sorrel', 'vetch', 'yarrow', 'campion', 'bellflower', 'buttercup', 'knapweed', 'scabious', 'cowslip'],
+    wood: ['fern', 'woodruff', 'bluebell', 'anemone', 'moss', 'hellebore', 'woodrush', 'violet', 'sanicle'],
+    wet: ['rush', 'sedge', 'watermint', 'cress', 'marigold', 'bogbean', 'flag', 'reed', 'kingcup'],
+    rock: ['lichen', 'stonecrop', 'saxifrage', 'thrift', 'rockcress', 'houseleek', 'spleenwort', 'pennywort'] };
+  var SYL = { meadow: 'Prat', wood: 'Sylv', wet: 'Palud', rock: 'Petr' };
+  var GENUS = { meadow: 'Pratella', wood: 'Sylvina', wet: 'Paludia', rock: 'Petrina' };
+  var PLACE1 = ['Wren', 'Larks', 'Heron', 'Otter', 'Bramble', 'Thorn', 'Marl', 'Moss', 'Linden', 'Stony', 'Ashby', 'Cold', 'Fern', 'Hazel', 'Rook'];
+  var PLACE2 = ['Hollow', 'Common', 'Fen', 'Lea', 'Down', 'Brake', 'Holt', 'Mere', 'Field', 'Bottom', 'Green', 'Heath'];
+  /* insects: a second layer, at most four kinds a field */
+  var BUGNOUN = [['beetle', 'Coleopsis'], ['hoverfly', 'Syrphella'], ['moth', 'Noctuina'], ['weevil', 'Curculia'], ['lacewing', 'Chrysopa'], ['bee', 'Apina'], ['cricket', 'Gryllina'], ['shieldbug', 'Pentatomia']];
+  var BUGADJ = [['amber', 'ambrea'], ['cinnabar', 'cinnabarina'], ['velvet', 'velutina'], ['jewel', 'gemmata'], ['striped', 'vittata'], ['ghost', 'pallens'], ['bronze', 'aenea'], ['mottled', 'variegata'], ['ember', 'ignita'], ['dusk', 'vespertina']];
+  var BUGCOL = ['#b0661c', '#3b5ba5', '#8a2f45', '#2f6b4f'];
+  var BUG_KINDS = 4, BUG_TOTAL = 8;    // never more than 8 of 42 hexes hold insects
+
+  function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  function letterFor(k) { return k < 26 ? String.fromCharCode(65 + k) : k < 52 ? String.fromCharCode(97 + k - 26) : 'Z' + (k - 51); }
+
+  function freshAdj(S) { var left = ADJ.filter(function (a) { return S.adjs.indexOf(a[0]) < 0; }); return pick(left.length ? left : ADJ); }
+  function lineage(S, id) { var s = S.species[id]; return s.parents ? '(' + lineage(S, s.parents[0]) + '×' + lineage(S, s.parents[1]) + ')' : s.ch; }
+  function formula(S, id) { var s = S.species[id]; if (!s.parents) return s.ch; var f = lineage(S, id); return f.slice(1, -1); }
+  function founders(S, id, acc) { acc = acc || []; var s = S.species[id]; if (!s.parents) { if (acc.indexOf(id) < 0) acc.push(id); } else { founders(S, s.parents[0], acc); founders(S, s.parents[1], acc); } return acc; }
+  // a kind's name, if the naturalist has walked past it; otherwise only its letter
+  function dn(S, id) { var s = S.species[id]; return s.named === false ? 'unnamed kind ' + s.ch : s.name; }
+  function label(S, id) { var s = S.species[id]; return s.named === false ? 'an unnamed kind (' + s.ch + ')' : s.name + ' (' + s.ch + ')'; }
+
+  function newSpecies(S, likes, parents, from, kind) {
+    var id = S.species.length, adj, name, head, genus, tries = 0;
+    if (parents) {
+      var A = S.species[parents[0]], B = S.species[parents[1]];
+      var grounds = [];
+      founders(S, parents[0]).concat(founders(S, parents[1])).forEach(function (f) { var g = S.species[f].likes[0]; if (grounds.indexOf(g) < 0) grounds.push(g); });
+      if (grounds.length < 2) grounds = A.likes.concat(B.likes).filter(function (g, k, all) { return all.indexOf(g) === k; });
+      var gn = grounds.map(function (g) { return SYL[g]; }).join('o').toLowerCase() + 'ia';  // the grounds of its first plants, in Latin
+      genus = '× ' + cap(gn);
+      head = A.head === B.head ? A.head : A.head + '-' + B.head;
+      do { adj = freshAdj(S); name = cap(adj[0]) + ' ' + head; tries++; } while (S.used.indexOf(name) >= 0 && tries < 60);
+      head = pick([A.head, B.head]);
+    } else {
+      var g0 = likes[0];
+      do { adj = freshAdj(S); head = pick(NOUN[g0]); name = cap(adj[0]) + ' ' + head; tries++; } while (S.used.indexOf(name) >= 0 && tries < 60);
+      genus = GENUS[g0];
+    }
+    if (S.used.indexOf(name) >= 0) name += ' ' + (S.species.length + 1);
+    S.used.push(name); S.adjs.push(adj[0]);
+    var hue, light;
+    if (parents) {
+      var h1 = S.species[parents[0]].hue * Math.PI / 180, h2 = S.species[parents[1]].hue * Math.PI / 180;
+      hue = Math.round((Math.atan2(Math.sin(h1) + Math.sin(h2), Math.cos(h1) + Math.cos(h2)) * 180 / Math.PI + 360 + (rnd() * 24 - 12)) % 360);
+      light = 46;
+    } else {
+      hue = Math.round((S.hue0 + S.nFounders * 137.508) % 360); S.nFounders++; light = 38 + (S.nFounders % 3) * 4;
+    }
+    S.species.push({ id: id, ch: letterFor(id), name: name, latin: genus + ' ' + adj[1], head: head, likes: likes.slice(), parents: parents || null,
+      from: from, born: S.season, hue: hue, light: light, kind: kind, gone: null, named: true });
+    return id;
+  }
+
+  function log(S, text, kind) { S.log.push({ s: S.season, t: text, k: kind || '' }); }
+  function likes(S, sid, g) { return S.species[sid].likes.indexOf(g) >= 0; }
+  function hexesOf(S, sid) { var r = []; for (var i = 0; i < N; i++) if (S.hexes[i].sp.indexOf(sid) >= 0) r.push(i); return r; }
+  function rollGround(fromG) { var r = d6(); return r <= 4 ? GROUNDS[r - 1] : (fromG || GROUNDS[Math.floor(rnd() * 4)]); }
+  function revealAround(S) {
+    for (var i = 0; i < N; i++) if (S.hexes[i].sp.length) NB[i].forEach(function (n) { if (!S.hexes[n].g) S.hexes[n].g = rollGround(S.hexes[i].g); });
+  }
+
+  /* ---- insects ---- */
+  function hasBug(h) { return h.bug !== null && h.bug !== undefined; }
+  function bugLikes(S, b, sid) { return S.species[sid].likes.indexOf(S.bugs[b].likes) >= 0; }
+  function bugShuns(S, b, sid) { var l = S.species[sid].likes; return l.indexOf(S.bugs[b].shuns) >= 0 && l.indexOf(S.bugs[b].likes) < 0; }
+  // what the insects in hex i and the six around it do to plant sid: 'help', 'harm' or nothing (if they disagree, nothing)
+  function bugNear(S, sid, i) {
+    var help = -1, harm = -1;
+    [i].concat(NB[i]).forEach(function (n) { var b = S.hexes[n].bug; if (b === null || b === undefined) return; if (bugLikes(S, b, sid)) { if (help < 0 || n === i) help = b; } else if (bugShuns(S, b, sid)) { if (harm < 0 || n === i) harm = b; } });
+    if (help >= 0 && harm < 0) return { eff: 'help', b: help };
+    if (harm >= 0 && help < 0) return { eff: 'harm', b: harm };
+    return { eff: null, b: -1 };
+  }
+  function bugEffect(S, sid, i) { return bugNear(S, sid, i).eff; }
+  function bugHexes(S, b) { var r = []; for (var i = 0; i < N; i++) if (S.hexes[i].bug === b) r.push(i); return r; }
+  function bugTotal(S) { var n = 0; for (var i = 0; i < N; i++) if (hasBug(S.hexes[i])) n++; return n; }
+  // an insect kind can hold one hex for every four hexes of plants it likes (at least one)
+  function bugCap(S, b) { var n = 0; for (var i = 0; i < N; i++) if (S.hexes[i].sp.some(function (s) { return bugLikes(S, b, s); })) n++; return Math.max(1, Math.floor(n / 4)); }
+  function bugText(S, b) { var k = S.bugs[b]; return 'the ' + k.name + ' (likes ' + k.likes + ' plants, shuns ' + k.shuns + ' plants)'; }
+
+  /* ---- the naturalist's walk: only what she passes is named and written in the log ---- */
+  function markSight(S, i) { [i].concat(NB[i]).forEach(function (n) { S.sight[n] = 1; }); }
+  function note(S, i, text, kind) {
+    if (S.sight[i]) { log(S, text, kind); S.stats.noticed++; }
+    else S.unseen.push({ s: S.season, i: i, t: text, k: kind || '' });
+  }
+  function lookAround(S) {
+    var named = [];
+    for (var key in S.sight) {
+      S.hexes[+key].sp.forEach(function (sid) { var s = S.species[sid]; if (s.named === false) { s.named = true; named.push(sid); } });
+    }
+    named.forEach(function (sid) {
+      var s = S.species[sid];
+      log(S, 'On the walk, a close look at ' + s.ch + ': ' + s.name + ', ' + s.latin + '. It likes ' + s.likes.join(' and ') + '.' +
+        (s.fromPlace ? ' It crossed over from ' + s.fromPlace + (s.was ? ', where it was the hybrid ' + s.was : '') + '.' : ''), 'found');
+    });
+    var keep = [];
+    S.unseen.forEach(function (e) {
+      if (S.sight[e.i]) { log(S, 'Found on the walk' + (e.s < S.season ? ' (from season ' + e.s + ')' : '') + ': ' + e.t, 'found'); S.stats.noticed++; }
+      else keep.push(e);
+    });
+    S.unseen = keep;
+  }
+  function walkTo(S, i) {
+    hexLine(S.walker, i).forEach(function (h) { if (S.path[S.path.length - 1] !== h) S.path.push(h); markSight(S, h); });
+    S.walker = i;
+    lookAround(S);
+  }
+
+  function edgeOf(side, k) {   // the k-th hex along one side of a field
+    if (side === 'east') return k * W + (W - 1);
+    if (side === 'west') return k * W;
+    if (side === 'north') return k;
+    return (H - 1) * W + k;
+  }
+  var SIDES = [['east', 1, 0, 'west'], ['west', -1, 0, 'east'], ['north', 0, -1, 'south'], ['south', 0, 1, 'north']];
+
+  /* a new field; with prev, it starts at the edge of the last, with the plants that crossed over */
+  function newGame(prev, occupied) {
+    var S = { v: 3, W: W, H: H, season: 1, phase: 'idle', place: pick(PLACE1) + ' ' + pick(PLACE2),
+      hexes: [], species: [], used: [], adjs: [], log: [], hue0: Math.floor(rnd() * 360), nFounders: 0,
+      fl: { warm: [0, 0], weather: [0, 0], wild: [0, 0] }, turn: null, sel: 0, finished: false, keep: false,
+      bugs: [], walker: 0, path: [], sight: {}, unseen: [], fid: 'f' + Math.floor(rnd() * 2176782336).toString(36), ax: 0, ay: 0, from: null,
+      stats: { takeovers: 0, soil: 0, wood: 0, hybrids: 0, born: 0, newcomers: 0, weather: 0, wilt: 0, noticed: 0, crossed: 0 }, fx: null };
+    for (var i = 0; i < N; i++) S.hexes.push({ g: null, sp: [], made: null, bug: null });
+    var start = -1, crossedKinds = 0;
+    if (prev) {
+      for (var t = 0; t < 10 && S.place === prev.place; t++) S.place = pick(PLACE1) + ' ' + pick(PLACE2);
+      occupied = occupied || function () { return false; };
+      var sides = SIDES.map(function (sd) {
+        var n = 0, len = (sd[0] === 'east' || sd[0] === 'west') ? H : W;
+        for (var k = 0; k < len; k++) n += prev.hexes[edgeOf(sd[0], k)].sp.length;
+        return { sd: sd, life: n, tie: rnd(), free: !occupied(prev.ax + sd[1], prev.ay + sd[2]) };
+      });
+      sides.sort(function (a, b) { return (b.free - a.free) || (b.life - a.life) || (b.tie - a.tie); });
+      var go = sides[0].sd, ax = prev.ax + go[1], ay = prev.ay + go[2];
+      for (var guard = 0; occupied(ax, ay) && guard < 500; guard++) { ax += go[1]; ay += go[2]; }
+      S.ax = ax; S.ay = ay; S.from = { place: prev.place, dir: go[0] };
+      var map = {}, len2 = (go[0] === 'east' || go[0] === 'west') ? H : W;
+      for (var k2 = 0; k2 < len2; k2++) {
+        var oh = prev.hexes[edgeOf(go[0], k2)], nh = S.hexes[edgeOf(go[3], k2)];
+        nh.g = oh.g;
+        oh.sp.forEach(function (oid) {
+          if (map[oid] === undefined) {
+            var o = prev.species[oid], id = S.species.length;
+            S.species.push({ id: id, ch: letterFor(id), name: o.name, latin: o.latin, head: o.head, likes: o.likes.slice(), parents: null, from: null,
+              born: 1, hue: o.hue, light: o.light, kind: 'crossed', gone: null, named: false, fromPlace: prev.place,
+              was: o.was || (o.parents ? formula(prev, oid) : null) });
+            S.used.push(o.name); map[oid] = id; crossedKinds++;
+          }
+          nh.sp.push(map[oid]);
+        });
+      }
+      S.stats.crossed = crossedKinds;
+      start = edgeOf(go[3], Math.floor(len2 / 2));
+    }
+    if (!crossedKinds) {
+      var first = prev ? start : pick([2 * W + 3, 3 * W + 2, 3 * W + 3]);
+      if (!S.hexes[first].g) S.hexes[first].g = 'meadow';
+      var a = newSpecies(S, [S.hexes[first].g], null, null, 'first');
+      S.hexes[first].sp.push(a);
+      start = first;
+      revealAround(S);
+      log(S, (prev ? 'The naturalist walked on ' + S.from.dir + ' from ' + prev.place + '. Nothing crossed over, but here, in ' + S.place + ', on ' + S.hexes[first].g + ', grows '
+        : 'In the middle of ' + S.place + ', on meadow, the first plant: ') + label(S, a) + ', ' + S.species[a].latin + '. It likes ' + S.hexes[first].g + '.', 'born');
+    } else {
+      revealAround(S);
+      log(S, 'The naturalist walked on ' + S.from.dir + ' from ' + prev.place + ' into a new field: ' + S.place + '. Along its ' + go[3] + ' edge, ' + crossedKinds +
+        (crossedKinds === 1 ? ' kind of plant' : ' kinds of plant') + ' crossed over. Only the ones walked past get a close look.', 'born');
+    }
+    S.walker = start; S.path = [start]; markSight(S, start); lookAround(S);
+    var firstLive = S.species.filter(function (s) { return s.gone === null; })[0];
+    S.sel = firstLive ? firstLive.id : 0;
+    return S;
+  }
+
+  /* ---- what can grow where ---- */
+  function freeMatch(S, g) { return S.turn && !S.turn.freeUsed && g && (S.turn.weather === 'any' || S.turn.weather === g); }
+  function spreadTargets(S, sid, wind, freeOnly) {
+    var out = {};
+    if (!S.species[sid] || S.species[sid].gone !== null) return out;
+    hexesOf(S, sid).forEach(function (i) {
+      var near = wind ? NB[i].concat(NB2[i]) : NB[i];
+      near.forEach(function (n) {
+        var h = S.hexes[n];
+        if (h.sp.indexOf(sid) >= 0 || out[n]) return;
+        if (freeOnly && !freeMatch(S, h.g)) return;
+        var home = h.g && likes(S, sid, h.g), k = null, b = bugEffect(S, sid, n);
+        if (home && h.sp.some(function (o) { return !likes(S, o, h.g); })) k = 'take';
+        else if (h.sp.length < 3) k = home ? 'sure' : 'chance';
+        if (b === 'help' && k === 'chance') k = 'help';            // an insect nearby that likes it makes it sure
+        if (b === 'harm') k = h.sp.length < 3 ? 'harm' : null;     // an insect nearby that shuns it: a die decides, and no takeovers
+        if (k) out[n] = k;
+      });
+    });
+    return out;
+  }
+  function spreadMode(S) { var t = S.turn; if (!t) return null; if (t.spreads > 0) return 'all'; if (!t.freeUsed) return 'free'; return null; }
+  function anyTargets(S, wind, freeOnly) {
+    for (var s = 0; s < S.species.length; s++) if (Object.keys(spreadTargets(S, s, wind, freeOnly)).length) return true;
+    return false;
+  }
+  function lineWidth(S, a, b) { var f = founders(S, a).slice(); founders(S, b).forEach(function (x) { if (f.indexOf(x) < 0) f.push(x); }); return f.length; }
+  // 'pol3' marks a hex where a pollinator could start a line of three or more first plants
+  function polTargets(S) {
+    var o = {};
+    for (var i = 0; i < N; i++) {
+      var sp = S.hexes[i].sp; if (sp.length < 2) continue;
+      var w = 0; for (var a = 0; a < sp.length; a++) for (var b = a + 1; b < sp.length; b++) w = Math.max(w, lineWidth(S, sp[a], sp[b]));
+      o[i] = w >= 3 ? 'pol3' : 'pol';
+    }
+    return o;
+  }
+  function newTargets(S) { var o = {}; for (var i = 0; i < N; i++) if (isEdge(i) && !S.hexes[i].sp.length) o[i] = 'new'; return o; }
+  function placeTargets(S) {
+    var p = S.turn.pending, o = {};
+    NB[p.near].forEach(function (n) { if (S.hexes[n].sp.length < 3 && (p.sid === null || S.hexes[n].sp.indexOf(p.sid) < 0)) o[n] = 'new'; });
+    return o;
+  }
+  function bugTargets(S) {
+    var p = S.turn && S.turn.bugPlan, o = {};
+    if (!p || bugTotal(S) >= BUG_TOTAL) return o;
+    for (var i = 0; i < N; i++) { var h = S.hexes[i]; if (!hasBug(h) && h.sp.some(function (s) { return S.species[s].likes.indexOf(p.likes) >= 0; })) o[i] = 'bug'; }
+    return o;
+  }
+  function targets(S) {
+    if (S.phase === 'spread') return spreadTargets(S, S.sel, false, spreadMode(S) === 'free');
+    if (S.phase === 'wind') return spreadTargets(S, S.sel, true, false);
+    if (S.phase === 'pollinate') return polTargets(S);
+    if (S.phase === 'newcomer') return newTargets(S);
+    if (S.phase === 'place') return placeTargets(S);
+    if (S.phase === 'insect') return bugTargets(S);
+    return {};
+  }
+  function bestSel(S, wind, freeOnly) {
+    var cur = S.sel, best = -1, bestN = 0;
+    if (S.species[cur] && Object.keys(spreadTargets(S, cur, wind, freeOnly)).length) return cur;
+    for (var s = 0; s < S.species.length; s++) { var n = Object.keys(spreadTargets(S, s, wind, freeOnly)).length; if (n > bestN) { bestN = n; best = s; } }
+    return best < 0 ? cur : best;
+  }
+  function selectable(S, sid) {
+    if (S.phase === 'spread') return Object.keys(spreadTargets(S, sid, false, spreadMode(S) === 'free')).length > 0;
+    if (S.phase === 'wind') return Object.keys(spreadTargets(S, sid, true, false)).length > 0;
+    return false;
+  }
+
+  /* ---- the season ---- */
+  function roll(S) {
+    if (S.phase !== 'idle' || S.finished) return null;
+    S.fl.warm = stepCoin(S.fl.warm); S.fl.weather = stepCoin(S.fl.weather); S.fl.wild = stepCoin(S.fl.wild);
+    var t = S.turn = { warm: fval(WARM, S.fl.warm), weather: fval(WEATHER, S.fl.weather), wild: fval(WILD, S.fl.wild),
+      spreads: 0, freeUsed: false, wind: 0, pollinate: 0, newcomer: 0, insect: 0, bugPlan: null, pending: null, grew: {}, coped: {}, failed: {} };
+    t.spreads = t.warm + (t.wild === 'B' ? 1 : 0);
+    t.wind = t.wild === 'W' ? 1 : 0; t.pollinate = t.wild === 'P' ? 2 : 0; t.newcomer = t.wild === 'N' ? 1 : 0; t.insect = t.wild === 'I' ? 1 : 0;
+    log(S, 'Season ' + S.season + '. Warmth ' + t.warm + '; ' + (t.weather === 'any' ? 'any ground' : t.weather) + ' in season; ' + WILDLINE[t.wild] + '.', 'season');
+    S.fx = null;
+    S.sight = {}; S.path = [S.walker]; markSight(S, S.walker); lookAround(S);
+    advance(S);
+    return t;
+  }
+  function planBug(S) {
+    var live = S.bugs.filter(function (b) { return b.gone === null; });
+    if (S.bugs.length >= BUG_KINDS) {   // no new kinds: more of one already here (or one coming back)
+      var pool = live.length ? live : S.bugs;
+      var fewest = Math.min.apply(null, pool.map(function (b) { return bugHexes(S, b.id).length; }));
+      var b = pick(pool.filter(function (x) { return bugHexes(S, x.id).length === fewest; }));
+      return { existing: b.id, likes: b.likes, shuns: b.shuns };
+    }
+    var count = {}, bag = [];
+    for (var i = 0; i < N; i++) S.hexes[i].sp.forEach(function (s) { S.species[s].likes.forEach(function (g) { count[g] = (count[g] || 0) + 1; bag.push(g); }); });
+    if (!bag.length) return null;
+    var lk = pick(bag);
+    var others = Object.keys(count).filter(function (g) { return g !== lk; });
+    var sh = others.length && rnd() < 0.8 ? pick(others) : pick(GROUNDS.filter(function (g) { return g !== lk; }));
+    return { existing: null, likes: lk, shuns: sh };
+  }
+  function advance(S) {
+    var t = S.turn;
+    var m = spreadMode(S);
+    if (m && anyTargets(S, false, m === 'free')) { S.phase = 'spread'; S.sel = bestSel(S, false, m === 'free'); return; }
+    if (m) { t.spreads = 0; t.freeUsed = true; }
+    if (t.wind > 0 && anyTargets(S, true, false)) { S.phase = 'wind'; S.sel = bestSel(S, true, false); return; }
+    t.wind = 0;
+    if (t.pollinate > 0 && Object.keys(polTargets(S)).length) { S.phase = 'pollinate'; return; }
+    if (t.pollinate > 0) log(S, 'A pollinator came, but no two kinds share a hex yet.', '');
+    t.pollinate = 0;
+    if (t.newcomer > 0 && Object.keys(newTargets(S)).length) { S.phase = 'newcomer'; return; }
+    if (t.newcomer > 0) log(S, 'Something small came to the edge, but found no empty place.', '');
+    t.newcomer = 0;
+    if (t.insect > 0 && !t.bugPlan) t.bugPlan = planBug(S);
+    if (t.insect > 0 && t.bugPlan && Object.keys(bugTargets(S)).length) { S.phase = 'insect'; return; }
+    if (t.insect > 0) log(S, bugTotal(S) >= BUG_TOTAL ? 'Small wings passed over, but the field already holds all the insects it can.' : 'Small wings passed over the field, but found nowhere to settle.', '');
+    t.insect = 0;
+    endSeason(S);
+  }
+
+  function add(S, i, sid) { S.hexes[i].sp.push(sid); }
+  function bump(o, k) { o[k] = (o[k] || 0) + 1; }
+
+  /* the one replacement rule, "belonging wins": a plant spreading onto ground it likes takes the place of one there
+     that doesn't like it (if several don't, the most widespread of them gives way). An insect that shuns it stops that. */
+  function doSpread(S, sid, i, wind) {
+    var t = S.turn, h = S.hexes[i], r = 0, msg = '', fresh = false;
+    if (!h.g) { var src = hexesOf(S, sid).filter(function (j) { return NB[j].indexOf(i) >= 0 || NB2[j].indexOf(i) >= 0; })[0]; h.g = rollGround(src !== undefined ? S.hexes[src].g : null); }
+    if (wind) t.wind--; else if (freeMatch(S, h.g)) t.freeUsed = true; else t.spreads--;
+    var nm = dn(S, sid), near = bugNear(S, sid, i), b = near.eff, bn = b ? S.bugs[near.b].name : '';
+    if (b === 'harm') {
+      r = d6();
+      if (r >= 4 && h.sp.length < 3) { add(S, i, sid); bump(likes(S, sid, h.g) ? t.grew : t.coped, sid); msg = nm + ' got in, even with the ' + bn + ' close by.'; fresh = true; }
+      else { bump(t.failed, sid); msg = 'The ' + bn + ' close by kept ' + nm + ' out.'; }
+    } else if (likes(S, sid, h.g)) {
+      if (!h.sp.some(function (o) { return !likes(S, o, h.g); })) { add(S, i, sid); bump(t.grew, sid); msg = nm + ' grew on ' + h.g + (b === 'help' ? ', with the ' + bn + ' for company.' : '.'); fresh = true; }
+      else {
+        var weak = h.sp.filter(function (o) { return !likes(S, o, h.g); });
+        weak.sort(function (a, c) { return hexesOf(S, c).length - hexesOf(S, a).length; });
+        var out = weak[0];
+        h.sp[h.sp.indexOf(out)] = sid;
+        S.stats.takeovers++;
+        log(S, label(S, sid) + ' took over a ' + h.g + ' hex from ' + label(S, out) + ', which never liked ' + h.g + '.', 'take');
+        if (!hexesOf(S, out).length) { S.species[out].gone = S.season; log(S, 'That was the last of ' + label(S, out) + '. It is gone from the field, but kept in this log.', 'take'); }
+        msg = nm + ' took the place of ' + dn(S, out) + '.'; fresh = true;
+      }
+    } else if (b === 'help' && h.sp.length) {
+      add(S, i, sid); bump(t.coped, sid); msg = 'With the ' + bn + ' close by, ' + nm + ' settled on ' + h.g + '.'; fresh = true;
+    } else if (!h.sp.length) {
+      // alone on ground it doesn't like: 6 a new species, 3-5 it copes, 1-2 it fails (an insect close by that likes it turns 1-2 into coping)
+      r = d6();
+      if (r === 6) {
+        var c = newSpecies(S, [h.g], null, sid, 'alone'); add(S, i, c); S.stats.born++;
+        log(S, 'Far from its kin, ' + label(S, sid) + ' took root alone on ' + h.g + ' and became something new: ' + label(S, c) + ', ' + S.species[c].latin + '. It likes ' + h.g + '.', 'born');
+        msg = 'Alone on ' + h.g + ', a new species: ' + S.species[c].name + '!'; fresh = true;
+      } else if (r >= 3 || b === 'help') { add(S, i, sid); bump(t.coped, sid); msg = r >= 3 ? nm + ' coped on ' + h.g + '.' : 'With the ' + bn + ' close by, ' + nm + ' settled on ' + h.g + '.'; fresh = true; }
+      else { bump(t.failed, sid); msg = 'The seeds of ' + nm + ' didn’t take on ' + h.g + '.'; }
+    } else {
+      r = d6();
+      if (r >= 4) { add(S, i, sid); bump(t.coped, sid); msg = nm + ' moved in with the others.'; fresh = true; }
+      else { bump(t.failed, sid); msg = 'No room for ' + nm + ' after all.'; }
+    }
+    revealAround(S);
+    return { roll: r, msg: msg, hex: fresh ? i : -1 };
+  }
+
+  function pairFor(S, h) {
+    var pairs = [];
+    for (var a = 0; a < h.sp.length; a++) for (var b = a + 1; b < h.sp.length; b++) pairs.push([h.sp[a], h.sp[b]]);
+    function made(p) { return S.species.filter(function (s) { return s.parents && ((s.parents[0] === p[0] && s.parents[1] === p[1]) || (s.parents[0] === p[1] && s.parents[1] === p[0])); })[0]; }
+    var fresh = pairs.filter(function (p) { return !made(p); });
+    var pool = fresh.length ? fresh : pairs;
+    // hybrids have children too: the pollinator favours the pair whose lines bring together the most first plants
+    function width(p) { return lineWidth(S, p[0], p[1]); }
+    var top = Math.max.apply(null, pool.map(width));
+    var p = pick(pool.filter(function (q) { return width(q) === top; })), m = made(p);
+    return { a: p[0], b: p[1], existing: m ? m.id : null };
+  }
+  function hybridLikes(S, a, b) {
+    var g1 = pick(S.species[a].likes), other = S.species[b].likes.filter(function (g) { return g !== g1; });
+    return other.length ? [g1, pick(other)] : [g1];
+  }
+  function birthHybrid(S, p, i) {
+    var sid = p.sid;
+    if (sid === null) {
+      sid = newSpecies(S, p.likes, [p.a, p.b], null, 'hybrid'); S.stats.hybrids++;
+      var f = founders(S, sid), s = S.species[sid];
+      log(S, 'A pollinator worked the hex where ' + label(S, p.a) + ' and ' + label(S, p.b) + ' live together. A hybrid was born: ' + label(S, sid) + ' = ' + formula(S, sid) +
+        ', ' + s.latin + '. It likes ' + s.likes.join(' and ') + '.' + (f.length >= 3 ? ' Its line runs back to ' + f.length + ' first plants: ' + f.map(function (x) { return S.species[x].ch; }).join(', ') + '.' : ''), 'hybrid');
+    } else if (S.species[sid].gone !== null) {
+      S.species[sid].gone = null;
+      log(S, label(S, p.a) + ' and ' + label(S, p.b) + ' were pollinated again, and ' + label(S, sid) + ', once gone, is back in the field.', 'hybrid');
+    } else log(S, label(S, p.a) + ' and ' + label(S, p.b) + ' were pollinated again: more ' + label(S, sid) + '.', 'hybrid');
+    add(S, i, sid);
+    revealAround(S);
+    return sid;
+  }
+  function doPollinate(S, i) {
+    var t = S.turn, h = S.hexes[i]; t.pollinate--;
+    var p = pairFor(S, h), r = d6();
+    if (r < 3) { log(S, 'A pollinator visited ' + label(S, p.a) + ' and ' + label(S, p.b) + ', but nothing set seed.', ''); return { roll: r, msg: 'The pollinator came and went; nothing set seed.', hex: -1 }; }
+    var pend = { a: p.a, b: p.b, sid: p.existing, likes: p.existing === null ? hybridLikes(S, p.a, p.b) : null, near: i };
+    if (h.sp.length < 3 && (pend.sid === null || h.sp.indexOf(pend.sid) < 0)) { var s = birthHybrid(S, pend, i); return { roll: r, msg: 'A hybrid: ' + S.species[s].name + ' (' + formula(S, s) + ').', hex: i }; }
+    if (pend.sid !== null && h.sp.indexOf(pend.sid) >= 0) { log(S, label(S, p.a) + ' and ' + label(S, p.b) + ' were pollinated again where their hybrid already grows.', 'hybrid'); return { roll: r, msg: 'Pollinated again, where their hybrid already grows.', hex: -1 }; }
+    t.pending = pend;
+    if (!Object.keys(placeTargets(S)).length) { t.pending = null; log(S, 'A pollinator worked ' + label(S, p.a) + ' and ' + label(S, p.b) + ', but there was no room nearby for the seed.', ''); return { roll: r, msg: 'Seed set, but no room nearby.', hex: -1 }; }
+    S.phase = 'place';
+    return { roll: r, msg: 'Seed set! The hex is full: choose a hex next to it.', hex: -1, stay: true };
+  }
+  function doNewcomer(S, i) {
+    var h = S.hexes[i]; S.turn.newcomer--;
+    if (!h.g) h.g = rollGround(null);
+    var s = newSpecies(S, [h.g], null, null, 'newcomer'); add(S, i, s); S.stats.newcomers++;
+    log(S, 'A newcomer arrived at the field’s edge, on ' + h.g + ': ' + label(S, s) + ', ' + S.species[s].latin + '. It likes ' + h.g + '.', 'new');
+    revealAround(S);
+    return { roll: 0, msg: 'A newcomer: ' + S.species[s].name + ', on ' + h.g + '.', hex: i };
+  }
+  function doInsect(S, i) {
+    var t = S.turn, p = t.bugPlan, h = S.hexes[i], id, msg;
+    t.insect--; t.bugPlan = null;
+    var liked = h.sp.filter(function (s) { return S.species[s].likes.indexOf(p.likes) >= 0; }).map(function (s) { return dn(S, s); }).join(' and ');
+    if (p.existing === null) {
+      id = S.bugs.length;
+      var adj, noun, name, tries = 0, used = S.bugs.map(function (b) { return b.name; });
+      do { adj = pick(BUGADJ); noun = pick(BUGNOUN); name = adj[0] + ' ' + noun[0]; tries++; } while (used.indexOf(name) >= 0 && tries < 40);
+      S.bugs.push({ id: id, name: name, latin: noun[1] + ' ' + adj[1], likes: p.likes, shuns: p.shuns, color: BUGCOL[id % BUGCOL.length], born: S.season, gone: null });
+      log(S, 'An insect arrived: the ' + name + ', ' + S.bugs[id].latin + '. It likes ' + p.likes + ' plants and shuns ' + p.shuns + ' plants. It settled among ' + liked + '.', 'bug');
+      msg = 'The ' + name + ' settled among ' + liked + '.';
+    } else {
+      id = p.existing;
+      var back = S.bugs[id].gone !== null; S.bugs[id].gone = null;
+      log(S, (back ? 'The ' + S.bugs[id].name + ' came back to the field' : 'More of the ' + S.bugs[id].name + ' arrived') + ', and settled among ' + liked + '.', 'bug');
+      msg = 'The ' + S.bugs[id].name + ' settled among ' + liked + '.';
+    }
+    h.bug = id;
+    return { roll: 0, msg: msg, hex: -1 };
+  }
+
+  function act(S, i) {
+    var T = targets(S);
+    if (!T[i]) return null;
+    walkTo(S, i);   // the naturalist goes where life grows
+    var res;
+    if (S.phase === 'spread') res = doSpread(S, S.sel, i, false);
+    else if (S.phase === 'wind') res = doSpread(S, S.sel, i, true);
+    else if (S.phase === 'pollinate') res = doPollinate(S, i);
+    else if (S.phase === 'newcomer') res = doNewcomer(S, i);
+    else if (S.phase === 'insect') res = doInsect(S, i);
+    else if (S.phase === 'place') { var p = S.turn.pending; S.turn.pending = null; var s = birthHybrid(S, p, i); res = { roll: 0, msg: 'A hybrid: ' + S.species[s].name + ' (' + formula(S, s) + ').', hex: i }; S.phase = 'pollinate'; }
+    if (!res.stay) advance(S);
+    return res;
+  }
+  /* skip the step you're on */
+  function skip(S) {
+    var t = S.turn; if (!t) return;
+    if (S.phase === 'spread') { t.spreads = 0; t.freeUsed = true; }
+    else if (S.phase === 'wind') t.wind = 0;
+    else if (S.phase === 'pollinate') t.pollinate = 0;
+    else if (S.phase === 'newcomer') t.newcomer = 0;
+    else if (S.phase === 'insect') { t.insect = 0; t.bugPlan = null; log(S, 'The insects flew on.', ''); }
+    else if (S.phase === 'place') { t.pending = null; log(S, 'The new seed found no place and blew away.', ''); S.phase = 'pollinate'; }
+    advance(S);
+  }
+
+  function names(S, o) {
+    return Object.keys(o).map(function (k) { return dn(S, +k) + (o[k] > 1 ? ' ×' + o[k] : ''); }).join(', ');
+  }
+
+  /* insects through the season: same rules as plants (they belong where what they like grows), one spread a season, capped */
+  function insectsSeason(S) {
+    S.bugs.forEach(function (b) {
+      if (b.gone !== null) return;
+      var own = bugHexes(S, b.id), last = own[0];
+      own.forEach(function (i) {
+        var h = S.hexes[i];
+        if (!h.sp.some(function (s) { return bugLikes(S, b.id, s); }) && (!h.sp.length || d6() >= 4)) { h.bug = null; last = i; note(S, i, 'With nothing there it likes, the ' + b.name + ' moved off.', 'bug'); }
+      });
+      own = bugHexes(S, b.id);
+      if (!own.length) { b.gone = S.season; note(S, last, 'The last of the ' + b.name + ' have left the field.', 'bug'); return; }
+      if (own.length < bugCap(S, b.id) && bugTotal(S) < BUG_TOTAL && d6() >= 4) {   // half the seasons, one hex further
+        var from = pick(own), opts = NB[from].filter(function (n) { var h = S.hexes[n]; return !hasBug(h) && h.sp.length && !h.sp.some(function (s) { return bugShuns(S, b.id, s); }); });
+        var good = opts.filter(function (n) { return S.hexes[n].sp.some(function (s) { return bugLikes(S, b.id, s); }); });
+        var to = good.length ? pick(good) : (opts.length && d6() === 6 ? pick(opts) : -1);
+        if (to >= 0) {
+          var there = S.hexes[to].sp.filter(function (s) { return bugLikes(S, b.id, s); }).map(function (s) { return dn(S, s); });
+          S.hexes[to].bug = b.id; note(S, to, 'The ' + b.name + ' spread to the next hex' + (there.length ? ', where ' + there.join(' and ') + (there.length === 1 ? ' grows.' : ' grow.') : '.'), 'bug');
+        }
+      }
+      // a plant it shuns can be eaten out of a hex (low odds; never a plant's last hex)
+      bugHexes(S, b.id).forEach(function (i) {
+        var h = S.hexes[i], bad = h.sp.filter(function (s) { return bugShuns(S, b.id, s) && hexesOf(S, s).length > 1; });
+        if (bad.length && d6() === 6) { var s = pick(bad); h.sp.splice(h.sp.indexOf(s), 1); S.stats.wilt++; note(S, i, 'The ' + b.name + ' ate ' + label(S, s) + ' out of one hex. It shuns ' + b.shuns + ' plants.', 'bug'); }
+      });
+    });
+  }
+
+  /* weather changes the ground, now and then (one season in six, when the weather fits) */
+  function weathering(S) {
+    var t = S.turn, g = t.weather, opts = [];
+    function list(test) { var o = []; for (var i = 0; i < N; i++) if (S.hexes[i].g && test(S.hexes[i], i)) o.push(i); return o; }
+    function nextTo(i, gg) { return NB[i].some(function (n) { return S.hexes[n].g === gg; }); }
+    if (g === 'wet') {
+      var mead = list(function (h) { return h.g === 'meadow'; }), soggy = mead.filter(function (i) { return nextTo(i, 'wet'); });
+      if (mead.length) opts.push({ to: 'wet', hexes: soggy.length ? soggy : mead, why: 'rain', text: 'Long rain soaked a meadow hex: now it is wet.' });
+      var byRock = list(function (h, i) { return (h.g === 'meadow' || h.g === 'wood') && nextTo(i, 'rock'); });
+      if (byRock.length) {
+        opts.push({ to: 'rock', hexes: byRock, why: 'rain', text: 'Rain washed the soil off a %s hex beside the rock and bared the stone: now it is rock.' });
+        opts.push({ to: 'wet', hexes: byRock, why: 'rain', text: 'Rain ran off the rock and pooled in the %s beside it: now it is wet.' });
+      }
+    } else if (g === 'meadow' && t.warm >= 2) {
+      var wet = list(function (h) { return h.g === 'wet'; });
+      if (wet.length) opts.push({ to: 'meadow', hexes: wet, why: 'sun', text: 'A warm, dry season dried out a wet hex: now it is meadow.' });
+    } else if (g === 'rock') {
+      var wood = list(function (h) { return h.g === 'wood'; });
+      if (wood.length) opts.push({ to: 'meadow', hexes: wood, why: 'gale', text: 'A cold gale brought trees down: a wood hex has opened into meadow.' });
+    } else if (g === 'wood') {
+      var rocks = list(function (h, i) { return h.g === 'rock' && nextTo(i, 'wood'); });
+      if (rocks.length) opts.push({ to: 'wood', hexes: rocks, why: 'damp', text: 'In the damp shade, moss and leaf litter crept over a rock at the wood’s edge: now it is wood.' });
+    }
+    if (d6() !== 6 || !opts.length) return;
+    var o = pick(opts), i = pick(o.hexes), h = S.hexes[i], was = h.g;
+    h.g = o.to; h.made = o.why; S.stats.weather++;
+    var out = h.sp.filter(function (s) { return !likes(S, s, o.to); }).map(function (s) { return dn(S, s); });
+    note(S, i, o.text.replace('%s', was) + (out.length ? ' ' + out.join(' and ') + (out.length === 1 ? ' lives' : ' live') + ' there now on ground ' + (out.length === 1 ? 'it doesn’t' : 'they don’t') + ' love.' : ''), 'ground');
+  }
+
+  function endSeason(S) {
+    var t = S.turn, parts = [], all = {}, nc = 0, nf = 0, k;
+    for (k in t.grew) all[k] = (all[k] || 0) + t.grew[k];
+    for (k in t.coped) { all[k] = (all[k] || 0) + t.coped[k]; nc += t.coped[k]; }
+    for (k in t.failed) nf += t.failed[k];
+    if (Object.keys(all).length) parts.push('Spread: ' + names(S, all) + (nc ? ' (' + nc + ' onto ground it doesn’t love)' : '') + '.');
+    if (nf) parts.push(nf === 1 ? 'One lot of seeds didn’t take.' : nf + ' lots of seeds didn’t take.');
+    if (parts.length) log(S, parts.join(' '), '');
+    S.fx = null;
+    if (t.wild === 'F') { // frost: one patch of the biggest species, at its edge; life on rock is hardy, and so is life an insect looks after
+      var big = -1, bn = 0;
+      S.species.forEach(function (s) { var n = hexesOf(S, s.id).length; if (n > bn) { bn = n; big = s.id; } });
+      var edge = big < 0 || bn < 2 ? [] : hexesOf(S, big).filter(function (i) { return S.hexes[i].g !== 'rock' && bugEffect(S, big, i) !== 'help' && NB[i].some(function (n) { return S.hexes[n].sp.indexOf(big) < 0; }); });
+      if (edge.length) { var e = pick(edge); S.hexes[e].sp.splice(S.hexes[e].sp.indexOf(big), 1); note(S, e, 'Frost at the edge of ' + label(S, big) + '’s range: one patch lost.', ''); }
+      else log(S, 'Frost came, but found nothing to take.', '');
+      S.fx = 'frost';
+    }
+    if (t.wild === 'R') { // burrowers: one hex's ground comes to match a neighbour; whoever lives there stays
+      var cand = [];
+      for (var i = 0; i < N; i++) if (S.hexes[i].sp.length && S.hexes[i].g) NB[i].forEach(function (n) { if (S.hexes[n].g && S.hexes[n].g !== S.hexes[i].g) cand.push([i, n]); });
+      if (cand.length) { var c = pick(cand), was = S.hexes[c[0]].g; S.hexes[c[0]].g = S.hexes[c[1]].g; S.hexes[c[0]].made = 'burrowers';
+        note(S, c[0], 'Burrowers turned a ' + was + ' hex into ' + S.hexes[c[0]].g + ', like its neighbour. Whoever lived there stays.', 'ground'); }
+      else log(S, 'Burrowers dug about, but changed nothing.', '');
+    }
+    insectsSeason(S);
+    weathering(S);
+    succession(S);
+    revealAround(S);
+    var full = S.hexes.every(function (h) { return h.sp.length > 0; });
+    var stuck = !anyTargets(S, false, false);
+    S.turn = null; S.phase = 'idle';
+    if ((full && !S.keep) || stuck) {
+      var hy = S.species.filter(function (s) { return s.parents; }).length;
+      log(S, (full ? 'Every hex in ' + S.place + ' holds life.' : 'Nothing more can spread in ' + S.place + '.') + ' ' + S.species.length + ' kinds of plant, ' + hy + ' of them hybrids.', 'season');
+      S.finished = true; S.phase = 'done';
+    }
+    S.season++;
+  }
+  /* succession: pioneers make the soil */
+  function succession(S) {
+    var rocky = [], meadows = [];
+    for (var i = 0; i < N; i++) {
+      var h = S.hexes[i];
+      if (h.g === 'rock' && h.sp.some(function (s) { return likes(S, s, 'rock'); })) rocky.push(i);
+      if (h.g === 'meadow' && h.sp.some(function (s) { return likes(S, s, 'meadow'); }) && NB[i].some(function (n) { return S.hexes[n].g === 'wood'; })) meadows.push(i);
+    }
+    if (rocky.length && d6() >= 5) {
+      var a = pick(rocky), who = S.hexes[a].sp.filter(function (s) { return likes(S, s, 'rock'); })[0];
+      S.hexes[a].g = 'meadow'; S.hexes[a].made = S.species[who].ch; S.stats.soil++;
+      note(S, a, 'Where ' + label(S, who) + ' grew, the rock has crumbled into soil: now it is meadow.', 'ground');
+    }
+    if (meadows.length && d6() === 6) {
+      var b = pick(meadows), who2 = S.hexes[b].sp.filter(function (s) { return likes(S, s, 'meadow'); })[0];
+      S.hexes[b].g = 'wood'; S.hexes[b].made = S.species[who2].ch; S.stats.wood++;
+      note(S, b, 'Beside the wood, the meadow where ' + label(S, who2) + ' grew has made way for young trees: now it is wood.', 'ground');
+    }
+  }
+  function rest(S) {
+    if (S.finished) return;
+    if (S.phase !== 'idle') { S.turn.spreads = 0; S.turn.freeUsed = true; S.turn.wind = 0; S.turn.pollinate = 0; S.turn.newcomer = 0; S.turn.insect = 0; S.turn.bugPlan = null; S.turn.pending = null; endSeason(S); }
+    if (S.finished) return;
+    log(S, 'The field rests after season ' + (S.season - 1) + '. ' + S.species.length + ' kinds of plant have lived here.', 'season');
+    S.finished = true; S.phase = 'done';
+  }
+  function keepTending(S) {
+    if (!S.finished) return false;
+    if (!anyTargets(S, false, false)) return false;
+    S.finished = false; S.keep = true; S.phase = 'idle';
+    log(S, 'The naturalist came back to keep watching.', 'season');
+    return true;
+  }
+  function canKeep(S) { return S.finished && anyTargets(S, false, false); }
+
+  /* a small record of a finished field, for the atlas */
+  var GCODE = { meadow: 'm', wood: 'o', wet: 't', rock: 'r' };
+  function atlasEntry(S) {
+    return { id: S.fid, place: S.place, x: S.ax, y: S.ay, seasons: Math.max(0, S.season - 1), kinds: S.species.length,
+      hybrids: S.species.filter(function (s) { return s.parents; }).length, insects: S.bugs.length, crossed: S.stats.crossed || 0,
+      from: S.from ? S.from.place : null,
+      g: S.hexes.map(function (h) { return h.g ? GCODE[h.g] : '-'; }).join(''),
+      c: S.hexes.map(function (h) { if (!h.sp.length) return ''; var s = S.species[h.sp[0]]; return s.hue + ',' + s.light; }),
+      b: S.hexes.map(function (h) { return hasBug(h) ? S.bugs[h.bug].color : ''; }) };
+  }
+
+  return { setRng: setRng, newGame: newGame, roll: roll, act: act, skip: skip, rest: rest, keepTending: keepTending, canKeep: canKeep,
+    targets: targets, selectable: selectable, spreadMode: spreadMode, hexesOf: hexesOf, lineage: lineage, formula: formula, founders: founders, label: label, dn: dn,
+    bugHexes: bugHexes, bugText: bugText, bugEffect: bugEffect, bugTotal: bugTotal, bugCap: bugCap, hexLine: hexLine, atlasEntry: atlasEntry,
+    center: center, isEdge: isEdge, NB: NB, N: N, W: W, H: H, R: R, VW: VW, VH: VH, GLYPH: GLYPH, WILDNAME: WILDNAME, GROUNDS: GROUNDS, MADE: MADE, BUG_TOTAL: BUG_TOTAL };
+})();
+if (typeof globalThis !== 'undefined') globalThis.LF = LF;
+
+/* ---------- the screen ---------- */
+if (typeof document !== 'undefined') (function () {
+  'use strict';
+  var KEY = 'life-of-the-fields-screen-v3', AKEY = 'life-of-the-fields-atlas-v3', MAXATLAS = 60;
+  var S = load() || firstField();
+  var fresh = -1, lastMsg = '', lastRoll = 0, rot = false, tab = 'log', newArm = 0, clearArm = 0, frostTimer = 0, atlasPick = null;
+  var $ = function (id) { return document.getElementById(id); };
+  var svg = $('field'), box = $('fieldbox');
+  var GFILL = { meadow: '#dfe6a6', wood: '#a9c99a', wet: '#b2d2d8', rock: '#d6cfc0' };
+  var GCODE = { m: 'meadow', o: 'wood', t: 'wet', r: 'rock' };
+  var DIE = ['', '⚀', '⚁', '⚂', '⚃', '⚄', '⚅'];
+
+  function load() {
+    try { var s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 3 && s.W === LF.W && s.hexes && s.hexes.length === LF.N && s.species && s.species.length && s.bugs) return s; } catch (e) {}
+    return null;
+  }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  function loadAtlas() { try { var a = JSON.parse(localStorage.getItem(AKEY)); if (Array.isArray(a)) return a.filter(function (e) { return e && typeof e.x === 'number' && typeof e.g === 'string' && e.g.length === LF.N; }); } catch (e) {} return []; }
+  function saveAtlas(a) { try { localStorage.setItem(AKEY, JSON.stringify(a.slice(-MAXATLAS))); } catch (e) {} }
+  function occupiedBy(a) { return function (x, y) { return a.some(function (e) { return e.x === x && e.y === y; }); }; }
+  // no saved field: a new one, placed clear of any fields already in the atlas
+  function firstField() {
+    var s = LF.newGame(), a = loadAtlas();
+    if (a.length) { s.ax = Math.max.apply(null, a.map(function (e) { return e.x; })) + 2; s.ay = 0; }
+    return s;
+  }
+  // a finished field goes into the atlas (and is updated if you keep tending it)
+  function recordAtlas() {
+    if (!S.finished) return;
+    var a = loadAtlas(), e = LF.atlasEntry(S), k = -1;
+    a.forEach(function (x, j) { if (x.id === e.id) k = j; });
+    if (k >= 0) a[k] = e; else a.push(e);
+    saveAtlas(a);
+  }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function col(s, l) { return 'hsl(' + s.hue + ',42%,' + (l || s.light) + '%)'; }
+  function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+
+  var POLY = [];
+  for (var i = 0; i < LF.N; i++) POLY.push(hexPts(i, LF.R - 0.15));
+  function hexPts(i, r, ox, oy) {
+    var c = LF.center(i), p = [];
+    ox = ox || 0; oy = oy || 0;
+    for (var k = 0; k < 6; k++) { var a = Math.PI / 180 * (60 * k - 90); p.push((ox + c[0] + r * Math.cos(a)).toFixed(2) + ',' + (oy + c[1] + r * Math.sin(a)).toFixed(2)); }
+    return p.join(' ');
+  }
+  function bugSvg(x, y, color, upright) {
+    return '<g class="bugmark" transform="translate(' + x.toFixed(2) + ' ' + y.toFixed(2) + ')' + (upright ? ' rotate(-90)' : '') + '">' +
+      '<ellipse cx="-0.8" cy="-0.15" rx="0.85" ry="0.5" fill="#fffaf0" fill-opacity=".9" stroke="' + color + '" stroke-width=".18" transform="rotate(-28 -0.8 -0.15)"/>' +
+      '<ellipse cx="0.8" cy="-0.15" rx="0.85" ry="0.5" fill="#fffaf0" fill-opacity=".9" stroke="' + color + '" stroke-width=".18" transform="rotate(28 0.8 -0.15)"/>' +
+      '<ellipse cx="0" cy="0.25" rx="0.62" ry="1.1" fill="' + color + '"/><circle cx="0" cy="-0.98" r="0.42" fill="' + color + '"/></g>';
+  }
+
+  /* draw the field; also used, without targets or the walker, for the saved picture */
+  function fieldInner(o) {
+    var R = LF.R, out = [], T = o.targets || {}, rt = o.rot;
+    function tr(x, y) { return rt ? ' transform="rotate(-90 ' + x.toFixed(2) + ' ' + y.toFixed(2) + ')"' : ''; }
+    // an offset as it should look on screen -> the offset to draw in the field (the field is turned 90 degrees on tall screens)
+    function off(sx, sy) { return rt ? [sy, -sx] : [sx, sy]; }
+    out.push(rt ? '<g transform="rotate(90)">' : '<g>');
+    for (var i = 0; i < LF.N; i++) {
+      var h = S.hexes[i], c = LF.center(i), x = c[0], y = c[1];
+      out.push('<g class="hx" data-i="' + i + '">');
+      out.push('<polygon points="' + POLY[i] + '" fill="' + (h.g ? GFILL[h.g] : '#f4f0e6') + '" fill-opacity="' + (h.g ? 1 : 0.55) + '" stroke="#fbf8ef" stroke-width="0.7"/>');
+      if (h.g) {
+        var go = off(0, 0.64 * R), gx = x + go[0], gy = y + go[1];
+        out.push('<text x="' + gx.toFixed(2) + '" y="' + (gy + 1).toFixed(2) + '" font-size="3.2" text-anchor="middle" fill="#3d4a3c" fill-opacity="0.45" font-family="Georgia, serif"' + tr(gx, gy) + '>' + esc(LF.GLYPH[h.g]) + '</text>');
+        if (h.made) {
+          var mo = off(0.42 * R, 0.5 * R), mx = x + mo[0], my = y + mo[1];
+          out.push('<circle cx="' + mx.toFixed(2) + '" cy="' + my.toFixed(2) + '" r="0.6" fill="' + (LF.MADE[h.made] ? '#4f6a86' : '#7a6a3a') + '" fill-opacity="0.5"/>');
+        }
+      }
+      var n = h.sp.length;
+      var slots = n === 1 ? [[0, -0.05]] : n === 2 ? [[-0.3, -0.05], [0.3, -0.05]] : [[0, -0.36], [-0.32, 0.2], [0.32, 0.2]];
+      h.sp.forEach(function (sid, k) {
+        var s = S.species[sid], so = off(slots[k][0] * R, slots[k][1] * R);  // keep the cluster upright on screen
+        var px = x + so[0], py = y + so[1], sel = o.sel === sid;
+        out.push('<g' + (i === o.fresh && k === n - 1 ? ' class="fresh"' : '') + '>');
+        out.push('<circle cx="' + px.toFixed(2) + '" cy="' + py.toFixed(2) + '" r="' + (0.27 * R).toFixed(2) + '" fill="' + col(s) + '"' +
+          (sel ? ' stroke="#fffaf0" stroke-width="0.7"' : ' stroke="#fbf8ef" stroke-opacity="0.6" stroke-width="0.3"') + '/>');
+        out.push('<text x="' + px.toFixed(2) + '" y="' + (py + 1.15).toFixed(2) + '" font-size="3.3" font-weight="bold" text-anchor="middle" fill="#fff" font-family="Georgia, serif"' + tr(px, py) + '>' + esc(s.named === false ? '?' : s.ch) + '</text>');
+        out.push('</g>');
+      });
+      if (h.bug !== null && h.bug !== undefined && S.bugs[h.bug]) {
+        var bo = off(-0.5 * R, -0.44 * R);
+        out.push(bugSvg(x + bo[0], y + bo[1], S.bugs[h.bug].color, rt));
+      }
+      if (T[i]) {
+        var kind = T[i];
+        var cls = { chance: 'chance', harm: 'harm', pol: 'pol', pol3: 'pol', 'new': 'new', bug: 'bug' }[kind] || '';
+        out.push('<polygon class="tg ' + cls + '" points="' + hexPts(i, R * 0.82) + '"/>');
+        if (kind === 'pol3') {
+          var fo = off(0.46 * R, -0.5 * R), fx = x + fo[0], fy = y + fo[1];
+          out.push('<text x="' + fx.toFixed(2) + '" y="' + (fy + 1).toFixed(2) + '" font-size="3.2" text-anchor="middle" fill="#6a4f9a" font-family="system-ui, sans-serif"' + tr(fx, fy) + '>✿</text>');
+        }
+        if (kind === 'take') {
+          var ko = off(0.46 * R, -0.5 * R), kx = x + ko[0], ky = y + ko[1];
+          out.push('<text x="' + kx.toFixed(2) + '" y="' + (ky + 1).toFixed(2) + '" font-size="3" text-anchor="middle" fill="#9b3f63" font-family="system-ui, sans-serif"' + tr(kx, ky) + '>↻</text>');
+        }
+      }
+      out.push('</g>');
+    }
+    if (o.walker) {   // this season's walk, and the naturalist
+      var pts = (S.path || []).map(function (j) { var c2 = LF.center(j); return c2[0].toFixed(2) + ',' + c2[1].toFixed(2); });
+      if (pts.length > 1) out.push('<polyline class="walkpath" points="' + pts.join(' ') + '"/>');
+      var wc = LF.center(S.walker), wo = off(-0.46 * R, 0.5 * R), wx = wc[0] + wo[0], wy = wc[1] + wo[1];
+      out.push('<g class="walker" transform="translate(' + wx.toFixed(2) + ' ' + wy.toFixed(2) + ')' + (rt ? ' rotate(-90)' : '') + '">' +
+        '<circle r="1.9" fill="#fffaf0" stroke="#2e3a2f" stroke-width=".45"/><circle cy="-0.55" r="0.55" fill="#2e3a2f"/><path d="M-1 1.15 Q0 -0.25 1 1.15 Z" fill="#2e3a2f"/></g>');
+    }
+    out.push('</g>');
+    return out.join('');
+  }
+
+  function decideRot() { var b = box.getBoundingClientRect(); return b.height > b.width * 1.12; }
+  function drawField() {
+    rot = decideRot();
+    svg.setAttribute('viewBox', rot ? (-LF.VH) + ' 0 ' + LF.VH + ' ' + LF.VW : '0 0 ' + LF.VW + ' ' + LF.VH);
+    var showSel = S.phase === 'spread' || S.phase === 'wind';
+    svg.innerHTML = fieldInner({ rot: rot, targets: S.finished ? null : LF.targets(S), sel: showSel ? S.sel : -1, fresh: fresh, walker: true });
+  }
+
+  function chips() {
+    var t = S.turn;
+    $('cWarm').lastChild.textContent = t ? t.warm + (t.warm === 1 ? ' spread' : ' spreads') : '–';
+    $('cWeather').lastChild.textContent = t ? LF.GLYPH[t.weather] + ' ' + (t.weather === 'any' ? 'any ground' : t.weather) : '–';
+    $('cWild').lastChild.textContent = t ? LF.WILDNAME[t.wild] : '–';
+    ['cWarm', 'cWeather', 'cWild'].forEach(function (id) { $(id).classList.toggle('lit', !!t); });
+    // gentle environment: light warms with Warmth, weather shows in the air
+    var w = t ? t.warm : 2, a = [229, 234, 233], b = [246, 236, 212], f = w / 4;
+    document.body.style.backgroundColor = 'rgb(' + a.map(function (v, k) { return Math.round(v + (b[k] - v) * f); }).join(',') + ')';
+    $('wx').className = 'wx ' + (t ? t.weather : (S.lastWeather || ''));
+  }
+
+  function promptText() {
+    var t = S.turn, line = '';
+    if (S.phase === 'idle') line = 'Season ' + S.season + '. Roll to see the warmth, the weather and what the wild brings.' +
+      (S.unseen.length ? ' Something has changed out of sight; walk past to find it.' : '');
+    else if (S.phase === 'spread') {
+      var m = LF.spreadMode(S), wg = t.weather === 'any' ? 'any ground' : t.weather;
+      line = m === 'free' ? 'One free spread onto ' + wg + '. ' : t.spreads + (t.spreads === 1 ? ' spread' : ' spreads') + ' left' + (!t.freeUsed ? ' (plus a free one onto ' + wg + ')' : '') + '. ';
+      line += 'Tap a ringed hex to grow <b>' + esc(LF.dn(S, S.sel)) + '</b>, or tap another plant.';
+    } else if (S.phase === 'wind') line = 'Seed wind: one spread that can fly two hexes in a straight line. Tap where <b>' + esc(LF.dn(S, S.sel)) + '</b> lands, or tap another plant.';
+    else if (S.phase === 'pollinate') line = 'A pollinator is visiting (' + (t.pollinate === 1 ? 'one more flight' : t.pollinate + ' flights') + '). Tap a hex where two kinds live together.' +
+      (hasPol3() ? ' ✿: a line of three or more first plants could start there.' : '');
+    else if (S.phase === 'place') line = 'The hex is full. Tap a ringed hex next to it for the new hybrid.';
+    else if (S.phase === 'newcomer') line = 'Something small is arriving. Tap an empty hex on the field’s edge.';
+    else if (S.phase === 'insect') {
+      var p = t.bugPlan, who = p.existing !== null ? 'More of the ' + esc(S.bugs[p.existing].name) + ' are' : 'An insect is';
+      line = who + ' arriving. It likes <b>' + p.likes + '</b> plants and shuns <b>' + p.shuns + '</b> plants. Tap a ringed hex to settle it.';
+    }
+    var res = lastMsg ? (lastRoll ? DIE[lastRoll] + ' ' : '') + esc(lastMsg)
+      : (S.phase === 'spread' || S.phase === 'wind') ? 'Solid ring: sure to grow · dashed: a die decides · dotted: an insect close by shuns it · ↻: it takes over from one that doesn’t belong.'
+      : S.phase === 'insect' ? 'Near an insect (its hex and the six around it), plants it likes land for sure and plants it shuns need a lucky roll.' : '';
+    return line + '<span class="res">' + res + '</span>';
+  }
+  function hasPol3() { var T = LF.targets(S); return Object.keys(T).some(function (k) { return T[k] === 'pol3'; }); }
+  function primaryLabel() {
+    return { idle: 'Roll the season', spread: 'Done spreading', wind: 'Let the wind pass', pollinate: 'Let it pass', place: 'Let it go', newcomer: 'Let it pass', insect: 'Let it pass' }[S.phase] || 'Roll the season';
+  }
+  function strip() {
+    var el = $('strip');
+    if (S.phase !== 'spread' && S.phase !== 'wind') { el.innerHTML = ''; return; }
+    el.innerHTML = S.species.filter(function (s) { return s.gone === null; }).map(function (s) {
+      var ok = LF.selectable(S, s.id);
+      return '<button type="button" class="sp' + (s.id === S.sel ? ' on' : '') + (ok ? '' : ' none') + '" data-s="' + s.id + '"><span class="dot" style="background:' + col(s) + '">' + esc(s.named === false ? '?' : s.ch) + '</span>' + esc(LF.dn(S, s.id)) + '</button>';
+    }).join('');
+    var on = el.querySelector('.on'); if (on && on.scrollIntoView) { try { on.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) {} }
+  }
+
+  /* the atlas: every finished field, laid out where it lies */
+  function atlasHtml() {
+    var a = loadAtlas().filter(function (e) { return e.id !== S.fid; }), cur = LF.atlasEntry(S);
+    cur.current = true;
+    var all = a.concat([cur]);
+    var gap = 8, cw = LF.VW + gap, ch = LF.VH + gap + 7;
+    var minx = Math.min.apply(null, all.map(function (e) { return e.x; })), maxx = Math.max.apply(null, all.map(function (e) { return e.x; }));
+    var miny = Math.min.apply(null, all.map(function (e) { return e.y; })), maxy = Math.max.apply(null, all.map(function (e) { return e.y; }));
+    var vw = (maxx - minx + 1) * cw + gap, vh = (maxy - miny + 1) * ch + gap, out = [];
+    out.push('<svg id="atlasMap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + vw.toFixed(1) + ' ' + vh.toFixed(1) + '">');
+    all.forEach(function (e) {
+      var ox = gap + (e.x - minx) * cw, oy = gap + (e.y - miny) * ch;
+      out.push('<g class="af" data-f="' + esc(e.id) + '">');
+      out.push('<rect x="' + (ox - 2) + '" y="' + (oy - 2) + '" width="' + (LF.VW + 4).toFixed(1) + '" height="' + (LF.VH + 11).toFixed(1) + '" rx="4" fill="' + (e.current ? '#fffaf0' : '#f6f1e3') + '"' +
+        (e.current ? ' stroke="#9b3f63" stroke-width="0.8" stroke-dasharray="2 1.5"' : ' stroke="#d3cab6" stroke-width="0.5"') + '/>');
+      for (var i = 0; i < LF.N; i++) {
+        var g = GCODE[e.g.charAt(i)], c = LF.center(i);
+        out.push('<polygon points="' + hexPts(i, LF.R - 0.3, ox, oy) + '" fill="' + (g ? GFILL[g] : '#efeadc') + '"/>');
+        if (e.c[i]) { var hl = e.c[i].split(','); out.push('<circle cx="' + (ox + c[0]).toFixed(1) + '" cy="' + (oy + c[1]).toFixed(1) + '" r="3.6" fill="hsl(' + (+hl[0]) + ',42%,' + (+hl[1]) + '%)"/>'); }
+        if (e.b && e.b[i]) out.push('<circle cx="' + (ox + c[0] - 4.5).toFixed(1) + '" cy="' + (oy + c[1] - 4.5).toFixed(1) + '" r="1.4" fill="' + esc(e.b[i]) + '"/>');
+      }
+      out.push('<text x="' + (ox + LF.VW / 2).toFixed(1) + '" y="' + (oy + LF.VH + 6).toFixed(1) + '" font-size="5.5" text-anchor="middle" font-style="italic" fill="#2e3a2f" font-family="Georgia, serif">' + esc(e.place) + (e.current ? ' (here)' : '') + '</text>');
+      out.push('</g>');
+    });
+    out.push('</svg>');
+    var picked = all.filter(function (e) { return e.id === atlasPick; })[0] || cur;
+    var line = '<b>' + esc(picked.place) + '</b>' + (picked.current && !S.finished ? ', the field you are in now' : '') + ': ' + picked.seasons + (picked.seasons === 1 ? ' season, ' : ' seasons, ') +
+      picked.kinds + ' kinds of plant, ' + picked.hybrids + (picked.hybrids === 1 ? ' hybrid, ' : ' hybrids, ') + picked.insects + (picked.insects === 1 ? ' kind of insect.' : ' kinds of insect.') +
+      (picked.from ? ' Its edge came from ' + esc(picked.from) + (picked.crossed ? ', with ' + picked.crossed + (picked.crossed === 1 ? ' kind' : ' kinds') + ' crossing over.' : '.') : '');
+    return '<p class="atlasnote">Every field you finish joins the atlas, north at the top (on a tall screen the field itself is turned on its side). “Walk on” starts the next field at the edge of this one, on the side with the most life, and the plants on that edge cross over.</p>' +
+      out.join('') + '<p id="atlasLine">' + line + '</p>' +
+      '<p><button type="button" class="smallbtn' + (Date.now() - clearArm < 3500 ? ' sure' : '') + '" id="atlasClear">' + (Date.now() - clearArm < 3500 ? 'Clear the atlas and start fresh?' : 'Start a new atlas') + '</button></p>';
+  }
+
+  function logHtml() {
+    if (tab === 'atlas') return atlasHtml();
+    if (tab === 'species') {
+      var unnamed = 0;
+      var plants = S.species.map(function (s) {
+        var n = LF.hexesOf(S, s.id).length, f = LF.founders(S, s.id);
+        if (s.named === false) { unnamed++; return ''; }
+        var how = s.kind === 'first' ? 'the first plant' : s.kind === 'alone' ? 'born alone from ' + LF.dn(S, s.from) + ' (' + S.species[s.from].ch + ')'
+          : s.kind === 'newcomer' ? 'a newcomer from beyond the edge' : s.kind === 'crossed' ? 'crossed over from ' + s.fromPlace + (s.was ? ', where it was the hybrid ' + s.was : '')
+          : 'hybrid ' + LF.formula(S, s.id) + (f.length >= 3 ? ', ' + f.length + ' first plants in its line' : '');
+        return '<div class="spe"><span class="dot" style="background:' + col(s) + '">' + esc(s.ch) + '</span><b>' + esc(s.name) + '</b><i>' + esc(s.latin) + '</i>' +
+          '<span>Likes ' + s.likes.map(function (g) { return LF.GLYPH[g] + ' ' + g; }).join(' and ') + '. ' + esc(cap(how)) + (s.kind === 'crossed' ? '.' : ', season ' + s.born + '.') + ' ' +
+          (s.gone !== null ? '<span class="gone">Gone in season ' + s.gone + '.</span>' : 'Now in ' + n + (n === 1 ? ' hex.' : ' hexes.')) + '</span></div>';
+      }).join('');
+      var bugs = S.bugs.map(function (b) {
+        var n = LF.bugHexes(S, b.id).length;
+        return '<div class="spe"><span class="dot" style="background:' + b.color + '">&#8226;</span><b>' + esc(cap(b.name)) + '</b><i>' + esc(b.latin) + '</i>' +
+          '<span>Likes ' + b.likes + ' plants, shuns ' + b.shuns + ' plants. Arrived in season ' + b.born + '. ' +
+          (b.gone !== null ? '<span class="gone">Left in season ' + b.gone + '.</span>' : 'Now in ' + n + (n === 1 ? ' hex.' : ' hexes.')) + '</span></div>';
+      }).join('');
+      return '<p class="s">Plants</p>' + plants + (unnamed ? '<p class="atlasnote">' + unnamed + (unnamed === 1 ? ' kind has' : ' kinds have') + ' crossed over but not been looked at yet (shown as ? on the field). Walk past to name ' + (unnamed === 1 ? 'it' : 'them') + '.</p>' : '') +
+        '<p class="s">Insects</p>' + (bugs || '<p class="atlasnote">None yet. They come when the wild brings insects.</p>');
+    }
+    var html = [];
+    S.log.forEach(function (e) {
+      if (e.k === 'season') html.push('<p class="s">' + esc(e.t) + '</p>');
+      else html.push('<p class="k-' + e.k + '">' + esc(e.t) + '</p>');
+    });
+    return html.join('');
+  }
+  function drawLog() {
+    $('tabLog').classList.toggle('on', tab === 'log'); $('tabSp').classList.toggle('on', tab === 'species'); $('tabAt').classList.toggle('on', tab === 'atlas');
+    var b = $('logBody'), atEnd = b.scrollHeight - b.scrollTop - b.clientHeight < 40;
+    b.innerHTML = logHtml();
+    if (tab === 'log' && atEnd) b.scrollTop = b.scrollHeight;
+  }
+
+  function stats() {
+    var hy = S.species.filter(function (s) { return s.parents; });
+    var deep = 0; hy.forEach(function (s) { deep = Math.max(deep, LF.founders(S, s.id).length); });
+    var alive = S.species.filter(function (s) { return s.gone === null; }).length;
+    var seasons = S.season - 1, changed = S.stats.soil + S.stats.wood, wx = S.stats.weather || 0;
+    return seasons + (seasons === 1 ? ' season' : ' seasons') + ' · ' + S.species.length + ' kinds of plant (' + alive + ' still here) · ' + hy.length + (hy.length === 1 ? ' hybrid' : ' hybrids') +
+      (deep >= 2 ? ' · longest line: ' + deep + ' first plants' : '') + (S.bugs.length ? ' · ' + S.bugs.length + (S.bugs.length === 1 ? ' kind of insect' : ' kinds of insect') : '') +
+      (changed ? ' · ' + changed + ' hexes of ground changed by life' : '') + (wx ? ' · ' + wx + ' by weather' : '') +
+      (S.unseen.length ? ' · ' + S.unseen.length + (S.unseen.length === 1 ? ' thing' : ' things') + ' happened out of sight' : '');
+  }
+
+  function render() {
+    document.body.classList.toggle('ended', !!S.finished);
+    $('place').textContent = S.place;
+    $('seasonNo').textContent = 'Season ' + (S.finished ? S.season - 1 : S.season);
+    chips();
+    drawField();
+    $('prompt').innerHTML = promptText();
+    $('primary').textContent = primaryLabel();
+    $('restBtn').disabled = !!S.finished;
+    strip();
+    drawLog();
+    if (S.finished) {
+      $('endTitle').textContent = S.place;
+      $('endStats').textContent = stats();
+      $('endInspect').textContent = 'Tap any hex to see what grows there. Your field is in the atlas.';
+      $('keepBtn').style.display = LF.canKeep(S) ? '' : 'none';
+    }
+  }
+
+  function after(res) {
+    fresh = res && res.hex >= 0 ? res.hex : -1;
+    if (S.fx === 'frost') { box.classList.remove('frost'); void box.offsetWidth; box.classList.add('frost'); clearTimeout(frostTimer); frostTimer = setTimeout(function () { box.classList.remove('frost'); }, 7200); S.fx = null; }
+    if (S.turn) S.lastWeather = S.turn.weather;
+    recordAtlas(); save(); render();
+  }
+
+  svg.addEventListener('click', function (e) {
+    var g = e.target.closest ? e.target.closest('[data-i]') : null;
+    if (!g) return;
+    var i = +g.getAttribute('data-i');
+    if (S.finished) { $('endInspect').textContent = describe(i); return; }
+    var T = LF.targets(S);
+    if (T[i]) { var res = LF.act(S, i); lastMsg = res ? res.msg : ''; lastRoll = res ? res.roll : 0; after(res); return; }
+    var h = S.hexes[i];
+    if ((S.phase === 'spread' || S.phase === 'wind') && h.sp.length) {
+      var k = h.sp.indexOf(S.sel), nxt = h.sp[(k + 1) % h.sp.length];
+      S.sel = nxt;
+    }
+    lastRoll = 0; lastMsg = describe(i);
+    fresh = -1; save(); render();
+  });
+  function describe(i) {
+    var h = S.hexes[i];
+    if (!h.g) return 'Unknown ground, still in the mist.';
+    var made = h.made ? ' (' + (LF.MADE[h.made] || 'made by ' + h.made) + ')' : '';
+    var who = h.sp.length ? h.sp.map(function (s) { var sp = S.species[s]; return sp.named === false ? 'an unnamed kind, not looked at yet' : sp.name + ' (' + (sp.parents ? LF.formula(S, s) : sp.ch) + ')' + (sp.likes.indexOf(h.g) < 0 ? ', not at home here' : ''); }).join(', ') : 'nothing growing yet';
+    var bug = h.bug !== null && h.bug !== undefined && S.bugs[h.bug] ? '. Insects: ' + LF.bugText(S, h.bug) : '';
+    return cap(h.g) + made + ': ' + who + bug + (i === S.walker ? '. The naturalist is here.' : '');
+  }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') openLog(false); });
+  $('strip').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-s]') : null; if (!b) return;
+    S.sel = +b.getAttribute('data-s'); var sp = S.species[S.sel];
+    lastRoll = 0; lastMsg = (sp.named === false ? 'Not looked at yet; walk past it to learn its name. ' : sp.name + ' likes ' + sp.likes.join(' and ') + '.') + (LF.selectable(S, S.sel) ? '' : ' It has no room to spread right now.');
+    fresh = -1; render();
+  });
+  $('primary').addEventListener('click', function () {
+    if (S.finished) return;
+    if (S.phase === 'idle') { LF.roll(S); lastRoll = 0; lastMsg = ''; }
+    else { LF.skip(S); lastRoll = 0; lastMsg = S.phase === 'idle' ? 'The season passes.' : ''; }
+    after(null);
+  });
+  $('restBtn').addEventListener('click', function () { LF.rest(S); lastMsg = ''; after(null); });
+  $('keepBtn').addEventListener('click', function () { if (LF.keepTending(S)) { lastMsg = 'Back to the field.'; lastRoll = 0; } after(null); });
+  function openLog(open) { $('log').classList.toggle('open', open); if (open) { tab = tab || 'log'; drawLog(); var b = $('logBody'); if (tab === 'log') b.scrollTop = b.scrollHeight; } }
+  $('logBtn').addEventListener('click', function () { openLog(true); });
+  $('endLog').addEventListener('click', function () { openLog(true); });
+  $('logClose').addEventListener('click', function () { openLog(false); });
+  $('tabLog').addEventListener('click', function () { tab = 'log'; drawLog(); var b = $('logBody'); b.scrollTop = b.scrollHeight; });
+  $('tabSp').addEventListener('click', function () { tab = 'species'; drawLog(); $('logBody').scrollTop = 0; });
+  $('tabAt').addEventListener('click', function () { tab = 'atlas'; atlasPick = null; drawLog(); $('logBody').scrollTop = 0; });
+  $('logBody').addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    var f = e.target.closest('[data-f]');
+    if (f) { atlasPick = f.getAttribute('data-f'); drawLog(); return; }
+    if (e.target.closest('#atlasClear')) {
+      if (Date.now() - clearArm > 3500) { clearArm = Date.now(); drawLog(); setTimeout(function () { if (tab === 'atlas') drawLog(); }, 3600); return; }
+      clearArm = 0; saveAtlas([]); S = LF.newGame(); atlasPick = null; fresh = -1; lastMsg = 'A new atlas, and a new field to start it.'; lastRoll = 0; save(); render();
+    }
+  });
+  // walk on: this field rests (if it hasn't) and joins the atlas; the next one starts at its edge
+  function newField(btn) {
+    if (Date.now() - newArm > 3500) { newArm = Date.now(); btn.textContent = 'Walk on?'; btn.classList.add('sure');
+      setTimeout(function () { btn.textContent = 'Walk on'; btn.classList.remove('sure'); }, 3500); return; }
+    newArm = 0; btn.textContent = 'Walk on'; btn.classList.remove('sure');
+    if (!S.finished) LF.rest(S);
+    recordAtlas();
+    S = LF.newGame(S, occupiedBy(loadAtlas()));
+    fresh = -1; lastMsg = ''; lastRoll = 0; openLog(false); save(); render();
+  }
+  $('newBtn').addEventListener('click', function () { newField(this); });
+  $('newBtn2').addEventListener('click', function () { newField(this); });
+  $('savePic').addEventListener('click', function () {
+    var pad = 6, w = LF.VW + 2 * pad, h = LF.VH + 2 * pad + 16;
+    var svgText = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w.toFixed(1) + ' ' + h.toFixed(1) + '" width="' + Math.round(w * 6) + '" height="' + Math.round(h * 6) + '">' +
+      '<rect width="100%" height="100%" fill="#f1ede2"/><g transform="translate(' + pad + ' ' + pad + ')">' + fieldInner({ rot: false, targets: null, sel: -1, fresh: -1, walker: false }) + '</g>' +
+      '<text x="' + pad + '" y="' + (h - 8).toFixed(1) + '" font-size="4.6" font-style="italic" fill="#2e3a2f" font-family="Georgia, serif">' + esc(S.place) + '</text>' +
+      '<text x="' + pad + '" y="' + (h - 3).toFixed(1) + '" font-size="2.6" fill="#6b7867" font-family="Georgia, serif">' + esc(stats()) + '</text></svg>';
+    try {
+      var url = URL.createObjectURL(new Blob([svgText], { type: 'image/svg+xml' }));
+      var a = document.createElement('a'); a.href = url; a.download = S.place.replace(/\s+/g, '-').toLowerCase() + '.svg';
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+    } catch (e) {}
+  });
+  var raf = 0;
+  function onResize() { cancelAnimationFrame(raf); raf = requestAnimationFrame(function () { if (decideRot() !== rot) { var f = fresh; fresh = -1; drawField(); fresh = f; } }); }
+  if (window.ResizeObserver) new ResizeObserver(onResize).observe(box); else window.addEventListener('resize', onResize);
+  recordAtlas(); save(); render();
+})();
+</script>
+</body>
+</html>

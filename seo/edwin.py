@@ -49,10 +49,10 @@ def _page(g, nxt):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{t} · a game by Edwin Galloway</title>
+<title>{t}: a game by Edwin Galloway</title>
 <meta name="description" content="{d}">
 <link rel="canonical" href="{BASE}/{slug}/">
-<meta property="og:title" content="{t} · a game by Edwin Galloway">
+<meta property="og:title" content="{t}: a game by Edwin Galloway">
 <meta property="og:description" content="{d}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{BASE}/{slug}/">
@@ -99,6 +99,7 @@ def build(site_dir):
     idx = re.sub(r'<section class="wrap games[^"]*"', '<section class="wrap games%s"' % (" many" if len(games) > 2 else ""), idx, count=1)
     qs = "".join(f'   <p>{E(g["question"])}<small>Became {E(g["title"])}</small></p>\n' for g in games if g.get("question"))
     qs += "".join(f"   <p>{E(q)}<small>In the workshop</small></p>\n" for q in data.get("workshop") or [])
+    idx = re.sub(r'<p class="lede">.*?</p>', '<p class="lede">Each one starts from a single question about play, then gets played, watched and rebuilt until the answer feels good in your hands. No accounts, no ads, nothing to install.</p>', idx, count=1)
     person = {"@type": "Person", "@id": f"{BASE}/edwingalloway/#edwin", "name": "Edwin Galloway", "jobTitle": "UX and product designer",
               "url": f"{BASE}/edwingalloway/", "image": f"{BASE}/edwingalloway/img/edwin.jpg"}
     vg = [{"@type": "VideoGame", "name": g["title"], "url": f"{BASE}/{g['slug']}/", "author": {"@id": person["@id"]},

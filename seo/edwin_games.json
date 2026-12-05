@@ -51,10 +51,105 @@
    "image_alt": "Refraction: a violet field seen through moving water, with three currents, floating bottles, stones and golden rings",
    "question": "Can it be fun to control something while your view of it keeps shifting?",
    "year": 2026
+  },
+  {
+   "slug": "longhall",
+   "category": "Light · pathfinding",
+   "title": "The Long Hall",
+   "title_main": "The Long Hall",
+   "title_sub": "",
+   "card": "A hall too big to cross, and only the light to move.",
+   "how": [
+    "Drag to move the light.",
+    "Tap the floor to drop a star.",
+    "The pilgrim walks on lit floor by itself."
+   ],
+   "how_short": "Drag to move the light. Tap the floor to drop a star. The pilgrim walks on lit floor by itself.",
+   "description": "The Long Hall, a free game by Edwin Galloway: a hall too big to cross, and only the light to move.",
+   "intro": [
+    "A hall so long the far door is a rumour. Pillars the size of weather.",
+    "You cannot walk. You can only move the light.",
+    "The sun keeps one clock and the moon keeps another. Now and then both are up at once, and the floor opens in gold and blue.",
+    "A small figure waits at the edge of the shade. Lay a star for it. Make it a path."
+   ],
+   "image": "edwingalloway/img/longhall.jpg",
+   "image_alt": "The Long Hall: a gold brick hall seen from above, round pillars casting long blue shadows across the floor",
+   "question": "Can you cross something enormous by moving the light instead of yourself?",
+   "year": 2026
+  },
+  {
+   "slug": "shadowcount",
+   "category": "Solitaire · caves",
+   "title": "Shadow Count",
+   "title_main": "Shadow Count",
+   "title_sub": "",
+   "card": "Dig a cave from a deck of old symbols, by the light of one lamp.",
+   "how": [
+    "Tap next to your cave to dig a room for the turned card.",
+    "Give every room as many ways out as its card has strokes, all in one cave."
+   ],
+   "how_short": "Tap next to your cave to dig a room for the turned card. Give every room as many ways out as its card has strokes, all in one cave.",
+   "description": "Shadow Count, a free game by Edwin Galloway: dig a cave from a deck of old symbols, by the light of one lamp.",
+   "intro": [
+    "A deck of old symbols, turned one at a time. Circle. Cross. Waves. Square.",
+    "Each card is a room that wants so many ways out.",
+    "You carry one lamp. Everything else is dark, and the dark is close and quiet.",
+    "Dig where the card should go. Sometimes the cave closes around you, snug. Sometimes the deal goes dead, and you go back down."
+   ],
+   "image": "edwingalloway/img/shadowcount.jpg",
+   "image_alt": "Shadow Count: one lamplit room in the dark with a cross symbol, empty dashed rooms around it, and the turned card below",
+   "question": "Is reading a hidden structure fun as a solitaire you set up and solve again and again?",
+   "year": 2026
+  },
+  {
+   "slug": "switchback",
+   "category": "Marbles · music",
+   "title": "Switchback",
+   "title_main": "Switchback",
+   "title_sub": "",
+   "card": "Marbles, levers that sing, and traffic that never stops.",
+   "how": [
+    "Tap a lever to flip it.",
+    "Light every lamp, fill the meter, reach the final jackpot.",
+    "Sound on (on an iPhone, flip the silent switch off)"
+   ],
+   "how_short": "Tap a lever to flip it. Light every lamp, fill the meter, reach the final jackpot. Sound on (on an iPhone, flip the silent switch off).",
+   "description": "Switchback, a free game by Edwin Galloway: marbles, levers that sing, and traffic that never stops.",
+   "intro": [
+    "Marbles fall. Levers tip. Every lever rings its own note, low on the left, high on the right.",
+    "You only flip. Traffic does the rest.",
+    "Light every lamp and another marble joins the run. Quiet streets become rush hour.",
+    "Then the jackpot, and the board forgets everything, and the tune starts over."
+   ],
+   "image": "edwingalloway/img/switchback.jpg",
+   "image_alt": "Switchback: a dark marble board with lamps and levers, and red, blue and green marble buttons below",
+   "question": null,
+   "year": 2026
+  },
+  {
+   "slug": "fields",
+   "category": "Ecology · calm",
+   "title": "The Life of the Fields",
+   "title_main": "The Life of the Fields",
+   "title_sub": "",
+   "card": "A quiet world of hexes where you choose where life grows.",
+   "how": [
+    "Roll the season, then tap a ringed hex for each plant that spreads.",
+    "Fill the field, then walk on."
+   ],
+   "how_short": "Roll the season, then tap a ringed hex for each plant that spreads. Fill the field, then walk on.",
+   "description": "The Life of the Fields, a free game by Edwin Galloway: a quiet world of hexes where you choose where life grows.",
+   "intro": [
+    "A field of hexes: meadow, wet, wood and rock. Roll the season and choose where life grows.",
+    "Plants spread and cross and make children. Insects arrive with their likes and dislikes.",
+    "Rain soaks a meadow. Summer dries a marsh. A naturalist walks behind, naming what she sees.",
+    "When the field is full it goes into the atlas, and the next one begins at its edge."
+   ],
+   "image": "edwingalloway/img/fields.jpg",
+   "image_alt": "The Life of the Fields: a pale hex map with meadow, wet and rock tiles, and a naturalist's log beside it",
+   "question": "What does a noncompetitive solo 4X look like?",
+   "year": 2026
   }
  ],
- "workshop": [
-  "Can you cross something enormous by moving the light instead of yourself?",
-  "Is reading a hidden structure fun as a solitaire you set up and solve again and again?"
- ]
+ "workshop": []
 }

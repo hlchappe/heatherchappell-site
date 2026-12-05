@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<script>
+/* Inside a frame, the frame's own bar already clears the top of the screen, so the toy drops its top safe-area inset. */
+try { if (window.frameElement) document.documentElement.classList.add('framed'); } catch (e) {}
+</script>
+<title>Shadow count · v3</title>
+<style>
+  /* TOY · round 3 · shadow count v3 · placeholder drawing, no art */
+  :root { --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); }
+  :root.framed { --sat:0px; }
+  /* v1's dark: near-black cave, one small warm lamp */
+  :root { --bg:#0c0b10; --ink:#ece6da; --dim:#8a8378; --faint:#57524b; --line:#2a2730; --btn:#18161d; --lamp:#e9b44c; --cold:#8fa3b3; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.35 Georgia, 'Times New Roman', serif; overflow:hidden; -webkit-user-select:none; user-select:none; -webkit-tap-highlight-color:transparent; }
+  .wrap { height:100%; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto minmax(0,1fr) auto; grid-template-areas:"top" "goal" "stage" "bar"; }
+  .top { grid-area:top; padding:calc(6px + var(--sat)) 8px 0 12px; display:flex; justify-content:space-between; align-items:center; gap:8px; color:var(--dim); font:11px/1.3 system-ui, sans-serif; letter-spacing:.08em; }
+  .top b { color:var(--ink); font-weight:600; }
+  .top .tr { display:flex; gap:6px; flex:none; }
+  .goal { grid-area:goal; padding:4px 14px 0; font-size:14px; line-height:1.4; color:var(--ink); text-align:center; }
+  .goal .legend { display:inline-flex; gap:10px; flex-wrap:wrap; justify-content:center; color:var(--dim); font:12px/1 system-ui, sans-serif; margin-top:4px; }
+  .goal .legend span { display:inline-flex; align-items:center; gap:3px; }
+  svg.ic { width:1.25em; height:1.25em; vertical-align:-.28em; overflow:visible; }
+  /* The canvas never sits straight in the 1fr row: it fills a positioned box and is sized from that box. */
+  .stage { grid-area:stage; position:relative; min-height:0; min-width:0; overflow:hidden; }
+  .stage canvas { position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:none; outline:none; }
+  .bar { grid-area:bar; display:flex; flex-direction:column; align-items:center; gap:6px; padding:2px 12px calc(10px + var(--sab)); }
+  .status { font-style:italic; font-size:18px; min-height:24px; text-align:center; }
+  .sub { font:12.5px/1.35 system-ui, sans-serif; color:var(--dim); min-height:17px; text-align:center; letter-spacing:.02em; }
+  /* the deck: a face-down pile, the one card turned over, and what's still to come */
+  .deal { display:flex; gap:10px; justify-content:center; align-items:center; min-height:0; }
+  .deal[hidden] { display:none; }
+  .pile, .turned { width:46px; height:62px; box-sizing:border-box; border-radius:7px; display:flex; align-items:center; justify-content:center; flex:none; }
+  .pile { border:1px solid #3a3540; background:repeating-linear-gradient(135deg,#1d1a22 0 5px,#16141a 5px 10px); color:var(--dim); font:12px system-ui, sans-serif; box-shadow:3px 3px 0 -1px #0c0b10, 3px 3px 0 0 #3a3540; }
+  .pile.empty { opacity:.25; box-shadow:none; }
+  .turned { border:1px solid var(--lamp); background:linear-gradient(160deg,#2a2218,#1a1510); color:#ffd89a; box-shadow:0 0 14px rgba(233,180,76,.28); transition:transform .18s; }
+  .turned.flip { transform:rotateY(80deg); }
+  .turned.none { border-color:#3a3540; background:none; box-shadow:none; color:var(--faint); }
+  .turned svg { width:30px; height:30px; overflow:visible; }
+  .tally { display:grid; grid-template-columns:auto auto; gap:2px 8px; font:12px/1.2 system-ui, sans-serif; color:var(--dim); }
+  .tally span { display:inline-flex; align-items:center; gap:3px; }
+  .tally .z { opacity:.3; }
+  .ways { display:flex; gap:8px; justify-content:center; }
+  button { background:var(--btn); color:var(--ink); border:1px solid var(--line); border-radius:999px; font:inherit; cursor:pointer; touch-action:manipulation; }
+  button:focus-visible { outline:2px solid var(--ink); }
+  button[hidden] { display:none; }
+  .ways button { min-height:44px; padding:8px 20px; font-size:16px; }
+  .ways button.ready { border-color:var(--lamp); color:var(--lamp); box-shadow:0 0 18px rgba(233,180,76,.25); }
+  .small { min-height:36px; min-width:44px; padding:5px 11px; font:12px/1 system-ui, sans-serif; color:var(--dim); }
+  .small[aria-expanded="true"] { border-color:var(--ink); color:var(--ink); }
+  /* Sideways phone: words and controls move to a column on the right, so the cave keeps its height. */
+  @media (orientation:landscape) and (max-height:520px) {
+    .wrap { grid-template-columns:minmax(0,1fr) 230px; grid-template-rows:auto auto minmax(0,1fr); grid-template-areas:"top top" "stage goal" "stage bar"; }
+    .goal { font-size:13px; padding:4px 10px 0 0; }
+    .bar { justify-content:center; padding:2px 10px calc(8px + var(--sab)) 0; }
+    .status { font-size:16px; }
+  }
+  .knobs { position:fixed; top:calc(46px + var(--sat)); right:8px; background:var(--btn); border:1px solid var(--line); border-radius:10px; padding:10px; display:grid; gap:6px; font:12px system-ui, sans-serif; width:250px; z-index:2; max-height:calc(100% - 70px - var(--sat) - var(--sab)); overflow:auto; box-sizing:border-box; }
+  .knobs[hidden] { display:none; }
+  .knobs label { display:grid; grid-template-columns:1fr 96px; gap:6px; align-items:center; min-height:30px; }
+  .knobs input { width:96px; }
+  .knobs p { margin:4px 0 0; color:var(--dim); font-size:11px; line-height:1.45; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>SHADOW COUNT v3 · <b id="where">cave 1</b> · <span id="snug">0 snug</span></span><span class="tr"><button class="small" id="restart">start over</button><button class="small" id="kt" aria-expanded="false">knobs</button></span></div>
+  <div class="goal" id="goal">Dig a cave from the deck. Each room you dig into gets the turned card, and wants as many ways out as the card has strokes.<br><span class="legend" id="legend"></span></div>
+  <div class="stage" id="stage"><canvas id="c" tabindex="0" aria-label="A dark cave and your lamp. Dig into new rooms; each one gets the next card from the deck and wants as many ways out as the card has strokes. Use every card and make one cave."></canvas></div>
+  <div class="bar">
+    <div class="status" id="status" aria-live="polite"></div>
+    <div class="sub" id="sub"></div>
+    <div class="deal" id="deal"><div class="pile" id="pile" aria-label="cards left in the deck"></div><div class="turned" id="turned" aria-live="polite"></div><div class="tally" id="tally" aria-label="cards still face down"></div></div>
+    <div class="ways"><button id="again" hidden>deal it again</button><button id="next">new deal</button></div>
+  </div>
+</div>
+<div class="knobs" id="knobs" hidden></div>
+<script>
+// ---- Tuning knobs ----
+const KNOBS = {
+  size: 6,       // rooms along each side of the cave's ground from cave 6 on (4 to 7)
+  cards: 12,     // cards in the deck from cave 6 on (6 to 20)
+  loops: 0,      // share of the extra tunnels the dealt cave has beyond one branching burrow (0 = a pure burrow; more = more ≈ and □, harder)
+  light: 1.5,    // how far the lamp shows shadows, in rooms (1.5 = the rooms around it, corners included)
+  tries: 8,      // caves made per deal; the one with the best mix of cards is kept
+  hints: 1       // 1 = the line under the cave gives teaching hints in the first caves
+};
+// ----------------------
+
+// ==CORE START== (pure logic, no page; the self-check runs this part in node)
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+// The ground: rooms numbered row by row; tunnels only between up/down/left/right neighbours, one per pair.
+function lattice(R, C) {
+  const edges = [], inc = Array.from({ length: R * C }, () => []), at = {};
+  for (let r = 0; r < R; r++) for (let c = 0; c < C; c++) {
+    const i = r * C + c;
+    if (c + 1 < C) { at[i + ',' + (i + 1)] = edges.length; edges.push([i, i + 1]); }
+    if (r + 1 < R) { at[i + ',' + (i + C)] = edges.length; edges.push([i, i + C]); }
+  }
+  edges.forEach(([a, b], e) => { inc[a].push(e); inc[b].push(e); });
+  return { R, C, N: R * C, edges, inc, edgeAt(a, b) { const k = a < b ? a + ',' + b : b + ',' + a; return k in at ? at[k] : -1; } };
+}
+const otherEnd = (L, e, i) => { const [a, b] = L.edges[e]; return a === i ? b : a; };
+// The shadows are ESP-card symbols, and a symbol's strokes are its count of ways out:
+// circle 1 (one line), cross 2 (two bars), waves 3 (three wavy lines), square 4 (four sides), star 5 (five lines).
+function strokesOf(v) { // each stroke in a -1..1 box: {circle:r} or {pts:[[x,y]...]}
+  if (v === 1) return [{ circle: 0.78 }];
+  if (v === 2) return [{ pts: [[0, -0.85], [0, 0.85]] }, { pts: [[-0.85, 0], [0.85, 0]] }];
+  if (v === 3) return [-0.55, 0, 0.55].map(x => { const pts = []; for (let k = 0; k <= 16; k++) { const y = -0.85 + 1.7 * k / 16; pts.push([x + 0.17 * Math.sin(k / 16 * Math.PI * 3), y]); } return { pts }; });
+  if (v === 4) { const s = 0.72, c = [[-s, -s], [s, -s], [s, s], [-s, s]]; return c.map((p, k) => ({ pts: [p, c[(k + 1) % 4]] })); }
+  if (v === 5) { const p = [0, 2, 4, 1, 3].map(k => { const a = (-90 + k * 72) * Math.PI / 180; return [Math.cos(a) * 0.88, Math.sin(a) * 0.88 + 0.06]; }); return p.map((q, k) => ({ pts: [q, p[(k + 1) % 5]] })); }
+  return [];
+}
+function degrees(L, on) { const d = new Array(L.N).fill(0); L.edges.forEach(([a, b], e) => { if (on[e]) { d[a]++; d[b]++; } }); return d; }
+// Checks a cave by the rules only, never against a stored answer, so any valid cave counts.
+// card[i] = the card in room i (0 = solid ground, not dug yet). left = cards still in the deck (the turned one included).
+function check(L, card, on, left) {
+  const d = degrees(L, on), state = []; let ok = true, lit = 0, rooms = 0;
+  const parent = Array.from({ length: L.N }, (_, i) => i), f = x => { while (parent[x] !== x) x = parent[x] = parent[parent[x]]; return x; };
+  L.edges.forEach(([a, b], e) => { if (on[e]) { const x = f(a), y = f(b); if (x !== y) parent[x] = y; } });
+  const ids = parent.map((_, i) => f(i)), pocketSet = new Set();
+  for (let i = 0; i < L.N; i++) {
+    if (!card[i]) { state.push('ground'); continue; }
+    rooms++; pocketSet.add(ids[i]);
+    const s = d[i] > card[i] ? 'over' : d[i] === card[i] ? 'ok' : 'under';
+    if (s === 'ok') lit++; else ok = false;
+    state.push(s);
+  }
+  const pieces = pocketSet.size;
+  return { solved: ok && left === 0 && pieces === 1 && rooms > 0, roomsOk: ok, lit, rooms, pieces, ids, deg: d, state };
+}
+// Counts the ways to finish a set of rooms whose cards are all known (up to cap): tries tunnels in turn
+// and fills in forced ones. G is any graph {N, edges, inc}; want[i] = exact ways out for room i.
+function countWays(G, want, cap, budget) {
+  const N = G.N, E = G.edges.length, deg = new Array(N).fill(0), und = G.inc.map(x => x.length);
+  for (let i = 0; i < N; i++) if (want[i] > und[i]) return { count: 0, nodes: 0, done: true };
+  const val = new Int8Array(E).fill(-1), trail = [];
+  let count = 0, nodes = 0;
+  function set(e, v) { val[e] = v; trail.push(e); const [a, b] = G.edges[e]; und[a]--; und[b]--; if (v) { deg[a]++; deg[b]++; } }
+  function undoTo(t) { while (trail.length > t) { const e = trail.pop(), [a, b] = G.edges[e]; if (val[e]) { deg[a]--; deg[b]--; } und[a]++; und[b]++; val[e] = -1; } }
+  const roomOk = i => deg[i] <= want[i] && deg[i] + und[i] >= want[i];
+  function connectedPossible() {
+    if (!N) return true;
+    const seen = new Uint8Array(N), st = [0]; seen[0] = 1; let k = 1;
+    while (st.length) { const x = st.pop(); for (const e of G.inc[x]) if (val[e] !== 0) { const [a, b] = G.edges[e], y = a === x ? b : a; if (!seen[y]) { seen[y] = 1; k++; st.push(y); } } }
+    return k === N;
+  }
+  function propagate() {
+    let changed = true, zero = false;
+    while (changed) {
+      changed = false;
+      for (let i = 0; i < N; i++) {
+        if (!roomOk(i)) return false;
+        if (!und[i]) continue;
+        let v = -1; if (deg[i] === want[i]) v = 0; else if (deg[i] + und[i] === want[i]) v = 1;
+        if (v < 0) continue;
+        for (const e of G.inc[i]) if (val[e] < 0) { set(e, v); if (!v) zero = true; const [a, b] = G.edges[e]; if (!roomOk(a) || !roomOk(b)) return false; }
+        changed = true;
+      }
+    }
+    return zero ? connectedPossible() : true;
+  }
+  function rec() {
+    if (count >= cap || nodes > budget) return;
+    nodes++;
+    const t = trail.length;
+    if (!propagate()) { undoTo(t); return; }
+    let e = -1; for (let j = 0; j < E; j++) if (val[j] < 0) { e = j; break; }
+    if (e < 0) { if (connectedPossible()) count++; undoTo(t); return; }
+    for (const v of [1, 0]) {
+      const t2 = trail.length; set(e, v);
+      const [a, b] = G.edges[e];
+      if (roomOk(a) && roomOk(b) && (v || connectedPossible())) rec();
+      undoTo(t2);
+      if (count >= cap || nodes > budget) break;
+    }
+    undoTo(t);
+  }
+  if (connectedPossible()) rec();
+  return { count, nodes, done: nodes <= budget };
+}
+// Only the rooms you've dug, and the tunnels that could run between them.
+function dugGraph(L, card) {
+  const rooms = [], idx = new Map();
+  for (let i = 0; i < L.N; i++) if (card[i]) { idx.set(i, rooms.length); rooms.push(i); }
+  const edges = [], inc = rooms.map(() => []);
+  L.edges.forEach(([a, b]) => { if (idx.has(a) && idx.has(b)) { const e = edges.length; edges.push([idx.get(a), idx.get(b)]); inc[idx.get(a)].push(e); inc[idx.get(b)].push(e); } });
+  return { G: { N: rooms.length, edges, inc }, rooms };
+}
+// Is this deal dead? Only said when it's certain, never as a guess:
+//  - a room can't reach its count any more (its dug neighbours that could join it, plus the ground beside it
+//    that the cards left could still open), or
+//  - every card is down and no set of tunnels lights every room as one cave.
+// A circle never joins a circle: two circles joined are a pocket of two, shut off from everything else.
+function deadReason(L, card, left) {
+  for (let i = 0; i < L.N; i++) if (card[i]) {
+    let can = 0, ground = 0;
+    for (const e of L.inc[i]) { const j = otherEnd(L, e, i); if (card[j]) { if (!(card[i] === 1 && card[j] === 1)) can++; } else ground++; }
+    if (card[i] > can + Math.min(ground, left)) return { room: i, why: 'room', sides: L.inc[i].length };
+  }
+  if (left > 0) return null;
+  const { G, rooms } = dugGraph(L, card);
+  const s = countWays(G, rooms.map(i => card[i]), 1, 400000);
+  return s.count > 0 || !s.done ? null : { room: -1, why: 'cave' };
+}
+function shuffle(a, rnd) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+// A deal, made from a real cave so it can always be won:
+//  1. grow a patch of n rooms out from the middle of the ground,
+//  2. join them with one branching burrow (plus a few loops if the loops knob is up),
+//  3. walk that cave from the lamp's room, opening one new room at a time along its tunnels;
+//     each room's card goes on the deck in that order.
+// Lay every card in the room it came from and the deal is won. You never see that order, only one card at a time,
+// and you can lay each card anywhere you can dig, so most of your caves will be your own shape.
+function makeDeal(seed, R, C, n, K) {
+  const L = lattice(R, C), rnd = mulberry32(seed);
+  n = Math.max(3, Math.min(L.N - 1, n | 0));
+  let best = null;
+  for (let t = 0; t < Math.max(1, K.tries | 0); t++) {
+    const mids = [Math.floor((R - 1) / 2) * C + Math.floor((C - 1) / 2), Math.floor(R / 2) * C + Math.floor(C / 2)];
+    const start = mids[Math.floor(rnd() * 2)], inR = new Uint8Array(L.N), rooms = [start]; inR[start] = 1;
+    while (rooms.length < n) {
+      const f = []; for (const x of rooms) for (const e of L.inc[x]) { const y = otherEnd(L, e, x); if (!inR[y]) f.push(y); }
+      const y = f[Math.floor(rnd() * f.length)]; inR[y] = 1; rooms.push(y);
+    }
+    const es = shuffle(L.edges.map((_, e) => e).filter(e => inR[L.edges[e][0]] && inR[L.edges[e][1]]), rnd);
+    const par = Array.from({ length: L.N }, (_, i) => i), f = x => { while (par[x] !== x) x = par[x] = par[par[x]]; return x; };
+    const on = new Array(L.edges.length).fill(0), rest = [];
+    for (const e of es) { const [a, b] = L.edges[e], x = f(a), y = f(b); if (x !== y) { par[x] = y; on[e] = 1; } else rest.push(e); }
+    const nl = Math.round(Math.max(0, Math.min(1, +K.loops || 0)) * rest.length); for (let k = 0; k < nl; k++) on[rest[k]] = 1;
+    const sh = degrees(L, on), seen = new Uint8Array(L.N), order = [start]; seen[start] = 1;
+    while (order.length < n) {
+      const fr = []; for (const x of order) for (const e of L.inc[x]) if (on[e]) { const y = otherEnd(L, e, x); if (!seen[y]) fr.push(y); }
+      const y = fr[Math.floor(rnd() * fr.length)]; seen[y] = 1; order.push(y);
+    }
+    const deck = order.map(i => sh[i]), hard = deck.filter(v => v >= 3).length, sq = deck.filter(v => v === 4).length;
+    // a good mix: about a third waves and squares, a square in the bigger deals, and not a circle to start
+    const score = Math.abs(hard - n * 0.3) + (n >= 10 && !sq ? 2 : 0) + (deck[0] === 1 ? 1.5 : 0);
+    if (!best || score < best.score) best = { L, deck, start, answer: on, order, score, seed };
+  }
+  return best;
+}
+// The first three deals are set by hand and teach by playing.
+const TEACH = [
+  { R: 3, C: 3, links: [[4, 3], [4, 5]], order: [4, 3, 5] },                                    // + then two ○: dig twice from the +
+  { R: 3, C: 3, links: [[3, 4], [4, 1], [4, 5], [5, 8], [3, 0]], order: [3, 4, 1, 0, 5, 8] },     // a ≈ needs three sides: not a corner
+  { R: 4, C: 4, links: [[5, 1], [5, 4], [5, 6], [5, 9], [6, 7], [9, 13]], order: [5, 6, 1, 9, 7, 4, 13] } // a □, and the lamp's small light
+];
+function teachDeal(k) {
+  const t = TEACH[k], L = lattice(t.R, t.C), on = new Array(L.edges.length).fill(0);
+  t.links.forEach(([a, b]) => on[L.edgeAt(a, b)] = 1);
+  const sh = degrees(L, on);
+  return { L, deck: t.order.map(i => sh[i]), start: t.order[0], answer: on, order: t.order.slice(), seed: -1 - k };
+}
+// Cave n (from 0): three teaching deals, then 5 by 5 ground with 10 cards, then the bigger deals.
+function caveSpec(n, K) {
+  if (n < TEACH.length) return { teach: n };
+  if (n < 5) return { R: 5, C: 5, cards: 10 };
+  const s = Math.max(4, Math.min(7, K.size | 0));
+  return { R: s, C: s, cards: Math.max(4, Math.min(s * s - 1, K.cards | 0)) };
+}
+function makeCave(n, seed, K) {
+  const sp = caveSpec(n, K);
+  return sp.teach !== undefined ? teachDeal(sp.teach) : makeDeal(seed, sp.R, sp.C, sp.cards, K);
+}
+// ==CORE END==
+
+// ---------- state ----------
+const STORE = 'r3-shadow-count-v3';
+let saved = { snug: 0, cave: 0, cur: null };
+try { const s = JSON.parse(localStorage.getItem(STORE) || 'null'); if (s && typeof s === 'object') saved = Object.assign(saved, s); } catch (e) {}
+function save() { try { localStorage.setItem(STORE, JSON.stringify(saved)); } catch (e) {} }
+const knobSig = () => [KNOBS.size, KNOBS.cards, KNOBS.loops, KNOBS.tries].join('/');
+
+let pz = null, L = null, card = [], on = [], laid = [], lamp = 0, result = null, dead = null, caveNo = 0;
+let solvedAt = 0, counted = false, lastRoom = 0, everDug = false, finishLine = '', msg = '', msgUntil = 0, walked = false;
+let glowV = [], overV = [], waveDelay = [], wob = [], seenV = [];
+let motes = [], lampX = 0, lampY = 0, lampTrail = [];
+
+const left = () => pz.deck.length - laid.length;           // cards not laid yet (the turned one included)
+const turnedCard = () => left() > 0 ? pz.deck[laid.length] : 0;
+function reach() { // rooms your lamp can walk to through tunnels, with the way back
+  const dist = new Array(L.N).fill(-1), from = new Array(L.N).fill(-1), q = [lamp]; dist[lamp] = 0;
+  while (q.length) { const x = q.shift(); for (const e of L.inc[x]) if (on[e]) { const y = otherEnd(L, e, x); if (dist[y] < 0) { dist[y] = dist[x] + 1; from[y] = x; q.push(y); } } }
+  return { dist, from };
+}
+
+function deal(n, seed, restore) {
+  caveNo = n;
+  pz = makeCave(n, seed, KNOBS); L = pz.L;
+  card = new Array(L.N).fill(0); on = new Array(L.edges.length).fill(0);
+  laid = [pz.start]; card[pz.start] = pz.deck[0]; lamp = pz.start;
+  counted = false; solvedAt = 0; everDug = false; walked = false; msg = '';
+  if (restore) {
+    const ls = Array.isArray(restore.laid) ? restore.laid : [];
+    if (ls[0] === pz.start) for (let k = 1; k < ls.length && k < pz.deck.length; k++) { const q = ls[k]; if (q >= 0 && q < L.N && !card[q]) { card[q] = pz.deck[k]; laid.push(q); } else break; }
+    (restore.on || []).forEach(e => { if (e >= 0 && e < on.length && card[L.edges[e][0]] && card[L.edges[e][1]]) on[e] = 1; });
+    if (restore.lamp >= 0 && restore.lamp < L.N && card[restore.lamp]) lamp = restore.lamp;
+    counted = !!restore.counted; everDug = laid.length > 1; walked = !!restore.walked;
+  }
+  const rnd = mulberry32((pz.seed >>> 0) ^ 0x9e3779b9);
+  wob = Array.from({ length: L.N }, () => [0, 1, 2, 3].map(() => 0.75 + rnd() * 0.5));
+  glowV = new Array(L.N).fill(0); overV = new Array(L.N).fill(0); waveDelay = new Array(L.N).fill(0); seenV = new Array(L.N).fill(0);
+  cursorShown = false; motes = []; lampTrail = [];
+  layoutDirty = true;
+  if (typeof layout === 'function' && stage) { layout(); const [x, y] = centre(lamp); lampX = x; lampY = y; }
+  dead = deadReason(L, card, left());
+  update(false);
+  if (result.solved) { solvedAt = performance.now() - 6000; finishLine = pickLine(); } // a restored finished cave shows calm and lit, no wave
+  renderDeal(false);
+}
+function nextCave() {
+  const n = result && result.solved ? caveNo + 1 : caveNo < TEACH.length ? caveNo + 1 : caveNo; // a new deal of the same kind, unless this one is snug
+  saved.cave = Math.max(saved.cave | 0, n);
+  deal(n, (Math.random() * 4294967296) >>> 0);
+}
+function remember() {
+  saved.cur = { n: caveNo, seed: pz.seed, sig: knobSig(), laid: laid.slice(), on: on.map((v, e) => v ? e : -1).filter(e => e >= 0), lamp, counted, walked };
+  save();
+}
+const LINES = ['Snug. Every room lamplit, all one cave.', 'Snug. The whole deck, dug into one warm burrow.', 'Snug. Somewhere to stay a while.', 'Snug. Close walls, a small light in every room.', 'Snug. The dark all round, and you inside it.'];
+function pickLine() { return LINES[(caveNo + (saved.snug | 0)) % LINES.length]; }
+
+function update(changed, cardsChanged) {
+  const was = result && result.solved;
+  if (cardsChanged) dead = deadReason(L, card, left());
+  result = check(L, card, on, left());
+  if (result.solved) dead = null;
+  if (result.solved && !was && changed) {
+    solvedAt = performance.now(); finishLine = pickLine();
+    // the warmth spreads out along your tunnels from the room your lamp is in
+    const dist = new Array(L.N).fill(-1), q = [lamp]; dist[lamp] = 0;
+    while (q.length) { const x = q.shift(); for (const e of L.inc[x]) if (on[e]) { const y = otherEnd(L, e, x); if (dist[y] < 0) { dist[y] = dist[x] + 1; q.push(y); } } }
+    waveDelay = dist.map(d => Math.max(0, d) * 120);
+    if (!counted) { counted = true; saved.snug = (saved.snug | 0) + 1; }
+    saved.cave = Math.max(saved.cave | 0, caveNo + 1);
+  }
+  if (!result.solved) solvedAt = 0;
+  remember(); renderUi();
+}
+
+// ---------- moving the lamp, digging, filling ----------
+function say(s) { msg = s; msgUntil = performance.now() + 2600; renderUi(); }
+function moveLamp(to) { // the lamp walks the tunnels to a room it can reach
+  if (to === lamp) return true;
+  const { dist, from } = reach();
+  if (dist[to] < 0) return false;
+  const path = []; for (let x = to; x >= 0 && x !== lamp; x = from[x]) path.unshift(x);
+  lampTrail = lampTrail.concat(path); lamp = to; walked = true; return true;
+}
+// Dig from a room you can reach into solid ground: the turned card is laid there and the lamp goes in.
+function digInto(q, fromRoom) {
+  if (q < 0 || card[q]) return false;
+  if (!left()) { say('No cards left. The rest is solid ground.'); return false; }
+  const { dist } = reach();
+  let p = -1;
+  for (const e of L.inc[q]) { const j = otherEnd(L, e, q); if (card[j] && dist[j] >= 0 && (p < 0 || j === fromRoom || (p !== fromRoom && dist[j] < dist[p]))) p = j; }
+  if (p < 0) { say('Dig from a room your lamp can reach.'); return false; }
+  moveLamp(p);
+  on[L.edgeAt(p, q)] = 1; card[q] = pz.deck[laid.length]; laid.push(q);
+  lampTrail.push(q); lamp = q; everDug = true; lastRoom = q;
+  update(true, true); renderDeal(true); return true;
+}
+// Dig or fill a tunnel between two rooms you've already dug (mode: undefined = flip, 1 = only dig, 0 = only fill)
+function setTunnel(e, mode) {
+  if (e < 0) return false;
+  const [a, b] = L.edges[e];
+  if (!card[a] || !card[b]) return false;
+  const v = mode === undefined ? 1 - on[e] : mode;
+  if (on[e] === v) return false;
+  const { dist } = reach();
+  if (dist[a] < 0 && dist[b] < 0) { say('Your lamp can’t reach there. Dig a way back first.'); return false; }
+  if (lamp !== a && lamp !== b) moveLamp(dist[a] >= 0 && (dist[b] < 0 || dist[a] <= dist[b]) ? a : b);
+  on[e] = v; everDug = true; lastRoom = lamp; update(true, false); return true;
+}
+function tapEdge(e, tappedRoom) {
+  const [a, b] = L.edges[e];
+  if (card[a] && card[b]) return setTunnel(e);
+  if (card[a] || card[b]) return digInto(card[a] ? b : a, card[a] ? a : b);
+  if (tappedRoom >= 0) return tapRoom(tappedRoom);
+  say('Dig from a room your lamp can reach.'); return false;
+}
+function tapRoom(i) {
+  if (i < 0) return false;
+  if (card[i]) {
+    if (moveLamp(i)) { renderUi(); return true; }
+    say('That room is cut off. Dig a tunnel back to it.'); return false;
+  }
+  return digInto(i);
+}
+
+// ---------- the words and cards around the cave ----------
+const $ = id => document.getElementById(id);
+const statusEl = $('status'), subEl = $('sub'), dealEl = $('deal'), pileEl = $('pile'), turnedEl = $('turned'), tallyEl = $('tally'), nextBtn = $('next'), againBtn = $('again');
+function svgPath(v) {
+  return strokesOf(v).map(s => s.circle ? '<circle cx="0" cy="0" r="' + s.circle + '"/>' : '<polyline points="' + s.pts.map(p => p[0].toFixed(3) + ',' + p[1].toFixed(3)).join(' ') + '"/>').join('');
+}
+function ic(v) { return '<svg class="ic" viewBox="-1.1 -1.1 2.2 2.2" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width=".2" stroke-linecap="round" stroke-linejoin="round">' + svgPath(v) + '</g></svg>'; }
+$('legend').innerHTML = [1, 2, 3, 4].map(v => '<span>' + ic(v) + ' ' + v + '</span>').join('');
+const NAME = ['', 'circle', 'cross', 'waves', 'square', 'star'], WORD = ['no', 'one', 'two', 'three', 'four', 'five'];
+function renderDeal(flip) {
+  const v = turnedCard(), down = Math.max(0, left() - 1);
+  pileEl.textContent = down ? String(down) : '';
+  pileEl.classList.toggle('empty', !down);
+  pileEl.setAttribute('aria-label', down + ' cards face down');
+  const html = v ? '<svg viewBox="-1.1 -1.1 2.2 2.2" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width=".17" stroke-linecap="round" stroke-linejoin="round">' + svgPath(v) + '</g></svg>' : '';
+  turnedEl.classList.toggle('none', !v);
+  turnedEl.setAttribute('aria-label', v ? 'turned card: ' + NAME[v] + ', ' + v + ' ways out' : 'no cards left');
+  const put = () => { turnedEl.innerHTML = html; turnedEl.classList.remove('flip'); };
+  if (flip && v) { turnedEl.classList.add('flip'); setTimeout(put, 140); } else put();
+  // what's still face down (not the turned card), so you can plan for it
+  const n = [0, 0, 0, 0, 0, 0]; for (let k = laid.length + 1; k < pz.deck.length; k++) n[pz.deck[k]]++;
+  tallyEl.innerHTML = [1, 2, 3, 4].map(s => '<span class="' + (n[s] ? '' : 'z') + '">' + ic(s) + '×' + n[s] + '</span>').join('');
+}
+function renderUi() {
+  $('where').textContent = caveNo < TEACH.length ? 'first caves ' + (caveNo + 1) + ' of ' + TEACH.length : 'cave ' + (caveNo + 1);
+  $('snug').textContent = (saved.snug | 0) + ' snug';
+  nextBtn.textContent = result.solved ? 'next cave' : 'new deal';
+  nextBtn.classList.toggle('ready', result.solved || !!dead);
+  againBtn.hidden = !dead;
+  const over = result.state.indexOf('over') >= 0, lf = left(), v = turnedCard(), now = performance.now();
+  let s, sub = result.lit + ' of ' + result.rooms + ' rooms lit' + (lf ? ' · ' + lf + ' card' + (lf > 1 ? 's' : '') + ' to lay' : '');
+  if (result.solved) { s = finishLine; sub = 'Tap “next cave” when you’re ready.'; }
+  else if (dead) {
+    s = 'Dead deal.';
+    const want = card[dead.room], ways = n => WORD[n] + (n === 1 ? ' way' : ' ways');
+    sub = dead.why === 'room' ? 'The ' + ic(want) + ' there can’t get ' + ways(want) + ' out any more' + (dead.sides < want ? ' (that room has only ' + WORD[dead.sides] + ' sides).' : '.') : 'No set of tunnels lights every room as one cave.';
+    sub += ' Deal it again, or a new deal.';
+  }
+  else if (msg && now < msgUntil) { s = msg; }
+  else if (over) { s = 'A room has too many ways out.'; sub = 'Tap a tunnel to fill it back in.'; }
+  else if (KNOBS.hints && caveNo === 0 && !everDug) { s = 'Tap a room beside your lamp to dig into it.'; sub = 'The turned card goes in the room you dig into.'; }
+  else if (KNOBS.hints && caveNo === 0 && lf) { s = ic(1) + ' wants one way out. ' + ic(2) + ' wants two.'; sub = 'Dig from the room that still wants more.'; }
+  else if (KNOBS.hints && caveNo === 1 && laid.length < 3) { s = ic(3) + ' wants three ways out.'; sub = 'A corner room has only two sides.'; }
+  else if (KNOBS.hints && caveNo === 2 && lf && laid.length <= 2) { s = ic(4) + ' wants four ways out.'; sub = 'Your lamp only shows the rooms around it.'; }
+  else if (KNOBS.hints && caveNo === 2 && lf && laid.length <= 5) { s = 'Lay the ' + ic(v) + ': dig into new ground.'; sub = 'Far rooms keep a small ember once they’re right. Tap one to carry your lamp there.'; }
+  else if (lf) { s = 'Lay the ' + ic(v) + ': dig into new ground.'; }
+  else if (result.roomsOk && result.pieces > 1) { s = 'Every room is lit, but the cave is in ' + result.pieces + ' pockets.'; sub = 'Join them into one cave.'; }
+  else { s = 'Every card is down.'; sub = 'Dig or fill tunnels until every room is lit · ' + result.lit + ' of ' + result.rooms; }
+  if (statusEl.innerHTML !== s) statusEl.innerHTML = s;
+  if (subEl.innerHTML !== sub) subEl.innerHTML = sub;
+}
+
+// ---------- drawing ----------
+const stage = $('stage'), cv = $('c'), ctx = cv.getContext('2d');
+let W = 0, H = 0, DPR = 1, cell = 60, ox = 0, oy = 0, layoutDirty = true, hoverEdge = -1, cursorShown = false;
+function layout() {
+  const r = stage.getBoundingClientRect(); // sized from the box around the canvas, never from the canvas itself
+  W = Math.max(1, r.width); H = Math.max(1, r.height); DPR = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+  const pad = 10;
+  cell = Math.max(10, Math.min(120, (W - 2 * pad) / L.C, (H - 2 * pad) / L.R));
+  ox = (W - cell * L.C) / 2; oy = (H - cell * L.R) / 2;
+  layoutDirty = false;
+}
+const RW = 0.72; // a room's width as a share of its cell; the short gap between is where tunnels run (close tunnels)
+const centre = i => [ox + (i % L.C + 0.5) * cell, oy + (Math.floor(i / L.C) + 0.5) * cell];
+function chamber(cx, cy, s, w) { // a rounded room with slightly uneven corners, dug rather than built
+  const h = s / 2, k = s * 0.3;
+  ctx.beginPath();
+  ctx.moveTo(cx - h + k * w[0], cy - h);
+  ctx.lineTo(cx + h - k * w[1], cy - h); ctx.quadraticCurveTo(cx + h, cy - h, cx + h, cy - h + k * w[1]);
+  ctx.lineTo(cx + h, cy + h - k * w[2]); ctx.quadraticCurveTo(cx + h, cy + h, cx + h - k * w[2], cy + h);
+  ctx.lineTo(cx - h + k * w[3], cy + h); ctx.quadraticCurveTo(cx - h, cy + h, cx - h, cy + h - k * w[3]);
+  ctx.lineTo(cx - h, cy - h + k * w[0]); ctx.quadraticCurveTo(cx - h, cy - h, cx - h + k * w[0], cy - h);
+  ctx.closePath();
+}
+function strokePath(st, cx, cy, r) {
+  ctx.beginPath();
+  if (st.circle) { ctx.arc(cx, cy, st.circle * r, 0, Math.PI * 2); return; }
+  st.pts.forEach(([x, y], k) => k ? ctx.lineTo(cx + x * r, cy + y * r) : ctx.moveTo(cx + x * r, cy + y * r));
+}
+// A symbol: each stroke is a shadow until a tunnel reaches the room; then strokes light one by one.
+function drawSymbol(v, cx, cy, r, litN, over, warm, now) {
+  const sts = strokesOf(v), lw = Math.max(2, r * 0.17);
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  sts.forEach((st, k) => {
+    ctx.save();
+    if (k < litN) {
+      const fl = 0.9 + 0.1 * Math.sin(now / 330 + k * 1.7 + cx);
+      ctx.shadowColor = over ? 'rgba(143,163,179,.55)' : 'rgba(255,180,80,' + (0.65 * fl) + ')'; ctx.shadowBlur = r * 0.5;
+      ctx.strokeStyle = over ? 'rgba(176,196,210,.85)' : 'rgba(255,' + Math.round(190 + 30 * warm) + ',' + Math.round(105 + 40 * warm) + ',' + (0.85 + 0.15 * fl) + ')';
+    } else {
+      ctx.shadowColor = 'rgba(0,0,0,.95)'; ctx.shadowBlur = r * 0.25; ctx.shadowOffsetY = r * 0.06;
+      ctx.strokeStyle = 'rgba(4,3,6,.8)';
+    }
+    ctx.lineWidth = lw; strokePath(st, cx, cy, r); ctx.stroke(); ctx.restore();
+  });
+  if (over > 0) { // a cold tick for each way out too many
+    ctx.strokeStyle = 'rgba(176,196,210,.85)'; ctx.lineWidth = Math.max(1.5, r * 0.1);
+    for (let k = 0; k < over; k++) { const x = cx + r * 1.12, y = cy - r * 0.9 + k * r * 0.32; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + r * 0.2, y); ctx.stroke(); }
+  }
+}
+function draw(now) {
+  if (layoutDirty) { layout(); const [x, y] = centre(lamp); if (!lampTrail.length) { lampX = x; lampY = y; } }
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  ctx.fillStyle = '#0c0b10'; ctx.fillRect(0, 0, W, H);
+  const solved = result.solved, t = solved ? now - solvedAt : 0;
+  // the lamp walks the tunnels, one room at a time
+  if (lampTrail.length) {
+    const [tx, ty] = centre(lampTrail[0]), dx = tx - lampX, dy = ty - lampY, d = Math.hypot(dx, dy), step = cell * 0.16;
+    if (d <= step) { lampX = tx; lampY = ty; lampTrail.shift(); } else { lampX += dx / d * step; lampY += dy / d * step; }
+  } else { const [x, y] = centre(lamp); lampX += (x - lampX) * 0.3; lampY += (y - lampY) * 0.3; }
+  const flick = 0.93 + 0.07 * Math.sin(now / 170) * Math.sin(now / 293 + 1);
+  // how far the lamp shows shadows: its own small pool; a snug cave's own lamps light the rest, dimly
+  const LR = Math.max(0.3, +KNOBS.light || 1.5), reachAll = solved ? Math.min(1, t / 1600) : 0;
+  const vis = i => {
+    const [cx, cy] = centre(i), d = Math.hypot(cx - lampX, cy - lampY) / cell;
+    const v = Math.max(0, Math.min(1, (LR + 0.3 - d) / 0.55));
+    return Math.max(v, reachAll * 0.8);
+  };
+  // the cave's ground: a faint edge so you can feel how much room there is
+  ctx.strokeStyle = 'rgba(236,230,218,.07)'; ctx.lineWidth = 1; ctx.setLineDash([2, 6]);
+  ctx.strokeRect(ox + 2, oy + 2, cell * L.C - 4, cell * L.R - 4); ctx.setLineDash([]);
+  // the lamp's pool of light
+  const pool = ctx.createRadialGradient(lampX, lampY, cell * 0.1, lampX, lampY, cell * (LR + 0.9));
+  pool.addColorStop(0, 'rgba(233,170,80,' + (0.17 * flick) + ')'); pool.addColorStop(0.55, 'rgba(160,100,50,' + (0.06 * flick) + ')'); pool.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = pool; ctx.fillRect(0, 0, W, H);
+  const half = cell * RW / 2, { dist } = reach(), lf = left();
+  const wave = i => solved ? Math.max(0, Math.min(1, (t - waveDelay[i]) / 700)) : 0;
+  const bloom = i => { if (!solved) return 0; const k = (t - waveDelay[i]) / 1000; return k < 0 ? 0 : Math.exp(-k * 1.4) * Math.min(1, k * 4); };
+  for (let i = 0; i < L.N; i++) seenV[i] = vis(i);
+  // tunnels: dug earth between rooms, dim in the dark, warm where both ends are lit
+  const tw = cell * 0.2;
+  L.edges.forEach(([a, b], e) => {
+    const [ax, ay] = centre(a), [bx, by] = centre(b), sv = Math.max(seenV[a], seenV[b]);
+    if (on[e]) {
+      ctx.save(); ctx.lineCap = 'round';
+      ctx.strokeStyle = '#050407'; ctx.lineWidth = tw + 4; ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke();
+      const g = Math.round(22 + 26 * sv); ctx.strokeStyle = 'rgb(' + (g + 6) + ',' + g + ',' + (g - 2) + ')'; ctx.lineWidth = tw; ctx.stroke();
+      const lit = (result.state[a] === 'ok' && result.state[b] === 'ok') ? 0.5 : 0, lift = Math.max(wave(a), wave(b)), bl = Math.max(bloom(a), bloom(b));
+      const k = Math.min(1, lit * (0.3 + 0.7 * sv) + 0.5 * lift + 0.4 * bl);
+      if (k > 0.01) { ctx.shadowColor = 'rgba(255,170,70,' + (0.7 * k) + ')'; ctx.shadowBlur = cell * 0.2; ctx.strokeStyle = 'rgba(233,165,80,' + (0.15 + 0.45 * k) + ')'; ctx.lineWidth = tw * 0.36; ctx.stroke(); }
+      ctx.restore();
+    } else if (!solved && sv > 0.05 && (card[a] || card[b]) && (card[a] && card[b] ? true : lf > 0)) {
+      const mx = (ax + bx) / 2, my = (ay + by) / 2;
+      ctx.fillStyle = 'rgba(236,230,218,' + ((e === hoverEdge ? 0.55 : 0.14) * sv) + ')';
+      ctx.beginPath(); ctx.arc(mx, my, e === hoverEdge ? 3 : 1.7, 0, Math.PI * 2); ctx.fill();
+    }
+  });
+  // first cave: a soft pulse where the first tunnel can go
+  if (caveNo === 0 && !everDug && KNOBS.hints) {
+    const [ax, ay] = centre(pz.start), [bx, by] = centre(pz.start - 1), p = 0.5 + 0.5 * Math.sin(now / 380);
+    ctx.strokeStyle = 'rgba(233,180,76,' + (0.25 + 0.45 * p) + ')'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc((ax + bx) / 2, (ay + by) / 2, cell * (0.1 + 0.05 * p), 0, Math.PI * 2); ctx.stroke();
+  }
+  // rooms
+  for (let i = 0; i < L.N; i++) {
+    const [cx, cy] = centre(i), s = 2 * half, sv = seenV[i];
+    if (!card[i]) {
+      // solid ground: shows only near the lamp; where you could dig next, a faint warm dashed outline
+      if (sv < 0.03 || solved) continue;
+      let open = false; if (lf) for (const e of L.inc[i]) { const j = otherEnd(L, e, i); if (card[j] && dist[j] >= 0) { open = true; break; } }
+      ctx.setLineDash([3, 5]); ctx.lineWidth = 1;
+      ctx.strokeStyle = open ? 'rgba(233,180,76,' + ((0.22 + 0.12 * Math.sin(now / 500 + i)) * sv) + ')' : 'rgba(236,230,218,' + (0.06 * sv) + ')';
+      chamber(cx, cy, s - 4, wob[i]); ctx.stroke(); ctx.setLineDash([]);
+      continue;
+    }
+    const st = result.state[i], v = card[i], d = result.deg[i];
+    glowV[i] += ((st === 'ok' ? 1 : 0) - glowV[i]) * 0.1;
+    overV[i] += ((st === 'over' ? 1 : 0) - overV[i]) * 0.15;
+    const gv = glowV[i], wv = wave(i), bl = bloom(i), fl = 0.92 + 0.08 * Math.sin(now / 260 + i * 2.3) * Math.sin(now / 410 + i), cold = overV[i];
+    // floor: near-black earth; only the lamp's pool and a lit room's own small lamp warm it
+    ctx.save();
+    const warmth = (0.55 * gv * sv + 0.3 * wv + 0.4 * bl) * fl;
+    if (warmth > 0.02) { ctx.shadowColor = 'rgba(255,150,60,' + (0.45 * warmth) + ')'; ctx.shadowBlur = cell * 0.25; }
+    chamber(cx, cy, s, wob[i]);
+    const k = warmth, base = 0.35 + 0.65 * sv;
+    const fg = ctx.createRadialGradient(cx, cy - s * 0.05, s * 0.05, cx, cy, s * 0.75);
+    fg.addColorStop(0, 'rgb(' + Math.round((24 + 18 * sv) * base + 55 * k - 4 * cold) + ',' + Math.round((21 + 14 * sv) * base + 32 * k + 4 * cold) + ',' + Math.round((26 + 6 * sv) * base + 6 * k + 12 * cold) + ')');
+    fg.addColorStop(1, 'rgb(' + Math.round(14 + 8 * sv + 18 * k) + ',' + Math.round(13 + 6 * sv + 10 * k) + ',' + Math.round(17 + 4 * sv + 2 * k + 6 * cold) + ')');
+    ctx.fillStyle = fg; ctx.fill(); ctx.restore();
+    ctx.lineWidth = 1; ctx.strokeStyle = cold > 0.05 ? 'rgba(143,163,179,' + (0.15 + 0.4 * cold) + ')' : 'rgba(236,215,170,' + (0.05 + 0.12 * sv + 0.2 * gv * sv) + ')';
+    chamber(cx, cy, s - 1, wob[i]); ctx.stroke();
+    // tunnel mouths: a dark notch on each side a tunnel comes in
+    for (const e of L.inc[i]) if (on[e]) {
+      const j = otherEnd(L, e, i), [jx, jy] = centre(j), dx = Math.sign(jx - cx), dy = Math.sign(jy - cy);
+      ctx.fillStyle = 'rgba(4,3,6,.6)'; ctx.beginPath(); ctx.ellipse(cx + dx * (half - 2), cy + dy * (half - 2), dx ? 3 : tw * 0.55, dy ? 3 : tw * 0.55, 0, 0, Math.PI * 2); ctx.fill();
+    }
+    const r0 = s * 0.27;
+    // near the lamp: the card's shadow, its strokes lighting one per tunnel
+    if (sv > 0.02) {
+      ctx.save(); ctx.globalAlpha = sv;
+      drawSymbol(v, cx, cy, r0, Math.min(d, strokesOf(v).length), Math.max(0, d - v), Math.max(wv, bl), now);
+      ctx.restore();
+    }
+    // out in the dark: only a lit room's own small ember, or a cold glint where there's a way too many
+    const dk = 1 - sv;
+    if (dk > 0.02 && st === 'ok') {
+      ctx.save(); ctx.globalAlpha = dk; ctx.shadowColor = 'rgba(255,160,60,.9)'; ctx.shadowBlur = cell * 0.18;
+      ctx.fillStyle = 'rgba(255,' + Math.round(170 + 30 * fl) + ',90,' + (0.75 * fl) + ')'; ctx.beginPath(); ctx.arc(cx, cy, Math.max(2, cell * 0.045), 0, Math.PI * 2); ctx.fill(); ctx.restore();
+    } else if (dk > 0.02 && st === 'over') {
+      ctx.save(); ctx.globalAlpha = dk; ctx.strokeStyle = 'rgba(176,196,210,.75)'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(cx, cy, Math.max(3, cell * 0.06), 0, Math.PI * 2); ctx.stroke(); ctx.restore();
+    }
+    if (dead && dead.room === i) { ctx.strokeStyle = 'rgba(176,196,210,' + (0.45 + 0.25 * Math.sin(now / 300)) + ')'; ctx.lineWidth = 2; chamber(cx, cy, s + 6, wob[i]); ctx.stroke(); }
+    if (cursorShown && i === lamp) { ctx.strokeStyle = 'rgba(236,230,218,.6)'; ctx.setLineDash([2, 3]); chamber(cx, cy, s + 8, wob[i]); ctx.stroke(); ctx.setLineDash([]); }
+  }
+  // the lamp itself: a small flame low in its room
+  {
+    const fx = lampX, fy = lampY + half * 0.72, r = Math.max(3, cell * 0.06);
+    ctx.save(); ctx.shadowColor = 'rgba(255,170,60,.95)'; ctx.shadowBlur = cell * 0.35;
+    ctx.fillStyle = 'rgba(255,' + Math.round(190 + 25 * flick) + ',110,' + (0.85 + 0.15 * flick) + ')';
+    ctx.beginPath(); ctx.moveTo(fx, fy - r * 2.1 * flick); ctx.quadraticCurveTo(fx + r, fy - r * 0.3, fx, fy + r * 0.6); ctx.quadraticCurveTo(fx - r, fy - r * 0.3, fx, fy - r * 2.1 * flick); ctx.fill();
+    ctx.restore();
+  }
+  // embers drift up from a snug cave
+  if (solved) {
+    if (motes.length < 36 && Math.random() < 0.22) { const rs = laid, i = rs[Math.floor(Math.random() * rs.length)], [cx, cy] = centre(i); motes.push({ x: cx + (Math.random() - 0.5) * half, y: cy, vy: 0.15 + Math.random() * 0.25, life: 0 }); }
+    motes.forEach(m => { m.life += 1; m.y -= m.vy; m.x += Math.sin((m.life + m.y) / 30) * 0.2; });
+    motes = motes.filter(m => m.life < 200);
+    motes.forEach(m => { const a = Math.sin(Math.PI * m.life / 200) * 0.65; ctx.fillStyle = 'rgba(255,185,95,' + a + ')'; ctx.beginPath(); ctx.arc(m.x, m.y, 1.3, 0, Math.PI * 2); ctx.fill(); });
+  } else if (motes.length) motes = [];
+  // the line from the room you're digging from to your finger
+  if (drag && drag.from >= 0 && drag.moved) {
+    const [fx, fy] = centre(drag.from);
+    ctx.strokeStyle = 'rgba(236,230,218,.22)'; ctx.lineWidth = 1; ctx.setLineDash([2, 4]); ctx.beginPath(); ctx.moveTo(fx, fy); ctx.lineTo(drag.x, drag.y); ctx.stroke(); ctx.setLineDash([]);
+  }
+  if (msg && now >= msgUntil) { msg = ''; renderUi(); }
+}
+function frame(now) { try { draw(now); } catch (e) { console.error(e); } requestAnimationFrame(frame); }
+
+// ---------- touch, mouse, keys ----------
+// The middle of a cell is the room; the rest of each cell is split toward its four sides,
+// so a tap between two rooms (or on the side of a room facing its neighbour) digs or fills that tunnel.
+function hit(px, py) {
+  const fx = (px - ox) / cell, fy = (py - oy) / cell, c = Math.floor(fx), r = Math.floor(fy);
+  if (c < 0 || r < 0 || c >= L.C || r >= L.R) return { room: -1, edge: -1, inRoom: -1 };
+  const u = fx - c - 0.5, v = fy - r - 0.5, i = r * L.C + c;
+  const inRoom = Math.abs(u) < 0.4 && Math.abs(v) < 0.4 ? i : -1;
+  if (Math.abs(u) < 0.17 && Math.abs(v) < 0.17) return { room: i, edge: -1, inRoom };
+  let j = -1;
+  if (Math.abs(u) >= Math.abs(v)) { const cc = c + Math.sign(u); if (cc >= 0 && cc < L.C) j = r * L.C + cc; }
+  else { const rr = r + Math.sign(v); if (rr >= 0 && rr < L.R) j = rr * L.C + c; }
+  return { room: i, edge: j < 0 ? -1 : L.edgeAt(i, j), inRoom };
+}
+let drag = null;
+function local(ev) { const r = cv.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; }
+cv.addEventListener('pointerdown', ev => {
+  ev.preventDefault(); cv.focus && cv.focus({ preventScroll: true }); cursorShown = false;
+  const [x, y] = local(ev), h = hit(x, y);
+  try { cv.setPointerCapture(ev.pointerId); } catch (e) {}
+  const r0 = h.inRoom >= 0 ? h.inRoom : h.room;
+  drag = { id: ev.pointerId, x0: x, y0: y, x, y, h, from: r0 >= 0 && card[r0] && reach().dist[r0] >= 0 ? r0 : -1, mode: undefined, did: false, moved: false };
+});
+cv.addEventListener('pointermove', ev => {
+  const [x, y] = local(ev);
+  if (!drag || drag.id !== ev.pointerId) { const h = hit(x, y); hoverEdge = ev.pointerType === 'mouse' ? h.edge : -1; return; }
+  drag.x = x; drag.y = y;
+  if (Math.hypot(x - drag.x0, y - drag.y0) > cell * 0.25) drag.moved = true;
+  if (drag.from < 0) return;
+  const h = hit(x, y);
+  if (h.inRoom >= 0 && h.inRoom !== drag.from) {
+    const e = L.edgeAt(drag.from, h.inRoom);
+    if (e >= 0) {
+      if (!card[h.inRoom]) { if (drag.mode !== 0 && digInto(h.inRoom, drag.from)) { drag.mode = 1; drag.did = true; drag.from = h.inRoom; } return; }
+      if (drag.mode === undefined) drag.mode = on[e] ? 0 : 1; // the first tunnel you cross decides: dig, or fill in
+      if (setTunnel(e, drag.mode)) drag.did = true;
+    }
+    drag.from = h.inRoom;
+  }
+});
+function endDrag(ev) {
+  if (!drag || drag.id !== ev.pointerId) return;
+  const d = drag; drag = null;
+  if (ev.type === 'pointercancel' || d.did || d.moved) return; // a drag that dug nothing does nothing
+  const h = d.h;
+  if (h.edge >= 0) tapEdge(h.edge, h.inRoom >= 0 ? h.inRoom : h.room);
+  else tapRoom(h.room);
+}
+cv.addEventListener('pointerup', endDrag);
+cv.addEventListener('pointercancel', endDrag);
+cv.addEventListener('pointerleave', () => { hoverEdge = -1; });
+
+const DIRS = { ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1], w: [-1, 0], s: [1, 0], a: [0, -1], d: [0, 1] };
+function neighbour(i, [dr, dc]) { const r = Math.floor(i / L.C) + dr, c = i % L.C + dc; return r < 0 || c < 0 || r >= L.R || c >= L.C ? -1 : r * L.C + c; }
+window.addEventListener('keydown', ev => {
+  if ((ev.target && ev.target.tagName === 'INPUT') || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+  const k = ev.key.length === 1 ? ev.key.toLowerCase() : ev.key;
+  if (k in DIRS) {
+    ev.preventDefault(); cursorShown = true;
+    const j = neighbour(lamp, DIRS[k]);
+    if (j < 0) return;
+    const e = L.edgeAt(lamp, j);
+    if (!card[j]) { digInto(j, lamp); return; }                    // into new ground: dig, and lay the turned card
+    if (k.length === 1 || ev.shiftKey) { setTunnel(e); if (k.length > 1 && on[e]) moveLamp(j); renderUi(); return; } // W A S D: dig or fill that side · Shift + arrow: dig and walk through
+    if (on[e]) { moveLamp(j); renderUi(); } else say('No tunnel that way. W A S D digs one.'); // arrow: walk through a tunnel
+    return;
+  }
+  if (k === 'n') nextCave();
+  else if (k === 'r') restart();
+});
+
+function restart() { deal(caveNo, pz.seed, { laid: [], on: [], counted }); } // the same deal, the same order of cards; finishing it again doesn't count twice
+$('restart').onclick = restart;
+againBtn.onclick = restart;
+nextBtn.onclick = nextCave;
+
+// ---------- knobs ----------
+const kp = $('knobs'), kt = $('kt');
+const RANGES = { size: [4, 7, 1], cards: [6, 20, 1], loops: [0, 0.5, 0.05], light: [0.5, 4, 0.5], tries: [1, 30, 1], hints: [0, 1, 1] };
+for (const k in RANGES) {
+  const [mn, mx, st] = RANGES[k], l = document.createElement('label');
+  l.innerHTML = '<span>' + k + ' <b id="v-' + k + '">' + KNOBS[k] + '</b></span><input id="k-' + k + '" type="range" min="' + mn + '" max="' + mx + '" step="' + st + '" value="' + KNOBS[k] + '">';
+  kp.appendChild(l);
+  l.querySelector('input').onchange = l.querySelector('input').oninput = ev => {
+    const v = +ev.target.value; if (KNOBS[k] === v) return;
+    KNOBS[k] = v; $('v-' + k).textContent = v;
+    if (k === 'hints' || k === 'light') renderUi(); else if (caveNo >= TEACH.length) deal(caveNo, (Math.random() * 4294967296) >>> 0);
+  };
+}
+{ const p = document.createElement('p'); p.innerHTML = 'size and cards set the deals from cave 6 on; loops and tries change every made deal (not the first three). Changing one deals a new cave. light changes how far your lamp shows shadows.<br>keys: arrows walk the lamp (or dig into new ground) · W A S D dig or fill a side · shift + arrow dig and walk · N new deal · R start over'; kp.appendChild(p); }
+kt.onclick = () => { kp.hidden = !kp.hidden; kt.setAttribute('aria-expanded', String(!kp.hidden)); };
+
+if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => { layoutDirty = true; }).observe(stage);
+window.addEventListener('resize', () => { layoutDirty = true; });
+
+// ---------- start: carry on where you were, or the first cave ----------
+(function start() {
+  const c = saved.cur;
+  if (c && typeof c.n === 'number' && typeof c.seed === 'number' && Array.isArray(c.laid) && (c.n < TEACH.length || c.sig === knobSig())) deal(c.n, c.seed, c);
+  else deal(Math.max(0, saved.cave | 0), (Math.random() * 4294967296) >>> 0);
+})();
+window.__sc = { get pz() { return pz; }, get card() { return card; }, get on() { return on; }, get laid() { return laid; }, get lamp() { return lamp; }, get result() { return result; }, get dead() { return dead; }, get caveNo() { return caveNo; }, get layout() { return { W, H, cell, ox, oy }; }, digInto, setTunnel, tapEdge, tapRoom, moveLamp, hit, deal, nextCave, restart, KNOBS, centre, reach }; // for the self-check
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

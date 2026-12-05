@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<script>
+/* Inside a frame the host's own bar already clears the top of the screen, so the toy drops its top
+   safe-area inset there (iPhone Safari reports the whole screen's inset even in a frame). Opened on
+   its own, it keeps it. The bottom inset always stays. */
+try { if (window.frameElement) document.documentElement.classList.add('framed'); } catch (e) {}
+</script>
+<title>Switchback v3</title>
+<style>
+  /* TOY · switchback v3 · drawn in code, no art, no network */
+  :root { --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); --sal:env(safe-area-inset-left,0px); --sar:env(safe-area-inset-right,0px); }
+  :root.framed { --sat:0px; }
+  :root { --bg:#1c1420; --ink:#fbefdc; --dim:#b8a3b0; --btn:#33263a; --line:#5d4866; --gold:#ffd166; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:14px/1.3 system-ui, sans-serif; overflow:hidden; touch-action:none; -webkit-user-select:none; user-select:none; }
+  body { box-sizing:border-box; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto minmax(0,1fr) auto;
+         grid-template-areas:"top" "stage" "ctrl"; padding:var(--sat) var(--sar) var(--sab) var(--sal); }
+  .top { grid-area:top; display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; padding:6px 10px 2px; min-width:0; }
+  .tag { color:var(--dim); font-size:11px; letter-spacing:.12em; white-space:nowrap; }
+  .score { margin:0 auto; display:flex; align-items:baseline; gap:10px; white-space:nowrap; }
+  #score { font:700 24px/1 ui-monospace, Menlo, Consolas, monospace; color:var(--gold); text-shadow:0 0 10px rgba(255,190,80,.55); display:inline-block; min-width:4ch; text-align:right; }
+  #sets { font-size:14px; color:var(--ink); opacity:.85; display:inline-block; }
+  .top button { background:var(--btn); color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:4px 12px; min-height:36px; font:inherit; font-size:13px; cursor:pointer; white-space:nowrap; }
+  .top button:focus-visible, .ctrl button:focus-visible, .card button:focus-visible { outline:2px solid var(--ink); }
+  #snd[aria-pressed="true"] { border-color:var(--gold); color:var(--gold); }
+  /* the stage meter: points fill it; a full meter moves the board up a stage */
+  .meter { flex:1 0 100%; position:relative; height:20px; border-radius:10px; background:#2a1f30; border:1px solid var(--line); overflow:hidden; }
+  .meter .fill { position:absolute; left:0; top:0; bottom:0; width:0%; background:linear-gradient(90deg,#ff7ad9,#ffd166); opacity:.85; transition:width .25s ease-out; }
+  .meter .pips { position:absolute; inset:0; display:flex; pointer-events:none; }
+  .meter .pips i { flex:1; border-right:1px solid rgba(28,20,32,.35); }
+  .meter .pips i:last-child { border-right:0; }
+  #mtext { position:relative; display:block; padding:0 9px; font-size:11.5px; line-height:20px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:#fff8ec; text-shadow:0 1px 2px rgba(20,8,20,.9); }
+  /* the canvas never sits straight in the grid row: it fills a positioned box and is sized from that box */
+  .stage { grid-area:stage; position:relative; min-height:0; min-width:0; }
+  .stage canvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+  /* how to play: a card over the machine at the start, and again from the ? button */
+  .card { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; padding:10px; background:rgba(20,12,24,.72); z-index:2; }
+  .card[hidden] { display:none; }
+  .card .in { background:#2a1f30; border:1px solid var(--line); border-radius:14px; padding:14px 16px; max-width:340px; max-height:100%; box-sizing:border-box; overflow:auto; touch-action:pan-y; box-shadow:0 10px 40px rgba(0,0,0,.5); }
+  .card h1 { margin:0 0 6px; font:italic 700 24px/1.1 Georgia, serif; color:var(--gold); }
+  .card h1 small { font:600 12px system-ui, sans-serif; color:var(--dim); letter-spacing:.1em; margin-left:6px; }
+  .card ul { margin:0 0 8px; padding-left:18px; }
+  .card li { margin:4px 0; }
+  .card .note { font-size:12.5px; color:var(--dim); margin:6px 0 10px; }
+  .card button { width:100%; background:#4a3654; color:var(--ink); border:2px solid var(--gold); border-radius:999px; min-height:46px; font:inherit; font-size:16px; font-weight:700; cursor:pointer; }
+  .ctrl { grid-area:ctrl; display:flex; flex-direction:column; align-items:center; gap:6px; padding:4px 10px 10px; }
+  .hint { font:italic 15px/19px Georgia, serif; opacity:.9; min-height:19px; text-align:center; transition:opacity .5s; }
+  .ctrl .row { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; }
+  .ctrl button { background:var(--btn); color:var(--ink); border:2px solid var(--c); border-radius:999px; padding:8px 14px; min-height:46px; min-width:100px; font:inherit; font-size:15px; font-weight:600; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:7px; }
+  .ctrl button[hidden] { display:none; }
+  .ctrl button .dot { width:14px; height:14px; border-radius:50%; background:var(--c); box-shadow:0 0 8px var(--c); }
+  /* more than three marbles: the buttons shrink to a coloured dot and ↺ so six fit on a phone */
+  .ctrl .row.many { gap:6px; }
+  .ctrl .row.many button { min-width:52px; padding:8px 8px; }
+  .ctrl .row.many button .nm { display:none; }
+  .knobs { position:fixed; top:calc(48px + var(--sat)); right:calc(8px + var(--sar)); background:var(--btn); border:1px solid var(--line); border-radius:10px; padding:10px; display:grid; gap:6px; font-size:12px; width:240px; max-height:70vh; overflow:auto; z-index:3; touch-action:pan-y; }
+  .knobs[hidden] { display:none; }
+  .knobs label { display:grid; grid-template-columns:1fr 100px; align-items:center; gap:6px; }
+  .knobs input { width:100px; }
+  .knobs button { background:#4a3654; color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:8px; font:inherit; cursor:pointer; }
+  /* a sideways phone: the marble buttons stand in a column on the right so the machine keeps its height */
+  @media (orientation:landscape) and (max-height:520px) {
+    body { grid-template-columns:minmax(0,1fr) 150px; grid-template-rows:auto minmax(0,1fr); grid-template-areas:"top top" "stage ctrl"; }
+    .ctrl { justify-content:center; padding:4px 8px 8px; }
+    .ctrl .row { flex-direction:column; flex-wrap:nowrap; }
+    .ctrl .row.many { flex-direction:row; flex-wrap:wrap; }
+    .ctrl .row.many button { min-width:60px; }
+    .hint { font-size:13px; line-height:16px; }
+    .ctrl button { min-height:44px; }
+    .meter { flex:1 1 200px; order:5; }
+    .card .in { padding:10px 14px; }
+    .card li { margin:2px 0; }
+  }
+  @media (max-width:420px) { .tag { display:none; } .top button { padding:4px 10px; } }
+  @media (max-width:360px) { .ctrl button { min-width:0; padding:8px 10px; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <span class="tag">SWITCHBACK v3</span>
+  <span class="score"><span id="score">0</span><span id="sets" title="final jackpots won">★ 0</span></span>
+  <button id="help" aria-label="How to play">?</button>
+  <button id="snd" aria-pressed="true">♪ on</button>
+  <button id="kt" aria-expanded="false">knobs</button>
+  <div class="meter" id="meter" aria-live="polite"><div class="fill" id="mfill"></div><div class="pips" id="pips"></div><span id="mtext">Stage 1 of 5</span></div>
+</div>
+<div class="stage" id="stage"><canvas id="c"></canvas>
+  <div class="card" id="card"><div class="in">
+    <h1>Switchback <small>v3</small></h1>
+    <ul>
+      <li><b>Tap a lever</b> to flip it. A marble rolls the way the red nose points, and tips the lever behind it.</li>
+      <li>Each lever rings a note: right is higher, left is lower. Your flips change the tune.</li>
+      <li>Light <b>every lamp</b> and a new marble joins, up to six.</li>
+      <li>Points fill the <b>meter</b>. Fill it and the board grows a stage. From stage 3 the middle bins cost you, so steer the traffic.</li>
+      <li>Fill the stage 5 meter for the <b>final jackpot</b>. Then the board starts over.</li>
+      <li>Laptop: click, or arrow keys and F. Keys 1 to 6 re-drop a marble.</li>
+    </ul>
+    <p class="note">No sound on iPhone? Flip the silent switch off.</p>
+    <button id="play">Play</button>
+  </div></div>
+</div>
+<div class="ctrl">
+  <div class="hint" id="hint"></div>
+  <div class="row" id="mrow"></div>
+</div>
+<div class="knobs" id="knobs" hidden></div>
+<script>
+// ---- Tuning knobs (the values that shape the feel) ----
+const KNOBS = {
+  step: 0.28,     // seconds for a marble to go down one row (smaller = faster)
+  gap: 0.55,      // the hopper lets one marble out at most this often, in seconds
+  lift: 1.1,      // seconds for a marble to ride the side rail back up to the top
+  kickEvery: 4,   // a spring switch throws every Nth marble through it back to the top (0 = springs off)
+  tilt: 26,       // how far a lever tips, in degrees
+  burst: 1,       // how many sparks fly (0 = none, 2 = lots)
+  goal: 1,        // stretches every stage's points goal (0.25 = quick run to the jackpot, 2 = long)
+  maxBalls: 6     // most marbles at once (each lit set of lamps adds one, starting from 3)
+};
+// The stages. Points fill a stage's meter; a full meter grows the board into the next stage.
+// rows: rows of levers (bins = rows + 1). springs: pink spring switches. tolls: 0 = none, else the middle bin costs points
+// (one bin on an even number of rows, the middle two on an odd number).
+// times: every bin's points (and every toll) are multiplied by this. goal: points to fill the meter.
+const STAGES = [
+  { name: 'Quiet Street',     rows: 4, springs: 0, tolls: 0, times: 1, goal: 1500,  tip: 'Quiet Street. Light all five lamps for a new marble.' },
+  { name: 'Side Streets',     rows: 5, springs: 1, tolls: 0, times: 2, goal: 5000,  tip: 'Side Streets: a row more, a pink spring, and every bin pays double.' },
+  { name: 'Toll Plaza',       rows: 6, springs: 2, tolls: 1, times: 3, goal: 13000, tip: 'Toll Plaza: the middle bin now costs points. Steer around it.' },
+  { name: 'Rush Hour',        rows: 7, springs: 2, tolls: 2, times: 4, goal: 14000, tip: 'Rush Hour: two toll bins, and everything pays four times.' },
+  { name: 'Jackpot Junction', rows: 7, springs: 3, tolls: 2, times: 5, goal: 24000, tip: 'Jackpot Junction: fill this meter for the final jackpot.' }
+];
+// The one-word answers a bin gives when a marble lands. Edit freely.
+const ANSWERS = ['Yes.', 'Verily.', 'Indeed.', 'Splendid.', 'Righto.', 'Huzzah.', 'Golly.', 'Swell.', 'Lovely.', 'Gladly.',
+  'Behold.', 'Ta-da.', 'Aha.', 'Quite.', 'Hark.', 'Marvelous.', 'Precisely.', 'Naturally.', 'Exquisite.', 'Ahoy.', 'Bravo.', 'Goodness.'];
+const SPRING_WORDS = ['Boing.', 'Whee.', 'Hup.', 'Wahey.', 'Sproing.', 'Yoink.'];
+const TOLL_WORDS = ['Toll.', 'Honk.', 'Jam.', 'Beep beep.', 'Gridlock.', 'Detour?'];
+const JACKPOT_WORDS = ['Magnificent.', 'Stupendous.', 'Hallelujah.', 'Tremendous.', 'Glorious.', 'Jubilation.'];
+const VALUES = [10, 25, 100, 500, 1000, 2000];  // points by how far a bin is from the middle (times the stage's "times")
+const TOLL = 50;                                 // a toll bin costs this, times the stage's "times"
+const LAMP_BONUS = 300;                          // bonus for lighting every lamp, times the stage's "times"
+const FINAL_BONUS = 25000;                       // the final jackpot
+const MARBLES = [{ name: 'Red', col: '#ff6b5e' }, { name: 'Blue', col: '#5cb8ff' }, { name: 'Green', col: '#79e08c' },
+  { name: 'Gold', col: '#ffd166' }, { name: 'Plum', col: '#c58cff' }, { name: 'Coral', col: '#ff9f6b' }];
+const STATE_COLS = ['#5fb3a8', '#e6a73e', '#d8707a']; // the three looks a bin cycles through
+const HAND = '#86d3ff';
+const SPRING = '#ff7ad9';
+const PARTY = ['#ffd166', '#ff7ad9', '#5cb8ff', '#79e08c', '#c58cff', '#ff9f6b'];
+const PENTA = [0, 2, 4, 7, 9];                   // the notes: a major pentatonic scale, so any tune sounds good
+// --------------------------------------------------------
+
+const stage = document.getElementById('stage'), cv = document.getElementById('c'), ctx = cv.getContext('2d');
+const hintEl = document.getElementById('hint'), scoreEl = document.getElementById('score'), setsEl = document.getElementById('sets');
+const mfill = document.getElementById('mfill'), mtext = document.getElementById('mtext'), pipsEl = document.getElementById('pips');
+const card = document.getElementById('card'), mrow = document.getElementById('mrow');
+const FLIP_AT = 0.35; // how far into leaving a switch a marble is when the switch flips behind it
+const NUM = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+let W = 0, H = 0, DPR = 1, G = null, t = 0, hintUntil = Infinity, paused = true;
+let R = 4, sw = [], ang = [], angV = [], flashK = [], flashC = [], spring = [], charge = [], bins = [], lamps = [], toll = [];
+let marbles = [], queue = [], lastRelease = -10, words = [], sparks = [], score = 0, shown = 0, jackpotT = -100;
+let lev = 0, base = 0, wins = 0, lampSets = 0, pending = null, holdUntil = 0, partyT = -100, partyLen = 0, resetAt = -1, nextPop = 0;
+let hover = -1, cursor = -1, told = {}, meterKey = '';
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, u) => a + (b - a) * u;
+const idx = (r, i) => r * (r + 1) / 2 + i;
+const pick = arr => arr[Math.floor(Math.random() * arr.length)];
+const tiltOf = d => (d ? 1 : -1) * KNOBS.tilt * Math.PI / 180;
+const S = () => STAGES[lev];
+const goalOf = s => Math.max(100, Math.round(STAGES[s].goal * KNOBS.goal / 100) * 100);
+const fmt = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+
+// ---- layout: the canvas fills the stage box; the machine fits inside it ----
+function layout() {
+  DPR = Math.min(2, window.devicePixelRatio || 1);
+  const r = stage.getBoundingClientRect();
+  W = Math.max(1, r.width || stage.clientWidth || window.innerWidth); H = Math.max(1, r.height || stage.clientHeight || window.innerHeight * 0.75);
+  cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+  const pad = 12, rowsH = R + 2.75, cols = R + 1 + 0.9; // 0.9: room for the two return rails
+  const dy0 = (H - 8 - 2 * pad) / rowsH;
+  const dx = Math.min((W - 8 - 2 * pad) / cols, dy0 * 1.7, 104);
+  const dy = Math.min(dy0, dx * 1.4);
+  const bw = cols * dx + 2 * pad, bh = rowsH * dy + 2 * pad;
+  const bx = (W - bw) / 2, by = (H - bh) / 2, cx = W / 2;
+  const top = by + pad + dy * 1.35;
+  G = { dx, dy, cx, board: { x: bx, y: by, w: bw, h: bh }, nodes: [], bins: [] };
+  for (let rr = 0; rr < R; rr++) for (let i = 0; i <= rr; i++) G.nodes.push({ x: cx + (i - rr / 2) * dx, y: top + rr * dy, r: rr, i });
+  G.spout = { x: cx, y: top - dy * 0.78 };
+  const bt = top + (R - 1) * dy + dy * 0.72, bb = bt + dy * 0.95;
+  for (let j = 0; j <= R; j++) G.bins.push({ x: cx + (j - R / 2) * dx, top: bt, bottom: bb, lampY: bb + dy * 0.42, hw: dx * 0.42 });
+  G.gutter = bb + dy * 0.14;
+  G.railL = cx - (R + 1) / 2 * dx - dx * 0.2; G.railR = cx + (R + 1) / 2 * dx + dx * 0.2;
+  G.railTop = G.spout.y - dy * 0.55;
+  G.mr = clamp(Math.min(dx, dy) * 0.13, 5, 9);
+  G.L = Math.min(dx * 0.3, 18);
+  G.lt = clamp(dx * 0.09, 4, 7);
+  G.lamp = clamp(Math.min(dx, dy) * 0.13, 5, 9);
+  // chase lights around the board's edge, like a pinball backglass
+  G.bulbs = []; const inset = 7, step = 24, x0 = bx + inset, y0 = by + inset, x1 = bx + bw - inset, y1 = by + bh - inset;
+  const edge = (ax, ay, ex, ey) => { const n = Math.max(1, Math.round(Math.hypot(ex - ax, ey - ay) / step)); for (let q = 0; q < n; q++) G.bulbs.push({ x: lerp(ax, ex, q / n), y: lerp(ay, ey, q / n) }); };
+  edge(x0, y0, x1, y0); edge(x1, y0, x1, y1); edge(x1, y1, x0, y1); edge(x0, y1, x0, y0);
+  for (const m of marbles) if (m.st === 'lift' && m.j <= R) m.path = liftPath(m.j, m);
+}
+
+// ---- the board for one stage ----
+function buildStage(s) {
+  lev = clamp(s, 0, STAGES.length - 1); R = STAGES[lev].rows;
+  const n = R * (R + 1) / 2;
+  sw = []; for (let k = 0; k < n; k++) sw.push(Math.random() < 0.5 ? 0 : 1);
+  ang = sw.map(tiltOf); angV = sw.map(() => 0); flashK = sw.map(() => -10); flashC = sw.map(() => '#fff');
+  placeSprings();
+  // toll bins: the middle one (even rows) or middle two (odd rows), where untended traffic piles up
+  toll = []; const mid = R / 2;
+  for (let j = 0; j <= R; j++) toll.push(STAGES[lev].tolls > 0 && Math.abs(j - mid) <= 0.5);
+  bins = []; lamps = []; for (let j = 0; j <= R; j++) { bins.push({ state: 0, flash: -10, col: '#fff' }); lamps.push(false); }
+  jackpotT = -100; hover = -1; cursor = -1; pending = null;
+  pipsEl.innerHTML = '<i></i>'.repeat(STAGES.length);
+  layout(); meterKey = ''; updateMeter();
+}
+// spring switches sit inside the board (never on the edges, so the edge bins can always be steered to)
+function placeSprings() {
+  const inner = []; for (let rr = 2; rr < R - 1; rr++) for (let i = 1; i < rr; i++) inner.push(idx(rr, i));
+  spring = sw.map(() => false); charge = sw.map(() => 0);
+  const want = Math.min(STAGES[lev].springs, inner.length);
+  for (let q = 0; q < want; q++) { const a = Math.floor(Math.random() * inner.length); spring[inner[a]] = true; inner.splice(a, 1); }
+}
+function makeMarble(q) { const d = MARBLES[q]; return { id: q, name: d.name, col: d.col, st: 'queue', seg: 0, u: 0, i: 0, ni: 0, from: -1, dir: 0, flipped: false, dur: 1, j: 0, path: null, trail: [], x: 0, y: 0 }; }
+function setMarbles(n) {
+  marbles = []; for (let q = 0; q < n; q++) marbles.push(makeMarble(q));
+  queue = marbles.map(m => m.id); syncButtons();
+}
+// start over from nothing: stage 1, three marbles, score 0
+function newGame() {
+  buildStage(0); setMarbles(3);
+  lastRelease = t - KNOBS.gap + 0.9; holdUntil = 0;
+  words = []; sparks = []; score = 0; shown = 0; base = 0; wins = 0; lampSets = 0; partyT = -100; resetAt = -1;
+  setsEl.textContent = '★ 0'; scoreEl.textContent = '0'; meterKey = ''; updateMeter();
+  say(STAGES[0].tip, 8);
+}
+function say(text, secs) { hintEl.textContent = text; hintEl.style.opacity = text ? 0.9 : 0; hintUntil = t + secs; }
+function once(key, text, secs) { if (told[key]) return; told[key] = true; say(text, secs); }
+
+// ---- the one thing you do: flip a switch, any time ----
+function tapSwitch(k) {
+  if (paused || k < 0 || k >= sw.length) return;
+  sw[k] ^= 1; flashK[k] = t; flashC[k] = HAND;
+  const n = G.nodes[k]; leverNote(n.r, n.i, 0.6); tick(1.2);
+}
+
+// ---- marbles ----
+const segDur = s => Math.max(0.04, KNOBS.step) * (s === 0 ? 0.8 : 1);
+function release(m) { m.st = 'run'; m.seg = 0; m.u = 0; m.i = 0; m.from = -1; m.flipped = true; m.trail = []; lastRelease = t; }
+function enqueue(m, front) { queue = queue.filter(q => q !== m.id); front ? queue.unshift(m.id) : queue.push(m.id); m.st = 'queue'; m.trail = []; }
+function restartMarble(q) {
+  const m = marbles[q]; if (!m || paused) return;
+  if (m.st !== 'queue') { const p = posOf(m); burst(p.x, p.y, m.col, 8, 0.7); }
+  enqueue(m, true); pop(document.getElementById('m' + q));
+  // a restarted marble goes as soon as the hopper's gap allows
+}
+// a marble reaches the next switch (or a bin)
+function arrive(m) {
+  const row = m.seg;
+  if (row > 0) m.i = m.ni;
+  if (row >= R) return land(m, m.i);
+  const k = idx(row, m.i);
+  // another marble still on this lever? its flip lands first, so two marbles never read the same setting
+  for (const o of marbles) if (o !== m && o.st === 'run' && o.from === k && !o.flipped) { o.flipped = true; sw[k] ^= 1; }
+  if (spring[k] && KNOBS.kickEvery >= 1 && charge[k] >= Math.round(KNOBS.kickEvery) - 1) return kick(m, k);
+  if (spring[k]) charge[k]++;
+  m.from = k; m.dir = sw[k]; m.ni = m.i + m.dir; m.seg = row + 1; m.u = 0; m.flipped = false;
+  flashK[k] = t; flashC[k] = m.col;
+}
+function kick(m, k) {
+  charge[k] = 0; const n = G.nodes[k];
+  m.st = 'fly'; m.u = 0; m.dur = 0.85; m.p0 = { x: n.x, y: n.y - G.mr }; m.from = k;
+  flashK[k] = t; flashC[k] = SPRING;
+  burst(n.x, n.y, SPRING, 16, 1.1); addScore(50 * S().times);
+  words.push({ text: pick(SPRING_WORDS), x: n.x, y: n.y - G.dy * 0.4, t0: t, big: false, col: '#ffc2ee' });
+  boing(); once('spring', 'Pink springs throw every ' + ordinal(Math.round(KNOBS.kickEvery)) + 'marble back up.', 5);
+}
+const ordinal = n => n === 1 ? '' : n === 2 ? 'second ' : n === 3 ? 'third ' : n + 'th ';
+function binValue(j) {
+  if (toll[j]) return -TOLL * S().times;
+  const dist = Math.floor(Math.abs(j - R / 2));
+  return VALUES[Math.min(dist, VALUES.length - 1)] * S().times;
+}
+function land(m, j) {
+  m.st = 'land'; m.u = 0; m.dur = 0.45; m.j = j;
+  const b = bins[j], gb = G.bins[j], pts = binValue(j);
+  b.state = (b.state + 1) % 3; b.flash = t; b.col = m.col;
+  pop(document.getElementById('m' + m.id));
+  if (toll[j]) { // a toll bin: points off, a low honk, grey puffs
+    const lost = addScore(pts);
+    words.push({ text: pick(TOLL_WORDS), x: gb.x, y: gb.top - 6, t0: t, big: false, col: '#ffb3b3', pts: -lost, neg: true });
+    burst(gb.x, gb.bottom - G.mr, '#9a8aa0', 8, 0.6); honk();
+    once('toll', 'Toll bins cost points. Flip levers to send traffic round them.', 6);
+    return;
+  }
+  const fresh = !lamps[j]; lamps[j] = true;
+  addScore(pts);
+  const far = Math.floor(Math.abs(j - R / 2)) >= 2;
+  words.push({ text: pick(ANSWERS), x: gb.x, y: gb.top - 6, t0: t, big: fresh || far, col: fresh ? '#ffe08a' : '#fff6e6', pts });
+  burst(gb.x, gb.bottom - G.mr, m.col, fresh ? 22 : 10, fresh ? 1.2 : 0.8);
+  if (fresh) burst(gb.x, gb.lampY, '#ffd166', 14, 1);
+  if (lamps.every((on, q) => on || toll[q]) && jackpotT < 0) jackpot(); else if (fresh) chime(j); else clunk(j);
+}
+// every lamp lit: a bonus, a flash, and a new marble joins (up to maxBalls)
+function jackpot() {
+  jackpotT = t; lampSets++;
+  addScore(LAMP_BONUS * S().times);
+  const max = clamp(Math.round(KNOBS.maxBalls), 3, MARBLES.length);
+  let text = pick(JACKPOT_WORDS);
+  if (marbles.length < max) {
+    const m = makeMarble(marbles.length); marbles.push(m); enqueue(m, true); syncButtons();
+    text = 'Multiball!'; say('Every lamp lit. ' + m.name + ' joins: ' + (NUM[marbles.length] || marbles.length) + ' marbles running.', 5);
+    pop(document.getElementById('m' + m.id));
+  } else once('maxballs', 'Every lamp lit. That is all six marbles; the bonus still pays.', 5);
+  words.push({ text, x: G.cx, y: G.board.y + G.board.h * 0.42, t0: t, big: true, huge: true, col: '#ffe08a', pts: LAMP_BONUS * S().times });
+  for (let j = 0; j <= R; j++) burst(G.bins[j].x, G.bins[j].lampY, PARTY[j % 4], 18, 1.6);
+  fanfare();
+}
+// points: the score never drops below where this stage began, and a full meter moves the board on
+function addScore(p) {
+  const before = score; score = Math.max(base, score + p);
+  if (!pending && resetAt < 0 && score - base >= goalOf(lev)) pending = lev + 1 < STAGES.length ? 'stage' : 'final';
+  return before - score;
+}
+// every marble on the board is lifted back to the hopper (used when the board changes)
+function whisk() {
+  for (const m of marbles) if (m.st !== 'queue') {
+    const p = posOf(m); m.p0 = { x: p.x, y: p.y }; m.st = 'fly'; m.u = 0; m.dur = 0.8; m.from = -1; m.flipped = true;
+  }
+}
+function stageUp() {
+  const old = { x: G.cx, y: G.board.y + G.board.h * 0.4 };
+  whisk(); buildStage(lev + 1); base = score; holdUntil = t + 1.3;
+  party(1.6); stageFanfare();
+  words.push({ text: 'Stage ' + (lev + 1) + '!', x: G.cx, y: G.board.y + G.board.h * 0.36, t0: t, big: true, huge: true, col: '#ffe08a' });
+  words.push({ text: S().name, x: G.cx, y: G.board.y + G.board.h * 0.36 + 30, t0: t, big: true, col: '#ffc2ee' });
+  for (let q = 0; q < 6; q++) burst(old.x + (q - 2.5) * G.dx * 0.8, old.y, PARTY[q], 14, 1.4);
+  say(S().tip, 8);
+}
+// the final jackpot: a long party, then the board starts over at stage 1 with three marbles
+function finalJackpot() {
+  wins++; setsEl.textContent = '★ ' + wins; pop(setsEl);
+  score += FINAL_BONUS; base = score;
+  whisk(); party(4.2); resetAt = t + 3.2; holdUntil = t + 3.8; bigFanfare();
+  words.push({ text: 'JACKPOT!', x: G.cx, y: G.board.y + G.board.h * 0.34, t0: t, big: true, huge: true, long: true, col: '#ffe08a', pts: FINAL_BONUS });
+  say('The final jackpot! The board starts over. ★ counts your jackpots.', 7);
+  meterKey = ''; updateMeter();
+}
+function party(secs) { partyT = t; partyLen = secs; nextPop = t; }
+function syncButtons() {
+  for (let q = 0; q < MARBLES.length; q++) { const b = document.getElementById('m' + q); if (b) b.hidden = q >= marbles.length; }
+  mrow.classList.toggle('many', marbles.length > 3);
+}
+function updateMeter() {
+  const g = goalOf(lev), have = clamp(score - base, 0, g), last = lev === STAGES.length - 1;
+  const text = resetAt >= 0 ? 'JACKPOT! Back to stage 1…'
+    : 'Stage ' + (lev + 1) + ' of ' + STAGES.length + ' · ' + S().name + ' · ' + fmt(have) + ' / ' + fmt(g) + (last ? ' to the jackpot' : '');
+  const pct = resetAt >= 0 ? 100 : Math.round(have / g * 1000) / 10;
+  const key = text + pct;
+  if (key === meterKey) return; meterKey = key;
+  mtext.textContent = text; mfill.style.width = pct + '%';
+}
+function liftPath(j, m) {
+  const gb = G.bins[j], left = j < R / 2 || (j === R / 2 && m.id % 2 === 0), rx = left ? G.railL : G.railR;
+  const sp = G.spout, qx = sp.x + (left ? -1 : 1) * G.mr * 2.4;
+  return [{ x: gb.x, y: gb.bottom - G.mr - 2 }, { x: gb.x, y: G.gutter }, { x: rx, y: G.gutter }, { x: rx, y: G.railTop }, { x: qx, y: G.railTop }, { x: qx, y: sp.y - G.dy * 0.5 - G.mr * 0.6 }];
+}
+function along(path, u) {
+  let tot = 0; const seg = [];
+  for (let q = 1; q < path.length; q++) { const l = Math.hypot(path[q].x - path[q - 1].x, path[q].y - path[q - 1].y); seg.push(l); tot += l; }
+  let d = u * tot;
+  for (let q = 0; q < seg.length; q++) { if (d <= seg[q] || q === seg.length - 1) { const v = seg[q] ? clamp(d / seg[q], 0, 1) : 1; return { x: lerp(path[q].x, path[q + 1].x, v), y: lerp(path[q].y, path[q + 1].y, v) }; } d -= seg[q]; }
+  return path[path.length - 1];
+}
+function advMarble(m, dt) {
+  let left = dt, guard = 0;
+  while (left > 1e-9 && guard++ < 64) {
+    if (m.st === 'queue') return;
+    if (m.st === 'run') {
+      const d = segDur(m.seg);
+      const stop = (m.seg >= 1 && !m.flipped && m.u < FLIP_AT) ? FLIP_AT : 1;
+      const use = Math.min(left, (stop - m.u) * d); m.u += use / d; left -= use;
+      if (m.seg >= 1 && !m.flipped && m.u >= FLIP_AT - 1e-9) { // the switch it just left tips behind it, and rings its note
+        m.flipped = true; sw[m.from] ^= 1; flashK[m.from] = t; flashC[m.from] = m.col;
+        const n = G.nodes[m.from]; leverNote(n.r, n.i, 1);
+      }
+      if (m.u >= 1 - 1e-9) arrive(m);
+    } else {
+      m.u += left / m.dur;
+      if (m.u < 1) left = 0; else {
+        left = (m.u - 1) * m.dur; m.u = 0;
+        if (m.st === 'land') { m.st = 'lift'; m.dur = Math.max(0.2, KNOBS.lift); m.path = liftPath(m.j, m); }
+        else enqueue(m, false); // after the lift or a spring's throw it waits its turn in the hopper
+      }
+    }
+  }
+}
+// where a marble is drawn
+function queueSpot(m) {
+  const q = queue.indexOf(m.id), n = queue.length, sp = G.spout;
+  return { x: sp.x + (q - (n - 1) / 2) * G.mr * 2.2, y: sp.y - G.dy * 0.5 - G.mr * 0.6 };
+}
+function posOf(m) {
+  const mr = G.mr, lift = mr + G.lt / 2;
+  const topOf = k => ({ x: G.nodes[k].x, y: G.nodes[k].y - lift });
+  if (m.st === 'queue') return queueSpot(m);
+  if (m.st === 'land') return { x: G.bins[m.j].x, y: G.bins[m.j].bottom - mr - 2 };
+  if (m.st === 'lift') return along(m.path, m.u * m.u * (3 - 2 * m.u));
+  if (m.st === 'fly') { // a big hop up and over to the hopper
+    const a = m.p0, b = { x: G.spout.x, y: G.spout.y - G.dy * 0.5 - G.mr * 0.6 }, u = m.u, c = { x: (a.x + b.x) / 2 + (a.x < G.cx ? -1 : 1) * G.dx * 1.6, y: G.board.y - G.dy * 0.2 };
+    const p = (1 - u) * (1 - u), q = 2 * u * (1 - u), r = u * u;
+    return { x: p * a.x + q * c.x + r * b.x, y: Math.max(G.board.y + mr, p * a.y + q * c.y + r * b.y) };
+  }
+  const s = m.seg, u = m.u;
+  if (s === 0) { const b = topOf(0); return { x: G.spout.x, y: lerp(G.spout.y, b.y, u * u) }; }
+  const A = topOf(m.from), d = m.dir ? 1 : -1, th = KNOBS.tilt * Math.PI / 180;
+  const E = { x: A.x + d * G.L * Math.cos(th), y: A.y + G.L * Math.sin(th) };
+  const B = s < R ? topOf(idx(s, m.ni)) : { x: G.bins[m.ni].x, y: G.bins[m.ni].bottom - mr - 2 };
+  if (u < FLIP_AT) { const v = u / FLIP_AT, e = v * (0.5 + 0.5 * v); return { x: lerp(A.x, E.x, e), y: lerp(A.y, E.y, e) }; }
+  const v = (u - FLIP_AT) / (1 - FLIP_AT);
+  return { x: lerp(E.x, B.x, v), y: lerp(E.y, B.y, v * v) };
+}
+
+// ---- celebration bits ----
+function burst(x, y, col, n, power) {
+  const k = Math.round(n * KNOBS.burst);
+  for (let q = 0; q < k && sparks.length < 500; q++) {
+    const a = Math.random() * Math.PI * 2, v = (60 + Math.random() * 170) * power;
+    sparks.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 90 * power, life: 0.5 + Math.random() * 0.5, max: 1, col, s: 1.5 + Math.random() * 2.2 });
+  }
+}
+function pop(el) { if (el && el.animate) try { el.animate([{ transform: 'scale(1.35)' }, { transform: 'scale(1)' }], { duration: 260, easing: 'ease-out' }); } catch (e) {} }
+
+// ---- sound: on from the first tap or key (browsers only allow sound after one); all made in code, no files ----
+let AC = null, OUT = null, soundOn = true;
+function unlock() {
+  if (!soundOn) return;
+  try {
+    if (!AC) {
+      const A = window.AudioContext || window.webkitAudioContext; if (!A) return;
+      AC = new A(); OUT = AC.createGain(); OUT.gain.value = 0.9;
+      const comp = AC.createDynamicsCompressor(); OUT.connect(comp); comp.connect(AC.destination);
+      const b = AC.createBuffer(1, 1, 22050), s = AC.createBufferSource(); s.buffer = b; s.connect(AC.destination); s.start(0); // wakes iPhone audio
+    }
+    if (AC.state !== 'running' && AC.resume) AC.resume();
+  } catch (e) {}
+}
+['pointerdown', 'touchend', 'click', 'keydown'].forEach(ev => window.addEventListener(ev, unlock, { capture: true, passive: true }));
+const live = () => AC && soundOn && AC.state === 'running';
+function resumeThen(fn) { try { const p = AC && AC.resume && AC.resume(); if (p && p.then) p.then(fn, () => {}); else fn(); } catch (e) {} }
+function blip(freq, type, dur, vol, slide, delay) {
+  if (!live()) return;
+  try {
+    const now = AC.currentTime + (delay || 0), o = AC.createOscillator(), g = AC.createGain();
+    o.type = type; o.frequency.setValueAtTime(freq, now); if (slide) o.frequency.exponentialRampToValueAtTime(freq * slide, now + dur);
+    g.gain.setValueAtTime(0.0001, now); g.gain.exponentialRampToValueAtTime(vol, now + 0.004); g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+    o.connect(g); g.connect(OUT); o.start(now); o.stop(now + dur + 0.02);
+  } catch (e) {}
+}
+// a note of the scale: 0 is middle C, each step goes up one note of the pentatonic scale
+const noteHz = deg => 261.63 * Math.pow(2, (12 * Math.floor(deg / 5) + PENTA[((deg % 5) + 5) % 5]) / 12);
+function pluck(deg, vol, delay) { const f = noteHz(deg); blip(f, 'triangle', 0.5, vol, 0, delay); blip(f * 2, 'sine', 0.25, vol * 0.35, 0, delay); }
+// each lever's note: like a xylophone laid across the board, low on the left and high on the right,
+// so a marble that goes right steps up a note and one that goes left steps down
+const leverDeg = (r, i) => 2 * i - r + R - 1;
+const leverNote = (r, i, loud) => pluck(leverDeg(r, i), 0.055 * loud);
+const tick = p => blip(1700 * p * (0.95 + Math.random() * 0.1), 'triangle', 0.03, 0.03);
+const clunk = j => { blip(320, 'sine', 0.14, 0.09, 0.55); blip(2400, 'square', 0.02, 0.012, 0, 0.01); };
+const chime = j => { clunk(j); pluck(5 + j, 0.06, 0.08); pluck(7 + j, 0.05, 0.18); };
+const honk = () => { blip(196, 'square', 0.16, 0.025, 0.8); blip(147, 'sine', 0.3, 0.08, 0.9, 0.12); };
+const boing = () => blip(180, 'sine', 0.35, 0.1, 3.2);
+const fanfare = () => [5, 7, 8, 10, 12].forEach((d, q) => pluck(d, 0.06, q * 0.09));
+const stageFanfare = () => [0, 2, 4, 5, 7, 9, 10].forEach((d, q) => pluck(d + 3, 0.06, q * 0.07));
+const bigFanfare = () => { [0, 2, 4, 5, 7, 9, 10, 12].forEach((d, q) => pluck(d + 3, 0.07, q * 0.08)); [10, 12, 15].forEach((d, q) => pluck(d, 0.07, 0.75 + q * 0.04)); [5, 8, 10, 15].forEach((d, q) => pluck(d, 0.06, 1.2 + q * 0.03)); };
+
+// ---- input ----
+function local(e) { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+function hitSwitch(x, y) {
+  if (!G) return -1;
+  let best = -1, bd = 1.15;
+  for (let k = 0; k < G.nodes.length; k++) {
+    const n = G.nodes[k], d = Math.hypot((x - n.x) / (G.dx * 0.5), (y - n.y) / (G.dy * 0.55));
+    if (d < bd) { bd = d; best = k; }
+  }
+  return best;
+}
+cv.addEventListener('pointerdown', e => { const p = local(e), k = hitSwitch(p.x, p.y); if (k >= 0) tapSwitch(k); });
+cv.addEventListener('pointermove', e => { const p = local(e); hover = e.pointerType === 'mouse' ? hitSwitch(p.x, p.y) : -1; cv.style.cursor = hover >= 0 ? 'pointer' : 'default'; });
+cv.addEventListener('pointerleave', () => { hover = -1; });
+window.addEventListener('keydown', e => {
+  const tag = e.target && e.target.tagName;
+  if (tag === 'INPUT') return;
+  if (tag === 'BUTTON' && (e.key === ' ' || e.key === 'Enter')) return;
+  if (paused) { if (e.key === 'Enter' || e.key === ' ') { play(); e.preventDefault(); } return; }
+  if (e.key >= '1' && e.key <= '6') { restartMarble(+e.key - 1); e.preventDefault(); return; }
+  if (e.key.startsWith('Arrow')) {
+    let r = 0, i = 0;
+    if (cursor >= 0) { r = G.nodes[cursor].r; i = G.nodes[cursor].i;
+      if (e.key === 'ArrowLeft') i--; if (e.key === 'ArrowRight') i++;
+      if (e.key === 'ArrowUp') { r--; i = Math.min(i, r); } if (e.key === 'ArrowDown') r++; }
+    r = clamp(r, 0, R - 1); i = clamp(i, 0, r); cursor = idx(r, i); e.preventDefault(); return;
+  }
+  if ((e.key === 'f' || e.key === 'F' || e.key === 'Enter' || e.key === ' ') && cursor >= 0) { tapSwitch(cursor); e.preventDefault(); }
+  if (e.key === 'Escape') cursor = -1;
+});
+MARBLES.forEach((d, q) => {
+  const b = document.createElement('button'); b.id = 'm' + q; b.style.setProperty('--c', d.col);
+  b.setAttribute('aria-label', 'Restart the ' + d.name.toLowerCase() + ' marble from the top');
+  b.innerHTML = '<span class="dot"></span>↺<span class="nm"> ' + d.name + '</span>'; b.onclick = () => restartMarble(q); mrow.appendChild(b);
+});
+const sndBtn = document.getElementById('snd');
+sndBtn.onclick = () => {
+  soundOn = !soundOn; sndBtn.textContent = soundOn ? '♪ on' : '♪ off'; sndBtn.setAttribute('aria-pressed', String(soundOn));
+  if (soundOn) { unlock(); resumeThen(() => chime(3)); }
+};
+// how-to card: Play starts the run (and the sound); ? brings the card back and pauses
+function play() { card.hidden = true; paused = false; unlock(); resumeThen(() => { if (soundOn) chime(3); }); last = 0; }
+document.getElementById('play').onclick = play;
+document.getElementById('help').onclick = () => { card.hidden = false; paused = true; };
+
+// ---- drawing ----
+function rrect(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
+function marble(x, y, r, col) {
+  const g = ctx.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);
+  g.addColorStop(0, '#ffffff'); g.addColorStop(0.3, col); g.addColorStop(1, shade(col));
+  ctx.fillStyle = 'rgba(20,8,20,.35)'; ctx.beginPath(); ctx.ellipse(x + 1.5, y + r * 0.8, r * 0.9, r * 0.35, 0, 0, 7); ctx.fill();
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill();
+}
+function shade(hex) { const n = parseInt(hex.slice(1), 16); return 'rgb(' + ((n >> 16) * 0.4 | 0) + ',' + (((n >> 8) & 255) * 0.4 | 0) + ',' + ((n & 255) * 0.4 | 0) + ')'; }
+function rgba(hex, a) { const n = parseInt(hex.slice(1), 16); return 'rgba(' + (n >> 16) + ',' + ((n >> 8) & 255) + ',' + (n & 255) + ',' + a.toFixed(3) + ')'; }
+
+function draw() {
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  ctx.fillStyle = '#1c1420'; ctx.fillRect(0, 0, W, H);
+  const jk = t - jackpotT, jOn = jk >= 0 && jk < 2, pk = t - partyT, pOn = pk >= 0 && pk < partyLen, glow = jOn || pOn;
+  const vg = ctx.createRadialGradient(W / 2, H * 0.45, 30, W / 2, H * 0.45, Math.max(W, H) * 0.75);
+  const gA = pOn ? 0.4 * (1 - pk / partyLen) : jOn ? 0.35 * (1 - jk / 2) : 0;
+  vg.addColorStop(0, glow ? 'rgba(255,200,90,' + gA.toFixed(3) + ')' : 'rgba(150,80,140,.18)'); vg.addColorStop(1, 'rgba(0,0,0,.3)');
+  ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+  const B = G.board, dx = G.dx, dy = G.dy;
+  // the cabinet: it warms in colour as the stages climb
+  ctx.fillStyle = 'rgba(0,0,0,.4)'; rrect(B.x + 4, B.y + 7, B.w, B.h, 16); ctx.fill();
+  const CAB = [['#3b2a5a', '#22183a'], ['#2e3a62', '#1a1f3c'], ['#3a4a3a', '#1c2a24'], ['#5a2f3e', '#2c1622'], ['#5a4a22', '#2c2112']][lev] || ['#3b2a5a', '#22183a'];
+  const wg = ctx.createLinearGradient(B.x, B.y, B.x + B.w, B.y + B.h); wg.addColorStop(0, CAB[0]); wg.addColorStop(1, CAB[1]);
+  ctx.fillStyle = wg; rrect(B.x, B.y, B.w, B.h, 16); ctx.fill();
+  ctx.strokeStyle = 'rgba(255,210,140,.45)'; ctx.lineWidth = 2; rrect(B.x + 1, B.y + 1, B.w - 2, B.h - 2, 15); ctx.stroke();
+  // chase lights
+  const speed = glow ? 18 : 3.5 + lev * 0.8, phase = Math.floor(t * speed);
+  for (let q = 0; q < G.bulbs.length; q++) {
+    const bl = G.bulbs[q], on = glow ? (q + phase) % 2 === 0 : (q + phase) % 5 === 0;
+    const col = glow ? PARTY[(q + phase) % (pOn ? 6 : 4)] : '#ffd166';
+    if (on) { ctx.fillStyle = rgba(col, 0.25); ctx.beginPath(); ctx.arc(bl.x, bl.y, 5.5, 0, 7); ctx.fill(); }
+    ctx.fillStyle = on ? col : 'rgba(255,220,160,.18)'; ctx.beginPath(); ctx.arc(bl.x, bl.y, 2.2, 0, 7); ctx.fill();
+  }
+  // grooves: every route, plus the gutter and the two return rails
+  ctx.strokeStyle = 'rgba(10,4,20,.45)'; ctx.lineWidth = Math.max(3, dx * 0.07); ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.beginPath(); ctx.moveTo(G.spout.x, G.spout.y); ctx.lineTo(G.nodes[0].x, G.nodes[0].y);
+  for (const n of G.nodes) for (const s of [0, 1]) {
+    const tg = n.r + 1 < R ? G.nodes[idx(n.r + 1, n.i + s)] : { x: G.bins[n.i + s].x, y: G.bins[n.i + s].top };
+    ctx.moveTo(n.x, n.y); ctx.lineTo(tg.x, tg.y);
+  }
+  ctx.stroke();
+  ctx.strokeStyle = 'rgba(255,210,140,.16)'; ctx.lineWidth = Math.max(4, G.mr * 1.4);
+  ctx.beginPath(); ctx.moveTo(G.spout.x - G.mr * 2.4, G.railTop); ctx.lineTo(G.railL, G.railTop); ctx.lineTo(G.railL, G.gutter); ctx.lineTo(G.railR, G.gutter); ctx.lineTo(G.railR, G.railTop); ctx.lineTo(G.spout.x + G.mr * 2.4, G.railTop); ctx.stroke();
+  // little arrows running up the rails
+  ctx.fillStyle = 'rgba(255,210,140,.35)';
+  const off = (t * 30) % 22;
+  for (let yy = G.gutter - off; yy > G.railTop + 6; yy -= 22) for (const rx of [G.railL, G.railR]) { ctx.beginPath(); ctx.moveTo(rx, yy - 4); ctx.lineTo(rx - 3, yy + 1); ctx.lineTo(rx + 3, yy + 1); ctx.closePath(); ctx.fill(); }
+  // the hopper
+  const sp = G.spout, hw = Math.max(18, G.mr * (2 + marbles.length * 0.8));
+  ctx.fillStyle = '#5a3d6e'; ctx.beginPath(); ctx.moveTo(sp.x - hw, sp.y - dy * 0.5); ctx.lineTo(sp.x + hw, sp.y - dy * 0.5); ctx.lineTo(sp.x + G.mr * 1.3, sp.y); ctx.lineTo(sp.x - G.mr * 1.3, sp.y); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle = 'rgba(255,210,140,.5)'; ctx.lineWidth = 1.2; ctx.stroke();
+  // bins and lamps
+  const blink = 0.5 + 0.5 * Math.cos(t * 1.6 * Math.PI * 2);
+  for (let j = 0; j <= R; j++) {
+    const b = G.bins[j], st = bins[j], fl = clamp(1 - (t - st.flash) / 0.6, 0, 1), bh = b.bottom - b.top;
+    ctx.fillStyle = toll[j] ? '#2a0f16' : '#140c1c'; rrect(b.x - b.hw, b.top, b.hw * 2, bh, 6); ctx.fill();
+    if (fl > 0) { ctx.fillStyle = rgba(toll[j] ? '#ff5a5a' : st.col, 0.45 * fl); rrect(b.x - b.hw, b.top, b.hw * 2, bh, 6); ctx.fill(); }
+    if (toll[j]) { // a toll bin: hazard stripes, a minus sign, no lamp
+      ctx.save(); rrect(b.x - b.hw, b.top, b.hw * 2, bh, 6); ctx.clip();
+      ctx.strokeStyle = 'rgba(255,120,110,.28)'; ctx.lineWidth = 4;
+      for (let s = -bh; s < b.hw * 2 + bh; s += 11) { ctx.beginPath(); ctx.moveTo(b.x - b.hw + s, b.bottom); ctx.lineTo(b.x - b.hw + s + bh, b.top); ctx.stroke(); }
+      ctx.restore();
+    } else {
+      const fillH = bh * 0.36;
+      ctx.fillStyle = STATE_COLS[st.state]; rrect(b.x - b.hw + 3, b.bottom - fillH - 3, b.hw * 2 - 6, fillH, 4); ctx.fill();
+      ctx.fillStyle = ctx.strokeStyle = 'rgba(255,250,240,.85)'; ctx.lineWidth = 2;
+      const my = b.bottom - fillH / 2 - 3;
+      if (st.state === 1) { ctx.beginPath(); ctx.arc(b.x, my, 2.6, 0, 7); ctx.fill(); }
+      if (st.state === 2) { ctx.beginPath(); ctx.arc(b.x, my, 4.5, 0, 7); ctx.stroke(); }
+    }
+    ctx.strokeStyle = fl > 0 ? 'rgba(255,245,220,' + (0.35 + 0.6 * fl).toFixed(2) + ')' : toll[j] ? 'rgba(255,120,110,.55)' : 'rgba(255,210,140,.3)'; ctx.lineWidth = 1.5 + fl * 2;
+    rrect(b.x - b.hw, b.top, b.hw * 2, bh, 6); ctx.stroke();
+    // points label on the bin's lip
+    const pts = binValue(j), lab = pts < 0 ? '−' + (-pts) : pts >= 10000 ? Math.round(pts / 1000) + 'k' : String(pts);
+    ctx.fillStyle = toll[j] ? 'rgba(255,170,160,.95)' : 'rgba(255,230,190,.6)'; ctx.font = Math.round(clamp(dx * 0.17, 9, 12)) + 'px ui-monospace, Menlo, monospace'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(lab, b.x, b.top + Math.min(11, bh * 0.22));
+    if (toll[j]) continue;
+    // the lamp: lit lamps glow; dark ones blink softly to say "aim here"
+    const lr = G.lamp, on = lamps[j], jflash = glow && Math.floor((jOn ? jk : pk) * 10 + j) % 2 === 0;
+    if (on || jflash) {
+      const gl = ctx.createRadialGradient(b.x, b.lampY, 0, b.x, b.lampY, lr * 4);
+      gl.addColorStop(0, 'rgba(255,215,110,.75)'); gl.addColorStop(1, 'rgba(255,215,110,0)');
+      ctx.fillStyle = gl; ctx.beginPath(); ctx.arc(b.x, b.lampY, lr * 4, 0, 7); ctx.fill();
+    }
+    ctx.fillStyle = on || jflash ? '#ffe48a' : 'rgb(' + Math.round(80 + 50 * blink) + ',' + Math.round(55 + 25 * blink) + ',' + Math.round(60 + 10 * blink) + ')';
+    ctx.beginPath(); ctx.arc(b.x, b.lampY, lr, 0, 7); ctx.fill();
+    ctx.strokeStyle = '#c9a15c'; ctx.lineWidth = 1.5; ctx.stroke();
+  }
+  // switches
+  const kn = Math.round(KNOBS.kickEvery);
+  for (let k = 0; k < G.nodes.length; k++) {
+    const n = G.nodes[k], fl = clamp(1 - (t - flashK[k]) / 0.4, 0, 1);
+    if (k === hover || k === cursor) { ctx.strokeStyle = 'rgba(255,240,210,.55)'; ctx.lineWidth = 2; ctx.setLineDash(k === cursor ? [2, 3] : []); ctx.beginPath(); ctx.arc(n.x, n.y, G.L + 6, 0, 7); ctx.stroke(); ctx.setLineDash([]); }
+    if (fl > 0) { ctx.fillStyle = rgba(flashC[k], 0.5 * fl); ctx.beginPath(); ctx.arc(n.x, n.y, G.L + 4 + 4 * (1 - fl), 0, 7); ctx.fill(); }
+    if (spring[k] && kn >= 1) { // a spring: a pink coil, with dots that fill as marbles pass; full = the next one gets thrown
+      const armed = charge[k] >= kn - 1, rr = G.L + 5;
+      ctx.strokeStyle = armed ? rgba(SPRING, 0.55 + 0.45 * blink) : rgba(SPRING, 0.7); ctx.lineWidth = armed ? 3 : 2;
+      ctx.beginPath(); for (let a = 0; a <= 48; a++) { const an = a / 48 * Math.PI * 2, rad = rr + Math.sin(an * 12 + t * (armed ? 14 : 2)) * 2; a ? ctx.lineTo(n.x + Math.cos(an) * rad, n.y + Math.sin(an) * rad) : ctx.moveTo(n.x + Math.cos(an) * rad, n.y + Math.sin(an) * rad); } ctx.stroke();
+      for (let q = 0; q < kn - 1; q++) { const an = Math.PI * (0.25 + 0.5 * (q + 0.5) / Math.max(1, kn - 1)); ctx.fillStyle = q < charge[k] ? SPRING : 'rgba(255,122,217,.22)'; ctx.beginPath(); ctx.arc(n.x + Math.cos(an) * (rr + 6), n.y + Math.sin(an) * (rr + 6), 2.6, 0, 7); ctx.fill(); }
+    }
+    ctx.save(); ctx.translate(n.x, n.y); ctx.rotate(ang[k]);
+    ctx.fillStyle = 'rgba(0,0,0,.3)'; rrect(-G.L + 1, -G.lt / 2 + 2.5, G.L * 2, G.lt, G.lt / 2); ctx.fill();
+    ctx.fillStyle = '#f3e4c4'; rrect(-G.L, -G.lt / 2, G.L * 2, G.lt, G.lt / 2); ctx.fill();
+    ctx.fillStyle = '#e0473a'; ctx.beginPath(); ctx.arc(ang[k] > 0 ? G.L - G.lt / 2 : -G.L + G.lt / 2, 0, G.lt / 2 + 0.5, 0, 7); ctx.fill();
+    ctx.restore();
+    ctx.fillStyle = '#c9a15c'; ctx.beginPath(); ctx.arc(n.x, n.y, Math.max(2.5, G.lt * 0.45), 0, 7); ctx.fill();
+  }
+  // marbles, each with a short comet tail
+  for (const m of marbles) {
+    const p = posOf(m); m.x = p.x; m.y = p.y;
+    if (m.st !== 'queue') { m.trail.push({ x: p.x, y: p.y }); if (m.trail.length > 9) m.trail.shift(); } else m.trail = [];
+    for (let q = 0; q < m.trail.length - 1; q++) { const a = (q + 1) / m.trail.length; ctx.fillStyle = rgba(m.col, 0.28 * a); ctx.beginPath(); ctx.arc(m.trail[q].x, m.trail[q].y, G.mr * (0.4 + 0.5 * a), 0, 7); ctx.fill(); }
+  }
+  for (const m of marbles) marble(m.x, m.y, G.mr, m.col);
+  // sparks
+  for (const s of sparks) { ctx.globalAlpha = clamp(s.life / 0.5, 0, 1); ctx.fillStyle = s.col; ctx.beginPath(); ctx.arc(s.x, s.y, s.s, 0, 7); ctx.fill(); }
+  ctx.globalAlpha = 1;
+  // words float up
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  const lifeOf = w => w.long ? 3.4 : w.huge ? 2.2 : 1.6;
+  words = words.filter(w => t - w.t0 < lifeOf(w));
+  for (const w of words) {
+    const life = lifeOf(w), u = (t - w.t0) / life, size = w.huge ? Math.round(clamp(dx * (w.long ? 0.6 : 0.42), 24, w.long ? 52 : 40)) : w.big ? 21 : 16;
+    const sc = u < 0.12 ? 0.6 + 0.4 * (u / 0.12) * 1.15 : 1;
+    ctx.font = 'italic ' + Math.round(size * sc) + 'px Georgia, serif';
+    const tw = ctx.measureText(w.text).width || size * w.text.length * 0.5;
+    const x = clamp(w.x, B.x + tw / 2 + 6, B.x + B.w - tw / 2 - 6), y = w.y - u * dy * (w.huge ? 0.4 : 0.6);
+    ctx.globalAlpha = u < 0.75 ? 1 : (1 - u) / 0.25;
+    ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(25,10,30,.9)'; ctx.strokeText(w.text, x, y);
+    ctx.fillStyle = w.col; ctx.fillText(w.text, x, y);
+    if (w.pts) {
+      const pt = (w.neg ? '−' : '+') + fmt(Math.abs(w.pts)); ctx.font = '600 ' + (w.huge ? 15 : 12) + 'px ui-monospace, Menlo, monospace';
+      ctx.strokeText(pt, x, y + (w.huge ? 20 : 14)); ctx.fillStyle = w.neg ? '#ff8a8a' : '#ffd166'; ctx.fillText(pt, x, y + (w.huge ? 20 : 14));
+    }
+    ctx.globalAlpha = 1;
+  }
+}
+
+// ---- the loop ----
+function step(dt) {
+  if (paused) return;
+  t += dt;
+  const gap = KNOBS.gap * (marbles.length > 4 ? 0.85 : 1);
+  if (queue.length && t - lastRelease >= gap && t >= holdUntil) release(marbles[queue.shift()]);
+  for (const m of marbles) advMarble(m, dt);
+  // the board changes only between marble moves, never in the middle of one
+  if (pending === 'stage') stageUp(); else if (pending === 'final') { pending = null; finalJackpot(); }
+  if (resetAt >= 0 && t >= resetAt) { // after the party: stage 1 again, back to three marbles
+    resetAt = -1; whisk(); buildStage(0); base = score; lampSets = 0;
+    marbles = marbles.slice(0, 3); queue = queue.filter(q => q < 3); for (const m of marbles) if (m.st === 'queue' && !queue.includes(m.id)) queue.push(m.id);
+    syncButtons(); say('A fresh board. Stage 1 again: how fast can you climb?', 7); stageFanfare();
+  }
+  // during a party, fireworks pop all over the board
+  if (t - partyT < partyLen && t >= nextPop) {
+    nextPop = t + (partyLen > 3 ? 0.16 : 0.22);
+    const B = G.board; burst(B.x + B.w * (0.15 + Math.random() * 0.7), B.y + B.h * (0.12 + Math.random() * 0.6), pick(PARTY), 20, 1.3);
+    if (partyLen > 3) pluck(5 + Math.floor(Math.random() * 10), 0.03);
+  }
+  for (let k = 0; k < sw.length; k++) { const tg = tiltOf(sw[k]); angV[k] += ((tg - ang[k]) * 520 - angV[k] * 26) * dt; ang[k] += angV[k] * dt; }
+  for (const s of sparks) { s.vy += 520 * dt; s.x += s.vx * dt; s.y += s.vy * dt; s.vx *= 0.985; s.life -= dt; }
+  sparks = sparks.filter(s => s.life > 0);
+  if (jackpotT >= 0 && t - jackpotT > 1.8) { lamps = lamps.map(() => false); jackpotT = -100; }
+  // the score rolls up like a pinball counter
+  if (shown !== score) { const before = shown, d = score - shown; shown = shown + Math.sign(d) * Math.min(Math.abs(d), Math.max(1, Math.ceil(Math.abs(d) * Math.min(1, dt * 9)))); scoreEl.textContent = fmt(shown); if (Math.floor(before / 50) !== Math.floor(shown / 50) || shown === score) pop(scoreEl); }
+  updateMeter();
+  if (t > hintUntil && hintEl.textContent) say('', Infinity);
+}
+let last = 0;
+function frame(now) {
+  const dt = last ? Math.min(0.05, (now - last) / 1000) : 0.016; last = now;
+  step(dt); draw(); requestAnimationFrame(frame);
+}
+
+// ---- knobs panel ----
+const kp = document.getElementById('knobs'), kt = document.getElementById('kt');
+const RANGES = { step: [0.08, 1, 0.02], gap: [0.2, 2, 0.05], lift: [0.2, 3, 0.1], kickEvery: [0, 8, 1], tilt: [10, 40, 1], burst: [0, 2, 0.1], goal: [0.1, 3, 0.05], maxBalls: [3, 6, 1] };
+for (const k in RANGES) {
+  const [mn, mx, st] = RANGES[k];
+  const l = document.createElement('label');
+  l.innerHTML = '<span>' + k + ' <b id="v-' + k + '">' + KNOBS[k] + '</b></span><input id="k-' + k + '" type="range" min="' + mn + '" max="' + mx + '" step="' + st + '" value="' + KNOBS[k] + '">';
+  kp.appendChild(l);
+  l.querySelector('input').oninput = ev => { KNOBS[k] = +ev.target.value; document.getElementById('v-' + k).textContent = KNOBS[k]; meterKey = ''; };
+}
+const nb = document.createElement('button'); nb.textContent = 'Start over (stage 1, score 0)'; nb.onclick = () => { newGame(); kp.hidden = true; kt.setAttribute('aria-expanded', 'false'); }; kp.appendChild(nb);
+kt.onclick = () => { kp.hidden = !kp.hidden; kt.setAttribute('aria-expanded', String(!kp.hidden)); };
+
+if (window.ResizeObserver) new ResizeObserver(() => layout()).observe(stage);
+window.addEventListener('resize', layout);
+newGame(); requestAnimationFrame(frame);
+// for testing in a page-less runner
+window.__sb = { get: () => ({ R, lev, sw: sw.slice(), spring: spring.slice(), charge: charge.slice(), lamps: lamps.slice(), toll: toll.slice(), score, base, goal: goalOf(lev), wins, lampSets, paused, resetAt, queue: queue.slice(),
+  marbles: marbles.map(m => ({ id: m.id, st: m.st, seg: m.seg, u: m.u, i: m.i, ni: m.ni, j: m.j, flipped: m.flipped, from: m.from })), bins: bins.map(b => b.state), G, W, H, t, meter: mtext.textContent }),
+  tap: tapSwitch, restartMarble, step, draw, layout, newGame, play, KNOBS, STAGES, segDur, binValue, leverDeg, noteHz, hitSwitch, setLamps: a => { lamps = a.slice(); } };
+</script>
+</body>
+</html>

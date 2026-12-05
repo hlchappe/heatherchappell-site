@@ -1,0 +1,1217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<script>
+/* Layout fix: inside a frame, iPhone Safari still reports the whole screen's top safe area.
+   When framed, the frame's own bar already clears the top, so the toy drops its own top inset (it keeps the bottom one). */
+try { if (window.frameElement) document.documentElement.classList.add('framed'); } catch (e) {}
+</script>
+<title>The long hall v3 · toy r3</title>
+<style>
+  /* TOY · round 3 · the long hall · v3 · everything is drawn in code */
+  :root { --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); --sal:env(safe-area-inset-left,0px); --sar:env(safe-area-inset-right,0px); }
+  :root.framed { --sat:0px; }
+  :root { --bg:#06070d; --ink:#f4e8cf; --dim:#b29f80; --btn:rgba(24,20,17,.78); --line:#55472f; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:14px/1.3 system-ui, sans-serif; overflow:hidden; touch-action:none; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }
+  /* the canvas sits in a positioned box and is sized from that box (never straight in a grid row) */
+  #stage { position:relative; width:100%; height:100%; overflow:hidden; }
+  #stage canvas { position:absolute; inset:0; display:block; width:100%; height:100%; }
+  #probe { position:absolute; visibility:hidden; pointer-events:none; padding:var(--sat) var(--sar) var(--sab) var(--sal); width:0; height:0; }
+  .tag { position:absolute; top:calc(9px + var(--sat)); left:calc(10px + var(--sal)); right:calc(140px + var(--sar)); color:var(--dim); font-size:11px; line-height:13px; letter-spacing:.08em; pointer-events:none; }
+  .tag span { white-space:nowrap; }
+  .tag b { color:var(--ink); font-weight:600; }
+  .tag b.stars { color:#ffe9b0; letter-spacing:.12em; transition:color .3s; }
+  .tag b.stars.out { color:#a0563c; }
+  .top { position:absolute; top:calc(5px + var(--sat)); right:calc(8px + var(--sar)); display:flex; gap:6px; z-index:3; }
+  .top button { background:var(--btn); color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:3px 10px; font:12px system-ui, sans-serif; cursor:pointer; opacity:.75; }
+  .top button:focus-visible { outline:2px solid var(--ink); opacity:1; }
+  .hint { position:absolute; left:12px; right:12px; bottom:calc(22px + var(--sab)); text-align:center; font:italic 16px Georgia, 'Times New Roman', serif; color:var(--ink); opacity:0; pointer-events:none; transition:opacity 1.4s; text-shadow:0 1px 6px #000; }
+  .knobs { position:absolute; top:calc(34px + var(--sat)); right:calc(8px + var(--sar)); background:var(--btn); border:1px solid var(--line); border-radius:10px; padding:10px; display:grid; gap:6px; font:12px system-ui, sans-serif; width:236px; max-width:calc(100% - 16px - var(--sal) - var(--sar)); box-sizing:border-box; max-height:calc(100% - 50px - var(--sat) - var(--sab)); overflow:auto; z-index:4; }
+  .knobs[hidden] { display:none; }
+  .knobs label { display:grid; grid-template-columns:1fr 92px; align-items:center; gap:6px; }
+  .knobs input { width:92px; }
+</style>
+</head>
+<body>
+<div id="stage">
+<canvas id="c" aria-label="A vast hall of pillars under a sun and a moon on their own clocks, with a tiny pilgrim crossing it"></canvas>
+<div id="probe"></div>
+<div class="tag"><span>TOY · ROUND 3 · THE LONG HALL v3</span> <span>· <b id="hn">HALL 1</b> · <b id="dn">DAY</b></span> <span>· <b id="sn" class="stars">✦✦✦</b></span></div>
+<div class="top">
+  <button id="kt" aria-expanded="false">knobs</button>
+  <button id="restart">Restart</button>
+</div>
+<div class="knobs" id="knobs" hidden></div>
+<div class="hint" id="hint">drag ↕ to move the light · tap to drop a star</div>
+</div>
+<script>
+'use strict';
+// ---- Tuning knobs (the values that shape the feel) ----
+const KNOBS = {
+  shadow: 1.6,    // how far the sun's pillar shadows reach, in pillar spacings (longer = darker hall, harder crossing)
+  night: 1.25,    // the moon's shadows are this much longer than the sun's (the moon rides lower)
+  walls: 0.35,    // how far the light-side wall's shadow reaches, as a share of a pillar's shadow (0 = walls cast none)
+  pace: 6,        // how fast the pilgrim walks, in floor cells per second
+  up: 0.56,       // the share of its own clock each light spends in the sky (0.5 = sun and moon would just take turns)
+  beat: 6,        // the moon's clock is a little longer: it falls one whole clock behind the sun every `beat` suns
+  drift: 40,      // seconds the sun takes to cross the sky on its own when you leave it alone (0 = it waits for you)
+  scrub: 0.6,     // how far a drag the length of the hall moves the light, as a share of the sun's crossing
+  ease: 0.18,     // seconds the light takes to catch up with your finger (higher = heavier, smoother; it never overshoots)
+  stars: 3,       // stars you can drop at the start of each hall (a shrine gives one more, up to 5)
+  glow: 14,       // seconds a dropped star lights the floor
+  reach: 2.4,     // how far a star's light reaches, in floor cells
+  grow: 1.08,     // how much bigger each next hall is (1 = every hall the same size)
+  lean: 0.07,     // how far pillars and walls lean toward you: the feeling of height (0 = a flat plan)
+  wander: 0.01,   // chance, at each step, that the pilgrim stops to look up for a moment
+  rays: 0.6,      // shafts of light hanging in the air (0 = none)
+  dust: 1,        // dust drifting in the light (0 = none)
+  grain: 0.08,    // film grain over everything (0 = none)
+  dither: 0.12,   // lo-fi ordered dither pattern (0 = none)
+  pixel: 1,       // 1 = sharp; 2 or 3 = chunkier, more lo-fi pixels
+  hall: 1         // which hall Restart begins at, to peek at the later, stranger halls
+};
+const RANGES = { shadow: [0.8, 4, 0.1], night: [0.6, 2, 0.05], walls: [0, 1, 0.05], pace: [1, 10, 0.1], up: [0.4, 0.75, 0.01], beat: [3, 12, 1], drift: [0, 90, 1],
+  scrub: [0.2, 1.5, 0.05], ease: [0.05, 0.8, 0.01], stars: [0, 5, 1], glow: [4, 40, 1], reach: [1.2, 4, 0.1],
+  grow: [1, 1.4, 0.01], lean: [0, 0.2, 0.01], wander: [0, 0.2, 0.01], rays: [0, 1.5, 0.05], dust: [0, 1, 1], grain: [0, 0.3, 0.01], dither: [0, 0.4, 0.01], pixel: [1, 3, 1], hall: [1, 12, 1] };
+const REBUILD = ['shadow', 'night', 'walls', 'up', 'beat'];   // changing these rebuilds the hall you're in
+const RESTART = ['grow', 'hall'];               // changing these starts again at hall `hall`
+const RELAYOUT = ['lean', 'pixel'];             // changing these redraws the hall in place
+const MAXV = 1.3;                               // the fastest the light can move: this many of the sun's crossings per second
+const MAXSTARS = 5;
+// The daylight of each hall, in order (then they repeat). sun = the light, floor = lit stone, shade = shadow.
+const LIGHTS = [
+  { sun: [255, 204, 124], floor: [212, 166, 104], shade: [30, 40, 82] },   // gold
+  { sun: [255, 166, 124], floor: [214, 142, 114], shade: [44, 32, 84] },   // rose
+  { sun: [246, 236, 204], floor: [194, 186, 160], shade: [20, 50, 72] },   // pale dawn, teal shade
+  { sun: [255, 132, 72], floor: [206, 114, 72], shade: [30, 24, 64] },     // ember
+  { sun: [224, 238, 152], floor: [170, 182, 114], shade: [18, 42, 60] }    // green-gold
+];
+const NIGHT = { sun: [176, 200, 255], floor: [126, 144, 192], shade: [10, 14, 40] };   // moonlight, every hall
+const STARLIGHT = [255, 238, 200];                                                     // a dropped star
+// hall 1 to 5: [day plan, day pillar style, night plan, night pillar style]. After hall 5 they're picked at random.
+const SEQUENCE = [['grid', 'round', 'stagger', 'cluster'], ['stagger', 'brick', 'diagonal', 'round'], ['forest', 'round', 'grid', 'cluster'],
+  ['rings', 'brick', 'nave', 'round'], ['diagonal', 'cluster', 'forest', 'brick']];
+const PLANS = ['grid', 'stagger', 'forest', 'rings', 'nave', 'diagonal'], STYLES = ['round', 'brick', 'cluster'];
+const viewsPerCrossing = N => N > 4000 ? 15 : N > 2500 ? 17 : 20;   // light positions checked per crossing of the sky when a hall is made
+// --------------------------------------------------------
+// How it works, in one breath: the hall is a grid of floor cells. The sun and the moon keep their own clocks, and the moon's
+// is a little longer, so they drift in and out of step: sometimes one is up, sometimes both, sometimes neither. Each light
+// has its own pillars, which stand only while it is up (a few colossal ones always stand). Floor lit by either light is
+// walkable. You move time itself: a drag moves both lights together, smoothly; left alone they drift on slowly. You can
+// also drop a few stars that light a patch of floor for a while. The pilgrim walks cell to cell, only on lit floor,
+// toward the lit cell nearest the door (or to a shrine, if it can reach one), and waits there.
+// States: 0 = dark (neither up), 1 = the sun alone, 2 = the moon alone, 3 = both.
+const STATE_NAME = ['DARK', 'DAY', 'NIGHT', 'SUN AND MOON'];
+
+const stage = document.getElementById('stage'), cv = document.getElementById('c'), ctx = cv.getContext('2d');
+const mk = () => document.createElement('canvas');
+const bgC = mk(), litC = [mk(), mk()], shC = [mk(), mk()], pilC = [mk(), mk(), mk()];   // pilC: the sun's pillars, the moon's, the colossal ones alone (dark)
+const probe = document.getElementById('probe'), hintEl = document.getElementById('hint'), hallEl = document.getElementById('hn'), dayEl = document.getElementById('dn'), starEl = document.getElementById('sn');
+const TAU = Math.PI * 2;
+const rand = (a, b) => a + Math.random() * (b - a);
+const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
+const lerp = (a, b, f) => a + (b - a) * f;
+const frac = x => x - Math.floor(x);
+const mul = (c, k) => [clamp(c[0] * k, 0, 255), clamp(c[1] * k, 0, 255), clamp(c[2] * k, 0, 255)];
+const mix = (a, b, f) => [lerp(a[0], b[0], f), lerp(a[1], b[1], f), lerp(a[2], b[2], f)];
+const rgba = (c, a) => 'rgba(' + (c[0] | 0) + ',' + (c[1] | 0) + ',' + (c[2] | 0) + ',' + clamp(a, 0, 1).toFixed(3) + ')';
+const wrapA = a => { a %= TAU; if (a > Math.PI) a -= TAU; if (a < -Math.PI) a += TAU; return a; };
+const DX = [1, -1, 0, 0, 1, 1, -1, -1], DY = [0, 0, 1, -1, 1, -1, 1, -1], DC = [1, 1, 1, 1, Math.SQRT2, Math.SQRT2, Math.SQRT2, Math.SQRT2];
+
+let W = 0, H = 0, DPR = 1, L = null, hall = null, pil = null;
+// the sky: T is the time on one shared clock (1 = one sun clock). target is where your finger has asked it to go; T glides after it.
+// st = which lights are up (0 dark, 1 sun, 2 moon, 3 both); p[b] = how far body b (0 sun, 1 moon) is across the sky; a[b] its direction
+const sky = { T: 0, target: 0, st: 1, prev: 1, p: [0.2, 0], up: [true, false], a: [0, 0], idle: 9 };
+let lastA = [1e9, 1e9], lastSt = -1, litVer = 0, lit = null, starLit = null, shS = [null, null];
+let t = 0, phase = 'walk', phaseT = 0, veil = 1, tw = 0, touched = false, keyF = 0, keyB = 0, dragId = null, dragX = 0, dragY = 0, scrubPx = 0, holding = false;
+let downX = 0, downY = 0, downT = 0, moved = 0;
+let starsLeft = 3, stars = [], starsDirty = false, flashT = 0, sparks = [];   // dropped stars: { x, y (cells), t0, life }; sparks: a shrine lighting up
+let dust = [], rays = [], noiseTile = null, bayerTile = null;
+const SB = [0, 1].map(() => ({ n: 0, UB: null, UOff: null, UCnt: null, PB: null, POff: null, PCnt: null }));   // this frame's shadow outlines (umbra, penumbra) per light, in cells
+
+// ---------- geometry ----------
+// convex hull (monotone chain) of [x,y] points; the result has positive signed area, like every outline here
+function hull(pts) {
+  pts.sort((p, q) => p[0] - q[0] || p[1] - q[1]);
+  if (pts.length < 3) return pts.slice();
+  const cr = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+  const lo = [], up = [];
+  for (const p of pts) { while (lo.length >= 2 && cr(lo[lo.length - 2], lo[lo.length - 1], p) <= 0) lo.pop(); lo.push(p); }
+  for (let i = pts.length - 1; i >= 0; i--) { const p = pts[i]; while (up.length >= 2 && cr(up[up.length - 2], up[up.length - 1], p) <= 0) up.pop(); up.push(p); }
+  lo.pop(); up.pop(); return lo.concat(up);
+}
+const circlePts = (x, y, r, n, a0 = 0) => { const o = []; for (let i = 0; i < n; i++) { const a = a0 + i * TAU / n; o.push([x + Math.cos(a) * r, y + Math.sin(a) * r]); } return o; };
+const flat = pts => { const f = new Float64Array(pts.length * 2); pts.forEach((p, i) => { f[2 * i] = p[0]; f[2 * i + 1] = p[1]; }); return f; };
+// A pillar's shadow is its footprint swept along the light: the hull of the footprint and the footprint moved by (vx, vy).
+function sweep(P, n, vx, vy, out, o) {
+  const wx = -vy, wy = vx; let i1 = 0, i2 = 0, mx = -Infinity, mn = Infinity;
+  for (let i = 0; i < n; i++) { const d = P[2 * i] * wx + P[2 * i + 1] * wy; if (d > mx) { mx = d; i1 = i; } if (d < mn) { mn = d; i2 = i; } }
+  let k = o;
+  for (let i = i1; ; i = (i + 1) % n) { out[k++] = P[2 * i]; out[k++] = P[2 * i + 1]; if (i === i2) break; }
+  for (let i = i2; ; i = (i + 1) % n) { out[k++] = P[2 * i] + vx; out[k++] = P[2 * i + 1] + vy; if (i === i1) break; }
+  return (k - o) / 2;
+}
+// mark the grid cells whose centres lie inside a convex outline
+function rasterFill(poly, o, n, out, cols, rows) {
+  let ymin = Infinity, ymax = -Infinity;
+  for (let i = 0; i < n; i++) { const y = poly[o + 2 * i + 1]; if (y < ymin) ymin = y; if (y > ymax) ymax = y; }
+  const j0 = Math.max(0, Math.ceil(ymin - 0.5)), j1 = Math.min(rows - 1, Math.floor(ymax - 0.5));
+  for (let j = j0; j <= j1; j++) {
+    const y = j + 0.5; let xl = Infinity, xr = -Infinity;
+    for (let i = 0, k = n - 1; i < n; k = i++) {
+      const ay = poly[o + 2 * k + 1], by = poly[o + 2 * i + 1];
+      if ((ay <= y) !== (by <= y)) { const ax = poly[o + 2 * k], bx = poly[o + 2 * i], x = ax + (y - ay) * (bx - ax) / (by - ay); if (x < xl) xl = x; if (x > xr) xr = x; }
+    }
+    if (xl <= xr) { const i0 = Math.max(0, Math.ceil(xl - 0.5)), i1 = Math.min(cols - 1, Math.floor(xr - 0.5)); for (let i = i0; i <= i1; i++) out[j * cols + i] = 1; }
+  }
+}
+const SW = new Float64Array(512);
+// The tall side wall the light stands behind shades a strip of floor along it: the wall's edge swept along the light.
+const WALL_EDGES = [[0, 0, 1, 0, 0, 1], [1, 0, 1, 1, -1, 0], [1, 1, 0, 1, 0, -1], [0, 1, 0, 0, 1, 0]];   // top, right, bottom, left: from, to, inward
+function wallShades(h, ang, len, out, o, cap) {
+  const ux = -Math.cos(ang), uy = -Math.sin(ang), Lw = len * KNOBS.walls, res = [];
+  if (Lw <= 0) return res;
+  for (let wi = 0; wi < 4; wi++) {
+    const e = WALL_EDGES[wi];
+    if ((wi % 2 === 0) === h.portrait) continue;   // only the long side walls: the end walls hold the door and the way in
+    if (ux * e[4] + uy * e[5] < 0.02) continue;
+    const ax = e[0] * h.cols, ay = e[1] * h.rows, bx = e[2] * h.cols, by = e[3] * h.rows, vx = ux * Lw, vy = uy * Lw;
+    let q = [ax, ay, bx, by, bx + vx, by + vy, ax + vx, ay + vy];
+    const area2 = (bx - ax) * vy - (by - ay) * vx;
+    if (area2 < 0) q = [ax, ay, ax + vx, ay + vy, bx + vx, by + vy, bx, by];
+    const oo = o + res.length * cap; for (let i = 0; i < 8; i++) out[oo + i] = q[i];
+    res.push(oo);
+  }
+  return res;
+}
+function shadowGrid(h, pillars, len, ang, out, noWalls) {
+  out.fill(0);
+  const vx = -Math.cos(ang) * len, vy = -Math.sin(ang) * len;
+  for (const p of pillars) { const n = sweep(p.foot, p.fn, vx, vy, SW, 0); rasterFill(SW, 0, n, out, h.cols, h.rows); }
+  if (!noWalls) for (const oo of wallShades(h, ang, len, SW, 0, 16)) rasterFill(SW, oo, 4, out, h.cols, h.rows);
+}
+// where a light stands: both rise behind the way in and set behind the door, the sun (b = 0) round one side of the hall, the moon (b = 1) round the other
+// They rise and set a little round from the hall's ends (EDGE of the half circle at each end), so the light never lies straight down the aisles.
+const EDGE = 0.12;
+const bodyAngle = (h, b, p) => h.aRise + (b ? -h.sgn : h.sgn) * (EDGE + clamp(p, 0, 1) * (1 - 2 * EDGE)) * Math.PI;
+// Two clocks. The sun's clock is 1 long; the moon's is a little longer (beat / (beat - 1)), so it falls one whole clock
+// behind every `beat` suns and the pattern of overlaps repeats every `beat` suns. Each light is up for the first `up` of its clock.
+// The moon first rises just as the sun first sets (as in v2), then the two drift in and out of step.
+const moonClock = () => KNOBS.beat / (KNOBS.beat - 1);
+function skyAt(T, o) {
+  const U = KNOBS.up, mc = moonClock(), sp = frac(T), mp = frac(T / mc - U / mc);
+  o = o || { up: [false, false], p: [0, 0], st: 0 };
+  o.up[0] = sp < U; o.up[1] = mp < U; o.p[0] = sp / U; o.p[1] = mp / U; o.st = (o.up[0] ? 1 : 0) | (o.up[1] ? 2 : 0);
+  return o;
+}
+
+// ---------- making a hall ----------
+function area() {
+  const cs = getComputedStyle(probe);
+  const sat = parseFloat(cs.paddingTop) || 0, sar = parseFloat(cs.paddingRight) || 0, sab = parseFloat(cs.paddingBottom) || 0, sal = parseFloat(cs.paddingLeft) || 0;
+  W = stage.clientWidth || window.innerWidth; H = stage.clientHeight || window.innerHeight;
+  const ax0 = sal + 8, ay0 = sat + 32, ax1 = W - sar - 8, ay1 = H - sab - 8;
+  const wallK = Math.max(0.04, KNOBS.lean * 2.2);   // walls are about twice as tall as the pillars
+  return { ax0, ay0, ax1, ay1, wallK, cx: (ax0 + ax1) / 2, cy: (ay0 + ay1) / 2, hx: Math.max(40, (ax1 - ax0) / 2 / (1 + wallK)), hy: Math.max(40, (ay1 - ay0) / 2 / (1 + wallK)) };
+}
+// floor plans, in hall coordinates: s runs from the way in (0) to the door (Ls), t runs across (0..Lt). Units = floor cells.
+function planPillars(plan, Ls, Lt, sp) {
+  const out = [], s0 = 4.8, s1 = Ls - 5.4, t0 = 2.3, t1 = Lt - 2.3;
+  const R = () => sp * rand(0.18, 0.22);
+  const add = (s, t, r) => { if (s >= s0 - 0.01 && s <= s1 + 0.01 && t >= t0 && t <= t1) out.push({ s, t, r }); };
+  const lattice = stag => {
+    const nt = Math.max(2, Math.floor((t1 - t0) / sp) + 1), ns = Math.max(2, Math.floor((s1 - s0) / sp) + 1);
+    const tA = (Lt - (nt - 1) * sp) / 2, sA = s0 + ((s1 - s0) - (ns - 1) * sp) / 2;
+    for (let i = 0; i < ns; i++) for (let j = 0; j < nt - (stag && i % 2 ? 1 : 0); j++) {
+      let s = sA + i * sp + rand(-0.12, 0.12) * sp, tt = tA + j * sp + (stag && i % 2 ? sp / 2 : 0) + rand(-0.12, 0.12) * sp;
+      if (Math.random() < 0.07) continue;
+      if (Math.random() < (stag ? 0.1 : 0.18)) tt += (Math.random() < 0.5 ? -0.5 : 0.5) * sp;   // a pillar out of line, closing an aisle
+      add(s, tt, R());
+    }
+  };
+  const darts = (count, minGap, rFn) => {
+    for (let k = 0; k < count * 60 && count > 0; k++) {
+      const s = rand(s0, s1), tt = rand(t0, t1), r = rFn();
+      if (out.every(o => Math.hypot(o.s - s, o.t - tt) >= o.r + r + minGap)) { add(s, tt, r); count--; }
+    }
+  };
+  const area = (s1 - s0) * (t1 - t0) / (sp * sp);
+  if (plan === 'stone') darts(Math.max(2, Math.round(area * 0.07)), sp * 1.2, () => sp * rand(0.34, 0.42));   // the colossal pillars that stand day and night
+  else if (plan === 'grid') lattice(false);
+  else if (plan === 'stagger') lattice(true);
+  else if (plan === 'forest') darts(Math.round(area * 0.95), Math.max(1.6, sp * 0.34), () => Math.random() < 0.08 ? sp * rand(0.3, 0.36) : sp * rand(0.13, 0.24));
+  else if (plan === 'rings') {
+    const nr = Math.max(1, Math.round((s1 - s0) / (sp * 4.2)));
+    for (let k = 0; k < nr; k++) {
+      const cs = s0 + (k + 0.5) * (s1 - s0) / nr, ct = Lt / 2 + rand(-1, 1) * Lt * 0.1;
+      const rr = Math.min((t1 - t0) / 2 - 1.2, sp * rand(1.5, 2.1)), m = Math.max(6, Math.round(TAU * rr / (sp * 0.82))), a0 = rand(0, TAU);
+      for (let i = 0; i < m; i++) if (Math.random() > 0.12) add(cs + rr * Math.cos(a0 + i * TAU / m), ct + rr * Math.sin(a0 + i * TAU / m), sp * 0.17);
+      add(cs, ct, sp * 0.3);
+    }
+    darts(Math.round(area * 0.35), sp * 0.55, () => sp * rand(0.14, 0.2));
+  } else if (plan === 'nave') {
+    const step = sp * 1.35, ts = [Lt * 0.34, Lt * 0.66];
+    for (let s = s0 + 0.6; s <= s1; s += step) for (const tt of ts) add(s + rand(-0.3, 0.3), tt + rand(-0.4, 0.4), sp * 0.3);
+    for (let s = s0; s <= s1; s += sp * 0.85) { add(s, Lt * 0.13 + rand(-0.3, 0.3), sp * 0.15); add(s + sp * 0.4, Lt * 0.87 + rand(-0.3, 0.3), sp * 0.15); if (Math.random() < 0.3) add(s + sp * 0.6, Lt * 0.5 + rand(-1, 1), sp * 0.18); }
+  } else {   // 'diagonal': the lattice turned against the hall
+    const ang = rand(0.4, 0.62) * (Math.random() < 0.5 ? 1 : -1), ax = Math.cos(ang) * sp, ay = Math.sin(ang) * sp, n = Math.ceil(Math.max(Ls, Lt) / sp) + 3;
+    for (let i = -n; i <= n; i++) for (let j = -n; j <= n; j++) { if (Math.random() < 0.07) continue; add(Ls / 2 + i * ax - j * ay + rand(-0.6, 0.6), Lt / 2 + i * ay + j * ax + rand(-0.6, 0.6), R()); }
+  }
+  return apart(out, []);
+}
+// keep only the pillars that don't overlap each other or any in `also`
+function apart(list, also) {
+  const keep = [];
+  for (const p of list) if (also.every(o => Math.hypot(o.s - p.s, o.t - p.t) >= o.r + p.r + 0.4) && keep.every(o => Math.hypot(o.s - p.s, o.t - p.t) >= o.r + p.r + 0.4)) keep.push(p);
+  return keep;
+}
+function shapePillar(p, style) {
+  let foot;
+  if (style === 'brick') { const h = p.r * 0.92; p.h = h; foot = [[p.x + h, p.y + h], [p.x - h, p.y + h], [p.x - h, p.y - h], [p.x + h, p.y - h]]; }
+  else if (style === 'cluster') {
+    p.lobes = [0, 1, 2, 3].map(k => [p.x + Math.cos(Math.PI / 4 + k * Math.PI / 2) * p.r * 0.48, p.y + Math.sin(Math.PI / 4 + k * Math.PI / 2) * p.r * 0.48]);
+    p.lr = p.r * 0.56;
+    let pts = []; for (const l of p.lobes) pts = pts.concat(circlePts(l[0], l[1], p.lr, 10));
+    foot = hull(pts);
+  } else foot = circlePts(p.x, p.y, p.r, 16);
+  p.kind = style; p.foot = flat(foot); p.fn = foot.length;
+  const k = (p.r + 0.3) / p.r;   // the soft edge (penumbra) outline: a little wider
+  p.footP = flat(foot.map(q => [p.x + (q[0] - p.x) * k, p.y + (q[1] - p.y) * k]));
+}
+// is the point (x, y) inside pillar p, grown by `pad` cells? (walking keeps this far from the stone)
+function inPillar(p, x, y, pad) {
+  if (p.kind === 'brick') return Math.max(Math.abs(x - p.x), Math.abs(y - p.y)) < p.h + pad;
+  if (p.kind === 'cluster') return p.lobes.some(l => Math.hypot(x - l[0], y - l[1]) < p.lr + pad) || Math.hypot(x - p.x, y - p.y) < p.r * 0.5 + pad;
+  return Math.hypot(x - p.x, y - p.y) < p.r + pad;
+}
+const CLEAR = 0.45;   // how far (cells) the pilgrim keeps from stone
+
+function makeHall(n) {
+  const A = area(), portrait = A.hy >= A.hx;
+  const acrossPx = 2 * (portrait ? A.hx : A.hy), longPx = 2 * (portrait ? A.hy : A.hx);
+  let Lt = Math.max(12, Math.round(26 * Math.pow(Math.max(1, KNOBS.grow), n - 1))), c = acrossPx / Lt;
+  if (c < 3.6) { c = 3.6; Lt = Math.max(12, Math.floor(acrossPx / c)); }
+  let Ls = Math.max(24, Math.floor(longPx / c));
+  while (Ls * Lt > 5000 && Lt > 12) { Lt--; c = acrossPx / Lt; Ls = Math.max(24, Math.floor(longPx / c)); }
+  const seq = SEQUENCE[n - 1], pick = a => a[Math.floor(Math.random() * a.length)];
+  const dayPlan = seq ? seq[0] : pick(PLANS), dayStyle = seq ? seq[1] : pick(STYLES);
+  let nightPlan = seq ? seq[2] : pick(PLANS); const nightStyle = seq ? seq[3] : pick(STYLES);
+  if (!seq && nightPlan === dayPlan) nightPlan = PLANS[(PLANS.indexOf(dayPlan) + 1 + Math.floor(Math.random() * (PLANS.length - 1))) % PLANS.length];   // the hall differs by night
+  const lightCol = LIGHTS[(n - 1) % LIGHTS.length];
+  let best = null; const t0 = performance.now(), rejects = [];
+  for (let attempt = 0; attempt < 14; attempt++) {
+    if (best && performance.now() - t0 > 250) break;   // a good hall in hand: don't keep the player waiting for a better one
+    const sp = rand(5.8, 7);
+    const stone = planPillars('stone', Ls, Lt, sp);
+    let dayL = apart(planPillars(dayPlan, Ls, Lt, sp), stone), nightL = apart(planPillars(nightPlan, Ls, Lt, sp * 1.2), stone);
+    if (attempt >= 4) { const k = 0.08 * (attempt - 3); dayL = dayL.filter(() => Math.random() > k); nightL = nightL.filter(() => Math.random() > k); }   // stubborn halls lose pillars until they cross
+    const h = assemble(n, portrait, Ls, Lt, sp, stone, dayL, nightL, dayStyle, nightStyle, lightCol);
+    const v = validate(h);
+    if (!v.ok) { rejects.push(v.stranded === undefined ? 'shut' : v.stranded ? 'stranded ' + v.stranded : 'no way from the start'); continue; }
+    h.startT = v.startT; h.fullViews = v.full; h.views = v.views; h.attempts = attempt + 1; h.good = v.good; h.allowed = v.allowed; h.skipped = v.skipped;
+    const score = Math.abs(v.full / v.views - 0.12);   // prefer halls that a single light can't open end to end too often
+    if (!best || score < best.score) { best = h; h.score = score; }
+    if (v.full >= 1 && v.full <= v.views * 0.3) break;
+    if (attempt >= 4 || h.cols * h.rows > 4000) break;
+  }
+  if (!best) { best = assemble(n, portrait, Ls, Lt, 6, [], [], [], dayStyle, nightStyle, lightCol); best.startT = 0.1; best.fullViews = -1; best.attempts = 15; best.good = new Uint8Array(best.cols * best.rows).fill(1); best.allowed = best.good; best.skipped = 0; }
+  best.rejects = rejects;   // why earlier tries were thrown away (for the self-check)
+  placeShrines(best);
+  return best;
+}
+function assemble(n, portrait, Ls, Lt, sp, stoneL, dayL, nightL, dayStyle, nightStyle, lightCol) {
+  const cols = portrait ? Lt : Ls, rows = portrait ? Ls : Lt, N = cols * rows;
+  const toXY = (s, tt) => portrait ? [tt, Ls - s] : [s, tt];
+  const sT = Lt / 2 + rand(-0.18, 0.18) * Lt, dT = Lt / 2 + rand(-0.25, 0.25) * Lt;
+  const [sx, sy] = toXY(1.2, sT), [dx, dy] = toXY(Ls - 0.6, dT), [wx, wy] = toXY(Ls, dT), [ex, ey] = toXY(0, sT);
+  // directions in the grid: along the hall (way in to door) and across it
+  const us = portrait ? [0, -1] : [1, 0], ut = portrait ? [1, 0] : [0, 1];
+  const h = { n, portrait, Ls, Lt, cols, rows, sp, light: lightCol, start: { x: sx, y: sy }, door: { x: dx, y: dy, wx, wy }, entry: { x: ex, y: ey }, toXY,
+    aRise: Math.atan2(-us[1], -us[0]), sgn: Math.sign((-us[0]) * ut[1] - (-us[1]) * ut[0]) || -1 };
+  const START_R = 2.6, DOOR_R = 3.4;
+  const make = (list, set, style) => {
+    const out = [];
+    for (const q of list) {
+      const [x, y] = toXY(q.s, q.t), p = { x, y, r: q.r, set };
+      if (Math.hypot(x - sx, y - sy) < START_R + q.r + 0.8 || Math.hypot(x - dx, y - dy) < DOOR_R + q.r + 0.8) continue;
+      shapePillar(p, q.r > sp * 0.29 ? 'round' : style);
+      out.push(p);
+    }
+    return out;
+  };
+  const stone = make(stoneL, 0, 'round'), dayP = make(dayL, 1, dayStyle), nightP = make(nightL, 2, nightStyle);
+  h.all = stone.concat(dayP, nightP); h.stone = stone; h.dayOnly = dayP; h.nightOnly = nightP;
+  h.lens = [KNOBS.shadow * sp, KNOBS.shadow * KNOBS.night * sp];   // the sun's shadows, the moon's (longer)
+  // what stands in each state: dark = the colossal pillars alone; the sun's or the moon's own pillars while it is up; both sets when both are up
+  h.sets = [stone, stone.concat(dayP), stone.concat(nightP), stone.concat(dayP, nightP)].map(pillars => ({ pillars }));
+  h.pool = new Uint8Array(N); h.isDoor = new Uint8Array(N);
+  for (const set of h.sets) {
+    set.block = new Uint8Array(N);
+    for (const p of set.pillars) {
+      const e = p.r + CLEAR + 1;
+      for (let j = Math.max(0, Math.floor(p.y - e)); j <= Math.min(rows - 1, Math.ceil(p.y + e)); j++)
+        for (let i = Math.max(0, Math.floor(p.x - e)); i <= Math.min(cols - 1, Math.ceil(p.x + e)); i++)
+          if (inPillar(p, i + 0.5, j + 0.5, CLEAR)) set.block[j * cols + i] = 1;
+    }
+  }
+  const doors = [];
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+    const k = j * cols + i, x = i + 0.5, y = j + 0.5;
+    if (Math.hypot(x - sx, y - sy) < START_R || Math.hypot(x - dx, y - dy) < DOOR_R) h.pool[k] = 1;   // the way in and the door make their own light
+    if (!h.sets[3].block[k] && Math.hypot(x - dx, y - dy) < 1.7) { h.isDoor[k] = 1; doors.push(k); }
+  }
+  h.doors = doors;
+  h.startCell = Math.min(rows - 1, Math.floor(sy)) * cols + Math.min(cols - 1, Math.floor(sx));
+  h.doorCell = Math.min(rows - 1, Math.floor(dy)) * cols + Math.min(cols - 1, Math.floor(dx));
+  for (const set of h.sets) { set.d0 = distField(h, set.block, doors); set.disp = nearestFree(h, set.block); }
+  return h;
+}
+// Side shrines: small alcoves in the long side walls, off the way to the door. Not needed to cross; reaching one gives a star.
+// One in each long wall, somewhere in the middle half of the hall, on a floor cell no pillar ever covers.
+function placeShrines(h) {
+  h.shrines = []; h.shrineAt = new Uint8Array(h.cols * h.rows);
+  for (const side of [0, 1]) {
+    const tCell = side ? h.Lt - 0.5 : 0.5, cand = [];
+    for (let s = Math.floor(h.Ls * 0.3); s <= Math.ceil(h.Ls * 0.72); s++) {
+      const [x, y] = h.toXY(s + 0.5, tCell), i = Math.floor(x), j = Math.floor(y);
+      if (i < 0 || j < 0 || i >= h.cols || j >= h.rows) continue;
+      const k = j * h.cols + i;
+      if (!h.sets[3].block[k] && !h.pool[k] && h.good[k] && h.allowed[k] && isFinite(h.sets[1].d0[k]) && isFinite(h.sets[2].d0[k])) cand.push({ k, s });
+    }
+    if (!cand.length) continue;
+    const pickC = cand[Math.floor(Math.random() * cand.length)];
+    if (h.shrines.some(o => Math.abs(o.s - pickC.s) < 4)) continue;
+    const k = pickC.k;
+    h.shrines.push({ k, s: pickC.s, side, x: (k % h.cols) + 0.5, y: ((k / h.cols) | 0) + 0.5, claimed: false, t1: -9 });
+    h.shrineAt[k] = 1;
+  }
+}
+// walking distance from every cell to the door, round the pillars (light ignored). A little noise so routes differ.
+function distField(h, block, sources) {
+  const { cols, rows } = h, N = cols * rows, d = new Float64Array(N).fill(Infinity), noise = new Float32Array(N);
+  for (let i = 0; i < N; i++) noise[i] = Math.random() * 0.25;
+  const hk = new Float64Array(N * 8 + 16), hv = new Int32Array(N * 8 + 16); let hn = 0;
+  const push = (k, v) => { let i = hn++; while (i > 0) { const p = (i - 1) >> 1; if (hk[p] <= k) break; hk[i] = hk[p]; hv[i] = hv[p]; i = p; } hk[i] = k; hv[i] = v; };
+  const pop = () => { const v = hv[0], lk = hk[--hn], lv = hv[hn]; let i = 0; for (;;) { let c = 2 * i + 1; if (c >= hn) break; if (c + 1 < hn && hk[c + 1] < hk[c]) c++; if (hk[c] >= lk) break; hk[i] = hk[c]; hv[i] = hv[c]; i = c; } hk[i] = lk; hv[i] = lv; return v; };
+  for (const s of sources) { d[s] = 0; push(0, s); }
+  while (hn > 0) {
+    const k0 = hk[0], u = pop(); if (k0 > d[u]) continue;
+    const ui = u % cols, uj = (u / cols) | 0;
+    for (let q = 0; q < 8; q++) {
+      const i = ui + DX[q], j = uj + DY[q]; if (i < 0 || j < 0 || i >= cols || j >= rows) continue;
+      const v = j * cols + i; if (block[v]) continue;
+      if (q >= 4 && (block[uj * cols + i] || block[j * cols + ui])) continue;   // no cutting corners
+      const nd = d[u] + DC[q] + noise[v];
+      if (nd < d[v]) { d[v] = nd; push(nd, v); }
+    }
+  }
+  return d;
+}
+// for every cell under a pillar, the nearest free cell: where the pilgrim steps aside to if a pillar rises where it stands
+function nearestFree(h, block) {
+  const { cols, rows } = h, N = cols * rows, near = new Int32Array(N).fill(-1), q = new Int32Array(N);
+  let qh = 0, qt = 0;
+  for (let i = 0; i < N; i++) if (!block[i]) { near[i] = i; q[qt++] = i; }
+  while (qh < qt) {
+    const u = q[qh++], ui = u % cols, uj = (u / cols) | 0;
+    for (let d = 0; d < 4; d++) { const i = ui + DX[d], j = uj + DY[d]; if (i < 0 || j < 0 || i >= cols || j >= rows) continue; const v = j * cols + i; if (near[v] < 0) { near[v] = near[u]; q[qt++] = v; } }
+  }
+  return near;
+}
+// label the walkable cells into connected pieces (8-way, no cutting corners). Returns the piece count.
+function labelPieces(ok, cols, rows, lab, q) {
+  lab.fill(-1); let nc = 0;
+  for (let s = 0; s < ok.length; s++) {
+    if (!ok[s] || lab[s] >= 0) continue;
+    let qh = 0, qt = 0; q[qt++] = s; lab[s] = nc;
+    while (qh < qt) {
+      const u = q[qh++], ui = u % cols, uj = (u / cols) | 0;
+      for (let d = 0; d < 8; d++) {
+        const i = ui + DX[d], j = uj + DY[d]; if (i < 0 || j < 0 || i >= cols || j >= rows) continue;
+        const v = j * cols + i; if (!ok[v] || lab[v] >= 0) continue;
+        if (d >= 4 && (!ok[uj * cols + i] || !ok[j * cols + ui])) continue;
+        lab[v] = nc; q[qt++] = v;
+      }
+    }
+    nc++;
+  }
+  return nc;
+}
+// Check a hall along the whole pattern of the two clocks (`beat` suns long), at about 22 places per crossing of the sky
+// (a "view" is one moment: which lights are up, where each one is, and which pillars stand):
+//  - full: how many views light a whole path from the way in to the door (none is needed; it only tells how open the hall is);
+//  - good: cells from which some sequence of views brings the pilgrim to the door, following its own rule (under each
+//    view it walks to, and rests on, the lit cell nearest the door in its lit patch). When a light rises, its
+//    pillars rise: if one rises where the pilgrim stands, it steps aside to the nearest free cell, and that's followed too;
+//  - reach: every cell the pilgrim could ever stand on. The way in and every reachable cell must be good, so it can always get across and never be stranded.
+// Dropped stars are not counted: every hall can be crossed by the sun and moon alone. (A star only lights cells that are good,
+// so it can never lead the pilgrim somewhere it couldn't get back from.)
+function validate(h) {
+  const { cols, rows } = h, N = cols * rows, U = KNOBS.up, mc = moonClock(), beat = KNOBS.beat;
+  if (!h.doors.length || h.sets.some(s => s.block[h.startCell] || !isFinite(s.d0[h.startCell]))) return { ok: false };
+  const nV = Math.max(8, Math.round(beat * viewsPerCrossing(N) / U)), H2 = 2 * nV, dH = beat / H2;   // views, half steps between them
+  const sS = Math.ceil(U / dH) + 1, sM = Math.ceil(U * mc / dH) + 1;   // places each light's shadows are worked out at
+  const cache = new Map();
+  const grid = (b, other, p) => {   // the shadows of light b at place p: of its own pillars (and the walls), or of the other light's pillars. Worked out once.
+    const S = b ? sM : sS, j = Math.round(clamp(p, 0, 1) * (S - 1)), key = (b * 2 + other) * 100000 + j;
+    let gr = cache.get(key);
+    if (!gr) { gr = new Uint8Array(N); shadowGrid(h, other ? (b ? h.dayOnly : h.nightOnly) : h.sets[b + 1].pillars, h.lens[b], bodyAngle(h, b, j / (S - 1)), gr, other); cache.set(key, gr); }
+    return gr;
+  };
+  const half = new Uint8Array(H2 * N), hst = new Uint8Array(H2), o = skyAt(0);
+  for (let k = 0; k < H2; k++) {
+    skyAt(k * dH, o); hst[k] = o.st;
+    const blk = h.sets[o.st].block, off = k * N, pool = h.pool;
+    if (o.st === 3) {   // both up: both sets of pillars stand, and each light is shaded by both
+      const gs = grid(0, 0, o.p[0]), gs2 = grid(0, 1, o.p[0]), gm = grid(1, 0, o.p[1]), gm2 = grid(1, 1, o.p[1]);
+      for (let i = 0; i < N; i++) half[off + i] = !blk[i] && (pool[i] || !(gs[i] | gs2[i]) || !(gm[i] | gm2[i])) ? 1 : 0;
+    } else {
+      const g1 = o.up[0] ? grid(0, 0, o.p[0]) : o.up[1] ? grid(1, 0, o.p[1]) : null;
+      for (let i = 0; i < N; i++) half[off + i] = !blk[i] && (pool[i] || (g1 && !g1[i])) ? 1 : 0;
+    }
+  }
+  // A few lit cells can be traps: tucked into a pocket the pilgrim could walk into but never be led out of. If there are any,
+  // the pilgrim simply never steps on them (as if they were stone), and the hall is checked again, up to three times.
+  const allowed = new Uint8Array(N).fill(1);
+  for (let round = 0; ; round++) {
+  const ok = new Uint8Array(N), q = new Int32Array(N), views = [];
+  for (let a = 0; a < nV; a++) {
+    // "firm" = walkable across a small window round the moment (a crossing never hangs on an exact light); "loose" = walkable anywhere in it
+    const k = 2 * a, o0 = ((k - 1 + H2) % H2) * N, o1 = k * N, o2 = ((k + 1) % H2) * N, st = hst[k], d0 = h.sets[st].d0;
+    for (let i = 0; i < N; i++) ok[i] = half[o0 + i] & half[o1 + i] & half[o2 + i] & allowed[i];
+    const firm = new Int16Array(N), cF = labelPieces(ok, cols, rows, firm, q);
+    const arg = new Int32Array(cF).fill(-1);   // each patch's resting cell: its cell nearest the door
+    for (let i = 0; i < N; i++) { const c = firm[i]; if (c >= 0 && (arg[c] < 0 || d0[i] < d0[arg[c]])) arg[c] = i; }
+    for (let i = 0; i < N; i++) ok[i] = (half[o0 + i] | half[o1 + i] | half[o2 + i]) & allowed[i];
+    const loose = new Int16Array(N), cL = labelPieces(ok, cols, rows, loose, q);
+    views.push({ st, T: k * dH, firm, cF, arg, loose, cL });
+  }
+  let full = 0; const sd = h.sets[1].d0[h.startCell];
+  for (const v of views) {
+    const ls = v.firm[h.startCell];
+    v.prog = -1;
+    if (ls >= 0 && ls === v.firm[h.doorCell]) full++;
+    else if (ls >= 0) v.prog = (sd - h.sets[v.st].d0[v.arg[ls]]) / sd;
+  }
+  const spread = (seed, rest) => {
+    const mark = new Uint8Array(N); for (const s of seed) mark[s] = 1;
+    for (let changed = true, it = 0; changed && it < 200; it++) {
+      changed = false;
+      for (const v of views) {
+        const lab = rest ? v.firm : v.loose, cnt = rest ? v.cF : v.cL, cg = new Uint8Array(cnt);
+        if (rest) { for (let c = 0; c < cnt; c++) cg[c] = mark[v.arg[c]]; }
+        else for (let i = 0; i < N; i++) if (mark[i] && lab[i] >= 0) cg[lab[i]] = 1;
+        for (let i = 0; i < N; i++) if (!mark[i] && lab[i] >= 0 && cg[lab[i]]) { mark[i] = 1; changed = true; }
+      }
+      for (const set of h.sets) for (let i = 0; i < N; i++) {   // a pillar rises where it stands: it steps aside
+        if (!set.block[i]) continue;
+        const j = set.disp[i];
+        if (rest) { if (!mark[i] && mark[j]) { mark[i] = 1; changed = true; } }
+        else if (mark[i] && !mark[j]) { mark[j] = 1; changed = true; }
+      }
+    }
+    return mark;
+  };
+  const good = spread(h.doors, true), reach = spread([h.startCell], false);
+  let stranded = 0; for (let i = 0; i < N; i++) if (reach[i] && !good[i] && !h.sets[0].block[i]) stranded++;
+  if (stranded && round < 3 && good[h.startCell]) {
+    for (let i = 0; i < N; i++) if (reach[i] && !good[i] && !h.sets[0].block[i]) allowed[i] = 0;
+    const merged = new Uint8Array(N);   // stepping aside from a rising pillar never lands on such a cell either
+    for (const set of h.sets) { for (let i = 0; i < N; i++) merged[i] = set.block[i] | (allowed[i] ? 0 : 1); set.disp = nearestFree(h, merged); }
+    continue;
+  }
+  // the hall opens by day (the sun alone), early, where the pilgrim can walk a little way, but not all the way
+  let startT = views[0].T, bestS = Infinity;
+  for (let k = 0; k < nV; k++) {   // never right next to a moment that opens the whole way: the first crossing should take a move
+    const v = views[k]; if (v.st !== 1 || v.prog < 0) continue;
+    const p = frac(v.T) / U; if (p > 0.6) continue;
+    let nearFull = false;
+    for (let j = k - 3; j <= k + 4; j++) { const w = views[(j + nV) % nV]; if (w.firm[h.startCell] >= 0 && w.firm[h.startCell] === w.firm[h.doorCell]) nearFull = true; }
+    const s = Math.abs(v.prog - 0.25) + (v.prog < 0.05 ? 1 : 0) + (nearFull ? 2 : 0) + p * 0.2 + (v.T > 1 ? 0.3 : 0); if (s < bestS) { bestS = s; startT = v.T; }
+  }
+  let skipped = 0; for (let i = 0; i < N; i++) if (!allowed[i]) skipped++;
+  return { ok: stranded === 0 && good[h.startCell] === 1, full, stranded, startT, views: views.length, good, reach, allowed, skipped, rounds: round + 1 };
+  }
+}
+
+// ---------- layout and pre-drawing ----------
+function layout() {
+  const A = area();
+  DPR = Math.max(0.34, Math.min(2, window.devicePixelRatio || 1) / KNOBS.pixel);
+  cv.width = Math.max(1, Math.round(W * DPR)); cv.height = Math.max(1, Math.round(H * DPR));
+  cv.style.imageRendering = KNOBS.pixel > 1 ? 'pixelated' : 'auto';
+  const c = Math.min(2 * A.hx / hall.cols, 2 * A.hy / hall.rows);
+  L = { c, vx: A.cx, vy: A.cy, wallK: A.wallK, X0: A.cx - hall.cols * c / 2, Y0: A.cy - hall.rows * c / 2 };
+  L.fx0 = L.X0; L.fy0 = L.Y0; L.fx1 = L.X0 + hall.cols * c; L.fy1 = L.Y0 + hall.rows * c;
+  L.lenPx = hall.Ls * c;   // the hall's length on screen: a drag this long is a full nudge
+  makeTiles();
+}
+const X = x => L.X0 + x * L.c, Y = y => L.Y0 + y * L.c;
+function makeTiles() {
+  noiseTile = mk(); noiseTile.width = noiseTile.height = 128;
+  const ng = noiseTile.getContext('2d'), im = ng.createImageData(128, 128);
+  for (let i = 0; i < im.data.length; i += 4) { const v = Math.random() * 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
+  ng.putImageData(im, 0, 0);
+  // 4x4 ordered (Bayer) dither, one dot per CSS pixel
+  const B4 = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5], k = Math.max(1, Math.round(DPR));
+  bayerTile = mk(); bayerTile.width = bayerTile.height = 4 * k;
+  const bg = bayerTile.getContext('2d'), bi = bg.createImageData(4 * k, 4 * k);
+  for (let y = 0; y < 4 * k; y++) for (let x = 0; x < 4 * k; x++) { const v = 64 + B4[((y / k) | 0) * 4 + ((x / k) | 0)] * 8, o = (y * 4 * k + x) * 4; bi.data[o] = bi.data[o + 1] = bi.data[o + 2] = v; bi.data[o + 3] = 255; }
+  bg.putImageData(bi, 0, 0);
+}
+const palette = m => m ? NIGHT : hall.light;
+function prerender() {
+  for (const k of [bgC, ...litC, ...shC, ...pilC]) { k.width = cv.width; k.height = cv.height; }
+  drawBG(); drawFloors(); drawPillars(0, hall.sets[1].pillars, 0); drawPillars(1, hall.sets[2].pillars, 1); drawPillars(2, hall.stone, 1);
+  rays = []; for (let i = 0; i < 7; i++) rays.push({ off: rand(-0.55, 0.55), w: rand(0.03, 0.13), a: rand(0.04, 0.11), ph: rand(0, TAU), sp: rand(0.05, 0.16), dr: rand(4, 18) });
+  dust = []; for (let i = 0; i < 90; i++) dust.push({ x: rand(L.fx0, L.fx1), y: rand(L.fy0, L.fy1), s: rand(3, 11), ph: rand(0, TAU), a: rand(0.2, 0.7) });
+}
+// a wall rises from a floor edge (a to b) toward the viewer; wp(w, q, f) is the point q along it and f of the way up
+function wallTop(x, y) { return [x + (x - L.vx) * L.wallK, y + (y - L.vy) * L.wallK]; }
+function wp(w, q, f) { const bx = lerp(w.a[0], w.b[0], q), by = lerp(w.a[1], w.b[1], q), tx = lerp(w.ta[0], w.tb[0], q), ty = lerp(w.ta[1], w.tb[1], q); return [lerp(bx, tx, f), lerp(by, ty, f)]; }
+function buildWalls() {
+  const F = [[L.fx0, L.fy0], [L.fx1, L.fy0], [L.fx1, L.fy1], [L.fx0, L.fy1]];
+  const N = [[0, 1], [-1, 0], [0, -1], [1, 0]];   // each wall's inward direction: top, right, bottom, left
+  L.walls = [0, 1, 2, 3].map(i => { const a = F[i], b = F[(i + 1) % 4]; return { a, b, ta: wallTop(a[0], a[1]), tb: wallTop(b[0], b[1]), n: N[i], cells: i % 2 ? hall.rows : hall.cols }; });
+  for (const w of L.walls) { const p = new Path2D(), q = [w.a, w.b, w.tb, w.ta]; p.moveTo(q[0][0], q[0][1]); for (const v of q.slice(1)) p.lineTo(v[0], v[1]); p.closePath(); w.face = p; }
+  const far = hall.portrait ? 0 : 1, near = hall.portrait ? 2 : 3;
+  const qDoor = hall.portrait ? hall.door.x / hall.cols : hall.door.y / hall.rows;
+  const qIn = hall.portrait ? 1 - hall.start.x / hall.cols : 1 - hall.start.y / hall.rows;
+  const arch = (w, q, halfCells, top) => { const hq = halfCells / w.cells, p = new Path2D(), pts = [wp(w, q - hq, 0), wp(w, q + hq, 0), wp(w, q + hq, top * 0.72), wp(w, q, top), wp(w, q - hq, top * 0.72)]; p.moveTo(pts[0][0], pts[0][1]); for (const v of pts.slice(1)) p.lineTo(v[0], v[1]); p.closePath(); return p; };
+  L.doorPath = arch(L.walls[far], qDoor, 1.25, 0.8); L.doorGlowPath = arch(L.walls[far], qDoor, 0.7, 0.55);
+  L.inPath = arch(L.walls[near], qIn, 1.0, 0.6);
+  // the side shrines: a small niche in a long wall, with a flame at its foot
+  L.shrines = (hall.shrines || []).map(sh => {
+    const wi = hall.portrait ? (sh.side ? 1 : 3) : (sh.side ? 2 : 0), w = L.walls[wi];
+    const q = wi === 0 ? sh.x / hall.cols : wi === 1 ? sh.y / hall.rows : wi === 2 ? 1 - sh.x / hall.cols : 1 - sh.y / hall.rows;
+    return { niche: arch(w, q, 0.95, 0.46), inner: arch(w, q, 0.5, 0.3), flame: wp(w, q, 0.1), sh };
+  });
+  // tall window slits along every wall: they glow when the light stands behind that wall
+  for (let wi = 0; wi < 4; wi++) {
+    const w = L.walls[wi], p = new Path2D(), nW = Math.max(2, Math.floor(w.cells / hall.sp)), hq = Math.max(0.3, 1 / L.c) / w.cells;
+    for (let k = 0; k < nW; k++) {
+      const q = (k + 0.5) / nW;
+      if ((wi === far && Math.abs(q - qDoor) * w.cells < 3.5) || (wi === near && Math.abs(q - qIn) * w.cells < 3)) continue;
+      const pts = [wp(w, q - hq, 0.2), wp(w, q + hq, 0.2), wp(w, q + hq, 0.78), wp(w, q, 0.86), wp(w, q - hq, 0.78)];
+      p.moveTo(pts[0][0], pts[0][1]); for (const v of pts.slice(1)) p.lineTo(v[0], v[1]); p.closePath();
+    }
+    w.windows = p;
+  }
+}
+function drawBG() {
+  const g = bgC.getContext('2d'), lt = hall.light;
+  g.setTransform(DPR, 0, 0, DPR, 0, 0);
+  const sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#03040a'); sky.addColorStop(1, rgba(mul(lt.shade, 0.35), 1));
+  g.fillStyle = sky; g.fillRect(0, 0, W, H);
+  // the Milky Way: a band of fine dust and a scatter of stars
+  const ang = rand(-0.9, -0.4), ca = Math.cos(ang), sa = Math.sin(ang), D = Math.hypot(W, H);
+  for (let i = 0; i < 1800; i++) {
+    const u = rand(-0.6, 0.6) * D, v = (Math.random() + Math.random() + Math.random() - 1.5) * 0.1 * D;
+    g.fillStyle = rgba(mix([200, 210, 255], [255, 220, 170], Math.random()), rand(0.04, 0.22)); const s = rand(0.5, 1.1);
+    g.fillRect(W / 2 + u * ca - v * sa, H / 2 + u * sa + v * ca, s, s);
+  }
+  for (let i = 0; i < 160; i++) { g.fillStyle = rgba([236, 236, 255], rand(0.25, 0.9)); const s = rand(0.6, 1.5); g.fillRect(rand(0, W), rand(0, H), s, s); }
+  // the walls: tall faces leaning toward you, laid in many thin courses
+  buildWalls();
+  const wallCol = mul(mix(lt.floor, lt.shade, 0.6), 0.62);
+  for (const w of L.walls) {
+    g.fillStyle = rgba(wallCol, 1); g.fill(w.face);
+    const band = Math.hypot(w.ta[0] - w.a[0], w.ta[1] - w.a[1]), courses = Math.max(3, Math.floor(band / 2.4)), len = Math.hypot(w.b[0] - w.a[0], w.b[1] - w.a[1]);
+    g.lineWidth = 0.7; g.strokeStyle = 'rgba(0,0,0,.42)'; g.beginPath();
+    for (let m = 1; m < courses; m++) { const f = m / courses, p0 = wp(w, 0, f), p1 = wp(w, 1, f); g.moveTo(p0[0], p0[1]); g.lineTo(p1[0], p1[1]); }
+    g.stroke();
+    g.strokeStyle = 'rgba(0,0,0,.28)'; g.beginPath();
+    const nb = Math.max(4, Math.round(len / 9));
+    for (let m = 0; m < courses; m++) for (let b = 0; b < nb; b++) { const q = (b + (m % 2) * 0.5) / nb, p0 = wp(w, q, m / courses), p1 = wp(w, q, (m + 1) / courses); g.moveTo(p0[0], p0[1]); g.lineTo(p1[0], p1[1]); }
+    g.stroke();
+    g.strokeStyle = 'rgba(255,236,200,.07)'; g.beginPath();
+    for (let m = 1; m < courses; m += 2) { const f = (m + 0.3) / courses, p0 = wp(w, 0, f), p1 = wp(w, 1, f); g.moveTo(p0[0], p0[1]); g.lineTo(p1[0], p1[1]); }
+    g.stroke();
+  }
+  g.strokeStyle = 'rgba(0,0,0,.6)'; g.lineWidth = 1; g.beginPath();
+  for (const w of L.walls) { g.moveTo(w.a[0], w.a[1]); g.lineTo(w.ta[0], w.ta[1]); }
+  g.stroke();
+  g.fillStyle = '#05060b'; g.fill(L.inPath);
+}
+// The floor, lit and in shade, by day and by night. Each floor also shows faint sockets where the other light's pillars rise.
+function drawFloors() {
+  const fw = L.fx1 - L.fx0, fh = L.fy1 - L.fy0;
+  const gs = [litC[0], shC[0], litC[1], shC[1]].map(k => k.getContext('2d')), pals = [hall.light, NIGHT];
+  const base = [mul(hall.light.floor, 0.42), mul(hall.light.shade, 0.5), mul(NIGHT.floor, 0.4), mul(NIGHT.shade, 0.6)];
+  gs.forEach((g, i) => { g.setTransform(DPR, 0, 0, DPR, 0, 0); g.fillStyle = rgba(base[i], 1); g.fillRect(L.fx0, L.fy0, fw, fh); });
+  // many small stones in running courses; a wider runner of long slabs down the middle of the hall
+  const s = Math.max(3.2, L.c * 0.72), gap = Math.max(0.55, s * 0.1), ph1 = rand(0, TAU), ph2 = rand(0, TAU), midT = hall.Lt / 2;
+  for (let y = L.fy0; y < L.fy1; y += s) {
+    let x = L.fx0 - rand(0, s * 1.6);
+    while (x < L.fx1) {
+      const cx = (x - L.X0) / L.c, cy = (y - L.Y0) / L.c, tC = hall.portrait ? cx : cy, runner = Math.abs(tC - midT) < 2.2;
+      const w = s * (runner ? rand(1.8, 3.2) : rand(0.85, 2.1));
+      const x0 = Math.max(L.fx0, x), x1 = Math.min(L.fx1, x + w - gap), y1 = Math.min(L.fy1, y + s - gap);
+      if (x1 > x0 && y1 > y) {
+        const edge = Math.min(cx, cy, hall.cols - cx, hall.rows - cy);
+        let v = 0.8 + rand(-0.1, 0.1) + 0.09 * Math.sin(x * 0.011 + ph1) * Math.sin(y * 0.014 + ph2) + 0.05 * Math.sin((x + y) * 0.05) + (runner ? 0.07 : 0);
+        v *= 1 - 0.3 * Math.exp(-edge / 2.5);
+        const warm = Math.random() * 0.12;
+        for (let m = 0; m < 2; m++) {
+          const pl = pals[m];
+          gs[2 * m].fillStyle = rgba(mix(mul(pl.floor, v * (m ? 0.92 : 1)), pl.sun, warm), 1); gs[2 * m].fillRect(x0, y, x1 - x0, y1 - y);
+          gs[2 * m + 1].fillStyle = rgba(mul(pl.shade, (m ? 0.7 : 0.55) + 0.55 * v), 1); gs[2 * m + 1].fillRect(x0, y, x1 - x0, y1 - y);
+        }
+      }
+      x += w;
+    }
+  }
+  gs.forEach((g, i) => {
+    const m = i >> 1;
+    for (const p of hall.sets[m + 1].pillars) {   // dark soot round each standing pillar's foot
+      const bx = X(p.x), by = Y(p.y), R = p.r * L.c, gr = g.createRadialGradient(bx, by, R * 0.8, bx, by, R * 2.1);
+      gr.addColorStop(0, 'rgba(0,0,0,' + (i & 1 ? 0.35 : 0.42) + ')'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+      g.fillStyle = gr; g.fillRect(bx - R * 2.2, by - R * 2.2, R * 4.4, R * 4.4);
+    }
+    // sockets in the floor where the other light's pillars will rise: a ring and a seam
+    g.strokeStyle = m ? 'rgba(255,206,140,.26)' : 'rgba(150,180,255,.3)'; g.lineWidth = 1; g.beginPath();
+    for (const p of (m ? hall.dayOnly : hall.nightOnly)) { const bx = X(p.x), by = Y(p.y), R = p.r * L.c; g.moveTo(bx + R, by); g.arc(bx, by, R, 0, TAU); g.moveTo(bx + R * 0.45, by); g.arc(bx, by, R * 0.45, 0, TAU); }
+    g.stroke();
+    g.strokeStyle = 'rgba(0,0,0,.55)'; g.lineWidth = 1; g.strokeRect(L.fx0 + 0.5, L.fy0 + 0.5, fw - 1, fh - 1);
+  });
+}
+// Pillars are drawn once per hall and per light: shafts rising toward you, then their tops. The light on them is laid over each frame.
+// Sun pillars (only by day) are warm sandstone with a gold band; moon pillars (only by night) are pale blue-white; the colossal ones stand in both.
+function drawPillars(ci, list, m) {
+  const g = pilC[ci].getContext('2d'), lt = palette(m), k = KNOBS.lean;
+  g.setTransform(DPR, 0, 0, DPR, 0, 0);
+  const baseShaft = mix(mul(lt.floor, 0.5), mul(lt.shade, 1.4), 0.45);
+  const shaftOf = p => p.set === 1 ? mix(baseShaft, [168, 118, 70], 0.3) : p.set === 2 ? mix(baseShaft, [170, 186, 226], 0.35) : baseShaft;
+  const capOf = p => { const c = mul(mix(lt.floor, lt.sun, 0.15), 0.88); return p.set === 1 ? mix(c, [236, 196, 130], 0.3) : p.set === 2 ? mix(c, [218, 228, 252], 0.45) : c; };
+  const bandOf = p => p.set === 1 ? 'rgba(255,214,120,.75)' : p.set === 2 ? 'rgba(200,220,255,.8)' : null;
+  const poly = (pts) => { g.beginPath(); g.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) g.lineTo(pts[i][0], pts[i][1]); g.closePath(); };
+  const P2 = (pts, p2) => { p2.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) p2.lineTo(pts[i][0], pts[i][1]); p2.closePath(); };
+  const tube = (bx, by, R, tx, ty, RT, flutes, col) => {   // one round shaft: its outline, fluting and drum joints
+    poly(hull(circlePts(bx, by, R, 24).concat(circlePts(tx, ty, RT, 24)))); g.fillStyle = rgba(col, 1); g.fill();
+    const dx = tx - bx, dy = ty - by, dl = Math.hypot(dx, dy); if (dl < 0.8) return;
+    const face = Math.atan2(-dy, -dx);
+    g.lineWidth = Math.max(0.5, R * 0.05);
+    for (let pass = 0; pass < 2; pass++) {
+      g.strokeStyle = pass ? 'rgba(255,236,206,.11)' : 'rgba(0,0,0,.34)'; g.beginPath();
+      for (let i = pass; i < flutes; i += 2) { const a = i * TAU / flutes; if (Math.cos(a - face) < -0.25) continue; g.moveTo(bx + Math.cos(a) * R, by + Math.sin(a) * R); g.lineTo(tx + Math.cos(a) * RT, ty + Math.sin(a) * RT); }
+      g.stroke();
+    }
+    g.strokeStyle = 'rgba(0,0,0,.3)'; g.beginPath();
+    const drums = Math.max(2, Math.floor(dl / 3.2));
+    for (let mm = 1; mm < drums; mm++) { const f = mm / drums, cx = lerp(bx, tx, f), cy = lerp(by, ty, f), rr = lerp(R, RT, f); g.moveTo(cx + Math.cos(face - 1.4) * rr, cy + Math.sin(face - 1.4) * rr); g.arc(cx, cy, rr, face - 1.4, face + 1.4); }
+    g.stroke();
+  };
+  const caps = [];
+  for (const p of list) {
+    const bx = X(p.x), by = Y(p.y), R = p.r * L.c, dx = (bx - L.vx) * k, dy = (by - L.vy) * k, tx = bx + dx, ty = by + dy, RT = R * (1 + k);
+    const shaftCol = shaftOf(p), capCol = capOf(p), band = bandOf(p);
+    let sil, cap;
+    if (p.kind === 'brick') {
+      const h = p.h * L.c, ht = h * (1 + k), sq = [[1, 1], [-1, 1], [-1, -1], [1, -1]];
+      const Bc = sq.map(v => [bx + v[0] * h, by + v[1] * h]), Tc = sq.map(v => [tx + v[0] * ht, ty + v[1] * ht]);
+      const brickCol = mix(shaftCol, [150, 84, 56], 0.25);
+      sil = hull(Bc.concat(Tc)); poly(sil); g.fillStyle = rgba(brickCol, 1); g.fill();
+      for (let i = 0; i < 4; i++) {   // the faces you can see are the ones turned toward the middle of the hall
+        const a = Bc[i], b = Bc[(i + 1) % 4], at = Tc[i], bt = Tc[(i + 1) % 4];
+        const mx = (a[0] + b[0]) / 2 - bx, my = (a[1] + b[1]) / 2 - by;
+        if (mx * dx + my * dy >= 0 || Math.hypot(dx, dy) < 0.8) continue;
+        poly([a, b, bt, at]); g.fillStyle = rgba(mul(brickCol, 0.85 + 0.1 * (i % 2)), 1); g.fill();
+        const len = Math.hypot(at[0] - a[0], at[1] - a[1]), courses = Math.max(2, Math.floor(len / 2.2)), nb = Math.max(2, Math.round(2 * h / 5));
+        g.lineWidth = 0.6; g.strokeStyle = 'rgba(0,0,0,.4)'; g.beginPath();
+        for (let mm = 1; mm < courses; mm++) { const f = mm / courses; g.moveTo(lerp(a[0], at[0], f), lerp(a[1], at[1], f)); g.lineTo(lerp(b[0], bt[0], f), lerp(b[1], bt[1], f)); }
+        for (let mm = 0; mm < courses; mm++) for (let j = 1; j < nb + 1; j++) {
+          const q = (j - (mm % 2) * 0.5) / nb; if (q <= 0 || q >= 1) continue;
+          const f0 = mm / courses, f1 = (mm + 1) / courses, e0 = [lerp(a[0], b[0], q), lerp(a[1], b[1], q)], e1 = [lerp(at[0], bt[0], q), lerp(at[1], bt[1], q)];
+          g.moveTo(lerp(e0[0], e1[0], f0), lerp(e0[1], e1[1], f0)); g.lineTo(lerp(e0[0], e1[0], f1), lerp(e0[1], e1[1], f1));
+        }
+        g.stroke();
+      }
+      cap = Tc.map(v => [tx + (v[0] - tx) * 1.06, ty + (v[1] - ty) * 1.06]);
+      caps.push(() => {
+        poly(cap); g.fillStyle = rgba(capCol, 1); g.fill();
+        const side = (cap[0][0] - cap[1][0]), lines = Math.max(3, Math.floor(side / 2.3));
+        g.lineWidth = 0.6; g.strokeStyle = 'rgba(0,0,0,.24)'; g.beginPath();
+        for (let mm = 1; mm < lines; mm++) { const yy = cap[2][1] + (cap[0][1] - cap[2][1]) * mm / lines; g.moveTo(cap[1][0], yy); g.lineTo(cap[0][0], yy); }
+        g.stroke(); poly(cap); g.strokeStyle = band || 'rgba(0,0,0,.55)'; g.lineWidth = band ? 1.4 : 1; g.stroke();
+      });
+    } else if (p.kind === 'cluster') {
+      const parts = p.lobes.map(l => [X(l[0]), Y(l[1]), p.lr * L.c]).concat([[bx, by, R * 0.5]]);
+      let pts = []; const tops = [];
+      for (const [lx, ly, lr] of parts) {
+        const ltx = lx + (lx - L.vx) * k, lty = ly + (ly - L.vy) * k;
+        pts = pts.concat(circlePts(lx, ly, lr, 12), circlePts(ltx, lty, lr * (1 + k), 12)); tops.push([ltx, lty, lr * (1 + k)]);
+        tube(lx, ly, lr, ltx, lty, lr * (1 + k), 10, shaftCol);
+      }
+      sil = hull(pts); cap = hull([].concat(...tops.map(q => circlePts(q[0], q[1], q[2] * 1.04, 12))));
+      caps.push(() => {
+        for (const [cx, cy, cr] of tops) { g.beginPath(); g.arc(cx, cy, cr * 1.04, 0, TAU); g.fillStyle = rgba(capCol, 1); g.fill(); g.strokeStyle = 'rgba(0,0,0,.45)'; g.lineWidth = 0.8; g.stroke(); g.beginPath(); g.arc(cx, cy, cr * 0.62, 0, TAU); g.strokeStyle = band || 'rgba(0,0,0,.22)'; g.stroke(); }
+        g.beginPath(); g.arc(tx, ty, RT * 0.22, 0, TAU); g.fillStyle = rgba(mul(capCol, 0.8), 1); g.fill();
+      });
+    } else {
+      sil = hull(circlePts(bx, by, R, 24).concat(circlePts(tx, ty, RT, 24)));
+      tube(bx, by, R, tx, ty, RT, Math.max(14, Math.round(R * 1.4) * 2), shaftCol);
+      cap = circlePts(tx, ty, RT * 1.08, 24);
+      caps.push(() => {
+        g.beginPath(); g.arc(tx, ty, RT * 1.08, 0, TAU); g.fillStyle = rgba(capCol, 1); g.fill(); g.strokeStyle = 'rgba(0,0,0,.55)'; g.lineWidth = 1; g.stroke();
+        g.beginPath(); g.arc(tx, ty, RT * 0.86, 0, TAU); g.strokeStyle = band || 'rgba(0,0,0,.3)'; g.lineWidth = band ? 1.3 : 0.7; g.stroke();
+        const n = Math.max(16, Math.round(RT * 2.2)); g.beginPath(); g.strokeStyle = 'rgba(0,0,0,.2)'; g.lineWidth = 0.6;
+        for (let i = 0; i < n; i++) { const a = i * TAU / n; g.moveTo(tx + Math.cos(a) * RT * 0.3, ty + Math.sin(a) * RT * 0.3); g.lineTo(tx + Math.cos(a) * RT * 0.84, ty + Math.sin(a) * RT * 0.84); }
+        g.stroke(); g.beginPath(); g.arc(tx, ty, RT * 0.24, 0, TAU); g.fillStyle = rgba(mul(capCol, 0.82), 1); g.fill();
+      });
+    }
+    // what the light is laid over each frame: the shaft (outline minus top), and the top's rim
+    const sh = new Path2D(); P2(sil, sh); P2(cap, sh); p.shaft = sh; p.cap = cap;
+    p.M = [(bx + tx) / 2, (by + ty) / 2]; p.Rs = R * (1 + k / 2) * 1.15; p.lean = Math.hypot(dx, dy);
+  }
+  for (const f of caps) f();
+}
+
+// ---------- the light ----------
+// work out each up light's shadows, and the lit floor: lit by the sun, or by the moon, or by a star, or by the way in and the door
+function relight() {
+  const h = hall, st = sky.st, ps = h.sets[st].pillars, np = ps.length, N = h.cols * h.rows, cap = 2 * (64 + 4), ns = np + 2;
+  for (let b = 0; b < 2; b++) {
+    const B = SB[b], sh = shS[b];
+    lastA[b] = sky.a[b]; sh.fill(0); B.n = 0;
+    if (!sky.up[b]) continue;
+    if (!B.UB || B.UOff.length < ns || B.UB.length < ns * cap) { B.UB = new Float64Array(ns * cap); B.PB = new Float64Array(ns * cap); B.UOff = new Int32Array(ns); B.UCnt = new Int32Array(ns); B.POff = new Int32Array(ns); B.PCnt = new Int32Array(ns); }
+    const len = h.lens[b], a = sky.a[b], vx = -Math.cos(a) * len, vy = -Math.sin(a) * len;
+    for (let i = 0; i < np; i++) {
+      const p = ps[i];
+      B.UOff[i] = i * cap; B.UCnt[i] = sweep(p.foot, p.fn, vx, vy, B.UB, B.UOff[i]); rasterFill(B.UB, B.UOff[i], B.UCnt[i], sh, h.cols, h.rows);
+      B.POff[i] = i * cap; B.PCnt[i] = sweep(p.footP, p.fn, vx * 1.06, vy * 1.06, B.PB, B.POff[i]);
+    }
+    B.n = np;
+    for (const oo of wallShades(h, a, len, B.UB, np * cap, cap)) {
+      rasterFill(B.UB, oo, 4, sh, h.cols, h.rows);
+      B.UOff[B.n] = oo; B.UCnt[B.n] = 4; B.POff[B.n] = oo; B.PCnt[B.n] = 4; for (let i = 0; i < 8; i++) B.PB[oo + i] = B.UB[oo + i];
+      B.n++;
+    }
+  }
+  lastSt = st;
+  const s0 = sky.up[0], s1 = sky.up[1], sh0 = shS[0], sh1 = shS[1];
+  for (let i = 0; i < N; i++) lit[i] = h.pool[i] || starLit[i] || (s0 && !sh0[i]) || (s1 && !sh1[i]) ? 1 : 0;
+  litVer++;
+}
+const blockNow = i => hall.sets[sky.st].block[i];
+const walkOK = i => !blockNow(i) && lit[i] === 1 && hall.allowed[i] === 1;
+// You move time itself, and both lights with it. A drag along the hall sets where the light should be; the light glides
+// there (smoothly, never overshooting). Holding a finger on the screen holds the light still. Left alone, it drifts on slowly.
+function moveLight(dt) {
+  const U = KNOBS.up;
+  if (scrubPx) { sky.target += KNOBS.scrub * U * scrubPx / Math.max(60, L.lenPx); scrubPx = 0; }
+  if (keyF || keyB) sky.target += (keyF - keyB) * 0.4 * U * dt;
+  if (holding || keyF || keyB) sky.idle = 0; else sky.idle += dt;
+  if (KNOBS.drift > 0 && sky.idle > 0.8) sky.target += U / KNOBS.drift * dt * Math.min(1, sky.idle - 0.8);
+  sky.target = clamp(sky.target, sky.T - U, sky.T + U);   // your finger can't run more than one crossing ahead of the light
+  const cap = MAXV * U * dt;
+  sky.T += clamp((sky.target - sky.T) * (1 - Math.exp(-dt / KNOBS.ease)), -cap, cap);
+  setSky(true);
+}
+const skyTmp = skyAt(0);
+function setSky(events) {
+  skyAt(sky.T, skyTmp);
+  for (let b = 0; b < 2; b++) { sky.up[b] = skyTmp.up[b]; sky.p[b] = skyTmp.p[b]; sky.a[b] = bodyAngle(hall, b, skyTmp.p[b]); }
+  if (skyTmp.st !== sky.st) { if (events) changeState(skyTmp.st); else { sky.st = sky.prev = skyTmp.st; } }
+}
+// a light rises or sets: its pillars rise or sink, and the hall dims for a moment
+function changeState(st) {
+  sky.prev = sky.st; sky.st = st; tw = 1; dayEl.textContent = STATE_NAME[st];
+  relight();
+  if (pil && phase === 'walk') {
+    pil.goal = -1; pil.ver = -1;
+    if (pil.force >= 0) { if (blockNow(pil.force)) pil.force = blockNow(pil.ci) ? hall.sets[st].disp[pil.ci] : pil.ci; }   // already stepping aside: still somewhere free
+    else if (blockNow(pil.ci)) { pil.force = hall.sets[st].disp[pil.ci]; pil.to = -1; }   // a pillar rises where it stands: it steps aside
+    else if (pil.to >= 0 && blockNow(pil.to)) pil.to = -1;
+  }
+}
+// ---------- stars you drop ----------
+function starUI() { starEl.textContent = starsLeft ? '✦'.repeat(starsLeft) : '·'; starEl.classList.toggle('out', starsLeft === 0); }
+function starLight() {   // the floor each star lights: a disc, but only floor the pilgrim could always get back from
+  const h = hall, R = KNOBS.reach; starLit.fill(0);
+  for (const s of stars) {
+    for (let j = Math.max(0, Math.floor(s.y - R)); j <= Math.min(h.rows - 1, Math.floor(s.y + R)); j++)
+      for (let i = Math.max(0, Math.floor(s.x - R)); i <= Math.min(h.cols - 1, Math.floor(s.x + R)); i++) {
+        const k = j * h.cols + i; if (h.good[k] && h.allowed[k] && Math.hypot(i + 0.5 - s.x, j + 0.5 - s.y) <= R) starLit[k] = 1;
+      }
+  }
+}
+function dropStar(x, y) {   // x, y in floor cells
+  if (phase !== 'walk' || !hall) return false;
+  if (!(x >= 0 && y >= 0 && x <= hall.cols && y <= hall.rows)) return false;
+  if (starsLeft <= 0) { flashT = 1; return false; }
+  stars.push({ x, y, t0: t, life: KNOBS.glow, tw: rand(0, TAU) }); starsLeft--; starUI(); starsDirty = true; return true;
+}
+// from the keyboard: drop a star a few steps ahead of the pilgrim, toward the door
+function dropAhead() {
+  if (!pil) return false;
+  const h = hall, d0 = h.sets[sky.st].d0, blk = h.sets[sky.st].block; let k = pil.ci;
+  for (let n = 0; n < 4; n++) {
+    let nb = k; const ui = k % h.cols, uj = (k / h.cols) | 0;
+    for (let q = 0; q < 8; q++) { const i = ui + DX[q], j = uj + DY[q]; if (i < 0 || j < 0 || i >= h.cols || j >= h.rows) continue; const v = j * h.cols + i; if (!blk[v] && d0[v] < d0[nb]) nb = v; }
+    k = nb;
+  }
+  return dropStar((k % h.cols) + 0.5, ((k / h.cols) | 0) + 0.5);
+}
+
+// ---------- the pilgrim ----------
+let BFS = null;
+function placePilgrim() {
+  const c = hall.startCell;
+  pil = { x: (c % hall.cols) + 0.5, y: ((c / hall.cols) | 0) + 0.5, ci: c, to: -1, goal: -1, ver: -1, force: -1, pause: 0, alpha: 1, waiting: false, trail: [], waitT: 0, steps: 0 };
+  const N = hall.cols * hall.rows;
+  BFS = { seen: new Int32Array(N), par: new Int32Array(N), q: new Int32Array(N), stamp: 0 };
+}
+// head for a shrine if one can be reached over lit floor; otherwise for the lit cell nearest the door (by walking distance) within reach; if that's here, wait
+function replan() {
+  pil.ver = litVer;
+  const h = hall, cols = h.cols, rows = h.rows, d0 = h.sets[sky.st].d0, ci = pil.ci;
+  if (!walkOK(ci)) { pil.waiting = true; pil.to = -1; return; }
+  const st = ++BFS.stamp, seen = BFS.seen, par = BFS.par, q = BFS.q;
+  let qh = 0, qt = 0; q[qt++] = ci; seen[ci] = st; par[ci] = -1;
+  let best = ci, shrine = -1;
+  while (qh < qt) {
+    const u = q[qh++], ui = u % cols, uj = (u / cols) | 0;
+    if (d0[u] < d0[best] - 1e-6) best = u;
+    if (shrine < 0 && h.shrineAt[u] && u !== ci) shrine = u;
+    for (let dd = 0; dd < 8; dd++) {
+      const i = ui + DX[dd], j = uj + DY[dd]; if (i < 0 || j < 0 || i >= cols || j >= rows) continue;
+      const v = j * cols + i; if (seen[v] === st || !walkOK(v)) continue;
+      if (dd >= 4 && (!walkOK(uj * cols + i) || !walkOK(j * cols + ui))) continue;
+      seen[v] = st; par[v] = u; q[qt++] = v;
+    }
+  }
+  // keep the old aim unless the new one is clearly better: it doesn't change its mind with every flicker
+  if (pil.goal >= 0 && seen[pil.goal] === st && d0[pil.goal] <= d0[best] + 0.75) best = pil.goal;
+  if (shrine >= 0) best = shrine;   // a shrine it can reach is worth the detour
+  if (best === ci) { pil.waiting = true; pil.to = -1; pil.goal = -1; return; }
+  let k = best; while (par[k] !== ci) k = par[k];
+  pil.to = k; pil.goal = best; pil.waiting = false;
+}
+function claimShrine(k) {
+  const sh = hall.shrines.find(o => o.k === k); if (!sh || sh.claimed) return;
+  sh.claimed = true; sh.t1 = t; hall.shrineAt[k] = 0;
+  starsLeft = Math.min(MAXSTARS, starsLeft + 1); starUI();
+  sparks.push({ x: sh.x, y: sh.y, t0: t });
+  pil.pause = 1.1; pil.goal = -1;   // it kneels a moment
+}
+function walkPilgrim(dt) {
+  const cols = hall.cols;
+  if (pil.force >= 0) {   // stepping aside from a pillar that rose where it stood (light or not)
+    const tx = (pil.force % cols) + 0.5, ty = ((pil.force / cols) | 0) + 0.5, dx = tx - pil.x, dy = ty - pil.y, d = Math.hypot(dx, dy), stp = KNOBS.pace * dt;
+    if (d <= stp) { pil.x = tx; pil.y = ty; pil.ci = pil.force; pil.force = -1; pil.ver = -1; } else { pil.x += dx / d * stp; pil.y += dy / d * stp; }
+    return;
+  }
+  if (pil.pause > 0) { pil.pause -= dt; return; }
+  if (pil.to >= 0) {
+    const ahead = walkOK(pil.to), tgt = ahead ? pil.to : pil.ci;
+    if (!ahead && !walkOK(pil.ci) && Math.hypot(pil.x - (pil.ci % cols) - 0.5, pil.y - ((pil.ci / cols) | 0) - 0.5) < 1e-6) { pil.waiting = true; return; }   // shadow all round: stand still
+    const tx = (tgt % cols) + 0.5, ty = ((tgt / cols) | 0) + 0.5, dx = tx - pil.x, dy = ty - pil.y, d = Math.hypot(dx, dy), stp = KNOBS.pace * dt;
+    if (d <= stp) {
+      pil.x = tx; pil.y = ty;
+      if (ahead) { pil.ci = pil.to; pil.steps++; pil.trail.push([pil.x, pil.y, t]); if (pil.trail.length > 500) pil.trail.shift(); }
+      pil.to = -1; pil.ver = -1; if (pil.ci === pil.goal) pil.goal = -1;
+      if (hall.isDoor[pil.ci]) { phase = 'arrive'; phaseT = 0; return; }
+      if (hall.shrineAt[pil.ci]) { claimShrine(pil.ci); return; }
+      if (ahead && Math.random() < KNOBS.wander) pil.pause = rand(0.6, 1.4);   // it stops to look up
+    } else { pil.x += dx / d * stp; pil.y += dy / d * stp; }
+    pil.waiting = false;
+  } else if (pil.ver !== litVer) replan();
+  pil.waitT = pil.waiting ? pil.waitT + dt : 0;
+}
+
+// ---------- each frame ----------
+function update(dt) {
+  t += dt;
+  if (phase === 'walk') moveLight(dt); else setSky(false);
+  if (sky.st !== lastSt) relight();
+  else for (let b = 0; b < 2; b++) if (sky.up[b] && Math.abs(wrapA(sky.a[b] - lastA[b])) > 0.003) { relight(); break; }
+  for (let i = stars.length - 1; i >= 0; i--) if (t - stars[i].t0 > stars[i].life) { stars.splice(i, 1); starsDirty = true; }
+  if (starsDirty) { starsDirty = false; starLight(); relight(); }
+  const nightGoal = sky.up[0] ? 0 : sky.up[1] ? 1 : 1.5;   // how dark the hall is: day, moonlight, or no light at all
+  sky.night = (sky.night || 0) + (nightGoal - (sky.night || 0)) * (1 - Math.exp(-dt / 0.6));
+  if (tw > 0) tw = Math.max(0, tw - dt / 1.4);
+  if (flashT > 0) { flashT = Math.max(0, flashT - dt / 0.6); starEl.style.opacity = String(1 - 0.8 * Math.abs(Math.sin(flashT * Math.PI * 2))); }   // no stars left: the empty counter blinks
+  if (phase === 'walk') { walkPilgrim(dt); if (veil > 0) veil = Math.max(0, veil - dt / 1.2); }
+  else if (phase === 'arrive') {
+    phaseT += dt;   // it walks into the door's light; the light fills everything; the next hall
+    const dx = hall.door.wx - pil.x, dy = hall.door.wy - pil.y, d = Math.hypot(dx, dy), stp = KNOBS.pace * 0.6 * dt;
+    if (d > stp) { pil.x += dx / d * stp; pil.y += dy / d * stp; }
+    pil.alpha = Math.max(0, 1 - phaseT / 1.1);
+    veil = clamp((phaseT - 0.7) / 0.9, 0, 1);
+    if (phaseT > 1.8) build(hall.n + 1, true);
+  }
+  for (let i = sparks.length - 1; i >= 0; i--) if (t - sparks[i].t0 > 1.6) sparks.splice(i, 1);
+  const m = mainLight(), ux = -Math.cos(sky.a[m]), uy = -Math.sin(sky.a[m]), ds = sky.st ? 1 : 0.25;
+  for (const d of dust) {
+    d.x += (ux * d.s * ds + Math.sin(t * 0.7 + d.ph) * 2) * dt; d.y += (uy * d.s * ds + Math.cos(t * 0.6 + d.ph) * 2) * dt;
+    if (d.x < L.fx0) d.x = L.fx1; if (d.x > L.fx1) d.x = L.fx0; if (d.y < L.fy0) d.y = L.fy1; if (d.y > L.fy1) d.y = L.fy0;
+  }
+}
+const mainLight = () => sky.up[0] ? 0 : 1;   // the light that sets the mood: the sun when it's up, otherwise the moon (or the dark)
+const PILS = [[2], [0], [1], [0, 1]];          // which pre-drawn pillars stand in each state
+function polysPath(g, B) {
+  for (let i = 0; i < B.n; i++) { const o = B.UOff[i], m = B.UCnt[i]; g.moveTo(X(B.UB[o]), Y(B.UB[o + 1])); for (let j = 1; j < m; j++) g.lineTo(X(B.UB[o + 2 * j]), Y(B.UB[o + 2 * j + 1])); g.closePath(); }
+}
+function softPath(g, B) {
+  for (let i = 0; i < B.n; i++) { const o = B.POff[i], m = B.PCnt[i]; g.moveTo(X(B.PB[o]), Y(B.PB[o + 1])); for (let j = 1; j < m; j++) g.lineTo(X(B.PB[o + 2 * j]), Y(B.PB[o + 2 * j + 1])); g.closePath(); }
+}
+function radial(g, x, y, r, col, a, op) {
+  const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, rgba(col, a)); gr.addColorStop(0.4, rgba(col, a * 0.35)); gr.addColorStop(1, rgba(col, 0));
+  g.globalCompositeOperation = op || 'lighter'; g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.globalCompositeOperation = 'source-over';
+}
+function draw() {
+  const g = ctx, st = sky.st, up = sky.up, m = mainLight(), lt = palette(m), c = L.c, ps = hall.sets[st].pillars, np = ps.length;
+  const U2 = [0, 1].map(b => [-Math.cos(sky.a[b]), -Math.sin(sky.a[b])]), ux = U2[m][0], uy = U2[m][1], fw = L.fx1 - L.fx0, fh = L.fy1 - L.fy0;
+  const brightOf = b => mix(palette(b).sun, [255, 250, 236], b ? 0.3 : 0.45), dark = mul(lt.shade, 0.45);
+  const lows = [0, 1].map(b => up[b] ? 0.55 + 0.45 * Math.sin(Math.PI * clamp(sky.p[b], 0, 1)) : 0);   // a light is weaker low on the horizon
+  const low = lows[m], nightAmt = Math.min(1, sky.night), black = Math.max(0, sky.night - 1) * 2;
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+  g.drawImage(bgC, 0, 0);
+  g.setTransform(DPR, 0, 0, DPR, 0, 0);
+  if (nightAmt > 0) { g.fillStyle = rgba([2, 4, 16], 0.45 * nightAmt + 0.25 * black); g.fillRect(0, 0, W, H); }
+  // walls: the faces a light reaches warm up; the windows of the wall a light stands behind blaze
+  for (const w of L.walls) {
+    let facingAll = 0;
+    for (let b = 0; b < 2; b++) if (up[b]) facingAll = Math.max(facingAll, Math.max(0, -(U2[b][0] * w.n[0] + U2[b][1] * w.n[1])));
+    g.fillStyle = rgba(dark, 0.4 * (1 - facingAll) + 0.2 * black); g.fill(w.face);
+    g.fillStyle = rgba(mul(lt.shade, 0.25), 1); g.fill(w.windows);
+    g.globalCompositeOperation = 'lighter';
+    for (let b = 0; b < 2; b++) {
+      if (!up[b]) continue;
+      const d = U2[b][0] * w.n[0] + U2[b][1] * w.n[1], through = Math.max(0, d), facing = Math.max(0, -d);
+      g.fillStyle = rgba(palette(b).sun, (b ? 0.12 : 0.2) * facing * lows[b]); g.fill(w.face);
+      g.fillStyle = rgba(brightOf(b), Math.pow(through, 0.7) * lows[b] * 0.95); g.fill(w.windows);
+    }
+    g.globalCompositeOperation = 'source-over';
+  }
+  const doorBoost = phase === 'arrive' ? Math.min(1, phaseT / 0.8) : 0, pulse = 0.85 + 0.15 * Math.sin(t * 1.3), doorCol = hall.light.sun;
+  g.fillStyle = rgba(mix(doorCol, [255, 255, 245], 0.6), 1); g.fill(L.doorPath);
+  g.fillStyle = rgba([255, 255, 250], 0.85); g.fill(L.doorGlowPath);
+  // the shrines in the side walls: a dim niche with an ember until the pilgrim reaches it, then a steady flame
+  for (const s of L.shrines) {
+    const lit1 = s.sh.claimed, k = lit1 ? Math.min(1, (t - s.sh.t1) / 0.8) : 0.35 + 0.25 * Math.sin(t * 2.2 + s.sh.k);
+    g.fillStyle = rgba([10, 8, 14], 1); g.fill(s.niche);
+    g.fillStyle = rgba(mix([120, 70, 40], [255, 226, 160], k), 0.5 + 0.5 * k); g.fill(s.inner);
+  }
+  // the floor: lit by the first light that's up; under its shadows the other light may still reach; deep shade only where neither does
+  if (st === 0) g.drawImage(shC[1], 0, 0, W, H);
+  else {
+    const b0 = up[0] ? 0 : 1, B0 = SB[b0];
+    g.drawImage(litC[b0], 0, 0, W, H);
+    const RR = Math.hypot(W, H) * 0.5, wash = g.createLinearGradient(L.vx - U2[b0][0] * RR, L.vy - U2[b0][1] * RR, L.vx + U2[b0][0] * RR, L.vy + U2[b0][1] * RR);
+    wash.addColorStop(0, rgba(palette(b0).sun, 0.24 * lows[b0])); wash.addColorStop(0.55, rgba(palette(b0).sun, 0.05 * lows[b0])); wash.addColorStop(1, rgba(palette(b0).sun, 0));
+    g.globalCompositeOperation = 'lighter'; g.fillStyle = wash; g.fillRect(L.fx0, L.fy0, fw, fh); g.globalCompositeOperation = 'source-over';
+    if (st === 3) {
+      const B1 = SB[1];
+      g.save(); g.beginPath(); polysPath(g, B0); g.clip(); g.drawImage(litC[1], 0, 0, W, H); g.restore();   // moonlight in the sun's shadows
+      g.save(); g.beginPath(); softPath(g, B0); g.clip(); g.beginPath(); softPath(g, B1); g.clip(); g.globalAlpha = 0.5; g.drawImage(shC[0], 0, 0, W, H); g.restore();
+      g.save(); g.beginPath(); polysPath(g, B0); g.clip(); g.beginPath(); polysPath(g, B1); g.clip(); g.drawImage(shC[0], 0, 0, W, H); g.restore();
+    } else {
+      g.save(); g.beginPath(); softPath(g, B0); g.clip(); g.globalAlpha = 0.5; g.drawImage(shC[b0], 0, 0, W, H); g.restore();
+      g.save(); g.beginPath(); polysPath(g, B0); g.clip(); g.drawImage(shC[b0], 0, 0, W, H); g.restore();
+    }
+  }
+  // dropped stars: each lights a disc of floor, and fades over its last few seconds
+  for (const s of stars) {
+    const left = s.life - (t - s.t0), f = clamp(left / 3, 0, 1) * clamp((t - s.t0) / 0.35, 0, 1), R = KNOBS.reach * c;
+    g.save(); g.beginPath(); g.arc(X(s.x), Y(s.y), R, 0, TAU); g.clip(); g.globalAlpha = 0.35 + 0.65 * f; g.drawImage(litC[0], 0, 0, W, H); g.restore();
+    radial(g, X(s.x), Y(s.y), R * 1.5, STARLIGHT, 0.4 * f);
+  }
+  // the door's light (it always keeps the hall's own daylight colour), the way in, and the shrines' glow on the floor
+  radial(g, X(hall.door.wx), Y(hall.door.wy), c * (4.5 + 6 * doorBoost) * pulse, mix(doorCol, [255, 250, 236], 0.45), 0.55 + 0.4 * doorBoost);
+  radial(g, X(hall.entry.x), Y(hall.entry.y), c * 3.2, doorCol, 0.18);
+  for (const s of L.shrines) {
+    const k = s.sh.claimed ? Math.min(1, (t - s.sh.t1) / 0.8) : 0.3 + 0.15 * Math.sin(t * 2.2 + s.sh.k);
+    radial(g, s.flame[0], s.flame[1], c * (1.6 + 1.6 * k), [255, 196, 120], 0.25 + 0.4 * k);
+  }
+  // the pilgrim's footsteps, its own long thin shadow, and the pilgrim
+  const b = clamp(c * 0.16, 1.1, 2.4), px = X(pil.x), py = Y(pil.y);
+  g.fillStyle = rgba(mul(lt.sun, 0.9), 1);
+  for (const tr of pil.trail) { const a = 0.32 * Math.exp(-(t - tr[2]) / 22); if (a < 0.02) continue; g.globalAlpha = a; g.fillRect(X(tr[0]) - 0.6, Y(tr[1]) - 0.6, 1.2, 1.2); }
+  g.globalAlpha = pil.alpha;
+  const ci = Math.min(hall.cols * hall.rows - 1, Math.max(0, Math.floor(pil.y) * hall.cols + Math.floor(pil.x)));
+  if (up[m] && !shS[m][ci]) { g.strokeStyle = 'rgba(8,6,16,.55)'; g.lineWidth = b * 0.9; g.lineCap = 'round'; g.beginPath(); g.moveTo(px, py); g.lineTo(px + ux * b * 7, py + uy * b * 7); g.stroke(); g.lineCap = 'butt'; }
+  const bob = pil.to >= 0 || pil.force >= 0 ? Math.abs(Math.sin(t * 11)) * 0.4 : 0;
+  g.fillStyle = '#140d09'; g.beginPath(); g.arc(px, py - bob, b, 0, TAU); g.fill();
+  g.globalAlpha = 1;
+  // the pillars that stand now, and the light on their shafts and rims
+  for (const k of PILS[st]) g.drawImage(pilC[k], 0, 0, W, H);
+  if (st) {
+    for (let i = 0; i < np; i++) {
+      const p = ps[i]; if (p.lean < 1 || !p.M) continue;
+      const gr = g.createLinearGradient(p.M[0] - ux * p.Rs, p.M[1] - uy * p.Rs, p.M[0] + ux * p.Rs, p.M[1] + uy * p.Rs);
+      gr.addColorStop(0, rgba(lt.sun, 0.5 * low)); gr.addColorStop(0.45, rgba(lt.sun, 0)); gr.addColorStop(1, rgba(dark, 0.55));
+      g.fillStyle = gr; g.fill(p.shaft, 'evenodd');
+    }
+    g.lineWidth = 1;
+    for (let bb = 0; bb < 2; bb++) {
+      if (!up[bb]) continue;
+      const vx = U2[bb][0], vy = U2[bb][1];
+      g.strokeStyle = rgba(brightOf(bb), 0.6 * lows[bb]); g.beginPath();
+      for (let i = 0; i < np; i++) {
+        const cp = ps[i].cap; if (!cp) continue; const n = cp.length;
+        for (let j = 0; j < n; j++) {
+          const a = cp[j], e = cp[(j + 1) % n], ex = e[0] - a[0], ey = e[1] - a[1], el = Math.hypot(ex, ey) || 1;
+          if ((ey * -vx - ex * -vy) / el > 0.35) { g.moveTo(a[0], a[1]); g.lineTo(e[0], e[1]); }   // the edges turned to the light
+        }
+      }
+      g.stroke();
+    }
+  }
+  // twilight: the hall dims, the pillars of the light that just set sink away while the new light's rise
+  if (tw > 0) {
+    g.fillStyle = rgba([3, 4, 12], 0.5 * tw); g.fillRect(0, 0, W, H);
+    g.globalAlpha = tw * 0.85; for (const k of PILS[sky.prev]) if (!PILS[st].includes(k)) g.drawImage(pilC[k], 0, 0, W, H); g.globalAlpha = 1;
+  }
+  // shafts of light and dust in the air
+  if (KNOBS.rays > 0 && st) {
+    g.save(); g.beginPath(); g.rect(L.fx0, L.fy0, fw, fh); g.clip();
+    g.translate(L.vx, L.vy); g.rotate(Math.atan2(uy, ux)); g.globalCompositeOperation = 'lighter';
+    const D = Math.hypot(W, H);
+    for (const r of rays) {
+      const y = r.off * D + Math.sin(t * r.sp + r.ph) * r.dr, w = r.w * D, gr = g.createLinearGradient(0, y - w / 2, 0, y + w / 2);
+      const a = KNOBS.rays * r.a * (0.65 + 0.35 * Math.sin(t * 0.31 + r.ph)) * low * (m ? 0.55 : 1);
+      gr.addColorStop(0, rgba(lt.sun, 0)); gr.addColorStop(0.5, rgba(lt.sun, a)); gr.addColorStop(1, rgba(lt.sun, 0));
+      g.fillStyle = gr; g.fillRect(-D, y - w / 2, 2 * D, w);
+    }
+    g.restore();
+  }
+  if (KNOBS.dust > 0) {
+    g.globalCompositeOperation = 'lighter'; const bright = brightOf(m), da = st ? 1 : 0.35;
+    for (const d of dust) { g.fillStyle = rgba(bright, da * d.a * (0.5 + 0.5 * Math.sin(t * 1.7 + d.ph))); g.fillRect(d.x, d.y, 1, 1); }
+    g.globalCompositeOperation = 'source-over';
+  }
+  // the dropped stars themselves, hanging just above the floor: a small four-pointed glint that twinkles and fades
+  for (const s of stars) {
+    const left = s.life - (t - s.t0), f = clamp(left / 3, 0, 1) * clamp((t - s.t0) / 0.35, 0, 1), sx = X(s.x), sy = Y(s.y) - c * 0.6;
+    const r = Math.max(4, c * 0.9) * (0.85 + 0.15 * Math.sin(t * 5 + s.tw)), r2 = r * 0.22;
+    radial(g, sx, sy, r * 1.8, STARLIGHT, 0.6 * f);
+    g.globalAlpha = f; g.fillStyle = '#fff8e6'; g.beginPath();
+    g.moveTo(sx, sy - r); g.lineTo(sx + r2, sy - r2); g.lineTo(sx + r, sy); g.lineTo(sx + r2, sy + r2); g.lineTo(sx, sy + r); g.lineTo(sx - r2, sy + r2); g.lineTo(sx - r, sy); g.lineTo(sx - r2, sy - r2); g.closePath(); g.fill();
+    g.globalAlpha = 1;
+  }
+  // a shrine lighting up: a ring of light opening out
+  for (const sp of sparks) {
+    const f = (t - sp.t0) / 1.6, r = c * (1 + 7 * f);
+    g.strokeStyle = rgba([255, 226, 160], 0.7 * (1 - f)); g.lineWidth = 1.5; g.beginPath(); g.arc(X(sp.x), Y(sp.y), r, 0, TAU); g.stroke();
+  }
+  // the lantern: a small warm glow you can always find, a little brighter while it waits (and brighter in the dark)
+  const fl = 1 + 0.08 * Math.sin(t * 13) + 0.05 * Math.sin(t * 7.3), wait = pil.waiting ? 0.15 + 0.1 * Math.sin(t * 2) : 0;
+  radial(g, px + b * 1.1, py - b * 0.6, Math.max(6, c * 0.9) * fl * (1 + wait + 0.25 * nightAmt + 0.2 * black), [255, 186, 104], (0.55 + wait + 0.15 * nightAmt) * pil.alpha);
+  g.globalAlpha = pil.alpha; g.fillStyle = '#fff3cf'; g.fillRect(px + b * 1.1 - 0.7, py - b * 0.6 - 0.7, 1.4, 1.4); g.globalAlpha = 1;
+  // the lights themselves, low beyond the walls
+  for (let bb = 0; bb < 2; bb++) if (up[bb]) sunGlow(g, -U2[bb][0], -U2[bb][1], palette(bb).sun, (bb ? 0.3 : 0.42) * lows[bb] * (1 - 0.6 * tw), bb ? 0.4 : 0.62);
+  // the deep edges, the grain, the dither
+  const vr = Math.max(W, H), vg = g.createRadialGradient(L.vx, L.vy, vr * 0.32, L.vx, L.vy, vr * 0.78);
+  vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.55)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  if (KNOBS.dither > 0) { g.globalAlpha = KNOBS.dither; g.globalCompositeOperation = 'overlay'; g.fillStyle = g.createPattern(bayerTile, 'repeat'); g.fillRect(0, 0, cv.width, cv.height); }
+  if (KNOBS.grain > 0) { g.globalAlpha = KNOBS.grain; g.globalCompositeOperation = 'overlay'; g.save(); g.translate(-rand(0, 128), -rand(0, 128)); g.fillStyle = g.createPattern(noiseTile, 'repeat'); g.fillRect(0, 0, cv.width + 128, cv.height + 128); g.restore(); }
+  g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+  if (veil > 0) { g.fillStyle = rgba(mix(hall.light.sun, [255, 252, 240], 0.55), veil); g.fillRect(0, 0, cv.width, cv.height); }
+}
+function sunGlow(g, dx, dy, col, a, size) {
+  let tt = Infinity;
+  if (dx > 1e-6) tt = Math.min(tt, (W - L.vx) / dx); if (dx < -1e-6) tt = Math.min(tt, -L.vx / dx);
+  if (dy > 1e-6) tt = Math.min(tt, (H - L.vy) / dy); if (dy < -1e-6) tt = Math.min(tt, -L.vy / dy);
+  const sx = L.vx + dx * tt, sy = L.vy + dy * tt;
+  radial(g, sx, sy, Math.min(W, H) * size, col, a);
+  radial(g, sx, sy, Math.min(W, H) * size * 0.18, [255, 252, 238], a * 1.4);
+}
+
+// ---------- halls ----------
+// keepTime: walking on into the next hall keeps the time of day (the light doesn't jump back to morning)
+function build(n, keepTime) {
+  const wasT = sky.T;
+  hall = makeHall(n);
+  layout(); prerender(); placePilgrim();
+  const N = hall.cols * hall.rows;
+  lit = new Uint8Array(N); starLit = new Uint8Array(N); shS = [new Uint8Array(N), new Uint8Array(N)];
+  stars = []; sparks = [];
+  starsLeft = keepTime ? clamp(Math.max(starsLeft, KNOBS.stars), 0, MAXSTARS) : clamp(KNOBS.stars, 0, MAXSTARS); starUI();
+  sky.T = sky.target = keepTime ? wasT : hall.startT; sky.idle = 0;
+  setSky(false); sky.prev = sky.st; relight();
+  sky.night = sky.up[0] ? 0 : sky.up[1] ? 1 : 1.5;
+  phase = 'walk'; phaseT = 0; veil = 1; tw = 0;
+  hallEl.textContent = 'HALL ' + n; dayEl.textContent = STATE_NAME[sky.st];
+  setHint();
+}
+function relayout() { layout(); prerender(); relight(); }
+const coarse = (() => { try { return matchMedia('(pointer: coarse)').matches; } catch (e) { return false; } })();
+function setHint() {
+  hintEl.textContent = 'drag ' + (hall.portrait ? '↕' : '↔') + ' to move the light · ' + (coarse ? 'tap' : 'click') + ' to drop a star';
+}
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(0.05, Math.max(0, (now - last) / 1000)); last = now;
+  update(dt); draw();
+  requestAnimationFrame(frame);
+}
+
+// ---------- input: drag along the hall to move the light (both lights: you move the time); tap the floor to drop a star ----------
+// Only the part of the drag along the hall counts. Holding a finger still holds the light still.
+function firstTouch() { if (touched) return; touched = true; setTimeout(() => { hintEl.style.opacity = 0; }, 4000); }
+cv.addEventListener('pointerdown', e => {
+  dragId = e.pointerId; dragX = downX = e.clientX; dragY = downY = e.clientY; downT = performance.now(); moved = 0; holding = true; firstTouch();
+  try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+});
+cv.addEventListener('pointermove', e => {
+  if (dragId !== e.pointerId) return;
+  const dx = e.clientX - dragX, dy = e.clientY - dragY; dragX = e.clientX; dragY = e.clientY;
+  moved = Math.max(moved, Math.hypot(e.clientX - downX, e.clientY - downY));
+  if (phase === 'walk') scrubPx += hall.portrait ? -dy : dx;
+});
+const lift = e => {
+  if (dragId !== e.pointerId) return;
+  dragId = null; holding = false;
+  if (e.type === 'pointerup' && moved < 10 && performance.now() - downT < 500) {   // a tap, not a drag: drop a star where it landed
+    const r = cv.getBoundingClientRect();
+    dropStar((e.clientX - r.left - L.X0) / L.c, (e.clientY - r.top - L.Y0) / L.c);
+  }
+};
+cv.addEventListener('pointerup', lift); cv.addEventListener('pointercancel', lift);
+const FWD = ['ArrowUp', 'ArrowRight', 'w', 'd'], BACK = ['ArrowDown', 'ArrowLeft', 's', 'a'];
+window.addEventListener('keydown', e => {
+  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'BUTTON')) return;
+  if (FWD.includes(e.key)) { keyF = 1; firstTouch(); e.preventDefault(); }
+  if (BACK.includes(e.key)) { keyB = 1; firstTouch(); e.preventDefault(); }
+  if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { dropAhead(); firstTouch(); e.preventDefault(); }
+});
+window.addEventListener('keyup', e => { if (FWD.includes(e.key)) keyF = 0; if (BACK.includes(e.key)) keyB = 0; });
+window.addEventListener('blur', () => { keyF = keyB = 0; holding = false; dragId = null; });
+
+document.getElementById('restart').onclick = () => build(KNOBS.hall, false);
+const kp = document.getElementById('knobs'), kt = document.getElementById('kt');
+for (const k in RANGES) {
+  const [mn, mx, st] = RANGES[k];
+  const l = document.createElement('label');
+  l.innerHTML = '<span>' + k + ' <b id="v-' + k + '">' + KNOBS[k] + '</b></span><input id="k-' + k + '" type="range" min="' + mn + '" max="' + mx + '" step="' + st + '" value="' + KNOBS[k] + '">';
+  kp.appendChild(l);
+  l.querySelector('input').oninput = ev => {
+    KNOBS[k] = +ev.target.value; document.getElementById('v-' + k).textContent = KNOBS[k];
+    if (REBUILD.includes(k)) build(hall.n, true); else if (RESTART.includes(k)) build(KNOBS.hall, false); else if (RELAYOUT.includes(k)) relayout();
+    else if (k === 'reach') { starsDirty = true; }
+  };
+}
+kt.onclick = () => { kp.hidden = !kp.hidden; kt.setAttribute('aria-expanded', String(!kp.hidden)); };
+
+let rsT = 0;
+window.addEventListener('resize', () => {
+  clearTimeout(rsT);
+  rsT = setTimeout(() => { const A = area(); if ((A.hy >= A.hx) !== hall.portrait) build(hall.n, true); else relayout(); }, 150);
+});
+// for checking from outside (the self-check uses this); it changes nothing by itself
+window.__longHall = { get hall() { return hall; }, get pil() { return pil; }, get sky() { return sky; }, get lit() { return lit; }, get phase() { return phase; }, get L() { return L; },
+  get t() { return t; }, get stars() { return stars; }, get starsLeft() { return starsLeft; }, build, update, draw, validate, makeHall, walkOK, shadowGrid, bodyAngle, skyAt, setSky, relight, dropStar, dropAhead, replan,
+  scrub(px) { scrubPx += px; }, hold(on) { holding = !!on; }, setTarget(T) { sky.target = T; } };
+
+build(KNOBS.hall, false);
+setTimeout(() => { if (!touched) hintEl.style.opacity = 0.85; }, 900);
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
