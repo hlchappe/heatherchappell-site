@@ -7,7 +7,7 @@
 /* Inside a frame, the frame's own bar already clears the top of the screen, so the toy drops its top safe-area inset. */
 try { if (window.frameElement) document.documentElement.classList.add('framed'); } catch (e) {}
 </script>
-<title>Shadow count · v3</title>
+<title>Shadow Count</title>
 <style>
   /* TOY · round 3 · shadow count v3 · placeholder drawing, no art */
   :root { --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); }
@@ -66,7 +66,7 @@ try { if (window.frameElement) document.documentElement.classList.add('framed');
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><span>SHADOW COUNT v3 · <b id="where">cave 1</b> · <span id="snug">0 snug</span></span><span class="tr"><button class="small" id="restart">start over</button><button class="small" id="kt" aria-expanded="false">knobs</button></span></div>
+  <div class="top"><span>SHADOW COUNT · <b id="where">cave 1</b> · <span id="snug">0 snug</span></span><span class="tr"><button class="small" id="restart">start over</button><button class="small" id="kt" aria-expanded="false">knobs</button></span></div>
   <div class="goal" id="goal">Dig a cave from the deck. Each room you dig into gets the turned card, and wants as many ways out as the card has strokes.<br><span class="legend" id="legend"></span></div>
   <div class="stage" id="stage"><canvas id="c" tabindex="0" aria-label="A dark cave and your lamp. Dig into new rooms; each one gets the next card from the deck and wants as many ways out as the card has strokes. Use every card and make one cave."></canvas></div>
   <div class="bar">
