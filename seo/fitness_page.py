@@ -48,7 +48,7 @@ def lbl_n(name, small=True):
 # Content
 # --------------------------------------------------------------------------
 NAV = [
-    ("rules", "The four rules"), ("numbers", "My numbers"), ("day", "A typical day"), ("recipes", "Meal prep"),
+    ("rules", "The four rules"), ("numbers", "My numbers"), ("day", "A typical day"), ("recipes", "Meal prep"), ("cart", "Cart file"),
     ("score", "Protein Score"), ("workout", "The workout"), ("holds", "Why holds?"),
     ("cardio", "Cardio snacks"), ("fats", "Fats"), ("sleep", "Sleep + stress"),
     ("yours", "Your version"), ("sources", "Sources"),
@@ -108,6 +108,12 @@ RECIPES = [
     ("Mackerel Bagel", "My 3-minute breakfast", "476 kcal / 34 g", 476, 34, "Omega-3 Must-Have"),
 ]
 PDF_RECIPES = "/fitness/meal-prep-recipe-booklet.pdf"
+CART_MD = "/fitness/meal-prep-amazon-fresh-cart.md"
+CART_STEPS = [
+    "Download the file below.",
+    "Open Claude with the Claude in Chrome extension, make sure you're signed in to Amazon, and drop the file into the chat.",
+    "Tell Claude which recipes you want, like \u201cRecipes 1, 3 and 4, one batch each.\u201d Claude asks what you already have, fills your Amazon Fresh cart, and stops. You look it over and check out yourself.",
+]
 
 FOODS = [
     ("Isopure Zero Carb powder, 1 scoop", "110 / 25 g", "22.7", "Booster"),
@@ -459,6 +465,7 @@ box-shadow:0 1px 0 rgba(29,42,35,.04)}
 .recipe .rk{font-weight:700;font-variant-numeric:tabular-nums}
 .recipe .rk small{font-weight:500;color:var(--soft);white-space:nowrap}
 .recipe .lbl{transform:rotate(-3deg)}
+.cart-steps li{line-height:1.45}
 .addon{margin:18px 0 0;font:500 italic 1.15rem/1.35 var(--serif);color:var(--sage)}
 .bigdl{margin:16px 0 4px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 .bigdl .btn{font-size:1.1rem;padding:1em 1.4em}
@@ -529,7 +536,7 @@ box-shadow:0 1px 0 rgba(29,42,35,.04)}
 .btn.ghost:hover{background:var(--sage);color:#fff;border-color:var(--sage)}
 /* workout */
 .steps{list-style:none;margin:22px 0;padding:0;display:grid;gap:10px;counter-reset:s}
-.steps li{display:flex;gap:14px;align-items:center;padding:14px 16px;position:relative}
+.steps li{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;position:relative}
 .steps .sn{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--clay);color:#fff;font:800 1.5rem/1 var(--serif)}
 @media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr);gap:14px}.steps li:not(:last-child)::after{content:"";position:absolute;right:-12px;top:50%;width:10px;height:2px;background:var(--clay2)}}
 .tracker{margin:6px 0 30px;padding:18px;border-radius:20px;background:var(--sage);color:#fff}
@@ -763,6 +770,16 @@ def build_page():
 <div class="bigdl"><a class="btn" href="{PDF_RECIPES}" download>{icon("download")}Download the recipe booklet (PDF)</a>
 <small>11 pages, US Letter, prints fine in black and white</small></div>''')
 
+    csteps = "".join(f'<li class="card"><span class="sn" aria-hidden="true">{i}</span><span><span class="sr">Step {i}: </span>{escape(t)}</span></li>'
+                     for i, t in enumerate(CART_STEPS, 1))
+    s3c = sec(0, "cart", "Let Claude fill your cart", f'''
+<p class="lede">I buy my meal prep groceries on Amazon Fresh. This file tells Claude exactly what I buy for each recipe in the booklet, so it can fill your cart for you.</p>
+<h3 class="sr">How to use it</h3>
+<ol class="steps cart-steps">{csteps}</ol>
+<p class="note">Claude picks the cheapest in-stock match for each item, usually the Amazon store brand. It never places the order or changes your payment or address.</p>
+<div class="bigdl"><a class="btn" href="{CART_MD}" download="meal-prep-amazon-fresh-cart.md" type="text/markdown">{icon("download")}Download the Amazon Fresh cart file (for Claude)</a>
+<small>Markdown file, made for Claude</small></div>''')
+
     legend = "".join(
         f'<li class="card">{lbl(k)}<span class="rng">{r}</span><p>{escape(m)}</p></li>'
         for k, (n, r, m) in LABELS.items())
@@ -908,7 +925,7 @@ def build_page():
 <header class="wrap mast"><a class="home" href="/"><b>Heather Chappell</b></a><span class="private">For friends &amp; family</span></header>
 <nav class="jump" aria-label="Jump to a section"><div class="wrap"><span class="jump-label" aria-hidden="true">Jump to</span><ol>{nav}</ol></div></nav>
 <main id="main">
-{hero}{s1note}{s2}{s3}{s3b}{s4}{s5}{s6}{s7}{s8}{s9}{s10}{s11}
+{hero}{s1note}{s2}{s3}{s3b}{s3c}{s4}{s5}{s6}{s7}{s8}{s9}{s10}{s11}
 </main>
 <footer class="wrap foot"><span>{SITE}</span><a href="#top-h">Back to the top</a></footer>
 <a class="toTop" href="#top-h" aria-label="Back to the top">↑</a>
@@ -1112,6 +1129,12 @@ REDIRECT = '''<!doctype html>
 HTACCESS = '''# /fitness is a private page for friends and family: keep it (and the PDFs) out of search engines.
 <IfModule mod_headers.c>
 Header set X-Robots-Tag "noindex, nofollow, noarchive"
+</IfModule>
+AddType "text/markdown; charset=UTF-8" .md
+<IfModule mod_headers.c>
+<FilesMatch "\\.md$">
+Header set Content-Disposition "attachment"
+</FilesMatch>
 </IfModule>
 '''
 
