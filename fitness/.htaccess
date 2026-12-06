@@ -1,0 +1,4 @@
+# /fitness is a private page for friends and family: keep it (and the PDFs) out of search engines.
+<IfModule mod_headers.c>
+Header set X-Robots-Tag "noindex, nofollow, noarchive"
+</IfModule>
