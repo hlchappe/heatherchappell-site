@@ -48,7 +48,7 @@ def lbl_n(name, small=True):
 # Content
 # --------------------------------------------------------------------------
 NAV = [
-    ("rules", "The four rules"), ("numbers", "My numbers"), ("day", "A typical day"),
+    ("rules", "The four rules"), ("numbers", "My numbers"), ("day", "A typical day"), ("recipes", "Meal prep"),
     ("score", "Protein Score"), ("workout", "The workout"), ("holds", "Why holds?"),
     ("cardio", "Cardio snacks"), ("fats", "Fats"), ("sleep", "Sleep + stress"),
     ("yours", "Your version"), ("sources", "Sources"),
@@ -96,6 +96,18 @@ SWAPS = [
     "Sugar-free Snack Pack pudding with a scoop of Isopure mixed in: 180 kcal / 26 g. Dessert that pulls its weight.",
     "Thanksgiving happened. I ate the pie. The week still landed.",
 ]
+
+RECIPES = [
+    ("Salmon Patties", "Baked, not fried", "2 patties: 300 kcal / 44 g", 300, 44, "On Pace"),
+    ("Chicken & White Bean Bowl", "No grain, tomato, beans and greens", "309 kcal / 39 g", 309, 39, "On Pace"),
+    ("Spinach-Artichoke Chicken over Brown Rice", "Creamy, mostly from cottage cheese", "330 kcal / 37 g", 330, 37, "Pair It"),
+    ("Chicken Pozole Verde", "Creamy green-chile chicken soup", "367 kcal / 40 g", 367, 40, "Pair It"),
+    ("Healthy Jambalaya Bake", "Cajun chicken and brown rice in one pan", "399 kcal / 37 g", 399, 37, "Pair It"),
+    ("Creamy Pesto Chicken & Barley Bowls", "Pesto flavor, a fraction of the fat", "385 kcal / 35 g", 385, 35, "Pair It"),
+    ("Chicken Pot Pie Filling", "The cozy one", "460 kcal / 40 g", 460, 40, "Pair It"),
+    ("Mackerel Bagel", "My 3-minute breakfast", "476 kcal / 34 g", 476, 34, "Omega-3 Must-Have"),
+]
+PDF_RECIPES = "/fitness/meal-prep-recipe-booklet.pdf"
 
 FOODS = [
     ("Isopure Zero Carb powder, 1 scoop", "110 / 25 g", "22.7", "Booster"),
@@ -435,6 +447,22 @@ box-shadow:0 1px 0 rgba(29,42,35,.04)}
 .swaps ul{margin:0;padding-left:1.1em}
 .swaps li{margin:.35em 0}
 .swaps li::marker{color:var(--clay2)}
+/* recipes */
+.recipes{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+@media (min-width:760px){.recipes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.recipe{display:flex;flex-direction:column;padding:18px 18px 16px}
+.recipe .rh{display:flex;gap:16px;align-items:flex-start;margin-bottom:12px}
+.recipe .rn{flex:none;font:800 2.6rem/1 var(--serif);color:var(--clay2);font-variation-settings:"SOFT" 100,"WONK" 1;min-width:1.4em}
+.recipe h3{font-size:1.3rem;line-height:1.15;font-weight:700;padding-right:4px}
+.recipe .rd{margin:.3em 0 0;color:var(--soft);font-size:.97rem}
+.recipe .rf{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding-top:10px;border-top:1.5px dashed var(--line)}
+.recipe .rk{font-weight:700;font-variant-numeric:tabular-nums}
+.recipe .rk small{font-weight:500;color:var(--soft);white-space:nowrap}
+.recipe .lbl{transform:rotate(-3deg)}
+.addon{margin:18px 0 0;font:500 italic 1.15rem/1.35 var(--serif);color:var(--sage)}
+.bigdl{margin:16px 0 4px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.bigdl .btn{font-size:1.1rem;padding:1em 1.4em}
+.bigdl small{color:var(--soft);font-size:.9rem}
 /* score */
 .formula{display:grid;gap:16px;margin:22px 0}
 .fx{padding:22px 20px;background:var(--card);border:2.5px solid var(--sage);border-radius:20px;position:relative}
@@ -663,6 +691,7 @@ def kicker(n):
 
 
 def sec(n, id_, title, body):
+    n = [i for i, _ in NAV].index(id_) + 1
     return (f'<section class="sec" id="{id_}" aria-labelledby="{id_}-h"><div class="wrap">{kicker(n)}'
             f'<h2 id="{id_}-h">{title}</h2>{body}</div></section>')
 
@@ -721,6 +750,18 @@ def build_page():
 <ol class="day">{meals}</ol>
 <p class="total"><b>Day total: about 1,390 kcal / 177 g protein.</b> <span>Protein Score for the day: 12.7</span> {lbl("onpace", True)}</p>
 <div class="card swaps"><h3>Swaps I use a lot</h3><ul>{swaps}</ul></div>''')
+
+    recs = "".join(
+        f'<li class="card recipe"><div class="rh"><span class="rn" aria-hidden="true">{i:02d}</span>'
+        f'<div><h3><span class="sr">Recipe {i}: </span>{escape(n)}</h3><p class="rd">{escape(d)}</p></div></div>'
+        f'<div class="rf"><span class="rk">{escape(k)} protein <small>· score {pr / kc * 100:.1f}</small></span>{lbl_n(l)}</div></li>'
+        for i, (n, d, k, kc, pr, l) in enumerate(RECIPES, 1))
+    s3b = sec(0, "recipes", "My meal prep recipes", f'''
+<p class="lede">Most of my lunches and dinners come out of the freezer. I prep in big rounds, and every container is built protein-first with no added oil. These are the ones I make most.</p>
+<ol class="recipes">{recs}</ol>
+<p class="addon">Each recipe page shows one easy add-on that brings a Pair It meal up to On Pace.</p>
+<div class="bigdl"><a class="btn" href="{PDF_RECIPES}" download>{icon("download")}Download the recipe booklet (PDF)</a>
+<small>11 pages, US Letter, prints fine in black and white</small></div>''')
 
     legend = "".join(
         f'<li class="card">{lbl(k)}<span class="rng">{r}</span><p>{escape(m)}</p></li>'
@@ -867,7 +908,7 @@ def build_page():
 <header class="wrap mast"><a class="home" href="/"><b>Heather Chappell</b></a><span class="private">For friends &amp; family</span></header>
 <nav class="jump" aria-label="Jump to a section"><div class="wrap"><span class="jump-label" aria-hidden="true">Jump to</span><ol>{nav}</ol></div></nav>
 <main id="main">
-{hero}{s1note}{s2}{s3}{s4}{s5}{s6}{s7}{s8}{s9}{s10}{s11}
+{hero}{s1note}{s2}{s3}{s3b}{s4}{s5}{s6}{s7}{s8}{s9}{s10}{s11}
 </main>
 <footer class="wrap foot"><span>{SITE}</span><a href="#top-h">Back to the top</a></footer>
 <a class="toTop" href="#top-h" aria-label="Back to the top">↑</a>
