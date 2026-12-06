@@ -736,7 +736,7 @@ def build_page():
 <p class="pull">Protein is the number I actually chase. Calories are the fence.</p>
 <p>I set protein first, then calories, and let fat and carbs fill in around them.</p></div>
 <div class="prose"><p>I think in weeks, not days. If Tuesday runs high, Wednesday runs a little lower, and the week still lands in range. One “bad” day doesn't mean anything. A bad month would.</p>
-<p>I log everything in Cronometer and weigh in on a smart scale, mostly so I can see the trend instead of guessing. The numbers are just information.</p></div></div>''')
+<p>I log everything in <a href="https://cronometer.com/" target="_blank" rel="noopener">Cronometer<span class="sr"> (opens in a new window)</span></a> and weigh in on a smart scale, mostly so I can see the trend instead of guessing. The numbers are just information.</p></div></div>''')
 
     meals = ""
     for ic, when, name, desc, kcal, prot, lab in MEALS:
