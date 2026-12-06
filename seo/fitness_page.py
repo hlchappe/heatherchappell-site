@@ -56,13 +56,13 @@ NAV = [
 
 RULES = [
     ("egg", "Eat the right amount of protein for your size.",
-     "Protein first, every meal. It keeps me full and it tells my body to hang on to muscle while the fat goes."),
+     "Protein first, every meal. It keeps me full and it tells my body to hang on to muscle while the fat goes. <b>For me that number is high, and eating that much is super hard. Accepting that and planning for it was the hardest part.</b>"),
     ("kettlebell", "Strength train a little bit every day.",
-     "Short sets, held positions, mostly butt and tendons. Two or three tiny workouts a day beat one big one I keep skipping."),
+     "I was surprised to find how much strength and mobility I had lost! Muscle lifts metabolism, and I had work to do. Short sets, held positions, mostly butt and tendons. Two or three tiny workouts a day beat one big one I keep skipping."),
     ("plate", "Eat a little less than you burn.",
-     "A real calorie deficit. Because protein takes up a lot of the calories, fat gets lower to make room. That's the trade."),
+     "A real calorie deficit. Because protein takes up a lot of the calories, fat gets lower to make room. That's the trade. <b>I AM HUNGRY. Do not feed me. :D</b>"),
     ("fish", "Get your omega-3s.",
-     "Fatty fish (mackerel, for me) plus a C15:0 fatty acid supplement."),
+     "Fatty fish (mackerel, for me) plus a C15:0 supplement. C15:0 (pentadecanoic acid) is a saturated fat found in small amounts in dairy fat that researchers are studying as a possible essential fatty acid."),
 ]
 
 STATS = [
@@ -374,6 +374,7 @@ box-shadow:0 1px 0 rgba(29,42,35,.04)}
 .rule .n{position:absolute;left:14px;top:12px;font:800 2.5rem/1 var(--serif);color:var(--clay2);font-variation-settings:"SOFT" 100,"WONK" 1}
 .rule h2{font-size:1.18rem;line-height:1.15;margin:0 0 .35em;font-weight:700}
 .rule p{margin:0;font-size:.95rem;color:var(--soft);line-height:1.45}
+.rule p b{color:var(--ink);font-weight:700}
 .rule .food{display:none}
 .plus{grid-area:auto;margin:0;font-size:.95rem;color:var(--soft)}
 .plus b{color:var(--sage)}
@@ -684,7 +685,7 @@ def build_page():
     nav = "".join(f'<li><a href="#{i}"><span>{n:02d}</span>{t}</a></li>' for n, (i, t) in enumerate(NAV, 1))
     rules = "".join(
         f'<li class="rule">{food(ic)}<span class="n" aria-hidden="true">{n}</span>'
-        f'<h2><span class="sr">Rule {n}: </span>{escape(t)}</h2><p>{escape(b)}</p></li>'
+        f'<h2><span class="sr">Rule {n}: </span>{escape(t)}</h2><p>{b}</p></li>'
         for n, (ic, t, b) in enumerate(RULES, 1))
 
     hero = f'''<section id="rules" class="wrap hero" aria-labelledby="top-h">
