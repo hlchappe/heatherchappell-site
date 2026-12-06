@@ -787,7 +787,7 @@ def build_page():
 <h3 class="extras-h">Tendon and glute extras</h3>
 <p class="note">Add one when you have a spare two minutes.</p>
 <ul class="extras">{extras}</ul>
-<div class="dl"><span class="what">Three Tiny Workouts a Day<small>One page, US Letter, with a week check-off grid.</small></span>
+<div class="dl"><span class="what">3 Tiny Workouts a Day — NO GYM<small>One page, US Letter, with a week check-off grid.</small></span>
 <a class="btn" href="{PDF_WORKOUT}" download>{icon("download")}Download PDF</a>
 <a class="btn ghost" href="/fitness/three-tiny-workouts/">{icon("print")}Print it</a></div>''')
 
@@ -940,9 +940,11 @@ background-image:repeating-linear-gradient(135deg,transparent 0 7pt,rgba(255,255
 WORK_CSS = """
 .sheet{padding-top:.38in;padding-bottom:.34in}
 .top{margin-bottom:9pt}
-.top h1{font-size:28pt}
+.top h1{font-size:26pt;white-space:nowrap}
+.top h1 .dash{color:var(--clay2);padding:0 .08em}
+.top h1 .nogym{color:var(--clay);font-style:italic}
 .top .by{max-width:1.9in}
-.intro{display:grid;grid-template-columns:1fr auto;gap:10pt;align-items:center;margin-bottom:8pt}
+.intro{display:grid;grid-template-columns:1fr auto;gap:10pt;align-items:center;margin-bottom:6pt}
 .intro p{margin:0;font-size:9.3pt}
 .goal{border:2pt solid var(--clay);border-radius:999px;padding:5pt 11pt;font:700 9pt/1.2 var(--sans);color:var(--clay);text-align:center;white-space:nowrap}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:7pt;list-style:none;margin:0 0 8pt;padding:0}
@@ -1040,7 +1042,7 @@ def build_workout():
         wk += f'<tr><td class="r">{slot}</td>' + '<td><span class="bx"></span></td>' * 7 + "</tr>"
     wk += "</tbody></table>"
     body = f'''
-<div class="top"><h1>Three Tiny Workouts a Day</h1><div class="by">Supersets of holds, at home<b>Heather Chappell</b></div></div>
+<div class="top"><h1>3 Tiny Workouts a Day<span class="dash">—</span><span class="nogym">NO GYM</span></h1><div class="by">Supersets of holds, at home<b>Heather Chappell</b></div></div>
 <div class="intro"><p>One lower-body hold and one upper-body hold, back to back: about four or five minutes. Most holds are 2 sets of 60 seconds (one-leg moves: 60 seconds each side).</p>
 <div class="goal">2 is the minimum. 3 is the goal.</div></div>
 <p class="kick">How a superset works</p>
@@ -1051,7 +1053,7 @@ def build_workout():
 <div class="week"><div><p class="kick">This week · 2 is the minimum, 3 is the goal</p>{wk}</div>
 <div class="equip"><b>Equipment</b>Kettlebell, resistance bands + door anchor, slant board or a folded towel under your heels, a step, a stool.</div></div>
 <div class="foot"><span><b>{SITE}</b></span><span>Stop anything that causes sharp pain. Check with your doctor or physical therapist before starting a new program, especially with joint or heart issues.</span></div>'''
-    return sheet("Three Tiny Workouts a Day", WORK_CSS, body, PDF_WORKOUT)
+    return sheet("3 Tiny Workouts a Day — No Gym", WORK_CSS, body, PDF_WORKOUT)
 
 
 REDIRECT = '''<!doctype html>
