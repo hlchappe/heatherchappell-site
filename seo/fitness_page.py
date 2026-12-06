@@ -361,8 +361,10 @@ mask-image:linear-gradient(90deg,#000 92%,transparent);-webkit-mask-image:linear
 section{scroll-margin-top:64px}
 /* hero */
 .hero{padding-top:22px;padding-bottom:30px;display:grid;gap:18px 40px;grid-template-areas:"h" "sub" "rules" "intro"}
-.hero h1{grid-area:h;font-size:clamp(2.7rem,10.5vw,5.6rem);font-weight:800;line-height:.93}
-.hero h1 em{font-style:italic;font-weight:500;color:var(--clay)}
+.hero h1{grid-area:h;margin:0}
+.hero h1 .pre{display:block;font-size:clamp(1.35rem,4.6vw,1.9rem);font-weight:600;font-style:italic;color:var(--sage);margin-bottom:.25em;letter-spacing:0}
+.hero h1 .big{display:block;font-size:clamp(2.9rem,12.5vw,6rem);font-weight:900;line-height:.9;letter-spacing:-.02em;color:var(--sage)}
+.hero h1 em{font-style:italic;font-weight:900;color:var(--clay)}
 .hero .sub{grid-area:sub;font-size:1.06rem;color:var(--soft);max-width:36em;margin:0}
 .hero .intro{grid-area:intro;margin:0;padding:16px 18px;border-left:4px solid var(--clay2);background:var(--card);border-radius:0 14px 14px 0}
 .hero .intro p{margin:0}
@@ -686,8 +688,8 @@ def build_page():
         for n, (ic, t, b) in enumerate(RULES, 1))
 
     hero = f'''<section id="rules" class="wrap hero" aria-labelledby="top-h">
-<h1 id="top-h">How I Lost <em>the Weight</em></h1>
-<p class="sub">People keep asking. Here's the whole thing — what I eat, how I move, and how to set it up for your own body. No magic, no meal kits, no 5 a.m. boot camp.</p>
+<h1 id="top-h"><span class="pre">What Worked for Me</span><span class="big">Spoiler! It's <em>BORING</em></span></h1>
+<p class="sub">My fitness and eating plan. Here's the whole thing — what I eat, how I move, and how to set it up for your own body. No magic, no meal kits, no 5 a.m. boot camp.</p>
 <ol class="rules" aria-label="The four rules">{rules}</ol>
 <div class="intro"><p>I didn't do anything secret. I did four boring things on purpose, every day, and let them add up. The trick was making each one small enough that I'd actually do it — and tracking enough to know it was working.</p></div>
 <p class="plus"><b>Plus:</b> sleep, and keeping stress from running the show. Those two make the other four work.</p>
@@ -847,10 +849,10 @@ def build_page():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>How I Lost the Weight · Heather Chappell</title>
+<title>What Worked for Me · Heather Chappell</title>
 {ROBOTS}
 <meta name="description" content="What I eat, how I move, and how to set it up for your own body: protein first, tiny strength workouts, a small calorie deficit and omega-3s.">
-<meta property="og:title" content="How I Lost the Weight">
+<meta property="og:title" content="What Worked for Me (Spoiler! It's boring)">
 <meta property="og:description" content="The whole thing: what I eat, how I move, and how to set it up for your own body.">
 <meta property="og:type" content="article">
 <meta name="theme-color" content="#F7F2E8">
@@ -1057,7 +1059,7 @@ def build_workout():
 
 
 REDIRECT = '''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>How I Lost the Weight</title>
+<html lang="en"><head><meta charset="utf-8"><title>What Worked for Me</title>
 <meta name="robots" content="noindex, nofollow">
 <meta http-equiv="refresh" content="0; url=/fitness/">
 <link rel="canonical" href="/fitness/"></head>
