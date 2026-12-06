@@ -12,6 +12,10 @@ Standing rules: Heather Chappell is a writer (never "novelist"), co-host of SIDE
   - Convert it to `dives/<slug>.json` exactly as `DIVE_SCHEMA.md` says (verbatim text; only fix PDF artifacts). Fix obvious typos like "a important" → "an important" only.
   - Add an entry to the TOP of `config.json` → `deepDives`: `{slug, date, title, words, topic, url, bottomLine}`. `url` = `https://drive.google.com/file/d/<fileId>/view`. `topic` must be one of the existing topics (Markets, Cybersecurity, Government, World) unless none fits; then add a new short topic name.
   - Keep `deepDives` sorted newest first.
+  - Also add three short fields to the entry for the homepage list and the week-by-week dashboard (/deep-dives/weekly/):
+    `short` (a 2-5 word title, e.g. "63 pardons in a day"), `blurb` (a half sentence on what it is and why it matters now, under ~70 characters),
+    `points` (exactly 3 bullets, each under ~55 characters, taken from the briefing's own findings — no new claims).
+    If they're missing the pages fall back to the full title, the first sentence of the bottom line, and the first three summary headings.
   - Countries are detected automatically from the briefing text at build time (`seo/countries.py`). Only if the detected list is clearly wrong, add `"countries": ["Iran", "Israel"]` to the entry to override it. Country and month archive pages are created automatically.
 
 ## 2. New YouTube episodes

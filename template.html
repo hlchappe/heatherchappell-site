@@ -192,6 +192,32 @@ dialog.arcade::backdrop{background:rgba(10,10,10,.86);backdrop-filter:blur(3px)}
 .dd i{display:block;font-size:15px;color:var(--grey);margin-top:2px}
 .dd .t{font:700 12px/1 var(--mono);text-transform:uppercase;text-align:right;white-space:nowrap}
 .wk{font:700 12px/1 var(--mono);text-transform:uppercase;padding:18px 4px 8px;color:var(--pinkd)}
+.ddr-box{border:3px solid var(--ink);background:var(--paper);box-shadow:10px 10px 0 var(--ink)}
+.ddr-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;padding:14px clamp(16px,2.4vw,24px);background:var(--ink);color:var(--paper)}
+.ddr-h h3{font-size:18px;text-transform:uppercase;color:var(--yel)}.ddr-h span{font:700 12px/1.3 var(--mono);text-transform:uppercase}
+.ddr{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ddr li{border-bottom:2px solid var(--ink)}.ddr li:nth-child(odd){border-right:2px solid var(--ink)}
+.ddr a{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 12px;padding:12px clamp(14px,2vw,20px);text-decoration:none;height:100%;transition:background .12s}
+.ddr a:hover{background:var(--yel)}
+.ddr .d{font:700 12px/1.5 var(--mono);text-transform:uppercase;color:var(--pinkd);white-space:nowrap}
+.ddr b{font:700 17px/1.25 var(--serif);display:block}.ddr i{font-style:normal;display:block;font-size:14.5px;line-height:1.35;color:var(--grey);margin-top:2px}
+.ddr li.old{display:none}
+.ddcta{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}.btn.big{font-size:16px;min-height:58px;padding:16px 26px}
+.wkd{padding-block:clamp(28px,4vw,56px)}
+.wkd-top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.wkd-wk{margin-top:clamp(28px,4vw,48px)}
+.wkd-wk h2{font-size:clamp(24px,3.4vw,36px);text-transform:uppercase;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;border-bottom:3px solid var(--ink);padding-bottom:8px;margin-bottom:18px}
+.wkd-wk h2 small{font:700 13px/1 var(--mono);color:var(--pinkd)}
+.wkd-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.wkd-c{border:3px solid var(--ink);background:#fff;padding:16px 16px 14px;display:flex;flex-direction:column;box-shadow:5px 5px 0 var(--ink)}
+.wkd-c .m{font:700 11px/1.3 var(--mono);text-transform:uppercase;color:var(--grey);display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.wkd-c .m b{color:var(--pinkd)}
+.wkd-c h3{font:700 21px/1.15 var(--serif);margin:0 0 4px}.wkd-c h3 a{text-decoration:none}.wkd-c h3 a:hover{background:var(--yel)}
+.wkd-c .bl{font-size:14.5px;line-height:1.35;color:var(--grey);margin:0 0 10px}
+.wkd-c ul{margin:0 0 12px;padding-left:1.1em;font-size:15.5px;line-height:1.35}.wkd-c li{margin:0 0 5px}.wkd-c li::marker{color:var(--pink)}
+.wkd-c .go{margin-top:auto;font:700 12px/1 var(--mono);text-transform:uppercase;color:var(--ink)}
+@media(max-width:1000px){.wkd-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.wkd-g{grid-template-columns:1fr}.ddr{grid-template-columns:1fr}.ddr li:nth-child(odd){border-right:0}.ddcta .btn{width:100%;justify-content:center}}
 @media(max-width:760px){.rhead,.feat{grid-template-columns:1fr}.feat .main{border-right:0;border-bottom:3px solid var(--ink)}.dd li a{grid-template-columns:1fr;gap:4px}.dd .t{text-align:left}}
 
 
@@ -659,11 +685,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="reading band" id="reading" aria-labelledby="rh">
  <div class="wrap">
-  <div class="rhead"><div><span class="kick">{{reading.kicker}}</span><h2 id="rh">{{reading.title}}</h2></div><div><p class="lede" style="margin:0">{{reading.intro_pre}}<a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a>{{reading.intro_post}}</p><p style="margin:18px 0 0"><a class="btn pink" id="ddtop" href="/deep-dives/">Search all deep dives ({{dd_count}}) →</a></p></div></div>
-  <article class="feat" id="feat"></article>
-  <div class="arch"><h3>{{reading.archive_title}}</h3><div id="ddlist"></div>
-   <p style="margin-top:22px"><a class="btn paper" id="ddall" href="/deep-dives/">All deep dives ({{dd_count}}) →</a></p>
-   <p class="egg">{{reading.egg}}</p></div>
+  <div class="rhead"><div><span class="kick">{{reading.kicker}}</span><h2 id="rh">{{reading.title}}</h2></div><div><p class="lede" style="margin:0">{{reading.intro_pre}}<a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a>{{reading.intro_post}}</p><p style="margin:18px 0 0"><a class="btn pink" id="ddtop" href="/deep-dives/weekly/">{{reading.week_cta}} →</a></p></div></div>
+  <div class="ddr-box"><div class="ddr-h"><h3>{{reading.recent_title}}</h3><span>{{reading.recent_sub}}</span></div><div id="ddrecent"></div></div>
+  <div class="ddcta"><a class="btn pink big" id="ddweek" href="/deep-dives/weekly/">{{reading.week_cta}} →</a><a class="btn paper" id="ddall" href="/deep-dives/">Search all deep dives ({{dd_count}}) →</a></div>
+  <p class="egg">{{reading.egg}}</p>
  </div>
 </section>
 
@@ -915,18 +940,16 @@ const DV = JSON.parse(document.getElementById('dives').textContent || '{}');
 const dHref = d => d.slug && DV[d.slug] ? U('/deep-dives/' + d.slug + '/', '#dive-' + d.slug) : d.url, dExt = d => d.slug && DV[d.slug] ? '' : ext;
 const fmt = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'});
 const mins = w => Math.max(1, Math.round(w / 230)) + ' min read';
-if (DD.length) { const f = DD[0];
-  $('#feat').innerHTML = `<div class="main"><div class="dl"><b>${esc(COPY.reading.featured_label)}</b><span>${esc(fmt(f.date))}</span><span>${esc(f.topic)}</span><span>${esc(mins(f.words))}</span></div>
-   <h3>${esc(f.title)}</h3><p class="bl"><strong>Bottom line</strong>${esc(f.bottomLine)}</p>
-   <a class="btn pink" href="${esc(dHref(f))}" ${dExt(f)} aria-label="${esc(COPY.reading.read_cta)}: ${esc(f.title)}">${esc(COPY.reading.read_cta)} →</a></div>
-   <div class="side"><div><div class="n">${DD.length}</div><span>deep dives in the archive</span></div><div><div class="n" style="font-size:clamp(36px,4vw,52px)">${esc(Math.round(DD.reduce((a, d) => a + (d.words || 0), 0) / 1000))}K</div><span>words of homework, and counting</span></div></div>`;
-  let lastWk = '';
-  let ddn = 0;
-  $('#ddlist').innerHTML = '<ul class="dd">' + DD.slice(1, 5).map(d => { ddn++; const dt = new Date(d.date + 'T12:00:00'); const wk = new Date(dt); wk.setDate(dt.getDate() - dt.getDay());
-    const label = 'Week of ' + wk.toLocaleDateString('en-US', {month: 'short', day: 'numeric'}); const head = label !== lastWk ? `<li class="wk">${esc(label)}</li>` : ''; lastWk = label;
-    return head + `<li class="${ddn > 2 ? 'x' : ''}"><a href="${esc(dHref(d))}" ${dExt(d)}><span class="d">${esc(fmt(d.date))}</span><span><b>${esc(d.title)}</b><i>${esc(d.bottomLine || '')}</i></span><span class="t">${esc(d.topic || '')} · ${esc(mins(d.words))}</span></a></li>`; }).join('') + '</ul>';
+if (DD.length) {
+  const day = 864e5, now = Date.now(), sd = d => new Date(d.date + 'T12:00:00');
+  const srt = DD.slice().sort((a, b) => sd(b) - sd(a));
+  let recent = srt.filter(d => now - sd(d) <= 14 * day);
+  if (recent.length < 6) recent = srt.slice(0, Math.max(6, recent.length));
+  const md = d => sd(d).toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
+  const blurb = d => d.blurb || ((d.bottomLine || '').split(/(?<=\.)\s/)[0]);
+  $('#ddrecent').innerHTML = '<ul class="ddr">' + recent.map(d => `<li><a href="${esc(dHref(d))}" ${dExt(d)}><span class="d">${esc(md(d))}</span><span><b>${esc(d.short || d.title)}</b><i>${esc(blurb(d))}</i></span></a></li>`).join('') + '</ul>';
 } else $('#reading').remove();
-$('#ddall').href = U('/deep-dives/', '#deep-dives'); if ($('#ddtop')) $('#ddtop').href = $('#ddall').href;
+$('#ddall').href = U('/deep-dives/', '#deep-dives');
 $('.allep') && ($('.allep').href = U('/episodes/', '#episodes'));
 
 /* deep dive pages (hash route #dive-<slug>) */

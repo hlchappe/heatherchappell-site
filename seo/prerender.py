@@ -307,26 +307,60 @@ def dd_item(d, dv, cls=""):
             f'<span class="t">{esc(d.get("topic") or "")} · {esc(mins(d.get("words")))}</span></a></li>')
 
 
+def dd_blurb(d):
+    if d.get("blurb"):
+        return d["blurb"]
+    bl = d.get("bottomLine") or ""
+    m = re.match(r"(.+?\.)(\s|$)", bl)
+    return m.group(1) if m else bl
+
+
 def frag_reading(cfg, copy, dv):
-    DD = cfg.get("deepDives") or []
+    DD = sorted(cfg.get("deepDives") or [], key=lambda d: str(d.get("date") or ""), reverse=True)
     if not DD:
         return {}
+    today = datetime.date.today()
+    recent = [d for d in DD if _date(d.get("date")) and (today - _date(d.get("date"))).days <= 14]
+    if len(recent) < 6:
+        recent = DD[:max(6, len(recent))]
+    items = "".join(
+        f'<li><a href="{esc(dive_href(d, dv))}" {dive_ext(d, dv)}><span class="d">{esc(_date(d.get("date")).strftime("%b ") + str(_date(d.get("date")).day) if _date(d.get("date")) else "")}</span>'
+        f'<span><b>{esc(d.get("short") or d.get("title"))}</b><i>{esc(dd_blurb(d))}</i></span></a></li>'
+        for d in recent)
+    return {"ddrecent": f'<ul class="ddr">{items}</ul>'}
+
+
+def render_weekly(DD, copy, dv):
     rd = copy.get("reading", {})
-    f = DD[0]
-    feat = (f'<div class="main"><div class="dl"><b>{esc(rd.get("featured_label"))}</b><span>{esc(fmt(f.get("date")))}</span>'
-            f'<span>{esc(f.get("topic"))}</span><span>{esc(mins(f.get("words")))}</span></div>'
-            f'<h3>{esc(f.get("title"))}</h3><p class="bl"><strong>Bottom line</strong>{esc(f.get("bottomLine"))}</p>'
-            f'<a class="btn pink" href="{esc(dive_href(f, dv))}" {dive_ext(f, dv)} aria-label="{esc(rd.get("read_cta"))}: {esc(f.get("title"))}">{esc(rd.get("read_cta"))} →</a></div>'
-            f'<div class="side"><div><div class="n">{len(DD)}</div><span>deep dives in the archive</span></div>'
-            f'<div><div class="n" style="font-size:clamp(36px,4vw,52px)">{k_words(DD)}K</div><span>words of homework, and counting</span></div></div>')
-    items, last = [], ""
-    for n, d in enumerate(DD[1:5], 1):
-        lab = week_label(d.get("date"), year=False)
-        if lab != last:
-            items.append(f'<li class="wk">{esc(lab)}</li>')
-        last = lab
-        items.append(dd_item(d, dv, "x" if n > 2 else ""))
-    return {"feat": feat, "ddlist": '<ul class="dd">' + "".join(items) + "</ul>"}
+    lst = sorted([d for d in DD if _date(d.get("date"))], key=lambda d: str(d.get("date")), reverse=True)
+    weeks = {}
+    for d in lst:
+        x = _date(d.get("date"))
+        wk = x - datetime.timedelta(days=(x.weekday() + 1) % 7)
+        weeks.setdefault(wk, []).append(d)
+    secs_ = ""
+    for wk, ds in weeks.items():
+        end = wk + datetime.timedelta(days=6)
+        rng = f"{wk:%b} {wk.day} – " + (f"{end.day}" if end.month == wk.month else f"{end:%b} {end.day}") + f", {end.year}"
+        cards = ""
+        for d in ds:
+            x = _date(d.get("date"))
+            pts = d.get("points") or [s_.get("title") for s_ in (dv.get(d.get("slug"), {}).get("summary") or [])[:3]]
+            href = esc(dive_href(d, dv))
+            cards += (f'<article class="wkd-c"><div class="m"><b>{esc(f"{x:%a}, {x:%b} {x.day}")}</b><span>{esc(d.get("topic") or "")}</span></div>'
+                      f'<h3><a href="{href}" {dive_ext(d, dv)}>{esc(d.get("short") or d.get("title"))}</a></h3>'
+                      f'<p class="bl">{esc(dd_blurb(d))}</p>'
+                      f'<ul>{"".join(f"<li>{esc(p_)}</li>" for p_ in pts[:3] if p_)}</ul>'
+                      f'<a class="go" href="{href}" {dive_ext(d, dv)} aria-label="Read the briefing: {esc(d.get("title"))}">Read the briefing →</a></article>')
+        n = len(ds)
+        secs_ += (f'<section class="wkd-wk" aria-labelledby="wk-{wk:%Y%m%d}"><h2 id="wk-{wk:%Y%m%d}">Week of {wk:%b} {wk.day}'
+                  f'<small>{esc(rng)} · {n} briefing{"s" if n != 1 else ""}</small></h2><div class="wkd-g">{cards}</div></section>')
+    return (f'<header class="dv-top"><div class="wrap"><a class="dv-back" href="/#reading">← Back to the site</a>'
+            f'<div class="dv-meta"><b>Deep dives</b><span>{len(lst)} AI briefings</span><span>{len(weeks)} weeks</span></div>'
+            f'<h1>{esc(rd.get("weekly_title") or "The news, week by week")}</h1>'
+            f'<p class="dv-from" style="text-transform:none;font:17px/1.55 var(--serif);color:#cfc6b8">{esc(rd.get("weekly_lede") or "")}</p>'
+            f'<p style="margin:22px 0 0"><a class="btn pink" href="/deep-dives/">Search all deep dives ({len(lst)}) →</a></p></div></header>'
+            f'<div class="wrap wkd">{secs_}<p style="margin-top:40px"><a class="btn paper" href="/deep-dives/">Search all deep dives →</a></p></div>')
 
 
 def frag_work(cfg, copy):
@@ -599,7 +633,7 @@ def render_index(DD, copy, dv, topic="", country="", ym="", title=None, lede=Non
                   '<div><b>By month</b>' + "".join(f'<a href="/deep-dives/{m[:4]}/{m[5:]}/">{esc(month_label(m))} <small>{sum(1 for d in DD if d.get("ym") == m)}</small></a>' for m in yms[:12]) + '</div></div>')
     return (f'<header class="dv-top"><div class="wrap"><a class="dv-back" href="/#reading">← Back to the site</a>'
             f'<div class="dv-meta"><b>Deep dives</b><span>{len(DD)} briefings</span><span>{k_words(DD)}K words</span><span>{len(cc)} countries</span></div>'
-            f'<h1>{h1}</h1><p class="dv-from" style="text-transform:none;font:17px/1.55 var(--serif);color:#cfc6b8">{esc(lede) if lede else (esc(rd.get("intro_pre")) + '<a href="https://claude.ai/" target="_blank" rel="noopener" style="color:inherit">Claude</a>' + esc(rd.get("intro_post"))) if rd.get("intro_pre") else esc(rd.get("intro"))}</p></div></header>'
+            f'<h1>{h1}</h1><p class="dv-from" style="text-transform:none;font:17px/1.55 var(--serif);color:#cfc6b8">{esc(lede) if lede else (esc(rd.get("intro_pre")) + '<a href="https://claude.ai/" target="_blank" rel="noopener" style="color:inherit">Claude</a>' + esc(rd.get("intro_post"))) if rd.get("intro_pre") else esc(rd.get("intro"))}</p>' + ('<p style="margin:20px 0 0"><a class="btn pink" href="/deep-dives/weekly/">See the week-by-week dashboard →</a></p>' if not (topic or country or ym) else '') + f'</div></header>'
             f'<div class="wrap" id="ddx" style="padding-block:clamp(28px,4vw,56px)"><nav class="ddf" aria-label="Deep dives by topic">{filt}</nav>{tools}'
             f'<ul class="dd">{"".join(items)}</ul><p class="ddx-none" hidden>Nothing matches. Try fewer words or clear a filter.</p>{browse}</div>{DD_JS}')
 
@@ -1324,6 +1358,11 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
               "description": _desc((copy.get("reading") or {}).get("intro") or "Deep-dive news briefings by Heather Chappell."),
               "image": head_abs},
              divepage(render_index(DD, copy, dv)), "dives", "dive-on")
+        emit("/deep-dives/weekly/", "weekly", ctx_for("weekly", "/deep-dives/weekly/"),
+             {"title": "The News, Week by Week: AI Deep Dive Briefings · Heather Chappell",
+              "description": _desc("A week-by-week dashboard of the AI news briefings Claude writes for Heather Chappell: short titles and key points, linked to each full briefing."),
+              "image": head_abs},
+             divepage(render_weekly(DD, copy, dv)), "weekly", "dive-on")
         for topic in dict.fromkeys(d.get("topic") for d in DD if d.get("topic")):
             p = f"/deep-dives/topic/{slugify(topic)}/"
             emit(p, "topic", ctx_for("topic", p, topic=topic, topic_slug=slugify(topic)),

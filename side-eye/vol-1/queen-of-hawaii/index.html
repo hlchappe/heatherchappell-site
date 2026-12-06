@@ -193,6 +193,32 @@ dialog.arcade::backdrop{background:rgba(10,10,10,.86);backdrop-filter:blur(3px)}
 .dd i{display:block;font-size:15px;color:var(--grey);margin-top:2px}
 .dd .t{font:700 12px/1 var(--mono);text-transform:uppercase;text-align:right;white-space:nowrap}
 .wk{font:700 12px/1 var(--mono);text-transform:uppercase;padding:18px 4px 8px;color:var(--pinkd)}
+.ddr-box{border:3px solid var(--ink);background:var(--paper);box-shadow:10px 10px 0 var(--ink)}
+.ddr-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;padding:14px clamp(16px,2.4vw,24px);background:var(--ink);color:var(--paper)}
+.ddr-h h3{font-size:18px;text-transform:uppercase;color:var(--yel)}.ddr-h span{font:700 12px/1.3 var(--mono);text-transform:uppercase}
+.ddr{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ddr li{border-bottom:2px solid var(--ink)}.ddr li:nth-child(odd){border-right:2px solid var(--ink)}
+.ddr a{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 12px;padding:12px clamp(14px,2vw,20px);text-decoration:none;height:100%;transition:background .12s}
+.ddr a:hover{background:var(--yel)}
+.ddr .d{font:700 12px/1.5 var(--mono);text-transform:uppercase;color:var(--pinkd);white-space:nowrap}
+.ddr b{font:700 17px/1.25 var(--serif);display:block}.ddr i{font-style:normal;display:block;font-size:14.5px;line-height:1.35;color:var(--grey);margin-top:2px}
+.ddr li.old{display:none}
+.ddcta{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}.btn.big{font-size:16px;min-height:58px;padding:16px 26px}
+.wkd{padding-block:clamp(28px,4vw,56px)}
+.wkd-top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.wkd-wk{margin-top:clamp(28px,4vw,48px)}
+.wkd-wk h2{font-size:clamp(24px,3.4vw,36px);text-transform:uppercase;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;border-bottom:3px solid var(--ink);padding-bottom:8px;margin-bottom:18px}
+.wkd-wk h2 small{font:700 13px/1 var(--mono);color:var(--pinkd)}
+.wkd-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.wkd-c{border:3px solid var(--ink);background:#fff;padding:16px 16px 14px;display:flex;flex-direction:column;box-shadow:5px 5px 0 var(--ink)}
+.wkd-c .m{font:700 11px/1.3 var(--mono);text-transform:uppercase;color:var(--grey);display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.wkd-c .m b{color:var(--pinkd)}
+.wkd-c h3{font:700 21px/1.15 var(--serif);margin:0 0 4px}.wkd-c h3 a{text-decoration:none}.wkd-c h3 a:hover{background:var(--yel)}
+.wkd-c .bl{font-size:14.5px;line-height:1.35;color:var(--grey);margin:0 0 10px}
+.wkd-c ul{margin:0 0 12px;padding-left:1.1em;font-size:15.5px;line-height:1.35}.wkd-c li{margin:0 0 5px}.wkd-c li::marker{color:var(--pink)}
+.wkd-c .go{margin-top:auto;font:700 12px/1 var(--mono);text-transform:uppercase;color:var(--ink)}
+@media(max-width:1000px){.wkd-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.wkd-g{grid-template-columns:1fr}.ddr{grid-template-columns:1fr}.ddr li:nth-child(odd){border-right:0}.ddcta .btn{width:100%;justify-content:center}}
 @media(max-width:760px){.rhead,.feat{grid-template-columns:1fr}.feat .main{border-right:0;border-bottom:3px solid var(--ink)}.dd li a{grid-template-columns:1fr;gap:4px}.dd .t{text-align:left}}
 
 
@@ -1062,11 +1088,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="reading band" id="reading" aria-labelledby="rh">
  <div class="wrap">
-  <div class="rhead"><div><span class="kick">DEEP DIVES · AI BRIEFINGS CLAUDE WRITES FOR ME</span><h2 id="rh">What I&#x27;m reading about now</h2></div><div><p class="lede" style="margin:0">When a headline won&#x27;t leave me alone, I have <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a> read everything on it and write an executive briefing from trusted sources. It&#x27;s how I cut through the noise and stay more informed.</p><p style="margin:18px 0 0"><a class="btn pink" id="ddtop" href="/deep-dives/">Search all deep dives (26) →</a></p></div></div>
-  <article class="feat" id="feat"><div class="main"><div class="dl"><b>Latest deep dive</b><span>Dec 4, 2026</span><span>Cybersecurity</span><span>14 min read</span></div><h3>Unattributed AI-Driven Intrusions Expose Federal Cyber Gaps</h3><p class="bl"><strong>Bottom line</strong>The reported breaches of CIA-linked, FBI and USDA systems are best understood as a test of how AI tools have lowered the cost of intrusion against U.S. government networks. Attribution to China rests on anonymous officials and tool-based inference, not on any named agency, so the story&#39;s policy weight is larger than its confirmed facts. The core U.S. interest at stake is credibility: of its own defenses, of its attribution claims, and of its ability to act on them while managing a fragile trade relationship with Beijing.</p><a class="btn pink" href="/deep-dives/ai-federal-intrusions/"  aria-label="Read the briefing: Unattributed AI-Driven Intrusions Expose Federal Cyber Gaps">Read the briefing →</a></div><div class="side"><div><div class="n">26</div><span>deep dives in the archive</span></div><div><div class="n" style="font-size:clamp(36px,4vw,52px)">82K</div><span>words of homework, and counting</span></div></div></article>
-  <div class="arch"><h3>The archive</h3><div id="ddlist"><ul class="dd"><li class="wk">Week of Nov 29</li><li class=""><a href="/deep-dives/trump-clemency-batch/" ><span class="d">Dec 3, 2026</span><span><b>Trump&#39;s 63-Grant Clemency Batch: Scale, Process and Oversight Risk</b><i>The December 3, 2026 clemency batch is less a single event than the latest step in a second-term pattern of pardons issued largely outside the Justice Department&#39;s established pardon process, often with restitution erased and political or lobbying ties alleged. Its significance lies in institutional erosion and in the oversight fight that a new Democratic House is likely to press from January. U.S. interests are affected through rule-of-law credibility, victim restitution, and the precedent that clemency can serve political or personal ends.</i></span><span class="t">Government · 14 min read</span></a></li><li class=""><a href="/deep-dives/school-vouchers-oversight/" ><span class="d">Dec 2, 2026</span><span><b>Private School Vouchers Expand Faster Than Oversight Can Follow</b><i>The ProPublica story is less about a few bad actors than about a structural gap: states and now the federal government are subsidizing private schools at scale while accountability, entry screening and anti-discrimination protections lag far behind. The federal tax-credit scholarship taking effect January 1, 2027 would extend this model nationally, making the oversight question a live policy decision for Washington rather than a state-level curiosity. The central judgment is that expansion is outpacing the tools to verify quality, safety and fiscal impact, and that the most defensible federal role is conditioning public money on enforceable safeguards.</i></span><span class="t">Government · 14 min read</span></a></li><li class="x"><a href="/deep-dives/israel-iran-strike-pause/" ><span class="d">Dec 1, 2026</span><span><b>Israel&#39;s Iran Strike Pause Hinges on Coalition Politics and Washington</b><i>The reported pause in Netanyahu&#39;s Iran strike plan is less a settled decision than a deferral forced by Israel&#39;s unresolved government formation and Trump&#39;s refusal to green-light an Israeli operation. The real question for U.S. interests is whether a caretaker or new Israeli government will launch strikes on Iran without Washington&#39;s authorization, and whether an Eisenkot-led government would be more restrained. Washington&#39;s leverage is highest now, while no government is formed and the 6 December mandate deadline remains open.</i></span><span class="t">World · 13 min read</span></a></li><li class="x"><a href="/deep-dives/un-lebanon-war-crimes/" ><span class="d">Dec 1, 2026</span><span><b>UN Finds Reasonable Grounds for Israeli War Crimes in Lebanon</b><i>The 1 December 2026 OHCHR assessment is a non-binding but durable legal and political liability: it records &#39;reasonable grounds to believe&#39; Israel committed war crimes in Lebanon, it rests on evidence Israel refused to engage with, and it lands while UNIFIL&#39;s mandate expires and the June framework stalls. For Washington, the report matters less as a legal finding than as a multiplier on existing congressional pressure over arms transfers, Leahy vetting and the credibility of US-brokered Israel–Lebanon diplomacy.</i></span><span class="t">World · 14 min read</span></a></li></ul></div>
-   <p style="margin-top:22px"><a class="btn paper" id="ddall" href="/deep-dives/">All deep dives (26) →</a></p>
-   <p class="egg">Every briefing separates what&#x27;s confirmed from what&#x27;s just loud. The Department of Raised Eyebrows insists.</p></div>
+  <div class="rhead"><div><span class="kick">DEEP DIVES · AI BRIEFINGS CLAUDE WRITES FOR ME</span><h2 id="rh">What I&#x27;m reading about now</h2></div><div><p class="lede" style="margin:0">When a headline won&#x27;t leave me alone, I have <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a> read everything on it and write an executive briefing from trusted sources. It&#x27;s how I cut through the noise and stay more informed.</p><p style="margin:18px 0 0"><a class="btn pink" id="ddtop" href="/deep-dives/weekly/">See the week-by-week news dashboard →</a></p></div></div>
+  <div class="ddr-box"><div class="ddr-h"><h3>The last two weeks</h3><span>Tap a story for the full briefing</span></div><div id="ddrecent"><ul class="ddr"><li><a href="/deep-dives/ai-federal-intrusions/" ><span class="d">Dec 4</span><span><b>AI hacks hit agencies</b><i>China blamed off the record; a test of U.S. cyber defenses.</i></span></a></li><li><a href="/deep-dives/trump-clemency-batch/" ><span class="d">Dec 3</span><span><b>63 pardons in a day</b><i>Skips DOJ review; oversight fight starts in January.</i></span></a></li><li><a href="/deep-dives/school-vouchers-oversight/" ><span class="d">Dec 2</span><span><b>Vouchers outrun oversight</b><i>Federal school tax credit starts Jan. 1 with thin rules.</i></span></a></li><li><a href="/deep-dives/israel-iran-strike-pause/" ><span class="d">Dec 1</span><span><b>Israel pauses Iran strike</b><i>Hinges on coalition talks and a U.S. green light.</i></span></a></li><li><a href="/deep-dives/un-lebanon-war-crimes/" ><span class="d">Dec 1</span><span><b>UN: Israel war crimes</b><i>Adds pressure on U.S. arms aid as UN peacekeepers leave.</i></span></a></li><li><a href="/deep-dives/fort-hood-execution-stay/" ><span class="d">Nov 30</span><span><b>Fort Hood execution fight</b><i>First military execution in decades, pushed by the president.</i></span></a></li><li><a href="/deep-dives/trump-gdp-attack/" ><span class="d">Nov 27</span><span><b>Trump calls GDP “fake”</b><i>No evidence offered; trust in official data is the stake.</i></span></a></li><li><a href="/deep-dives/snap-eligibility-rule/" ><span class="d">Nov 27</span><span><b>SNAP cuts proposed</b><i>Comments close Dec. 10; full effect not until 2029.</i></span></a></li><li><a href="/deep-dives/fcc-abc-license-review/" ><span class="d">Nov 25</span><span><b>Judge blocks FCC vs. ABC</b><i>Early license review looked like payback for coverage.</i></span></a></li><li><a href="/deep-dives/lukashenko-moscow-offer/" ><span class="d">Nov 25</span><span><b>Lukashenko&#39;s Moscow offer</b><i>Kyiv said no; real talks run through Washington.</i></span></a></li><li><a href="/deep-dives/xi-shanghai-purge/" ><span class="d">Nov 25</span><span><b>Xi purges Shanghai chief</b><i>Fourth Politburo case since 2025, ahead of the 2027 congress.</i></span></a></li><li><a href="/deep-dives/fulton-county-records/" ><span class="d">Nov 25</span><span><b>Fulton 2020 records fight</b><i>State board and FBI both want the ballot files.</i></span></a></li><li><a href="/deep-dives/trilateral-commission-trump/" ><span class="d">Nov 24</span><span><b>Trump and the Trilateral</b><i>No record he was ever a member.</i></span></a></li><li><a href="/deep-dives/omar-home-search/" ><span class="d">Nov 23</span><span><b>FBI searched Omar&#39;s home</b><i>No charges; tests the limits on searching lawmakers.</i></span></a></li><li><a href="/deep-dives/trump-doj-speech/" ><span class="d">Nov 23</span><span><b>Trump&#39;s DOJ speech</b><i>Tests whether DOJ is the president&#39;s tool against rivals.</i></span></a></li><li><a href="/deep-dives/fauci-contempt-fight/" ><span class="d">Nov 22</span><span><b>Fauci contempt fight</b><i>Turns on how “gain of function” is defined.</i></span></a></li><li><a href="/deep-dives/gain-of-function-ban/" ><span class="d">Nov 22</span><span><b>Gain-of-function ban</b><i>Federal funding ban; real reach depends on definitions.</i></span></a></li><li><a href="/deep-dives/nvidia-china-chips/" ><span class="d">Nov 22</span><span><b>Nvidia chips to China</b><i>About 880,000 chips approved; officials split over blame.</i></span></a></li><li><a href="/deep-dives/seattle-airport-arrests/" ><span class="d">Nov 22</span><span><b>Immigration arrests at Sea-Tac</b><i>No clear rules for arrests inside airports.</i></span></a></li><li><a href="/deep-dives/nvidia-sec-probe/" ><span class="d">Nov 22</span><span><b>Nvidia SEC probe</b><i>Unconfirmed probe hit during an AI selloff; retirement funds exposed.</i></span></a></li></ul></div></div>
+  <div class="ddcta"><a class="btn pink big" id="ddweek" href="/deep-dives/weekly/">See the week-by-week news dashboard →</a><a class="btn paper" id="ddall" href="/deep-dives/">Search all deep dives (26) →</a></div>
+  <p class="egg">Every briefing separates what&#x27;s confirmed from what&#x27;s just loud. The Department of Raised Eyebrows insists.</p>
  </div>
 </section>
 
@@ -1689,7 +1714,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- ===================== EDIT ME: everything that updates lives here ===================== -->
 <script id="site-config" type="application/json">
 {
- "_HOW_TO_UPDATE": "New issue: add an object to 'issues' (status 'out' or 'soon'). New episode: add {id, ep, title, date, thumb} to the END of youtube.episodes (id = the part after watch?v=; thumb = an image in assets/, or leave it out to use YouTube's own thumbnail). Once youtube.channelId is filled in, the player on heatherchappell.com shows the newest uploads automatically. New Deep Dive: add it to the TOP of 'deepDives' (slug, date, title, words, topic, url, bottomLine) and put its full text in dives/<slug>.json; the first one is featured automatically. Contact form: paste your Web3Forms access key into contact.web3formsKey.",
+ "_HOW_TO_UPDATE": "New issue: add an object to 'issues' (status 'out' or 'soon'). New episode: add {id, ep, title, date, thumb} to the END of youtube.episodes (id = the part after watch?v=; thumb = an image in assets/, or leave it out to use YouTube's own thumbnail). Once youtube.channelId is filled in, the player on heatherchappell.com shows the newest uploads automatically. New Deep Dive: add it to the TOP of 'deepDives' (slug, date, title, words, topic, url, bottomLine, plus short: a 2-5 word title, blurb: a half-sentence on why it matters now, points: 3 short bullets) and put its full text in dives/<slug>.json; the first one is featured automatically. Contact form: paste your Web3Forms access key into contact.web3formsKey.",
  "issues": [
   {
    "vol": 1,
@@ -1873,7 +1898,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3128,
    "topic": "Cybersecurity",
    "url": "https://drive.google.com/file/d/1sTK6AsTIL02df75U4rLVPONoTYoOF70m/view",
-   "bottomLine": "The reported breaches of CIA-linked, FBI and USDA systems are best understood as a test of how AI tools have lowered the cost of intrusion against U.S. government networks. Attribution to China rests on anonymous officials and tool-based inference, not on any named agency, so the story's policy weight is larger than its confirmed facts. The core U.S. interest at stake is credibility: of its own defenses, of its attribution claims, and of its ability to act on them while managing a fragile trade relationship with Beijing."
+   "bottomLine": "The reported breaches of CIA-linked, FBI and USDA systems are best understood as a test of how AI tools have lowered the cost of intrusion against U.S. government networks. Attribution to China rests on anonymous officials and tool-based inference, not on any named agency, so the story's policy weight is larger than its confirmed facts. The core U.S. interest at stake is credibility: of its own defenses, of its attribution claims, and of its ability to act on them while managing a fragile trade relationship with Beijing.",
+   "short": "AI hacks hit agencies",
+   "blurb": "China blamed off the record; a test of U.S. cyber defenses.",
+   "points": [
+    "CIA-linked, FBI and USDA systems reportedly breached",
+    "No agency has blamed China on the record",
+    "AI tools let attackers hit many targets fast"
+   ]
   },
   {
    "slug": "trump-clemency-batch",
@@ -1882,7 +1914,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3120,
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1GOsxg_4m1uNgBzYC5vxbDVIS-JzEr3dU/view",
-   "bottomLine": "The December 3, 2026 clemency batch is less a single event than the latest step in a second-term pattern of pardons issued largely outside the Justice Department's established pardon process, often with restitution erased and political or lobbying ties alleged. Its significance lies in institutional erosion and in the oversight fight that a new Democratic House is likely to press from January. U.S. interests are affected through rule-of-law credibility, victim restitution, and the precedent that clemency can serve political or personal ends."
+   "bottomLine": "The December 3, 2026 clemency batch is less a single event than the latest step in a second-term pattern of pardons issued largely outside the Justice Department's established pardon process, often with restitution erased and political or lobbying ties alleged. Its significance lies in institutional erosion and in the oversight fight that a new Democratic House is likely to press from January. U.S. interests are affected through rule-of-law credibility, victim restitution, and the precedent that clemency can serve political or personal ends.",
+   "short": "63 pardons in a day",
+   "blurb": "Skips DOJ review; oversight fight starts in January.",
+   "points": [
+    "Biggest single-day batch of Trump's second term",
+    "Many skipped the DOJ pardon office",
+    "Some wiped out money owed to victims"
+   ]
   },
   {
    "slug": "school-vouchers-oversight",
@@ -1891,7 +1930,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3196,
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1tJG9_ZQp_rqFWBZOHMznWwTDkuM-2ll8/view",
-   "bottomLine": "The ProPublica story is less about a few bad actors than about a structural gap: states and now the federal government are subsidizing private schools at scale while accountability, entry screening and anti-discrimination protections lag far behind. The federal tax-credit scholarship taking effect January 1, 2027 would extend this model nationally, making the oversight question a live policy decision for Washington rather than a state-level curiosity. The central judgment is that expansion is outpacing the tools to verify quality, safety and fiscal impact, and that the most defensible federal role is conditioning public money on enforceable safeguards."
+   "bottomLine": "The ProPublica story is less about a few bad actors than about a structural gap: states and now the federal government are subsidizing private schools at scale while accountability, entry screening and anti-discrimination protections lag far behind. The federal tax-credit scholarship taking effect January 1, 2027 would extend this model nationally, making the oversight question a live policy decision for Washington rather than a state-level curiosity. The central judgment is that expansion is outpacing the tools to verify quality, safety and fiscal impact, and that the most defensible federal role is conditioning public money on enforceable safeguards.",
+   "short": "Vouchers outrun oversight",
+   "blurb": "Federal school tax credit starts Jan. 1 with thin rules.",
+   "points": [
+    "Little screening before schools get public money",
+    "A school cut off over abuse reopened under a new name",
+    "Kids with disabilities can be turned away"
+   ]
   },
   {
    "slug": "israel-iran-strike-pause",
@@ -1900,7 +1946,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3090,
    "topic": "World",
    "url": "https://drive.google.com/file/d/1vURfHu3hIZlE2AWv3P7q9QzydftMpYIy/view",
-   "bottomLine": "The reported pause in Netanyahu's Iran strike plan is less a settled decision than a deferral forced by Israel's unresolved government formation and Trump's refusal to green-light an Israeli operation. The real question for U.S. interests is whether a caretaker or new Israeli government will launch strikes on Iran without Washington's authorization, and whether an Eisenkot-led government would be more restrained. Washington's leverage is highest now, while no government is formed and the 6 December mandate deadline remains open."
+   "bottomLine": "The reported pause in Netanyahu's Iran strike plan is less a settled decision than a deferral forced by Israel's unresolved government formation and Trump's refusal to green-light an Israeli operation. The real question for U.S. interests is whether a caretaker or new Israeli government will launch strikes on Iran without Washington's authorization, and whether an Eisenkot-led government would be more restrained. Washington's leverage is highest now, while no government is formed and the 6 December mandate deadline remains open.",
+   "short": "Israel pauses Iran strike",
+   "blurb": "Hinges on coalition talks and a U.S. green light.",
+   "points": [
+    "Netanyahu reportedly backed off after the U.S. said no",
+    "Eisenkot is close to a coalition but short on votes",
+    "Eisenkot is hawkish on Iran too"
+   ]
   },
   {
    "slug": "un-lebanon-war-crimes",
@@ -1909,7 +1962,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3196,
    "topic": "World",
    "url": "https://drive.google.com/file/d/1NXy_bBt3_g3ryZCmUX4uhNTEJiAE9kE-/view",
-   "bottomLine": "The 1 December 2026 OHCHR assessment is a non-binding but durable legal and political liability: it records 'reasonable grounds to believe' Israel committed war crimes in Lebanon, it rests on evidence Israel refused to engage with, and it lands while UNIFIL's mandate expires and the June framework stalls. For Washington, the report matters less as a legal finding than as a multiplier on existing congressional pressure over arms transfers, Leahy vetting and the credibility of US-brokered Israel–Lebanon diplomacy."
+   "bottomLine": "The 1 December 2026 OHCHR assessment is a non-binding but durable legal and political liability: it records 'reasonable grounds to believe' Israel committed war crimes in Lebanon, it rests on evidence Israel refused to engage with, and it lands while UNIFIL's mandate expires and the June framework stalls. For Washington, the report matters less as a legal finding than as a multiplier on existing congressional pressure over arms transfers, Leahy vetting and the credibility of US-brokered Israel–Lebanon diplomacy.",
+   "short": "UN: Israel war crimes",
+   "blurb": "Adds pressure on U.S. arms aid as UN peacekeepers leave.",
+   "points": [
+    "UN cites “reasonable grounds” for war crimes in Lebanon",
+    "Hezbollah's rocket fire is faulted too",
+    "No one has been held accountable"
+   ]
   },
   {
    "slug": "fort-hood-execution-stay",
@@ -1918,7 +1978,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3459,
    "topic": "Government",
    "url": "https://drive.google.com/file/d/17PzTCU3aSd3Dz2BAirm3PJR87oRhmzwH/view",
-   "bottomLine": "This is a test of whether the U.S. military can carry out its first execution in decades under a President and Defense Secretary who publicly pressed for it, a process that now faces claims of command influence and procedural failure. The stay ruling, expected Nov. 30, and any emergency appeal will shape legal limits on presidential involvement in military executions, public trust in the armed forces' justice system, and how Washington handles a method and optics that drew bipartisan objections. Outcome remains unconfirmed as of this briefing."
+   "bottomLine": "This is a test of whether the U.S. military can carry out its first execution in decades under a President and Defense Secretary who publicly pressed for it, a process that now faces claims of command influence and procedural failure. The stay ruling, expected Nov. 30, and any emergency appeal will shape legal limits on presidential involvement in military executions, public trust in the armed forces' justice system, and how Washington handles a method and optics that drew bipartisan objections. Outcome remains unconfirmed as of this briefing.",
+   "short": "Fort Hood execution fight",
+   "blurb": "First military execution in decades, pushed by the president.",
+   "points": [
+    "Hasan says White House pressure tainted the case",
+    "The Army hasn't explained how it would be carried out",
+    "Victims and families are divided"
+   ]
   },
   {
    "slug": "trump-gdp-attack",
@@ -1927,7 +1994,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3256,
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1Cef9ugkHIZe6YaycIzl7RzSm2Y6fID5S/view",
-   "bottomLine": "The dispute over the Q3 2026 GDP revision is less about the numbers than about whether the president can discredit official statistics that cut against his messaging. The revision is large but within historical range, the BEA followed its published calendar, and Trump offered no evidence of error or manipulation. The real stake is institutional: the independence of data that markets, the Federal Reserve and Congress depend on, which has already been eroded by the 2025 BLS firing and by BEA staffing cuts."
+   "bottomLine": "The dispute over the Q3 2026 GDP revision is less about the numbers than about whether the president can discredit official statistics that cut against his messaging. The revision is large but within historical range, the BEA followed its published calendar, and Trump offered no evidence of error or manipulation. The real stake is institutional: the independence of data that markets, the Federal Reserve and Congress depend on, which has already been eroded by the 2025 BLS firing and by BEA staffing cuts.",
+   "short": "Trump calls GDP “fake”",
+   "blurb": "No evidence offered; trust in official data is the stake.",
+   "points": [
+    "Q3 revision was big but not a record",
+    "The BEA followed its normal schedule",
+    "Echoes the 2025 firing of the BLS chief"
+   ]
   },
   {
    "slug": "snap-eligibility-rule",
@@ -1936,7 +2010,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3276,
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1qZcwKkwkPbA6TLPsk2izRledrjsBjdKq/view",
-   "bottomLine": "The November 10, 2026 USDA proposal to end broad-based categorical eligibility is a multi-billion-dollar change to food aid that rests on contested fraud claims and a legal-authority dispute that Congress has repeatedly declined to resolve. The proposal's real-world effect, projected to reach full strength only in FY2029, will be shaped less by the December 10 comment deadline than by how the rule is finalized, whether courts accept USDA's authority, and whether Democrats win enough leverage in 2027 to reverse it. Policymakers should treat the headline numbers as projections, not outcomes."
+   "bottomLine": "The November 10, 2026 USDA proposal to end broad-based categorical eligibility is a multi-billion-dollar change to food aid that rests on contested fraud claims and a legal-authority dispute that Congress has repeatedly declined to resolve. The proposal's real-world effect, projected to reach full strength only in FY2029, will be shaped less by the December 10 comment deadline than by how the rule is finalized, whether courts accept USDA's authority, and whether Democrats win enough leverage in 2027 to reverse it. Policymakers should treat the headline numbers as projections, not outcomes.",
+   "short": "SNAP cuts proposed",
+   "blurb": "Comments close Dec. 10; full effect not until 2029.",
+   "points": [
+    "USDA would end broad SNAP eligibility",
+    "Most kids keep free school meals by applying",
+    "Congress said no before; courts will likely decide"
+   ]
   },
   {
    "slug": "fcc-abc-license-review",
@@ -1945,7 +2026,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3093,
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1bMJxBO1yZfttF4ZUdETSLFbK7c8yqk9u/view",
-   "bottomLine": "The ruling is less about ABC's eight stations than about whether a regulator can use dormant licensing powers as leverage against a broadcaster's speech. Judge AliKhan found the FCC's early renewal order likely retaliatory, and the case will shape how far the government's licensing authority can reach into news and entertainment programming. Its outcome matters for U.S. free-press norms, for the limits of agency independence, and for how investors and allies read the durability of American media protections."
+   "bottomLine": "The ruling is less about ABC's eight stations than about whether a regulator can use dormant licensing powers as leverage against a broadcaster's speech. Judge AliKhan found the FCC's early renewal order likely retaliatory, and the case will shape how far the government's licensing authority can reach into news and entertainment programming. Its outcome matters for U.S. free-press norms, for the limits of agency independence, and for how investors and allies read the durability of American media protections.",
+   "short": "Judge blocks FCC vs. ABC",
+   "blurb": "Early license review looked like payback for coverage.",
+   "points": [
+    "Injunction halts the early license check",
+    "Came right after the president called to punish ABC",
+    "Which court has jurisdiction is the FCC's best shot"
+   ]
   },
   {
    "slug": "lukashenko-moscow-offer",
@@ -1954,7 +2042,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3131,
    "topic": "World",
    "url": "https://drive.google.com/file/d/1o19RHfRBePu9Cs6NU2ymZkOHuMEDQWQW/view",
-   "bottomLine": "Lukashenko's offer to fly Zelensky to Moscow is a signal of Belarus and Moscow seeking a Slavic-only format that excludes Europe, not a credible path to peace; Kyiv has rejected it outright. For U.S. interests the story matters because it sits alongside a live US-brokered trilateral track, and because Belarus's own sanctions-for-prisoners channel with Washington gives Minsk leverage it can use to shape who gets a seat at the table."
+   "bottomLine": "Lukashenko's offer to fly Zelensky to Moscow is a signal of Belarus and Moscow seeking a Slavic-only format that excludes Europe, not a credible path to peace; Kyiv has rejected it outright. For U.S. interests the story matters because it sits alongside a live US-brokered trilateral track, and because Belarus's own sanctions-for-prisoners channel with Washington gives Minsk leverage it can use to shape who gets a seat at the table.",
+   "short": "Lukashenko's Moscow offer",
+   "blurb": "Kyiv said no; real talks run through Washington.",
+   "points": [
+    "Offered to fly Zelensky to Moscow for talks",
+    "Belarus helped Russia invade, so Kyiv won't trust it",
+    "U.S.-Belarus prisoner deals give Minsk leverage"
+   ]
   },
   {
    "slug": "xi-shanghai-purge",
@@ -1963,7 +2058,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3381,
    "topic": "World",
    "url": "https://drive.google.com/file/d/1PgFAMG9CcdojaPK9U0weD_8jeg8wToQ5/view",
-   "bottomLine": "Chen Jining's investigation is the fourth Politburo-level case since 2025, and it signals that Xi's campaign now reaches the leadership core rather than only the military and provincial tiers. Official language cites corruption, but the absence of specifics and the explicit loyalty framing mean analysts cannot confirm the motive; Washington should treat the case as a signal of elite consolidation ahead of the 2027 Party Congress, not as a reliable indicator of China's policy direction. For U.S. interests the immediate risk is a less predictable interlocutor and a delayed, politicized succession, not an abrupt shift in trade or security policy."
+   "bottomLine": "Chen Jining's investigation is the fourth Politburo-level case since 2025, and it signals that Xi's campaign now reaches the leadership core rather than only the military and provincial tiers. Official language cites corruption, but the absence of specifics and the explicit loyalty framing mean analysts cannot confirm the motive; Washington should treat the case as a signal of elite consolidation ahead of the 2027 Party Congress, not as a reliable indicator of China's policy direction. For U.S. interests the immediate risk is a less predictable interlocutor and a delayed, politicized succession, not an abrupt shift in trade or security policy.",
+   "short": "Xi purges Shanghai chief",
+   "blurb": "Fourth Politburo case since 2025, ahead of the 2027 congress.",
+   "points": [
+    "Shanghai party chief Chen Jining is under investigation",
+    "Beijing hasn't said what he did",
+    "Expect a slower, murkier succession"
+   ]
   },
   {
    "slug": "fulton-county-records",
@@ -1972,7 +2074,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3365,
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1-GywAyPE65Fq9jrBg9eODwWlXea9yr2F/view",
-   "bottomLine": "The Fulton County order is less about whether 2020 was run honestly, which courts and audits have repeatedly affirmed, than about who controls the physical and digital evidence of that election. Whether the State Election Board or federal prosecutors hold the ballot images is becoming the operative question, with consequences for election administration authority, the reach of federal records law, and public trust. As of November 25, 2026, delivery is ordered but contested on appeal, and no federal charges have been filed."
+   "bottomLine": "The Fulton County order is less about whether 2020 was run honestly, which courts and audits have repeatedly affirmed, than about who controls the physical and digital evidence of that election. Whether the State Election Board or federal prosecutors hold the ballot images is becoming the operative question, with consequences for election administration authority, the reach of federal records law, and public trust. As of November 25, 2026, delivery is ordered but contested on appeal, and no federal charges have been filed.",
+   "short": "Fulton 2020 records fight",
+   "blurb": "State board and FBI both want the ballot files.",
+   "points": [
+    "Judge ordered Fulton to share ballot images",
+    "The FBI seized the same records in January",
+    "Reviews found errors, not a changed result"
+   ]
   },
   {
    "slug": "trilateral-commission-trump",
@@ -1981,7 +2090,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3048,
    "topic": "Government",
    "url": "https://drive.google.com/file/d/14EVfuYPYe1ZpuBNuggToDcYUIm18E7f7/view",
-   "bottomLine": "The record does not show Donald Trump as a Trilateral Commission member in 2016–2020 or at any other time, and the bylaws bar sitting officials from membership, so a sitting president could not have been one. The real story is a documented but modest overlap: a few Trump-era appointees who were members before or after government service, wrapped in conspiracy framing that the evidence does not support. Officials should treat the Trump-membership claim as unverified and rely on the Commission's own rosters before citing it."
+   "bottomLine": "The record does not show Donald Trump as a Trilateral Commission member in 2016–2020 or at any other time, and the bylaws bar sitting officials from membership, so a sitting president could not have been one. The real story is a documented but modest overlap: a few Trump-era appointees who were members before or after government service, wrapped in conspiracy framing that the evidence does not support. Officials should treat the Trump-membership claim as unverified and rely on the Commission's own rosters before citing it.",
+   "short": "Trump and the Trilateral",
+   "blurb": "No record he was ever a member.",
+   "points": [
+    "Bylaws bar sitting officials from membership",
+    "A few Trump appointees were members before or after",
+    "Conspiracy claims outrun the evidence"
+   ]
   },
   {
    "slug": "omar-home-search",
@@ -1990,7 +2106,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "words": 3357,
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1_P5LtMK6m3Fcnfq87OuPPbQiToENrGUH/view",
-   "bottomLine": "The Omar search is less a settled criminal case than an unresolved test of whether federal agents can search a sitting member of Congress's home and how Speech or Debate protections apply there. The public record shows a judge who forced procedural safeguards and DOJ claims of a decades-long criminal probe that remain unproven and largely sealed. For U.S. interests the stakes are separation of powers, the integrity of pre-election investigative practice, and public trust in both DOJ and Congress."
+   "bottomLine": "The Omar search is less a settled criminal case than an unresolved test of whether federal agents can search a sitting member of Congress's home and how Speech or Debate protections apply there. The public record shows a judge who forced procedural safeguards and DOJ claims of a decades-long criminal probe that remain unproven and largely sealed. For U.S. interests the stakes are separation of powers, the integrity of pre-election investigative practice, and public trust in both DOJ and Congress.",
+   "short": "FBI searched Omar's home",
+   "blurb": "No charges; tests the limits on searching lawmakers.",
+   "points": [
+    "A judge forced safeguards on the search",
+    "DOJ's “decades-long” claim is unproven so far",
+    "Pre-election timing hurt trust"
+   ]
   },
   {
    "date": "2026-11-23",
@@ -1999,7 +2122,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1BVQPqzCur_zRP4hPQEkr_jUUxBxoJpaF/view",
    "bottomLine": "The November 23, 2026 Justice Department speech is less a policy announcement than a visible test of whether the department operates as the president's instrument against political opponents. Courts, grand juries and public opinion have already rejected many such cases, and the midterm result gives Congress new tools to examine them. For U.S. interests the central question is whether the department's credibility, which depends on independence from the White House, can be restored once the norm is weakened.",
-   "slug": "trump-doj-speech"
+   "slug": "trump-doj-speech",
+   "short": "Trump's DOJ speech",
+   "blurb": "Tests whether DOJ is the president's tool against rivals.",
+   "points": [
+    "Used the DOJ stage to attack Gov. Newsom",
+    "Cases against opponents keep failing in court",
+    "Public trust in DOJ is at a low"
+   ]
   },
   {
    "date": "2026-11-22",
@@ -2008,7 +2138,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "Government",
    "url": "https://drive.google.com/file/d/14SeZf5XiA_h-1p5odv8WFbeFTtrgR-OL/view",
    "bottomLine": "This is less a settled finding about COVID's origin than a fight over definitions and legal process: whether NIH-funded Wuhan work met the government's definition of gain-of-function research, and whether Fauci's categorical denials to Congress were knowingly false. The intelligence picture is split at low-to-moderate confidence, the criminal and contempt routes face serious procedural and pardon obstacles, and the policy consequences (funding bans and oversight rules) are already reshaping U.S. biosecurity research regardless of how the Fauci dispute resolves.",
-   "slug": "fauci-contempt-fight"
+   "slug": "fauci-contempt-fight",
+   "short": "Fauci contempt fight",
+   "blurb": "Turns on how “gain of function” is defined.",
+   "points": [
+    "Agencies lean lab leak, at low confidence",
+    "Contempt and charges face legal and pardon hurdles",
+    "Biosecurity rules are changing anyway"
+   ]
   },
   {
    "date": "2026-11-22",
@@ -2017,7 +2154,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1osoQTo8Ga3ILEfSJFiPMkB4ujwnaeG5Q/view",
    "bottomLine": "The July 2026 U.S. Government Policy for Stopping High-Risk Life Sciences Research is best understood as a federal-funding ban whose real impact depends on definitions, review mechanics and an unresolved private-research gap that have not yet been tested in practice. It matters to U.S. interests because it reshapes how biodefense and countermeasure science is funded, while the lab-origin debate and personnel fights keep the issue politically charged. Policymakers face a choice between tightening scope, clarifying definitions quickly, or accepting chilling effects on infectious-disease research.",
-   "slug": "gain-of-function-ban"
+   "slug": "gain-of-function-ban",
+   "short": "Gain-of-function ban",
+   "blurb": "Federal funding ban; real reach depends on definitions.",
+   "points": [
+    "July 2026 policy stops federal money for risky research",
+    "Privately funded labs aren't covered",
+    "The lab-origin fight keeps it political"
+   ]
   },
   {
    "date": "2026-11-22",
@@ -2026,7 +2170,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1nCqOpluFPb6lxcUWQvxQilJ2VvVct14o/view",
    "bottomLine": "The Nvidia chip story is less about one company's conduct than about whether U.S. export controls can hold when licensing decisions, interagency turf and presidential trade bargaining pull in different directions. Roughly 880,000 advanced chips were approved for China-tied firms, Megaspeed remains off the Entity List, and the administration is publicly split over who owns the failure. The core test for U.S. interests is whether the new remote-access rule and congressional oversight can restore credible enforcement before the next wave of diversion.",
-   "slug": "nvidia-china-chips"
+   "slug": "nvidia-china-chips",
+   "short": "Nvidia chips to China",
+   "blurb": "About 880,000 chips approved; officials split over blame.",
+   "points": [
+    "License approvals outran enforcement",
+    "Middleman Megaspeed isn't on the Entity List",
+    "Congress and courts are the next pressure point"
+   ]
   },
   {
    "date": "2026-11-22",
@@ -2035,7 +2186,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1OVuR-xtnSYWAvEkFjI2F8-DQkaH7uu1j/view",
    "bottomLine": "The Sea-Tac arrests are less a single incident than a test of who controls immigration enforcement inside American transit hubs, where federal arrest authority meets local port control and no clear statute or published protocol sets the limits. The core factual dispute, whether force was excessive and whether agents entered a secure area with help, is unresolved, so policymakers face a legitimacy and oversight problem regardless of how the legal fight ends. The outcome matters for airport security operations, federal-state relations, and the wider debate over enforcement tactics before the new Congress convenes in January 2027.",
-   "slug": "seattle-airport-arrests"
+   "slug": "seattle-airport-arrests",
+   "short": "Immigration arrests at Sea-Tac",
+   "blurb": "No clear rules for arrests inside airports.",
+   "points": [
+    "Arrests at the airport delayed a flight",
+    "Whether force was excessive is disputed",
+    "Airport and airline protocols are unknown"
+   ]
   },
   {
    "date": "2026-11-22",
@@ -2044,7 +2202,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "Markets",
    "url": "https://drive.google.com/file/d/145WLVNcARMtLtDKL4eOTcsK0k6tOOP-s/view",
    "bottomLine": "The reported SEC accounting inquiry into Nvidia is, on current evidence, an unconfirmed investigation that has been priced into a sharp, partly unrelated selloff rather than proof of fraud. Its real significance is what it exposes: heavy retail and pension exposure to a handful of AI stocks, and a leadership vacuum that concentrates financial oversight in an interim CEO who is also CFO.",
-   "slug": "nvidia-sec-probe"
+   "slug": "nvidia-sec-probe",
+   "short": "Nvidia SEC probe",
+   "blurb": "Unconfirmed probe hit during an AI selloff; retirement funds exposed.",
+   "points": [
+    "SEC inquiry is reported, not confirmed",
+    "The selloff goes beyond the probe",
+    "Retirement savers hold more AI risk than they think"
+   ]
   },
   {
    "date": "2026-11-21",
@@ -2053,7 +2218,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "Cybersecurity",
    "url": "https://drive.google.com/file/d/1Aj4O2gX2RCRV3amv6C9E2YCmFULGQQ2N/view",
    "bottomLine": "Credibly sourced but officially unconfirmed; the scope, entry point and attacker remain unknown.",
-   "slug": "fbi-database-breach"
+   "slug": "fbi-database-breach",
+   "short": "FBI database breach",
+   "blurb": "Credibly reported, officially unconfirmed, already political.",
+   "points": [
+    "Scope, entry point and attacker unknown",
+    "Fits a pattern of federal cyber failures",
+    "Officials downplayed it while reshuffling staff"
+   ]
   },
   {
    "date": "2026-11-21",
@@ -2062,7 +2234,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "Government",
    "url": "https://drive.google.com/file/d/1tYp8cN3ZM7dowLd6rZ0W-RPDNS6jzcPF/view",
    "bottomLine": "Its real leverage is economic: contract termination, suspension and debarment across roughly 100,000 firms.",
-   "slug": "contractor-order"
+   "slug": "contractor-order",
+   "short": "Contractor gag order",
+   "blurb": "Controls what contractors tell Congress before Democrats take the House.",
+   "points": [
+    "Contractors must clear congressional inquiries with the White House",
+    "Backed by a non-binding DOJ opinion",
+    "Untested in court"
+   ]
   },
   {
    "date": "2026-11-21",
@@ -2071,7 +2250,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "Cybersecurity",
    "url": "https://drive.google.com/file/d/1PVWSiQ_bkZZecAFqXhdbVDQiTEeZEHps/view",
    "bottomLine": "The gravest risk is corrupted or unreliable records rather than mere exposure.",
-   "slug": "ncic-intrusion"
+   "slug": "ncic-intrusion",
+   "short": "Police database hack",
+   "blurb": "Unconfirmed breach; bad records are the real risk.",
+   "points": [
+    "FBI's NCIC database reportedly hacked",
+    "Corrupted records can endanger officers",
+    "Cyber leadership is in flux"
+   ]
   },
   {
    "date": "2026-11-21",
@@ -2080,7 +2266,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "Markets",
    "url": "https://drive.google.com/file/d/1j87IRawkpGTQOmTIqRqwW-P3KahLqaNs/view",
    "bottomLine": "A confidence break in the AI trade, layered on a Bitcoin slide with disputed causes, rather than a clean policy shock.",
-   "slug": "market-correction"
+   "slug": "market-correction",
+   "short": "Markets hit correction",
+   "blurb": "AI doubts plus a two-year Bitcoin low.",
+   "points": [
+    "Stocks fell into a correction on AI fears",
+    "Bitcoin hit a two-year low",
+    "Nvidia halted H200 shipments to China"
+   ]
   },
   {
    "date": "2026-11-21",
@@ -2089,7 +2282,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "World",
    "url": "https://drive.google.com/file/d/1MYicNNHHdd6bbKQsCSMV7UeGsUu2FDUY/view",
    "bottomLine": "A calibrated, escalating campaign using cheap drones and missiles, without yet triggering full war.",
-   "slug": "iran-gulf-strikes"
+   "slug": "iran-gulf-strikes",
+   "short": "Iran hits Gulf, tankers",
+   "blurb": "Pressures the U.S. blockade; oil prices at risk.",
+   "points": [
+    "Drones and missiles hit Bahrain and Hormuz tankers",
+    "Calibrated to stay below full war",
+    "One deadly hit could force a U.S. response"
+   ]
   },
   {
    "date": "2026-11-21",
@@ -2098,7 +2298,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
    "topic": "World",
    "url": "https://drive.google.com/file/d/1DZEx1mD1KLGAy4woyqyOMRVX4X8FjHqa/view",
    "bottomLine": "The peace track is weakening just as strikes move closer to alliance territory.",
-   "slug": "baltic-ukraine-strikes"
+   "slug": "baltic-ukraine-strikes",
+   "short": "Strikes edge toward NATO",
+   "blurb": "Tit-for-tat spreads as peace talks lose steam.",
+   "points": [
+    "Russian missile hit Zelensky's hometown, Kryvyi Rih",
+    "A drone hit a Russian ship in the Gulf of Finland",
+    "The U.S.-brokered peace track is weakening"
+   ]
   }
  ],
  "deepDivesArchiveUrl": "https://drive.google.com/drive/folders/1NdKMpjvLSHJS3gC29kJhPHr4JHpYyJeL",
@@ -2108,6 +2315,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   "fallbackUrl": "https://www.linkedin.com/in/growthmktg"
  }
 }
+
 </script>
 <script id="dives" type="application/json">{"ai-federal-intrusions": {"_stub": 1}, "baltic-ukraine-strikes": {"_stub": 1}, "contractor-order": {"_stub": 1}, "fauci-contempt-fight": {"_stub": 1}, "fbi-database-breach": {"_stub": 1}, "fcc-abc-license-review": {"_stub": 1}, "fort-hood-execution-stay": {"_stub": 1}, "fulton-county-records": {"_stub": 1}, "gain-of-function-ban": {"_stub": 1}, "iran-gulf-strikes": {"_stub": 1}, "israel-iran-strike-pause": {"_stub": 1}, "lukashenko-moscow-offer": {"_stub": 1}, "market-correction": {"_stub": 1}, "ncic-intrusion": {"_stub": 1}, "nvidia-china-chips": {"_stub": 1}, "nvidia-sec-probe": {"_stub": 1}, "omar-home-search": {"_stub": 1}, "school-vouchers-oversight": {"_stub": 1}, "seattle-airport-arrests": {"_stub": 1}, "snap-eligibility-rule": {"_stub": 1}, "trilateral-commission-trump": {"_stub": 1}, "trump-clemency-batch": {"_stub": 1}, "trump-doj-speech": {"_stub": 1}, "trump-gdp-attack": {"_stub": 1}, "un-lebanon-war-crimes": {"_stub": 1}, "xi-shanghai-purge": {"_stub": 1}}</script>
 <script>window.HC_GAME_META={"caught": {"title": "DON'T GET CAUGHT", "tagline": "Hold the side eye. Let go before they look.", "src": "games/caught.js?v=1a544f6e"}, "buzzword": {"title": "BUZZWORD INVADERS", "tagline": "Defend your calendar from descending jargon with one withering look.", "src": "games/buzzword.js?v=2f96f197"}, "allegedly": {"title": "ALLEGEDLY", "tagline": "Side-eye the myths. Nod at the facts. Fifteen placards, no refunds.", "src": "games/allegedly.js?v=86e66106"}, "sommelier": {"title": "SIDE-EYE SOMMELIER", "tagline": "Pair the offense with the correct vintage of side-eye. Chef’s kiss optional.", "src": "games/sommelier.js?v=c2ae7f65"}};</script>
@@ -2116,7 +2324,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <script>
 {
 const C = JSON.parse(document.getElementById('site-config').textContent);
-const COPY = {"meta": {"title": "Heather Chappell — Writer, SIDE EYE Host & Growth Marketer", "description": "Heather Chappell: writer, co-host of the history magazine and YouTube show SIDE EYE, and a B2B SaaS demand generation and growth marketing leader."}, "nav": ["Games", "Side Eye", "Reading", "Fiction", "Work", "Hey"], "hero": {"kicker": "HEATHERCHAPPELL.COM · FREE TO PLAY · NO QUARTERS · NO SIGN-UP · NO, REALLY", "headline": "Hey friends. Play some games.", "intro": "I'm Heather Chappell: writer, co-host of the history magazine and YouTube show SIDE EYE, and a B2B demand generation and growth marketing leader.", "sub": "Then stick around. There's a history magazine that double-checks the textbook, a short story about a smart cloud that got way too familiar, and a marketing career with the numbers to back it up. My face is at the bottom, like a prize in the cereal.", "cta": "Pick a game", "sticker": "Inspected by the Dept. of Raised Eyebrows · Inspector No. 7"}, "games_intro": {"title": "THE SIDE-EYE ARCADE", "sub": "Four games about the face you make when somebody says something ridiculous. No sign-up, no download, nobody asking to circle back. High scores run on the honor system. The Department is watching the honor system.", "footnote": "No coworkers, dinner guests, or historical figures were harmed in the making of these games. Several were judged. Current Side-Eye Index: 8.6 on the Dolly Scale, up 0.4 since the last all-hands."}, "sideeye": {"kicker": "A FUNNY HISTORY MAGAZINE + YOUTUBE SHOW · HISTORY, ALLEGEDLY", "title": "SIDE EYE Magazine", "pitch": "You always suspected the story you were told was... incomplete. You were right, and I'd like that entered into the record. The good news is the real version is wilder. Edwin and I dig it up, check every footnote twice, and tell it like we're on your porch and the sweet tea is running low. He brings the doubt. I bring the volume.", "issue_blurb": "Vol. 1: The Losers Issue. History's runners-up, also-rans, and spectacular flops, starting with a modern army that went to war against emus and lost. The emus have not apologized.", "pdf_cta": "Read the PDF", "amazon_cta": "Buy the print issue on Amazon", "sources_cta": "See the sources", "sources_note": "Every claim in the issue is footnoted. Check our work. Edwin already did, twice, and he's still squinting.", "future_issues_title": "FUTURE ISSUES (ALLEGEDLY)", "future_issue_placeholder": "Classified. Mostly because we're still writing it.", "show_title": "SIDE EYE on YouTube", "show_pitch": "Same stories, now with faces. Edwin and I trade notes on the parts of history that got sanded down, from the Great Emu War to Napoleon's backers to the Theranos patents that refuse to die. He's the skeptic. I'm the one saying \"hang on\" four times a minute.", "subscribe_cta": "Subscribe to @SideEyeMag"}, "fiction": {"kicker": "SHORT FICTION · SATIRE", "title": "Ms. Halprin's Overly Familiar Cloud", "sub": "A satire about grief, gadgets, and an AI that skipped straight to first names."}, "work": {"kicker": "THE DAY JOB · FILED UNDER SERIOUS · EYEBROWS LOWERED", "title": "17 years of B2B pipeline, built on purpose", "intro": "I lead demand generation and growth marketing for B2B SaaS: full-funnel pipeline, ABM, lifecycle, and the attribution that shows which dollars did the work. I built ABM from the ground up at FedEx, scaled pipeline at Optimizely, and helped grow a startup 900%. Today I run demand generation for the NeuroTech division at Control Bionics. Same instinct as the magazine: question the story, find what's true, then make it impossible to ignore.", "download_cta": "Download the resume (PDF)", "stats": [{"num": "900%", "label": "Revenue growth at FlavorCloud, a two-time Inc. 5000 company"}, {"num": "$130M→$315M", "label": "ARR growth fueled by pipeline at Optimizely"}, {"num": "247%", "label": "Lift in leads, with 96% more meetings booked"}, {"num": "27%", "label": "Lower customer acquisition cost"}]}, "about": {"title": "Oh, and here's my face", "bio": "Heather Chappell started out in Clemson, South Carolina, finished growing up in Oxford, Mississippi, and graduated cum laude from Wake Forest. She still says y'all, and has converted three neighbors and one mail carrier. She co-creates SIDE EYE with Edwin, writes the occasional short story, and spends her days turning marketing budgets into pipeline. She has never once believed the first version of a story. This bio is the fourth.", "sign_off": "Come say hey. I answer faster than a smart cloud, and I'll call you whatever you like."}, "footer": {"line": "Built at a kitchen table. Accent imported from Mississippi. Eyebrow raised on site.", "fine_print": "© Heather Chappell. All games free. All history sourced. All side-eye affectionate. Inspected by the Department of Raised Eyebrows, Inspector No. 7. Eyebrow may raise without notice. Side-Eye Index figures are estimates, and also correct. Not liable for jargon lost in transit. Void where humorless. Allegedly."}, "loading_lines": ["Calibrating eyebrow to 14 degrees...", "Charging the jargon blaster...", "Fact-checking the emus...", "Seating the dinner guests far apart...", "Decanting a vintage eye-roll...", "Asking the cloud to use our last name...", "Side-Eye Index: 8.6 on the Dolly Scale and climbing...", "Declining a 4:55 p.m. \"quick sync\"...", "Stamping ALLEGEDLY in red ink...", "Inspector No. 7 is squinting at the footnotes...", "Saying y'all in Illinois (third warning)...", "Leaving a reply-all thread with 41 people on it..."], "easter_eggs": ["FIG. 1: An eyebrow, mid-raise. Certified by the Department of Raised Eyebrows, Inspector No. 7.", "Times this site has said \"synergy\": 0. You're welcome.", "The emus declined to comment.", "Certified free of \"circle back.\" Inspector No. 7 checked twice.", "This margin intentionally left sarcastic.", "Dept. of Raised Eyebrows Form 27-B, Request to Believe the First Version. Status: denied.", "Side-Eye Index today: 8.6 on the Dolly Scale. Yesterday: also 8.6. We are nothing if not consistent.", "Edwin has read this footnote and has notes.", "Napoleon's height has been reviewed. The rumor has been sent to its room.", "Please do not address the smart cloud by its first name. It hasn't earned yours either.", "No quarters were required. Two turned up in the couch anyway.", "Inspector No. 7 has never been seen without one eyebrow up. Nobody has asked."], "reading": {"kicker": "DEEP DIVES · AI BRIEFINGS CLAUDE WRITES FOR ME", "title": "What I'm reading about now", "intro": "When a headline won't leave me alone, I have Claude read everything on it and write an executive briefing from trusted sources. It's how I cut through the noise and stay more informed.", "intro_pre": "When a headline won't leave me alone, I have ", "intro_post": " read everything on it and write an executive briefing from trusted sources. It's how I cut through the noise and stay more informed.", "featured_label": "Latest deep dive", "read_cta": "Read the briefing", "archive_title": "The archive", "archive_cta": "Browse the whole archive", "egg": "Every briefing separates what's confirmed from what's just loud. The Department of Raised Eyebrows insists."}, "contact": {"title": "Say hey", "sub": "Hiring, SIDE EYE tips, speaking, or a really good conspiracy theory. A real human reads every one of these. That human is me.", "topics": ["Hiring or work", "SIDE EYE (tips, guests, press)", "Speaking or podcasts", "Just saying hey"], "sent": "Got it. Inspector No. 7 has stamped it 'real person.' I'll write back soon.", "nav": "Contact"}};
+const COPY = {"meta": {"title": "Heather Chappell — Writer, SIDE EYE Host & Growth Marketer", "description": "Heather Chappell: writer, co-host of the history magazine and YouTube show SIDE EYE, and a B2B SaaS demand generation and growth marketing leader."}, "nav": ["Games", "Side Eye", "Reading", "Fiction", "Work", "Hey"], "hero": {"kicker": "HEATHERCHAPPELL.COM · FREE TO PLAY · NO QUARTERS · NO SIGN-UP · NO, REALLY", "headline": "Hey friends. Play some games.", "intro": "I'm Heather Chappell: writer, co-host of the history magazine and YouTube show SIDE EYE, and a B2B demand generation and growth marketing leader.", "sub": "Then stick around. There's a history magazine that double-checks the textbook, a short story about a smart cloud that got way too familiar, and a marketing career with the numbers to back it up. My face is at the bottom, like a prize in the cereal.", "cta": "Pick a game", "sticker": "Inspected by the Dept. of Raised Eyebrows · Inspector No. 7"}, "games_intro": {"title": "THE SIDE-EYE ARCADE", "sub": "Four games about the face you make when somebody says something ridiculous. No sign-up, no download, nobody asking to circle back. High scores run on the honor system. The Department is watching the honor system.", "footnote": "No coworkers, dinner guests, or historical figures were harmed in the making of these games. Several were judged. Current Side-Eye Index: 8.6 on the Dolly Scale, up 0.4 since the last all-hands."}, "sideeye": {"kicker": "A FUNNY HISTORY MAGAZINE + YOUTUBE SHOW · HISTORY, ALLEGEDLY", "title": "SIDE EYE Magazine", "pitch": "You always suspected the story you were told was... incomplete. You were right, and I'd like that entered into the record. The good news is the real version is wilder. Edwin and I dig it up, check every footnote twice, and tell it like we're on your porch and the sweet tea is running low. He brings the doubt. I bring the volume.", "issue_blurb": "Vol. 1: The Losers Issue. History's runners-up, also-rans, and spectacular flops, starting with a modern army that went to war against emus and lost. The emus have not apologized.", "pdf_cta": "Read the PDF", "amazon_cta": "Buy the print issue on Amazon", "sources_cta": "See the sources", "sources_note": "Every claim in the issue is footnoted. Check our work. Edwin already did, twice, and he's still squinting.", "future_issues_title": "FUTURE ISSUES (ALLEGEDLY)", "future_issue_placeholder": "Classified. Mostly because we're still writing it.", "show_title": "SIDE EYE on YouTube", "show_pitch": "Same stories, now with faces. Edwin and I trade notes on the parts of history that got sanded down, from the Great Emu War to Napoleon's backers to the Theranos patents that refuse to die. He's the skeptic. I'm the one saying \"hang on\" four times a minute.", "subscribe_cta": "Subscribe to @SideEyeMag"}, "fiction": {"kicker": "SHORT FICTION · SATIRE", "title": "Ms. Halprin's Overly Familiar Cloud", "sub": "A satire about grief, gadgets, and an AI that skipped straight to first names."}, "work": {"kicker": "THE DAY JOB · FILED UNDER SERIOUS · EYEBROWS LOWERED", "title": "17 years of B2B pipeline, built on purpose", "intro": "I lead demand generation and growth marketing for B2B SaaS: full-funnel pipeline, ABM, lifecycle, and the attribution that shows which dollars did the work. I built ABM from the ground up at FedEx, scaled pipeline at Optimizely, and helped grow a startup 900%. Today I run demand generation for the NeuroTech division at Control Bionics. Same instinct as the magazine: question the story, find what's true, then make it impossible to ignore.", "download_cta": "Download the resume (PDF)", "stats": [{"num": "900%", "label": "Revenue growth at FlavorCloud, a two-time Inc. 5000 company"}, {"num": "$130M→$315M", "label": "ARR growth fueled by pipeline at Optimizely"}, {"num": "247%", "label": "Lift in leads, with 96% more meetings booked"}, {"num": "27%", "label": "Lower customer acquisition cost"}]}, "about": {"title": "Oh, and here's my face", "bio": "Heather Chappell started out in Clemson, South Carolina, finished growing up in Oxford, Mississippi, and graduated cum laude from Wake Forest. She still says y'all, and has converted three neighbors and one mail carrier. She co-creates SIDE EYE with Edwin, writes the occasional short story, and spends her days turning marketing budgets into pipeline. She has never once believed the first version of a story. This bio is the fourth.", "sign_off": "Come say hey. I answer faster than a smart cloud, and I'll call you whatever you like."}, "footer": {"line": "Built at a kitchen table. Accent imported from Mississippi. Eyebrow raised on site.", "fine_print": "© Heather Chappell. All games free. All history sourced. All side-eye affectionate. Inspected by the Department of Raised Eyebrows, Inspector No. 7. Eyebrow may raise without notice. Side-Eye Index figures are estimates, and also correct. Not liable for jargon lost in transit. Void where humorless. Allegedly."}, "loading_lines": ["Calibrating eyebrow to 14 degrees...", "Charging the jargon blaster...", "Fact-checking the emus...", "Seating the dinner guests far apart...", "Decanting a vintage eye-roll...", "Asking the cloud to use our last name...", "Side-Eye Index: 8.6 on the Dolly Scale and climbing...", "Declining a 4:55 p.m. \"quick sync\"...", "Stamping ALLEGEDLY in red ink...", "Inspector No. 7 is squinting at the footnotes...", "Saying y'all in Illinois (third warning)...", "Leaving a reply-all thread with 41 people on it..."], "easter_eggs": ["FIG. 1: An eyebrow, mid-raise. Certified by the Department of Raised Eyebrows, Inspector No. 7.", "Times this site has said \"synergy\": 0. You're welcome.", "The emus declined to comment.", "Certified free of \"circle back.\" Inspector No. 7 checked twice.", "This margin intentionally left sarcastic.", "Dept. of Raised Eyebrows Form 27-B, Request to Believe the First Version. Status: denied.", "Side-Eye Index today: 8.6 on the Dolly Scale. Yesterday: also 8.6. We are nothing if not consistent.", "Edwin has read this footnote and has notes.", "Napoleon's height has been reviewed. The rumor has been sent to its room.", "Please do not address the smart cloud by its first name. It hasn't earned yours either.", "No quarters were required. Two turned up in the couch anyway.", "Inspector No. 7 has never been seen without one eyebrow up. Nobody has asked."], "reading": {"kicker": "DEEP DIVES · AI BRIEFINGS CLAUDE WRITES FOR ME", "title": "What I'm reading about now", "intro": "When a headline won't leave me alone, I have Claude read everything on it and write an executive briefing from trusted sources. It's how I cut through the noise and stay more informed.", "intro_pre": "When a headline won't leave me alone, I have ", "intro_post": " read everything on it and write an executive briefing from trusted sources. It's how I cut through the noise and stay more informed.", "featured_label": "Latest deep dive", "recent_title": "The last two weeks", "recent_sub": "Tap a story for the full briefing", "week_cta": "See the week-by-week news dashboard", "weekly_title": "The news, week by week", "weekly_lede": "Every AI briefing Claude wrote for me, grouped by week, with the key points up front. Tap a title for the full briefing.", "read_cta": "Read the briefing", "archive_title": "The archive", "archive_cta": "Browse the whole archive", "egg": "Every briefing separates what's confirmed from what's just loud. The Department of Raised Eyebrows insists."}, "contact": {"title": "Say hey", "sub": "Hiring, SIDE EYE tips, speaking, or a really good conspiracy theory. A real human reads every one of these. That human is me.", "topics": ["Hiring or work", "SIDE EYE (tips, guests, press)", "Speaking or podcasts", "Just saying hey"], "sent": "Got it. Inspector No. 7 has stamped it 'real person.' I'll write back soon.", "nav": "Contact"}};
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const ext = 'target="_blank" rel="noopener"';
@@ -2321,18 +2529,16 @@ const DV = JSON.parse(document.getElementById('dives').textContent || '{}');
 const dHref = d => d.slug && DV[d.slug] ? U('/deep-dives/' + d.slug + '/', '#dive-' + d.slug) : d.url, dExt = d => d.slug && DV[d.slug] ? '' : ext;
 const fmt = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'});
 const mins = w => Math.max(1, Math.round(w / 230)) + ' min read';
-if (DD.length) { const f = DD[0];
-  $('#feat').innerHTML = `<div class="main"><div class="dl"><b>${esc(COPY.reading.featured_label)}</b><span>${esc(fmt(f.date))}</span><span>${esc(f.topic)}</span><span>${esc(mins(f.words))}</span></div>
-   <h3>${esc(f.title)}</h3><p class="bl"><strong>Bottom line</strong>${esc(f.bottomLine)}</p>
-   <a class="btn pink" href="${esc(dHref(f))}" ${dExt(f)} aria-label="${esc(COPY.reading.read_cta)}: ${esc(f.title)}">${esc(COPY.reading.read_cta)} →</a></div>
-   <div class="side"><div><div class="n">${DD.length}</div><span>deep dives in the archive</span></div><div><div class="n" style="font-size:clamp(36px,4vw,52px)">${esc(Math.round(DD.reduce((a, d) => a + (d.words || 0), 0) / 1000))}K</div><span>words of homework, and counting</span></div></div>`;
-  let lastWk = '';
-  let ddn = 0;
-  $('#ddlist').innerHTML = '<ul class="dd">' + DD.slice(1, 5).map(d => { ddn++; const dt = new Date(d.date + 'T12:00:00'); const wk = new Date(dt); wk.setDate(dt.getDate() - dt.getDay());
-    const label = 'Week of ' + wk.toLocaleDateString('en-US', {month: 'short', day: 'numeric'}); const head = label !== lastWk ? `<li class="wk">${esc(label)}</li>` : ''; lastWk = label;
-    return head + `<li class="${ddn > 2 ? 'x' : ''}"><a href="${esc(dHref(d))}" ${dExt(d)}><span class="d">${esc(fmt(d.date))}</span><span><b>${esc(d.title)}</b><i>${esc(d.bottomLine || '')}</i></span><span class="t">${esc(d.topic || '')} · ${esc(mins(d.words))}</span></a></li>`; }).join('') + '</ul>';
+if (DD.length) {
+  const day = 864e5, now = Date.now(), sd = d => new Date(d.date + 'T12:00:00');
+  const srt = DD.slice().sort((a, b) => sd(b) - sd(a));
+  let recent = srt.filter(d => now - sd(d) <= 14 * day);
+  if (recent.length < 6) recent = srt.slice(0, Math.max(6, recent.length));
+  const md = d => sd(d).toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
+  const blurb = d => d.blurb || ((d.bottomLine || '').split(/(?<=\.)\s/)[0]);
+  $('#ddrecent').innerHTML = '<ul class="ddr">' + recent.map(d => `<li><a href="${esc(dHref(d))}" ${dExt(d)}><span class="d">${esc(md(d))}</span><span><b>${esc(d.short || d.title)}</b><i>${esc(blurb(d))}</i></span></a></li>`).join('') + '</ul>';
 } else $('#reading').remove();
-$('#ddall').href = U('/deep-dives/', '#deep-dives'); if ($('#ddtop')) $('#ddtop').href = $('#ddall').href;
+$('#ddall').href = U('/deep-dives/', '#deep-dives');
 $('.allep') && ($('.allep').href = U('/episodes/', '#episodes'));
 
 /* deep dive pages (hash route #dive-<slug>) */
