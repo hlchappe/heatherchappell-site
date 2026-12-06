@@ -106,9 +106,11 @@
     "Inspector No. 7 has never been seen without one eyebrow up. Nobody has asked."
   ],
   "reading": {
-    "kicker": "DEEP DIVES · BRIEFINGS I WRITE FOR MYSELF",
+    "kicker": "DEEP DIVES · AI BRIEFINGS CLAUDE WRITES FOR ME",
     "title": "What I'm reading about now",
-    "intro": "When a headline won't leave me alone, I read everything on it and write a briefing: what's confirmed, what isn't, and what it actually means. Here's the stack.",
+    "intro": "When a headline won't leave me alone, I have Claude read everything on it and write an executive briefing from trusted sources. It's how I cut through the noise and stay more informed.",
+    "intro_pre": "When a headline won't leave me alone, I have ",
+    "intro_post": " read everything on it and write an executive briefing from trusted sources. It's how I cut through the noise and stay more informed.",
     "featured_label": "Latest deep dive",
     "read_cta": "Read the briefing",
     "archive_title": "The archive",

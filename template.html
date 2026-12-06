@@ -659,7 +659,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="reading band" id="reading" aria-labelledby="rh">
  <div class="wrap">
-  <div class="rhead"><div><span class="kick">{{reading.kicker}}</span><h2 id="rh">{{reading.title}}</h2></div><div><p class="lede" style="margin:0">{{reading.intro}}</p><p style="margin:18px 0 0"><a class="btn pink" id="ddtop" href="/deep-dives/">Search all deep dives ({{dd_count}}) →</a></p></div></div>
+  <div class="rhead"><div><span class="kick">{{reading.kicker}}</span><h2 id="rh">{{reading.title}}</h2></div><div><p class="lede" style="margin:0">{{reading.intro_pre}}<a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a>{{reading.intro_post}}</p><p style="margin:18px 0 0"><a class="btn pink" id="ddtop" href="/deep-dives/">Search all deep dives ({{dd_count}}) →</a></p></div></div>
   <article class="feat" id="feat"></article>
   <div class="arch"><h3>{{reading.archive_title}}</h3><div id="ddlist"></div>
    <p style="margin-top:22px"><a class="btn paper" id="ddall" href="/deep-dives/">All deep dives ({{dd_count}}) →</a></p>
@@ -957,7 +957,7 @@ const renderDive = slug => {
   if (meta.url) h += `<p class="dv-pdf"><a class="btn paper" href="${esc(meta.url)}" ${ext}>Download this briefing (PDF) ↓</a></p>`;
   h += `<nav class="dv-nav" aria-label="More deep dives">${prev ? `<a href="${esc(dHref(prev))}"><span>← Newer</span><b>${esc(prev.title)}</b></a>` : ''}${next ? `<a class="nx" href="${esc(dHref(next))}"><span>Older →</span><b>${esc(next.title)}</b></a>` : ''}</nav>`;
   dp.innerHTML = `<header class="dv-top"><div class="wrap"><a class="dv-back" href="${U('/deep-dives/', '#deep-dives')}">← All deep dives</a>
-    <div class="dv-meta"><b>Deep dive briefing</b><span>${esc(fmt(d.date || meta.date))}</span>${meta.topic ? `<span>${esc(meta.topic)}</span>` : ''}<span>${esc(mins(d.words || meta.words || 0))}</span><span>${esc((d.words || meta.words || 0).toLocaleString())} words</span></div>
+    <div class="dv-meta"><b>AI briefing by Claude</b><span>${esc(fmt(d.date || meta.date))}</span>${meta.topic ? `<span>${esc(meta.topic)}</span>` : ''}<span>${esc(mins(d.words || meta.words || 0))}</span><span>${esc((d.words || meta.words || 0).toLocaleString())} words</span></div>
     <h1>${esc(d.title || meta.title)}</h1>${d.from ? `<p class="dv-from">Prompted by: ${esc(d.from)}</p>` : ''}</div></header>
     <div class="wrap dv-grid"><div class="dv-body">${h}</div><aside class="dv-toc"><b>In this briefing</b>${toc.map(([id, l]) => `<a href="#${id}" data-jump="${id}">${esc(l)}</a>`).join('')}</aside></div>`;
   document.title = (d.title || meta.title) + ' · Heather Chappell';
@@ -970,7 +970,7 @@ const renderIndex = topic => {
   let lastWk = '';
   dp.innerHTML = `<header class="dv-top"><div class="wrap"><a class="dv-back" href="${U('/#reading', '#reading')}">← Back to the site</a>
     <div class="dv-meta"><b>Deep dives</b><span>${DD.length} briefings</span><span>${Math.round(DD.reduce((a, d) => a + (d.words || 0), 0) / 1000)}K words</span></div>
-    <h1>${topic ? esc(topic) + ' deep dives' : esc(COPY.reading.title)}</h1><p class="dv-from" style="text-transform:none;font:17px/1.55 var(--serif);color:#cfc6b8">${esc(COPY.reading.intro)}</p></div></header>
+    <h1>${topic ? esc(topic) + ' deep dives' : esc(COPY.reading.title)}</h1><p class="dv-from" style="text-transform:none;font:17px/1.55 var(--serif);color:#cfc6b8">${esc(COPY.reading.intro_pre)}<a href="https://claude.ai/" target="_blank" rel="noopener" style="color:inherit">Claude</a>${esc(COPY.reading.intro_post)}</p></div></header>
     <div class="wrap" style="padding-block:clamp(28px,4vw,56px)"><nav class="ddf" aria-label="Deep dives by topic">${['', ...topics].map(x => `<a href="${esc(x ? U('/deep-dives/topic/' + tslug(x) + '/', '#deep-dives-' + tslug(x)) : U('/deep-dives/', '#deep-dives'))}" class="${(topic || '') === x ? 'on' : ''}"${(topic || '') === x ? ' aria-current="page"' : ''}>${esc(x || 'All')}</a>`).join('')}</nav>
     <ul class="dd">${list.map(d => { const dt = new Date(d.date + 'T12:00:00'); const wk = new Date(dt); wk.setDate(dt.getDate() - dt.getDay());
       const label = 'Week of ' + wk.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}); const head = label !== lastWk ? `<li class="wk">${esc(label)}</li>` : ''; lastWk = label;

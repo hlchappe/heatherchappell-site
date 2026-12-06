@@ -444,7 +444,7 @@ def render_dive(slug, d, DD, path):
     h += f'<nav class="dv-nav" aria-label="More deep dives">{nav}</nav>'
     words = d.get("words") or meta.get("words") or 0
     return (f'<header class="dv-top"><div class="wrap"><a class="dv-back" href="/deep-dives/">← All deep dives</a>'
-            f'<div class="dv-meta"><b>Deep dive briefing</b><span>{esc(fmt(d.get("date") or meta.get("date")))}</span>'
+            f'<div class="dv-meta"><b>AI briefing by Claude</b><span>{esc(fmt(d.get("date") or meta.get("date")))}</span>'
             + (f'<a href="/deep-dives/topic/{slugify(meta["topic"])}/">{esc(meta["topic"])}</a>' if meta.get("topic") else "")
             + "".join(f'<a href="/deep-dives/country/{slugify(c)}/">{esc(c)}</a>' for c in meta.get("countries") or [])
             + f'<span>{esc(mins(words))}</span><span>{words:,} words</span></div>'
@@ -599,7 +599,7 @@ def render_index(DD, copy, dv, topic="", country="", ym="", title=None, lede=Non
                   '<div><b>By month</b>' + "".join(f'<a href="/deep-dives/{m[:4]}/{m[5:]}/">{esc(month_label(m))} <small>{sum(1 for d in DD if d.get("ym") == m)}</small></a>' for m in yms[:12]) + '</div></div>')
     return (f'<header class="dv-top"><div class="wrap"><a class="dv-back" href="/#reading">← Back to the site</a>'
             f'<div class="dv-meta"><b>Deep dives</b><span>{len(DD)} briefings</span><span>{k_words(DD)}K words</span><span>{len(cc)} countries</span></div>'
-            f'<h1>{h1}</h1><p class="dv-from" style="text-transform:none;font:17px/1.55 var(--serif);color:#cfc6b8">{esc(lede or rd.get("intro"))}</p></div></header>'
+            f'<h1>{h1}</h1><p class="dv-from" style="text-transform:none;font:17px/1.55 var(--serif);color:#cfc6b8">{esc(lede) if lede else (esc(rd.get("intro_pre")) + '<a href="https://claude.ai/" target="_blank" rel="noopener" style="color:inherit">Claude</a>' + esc(rd.get("intro_post"))) if rd.get("intro_pre") else esc(rd.get("intro"))}</p></div></header>'
             f'<div class="wrap" id="ddx" style="padding-block:clamp(28px,4vw,56px)"><nav class="ddf" aria-label="Deep dives by topic">{filt}</nav>{tools}'
             f'<ul class="dd">{"".join(items)}</ul><p class="ddx-none" hidden>Nothing matches. Try fewer words or clear a filter.</p>{browse}</div>{DD_JS}')
 
