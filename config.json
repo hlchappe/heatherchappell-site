@@ -177,6 +177,22 @@
  },
  "deepDives": [
   {
+   "slug": "china-space-weapon-test",
+   "date": "2026-12-06",
+   "title": "China's Shiyan-33 Test: Unconfirmed Intercept, Confirmed Strategic Message",
+   "words": 3507,
+   "topic": "World",
+   "url": "https://drive.google.com/file/d/1icNHSzSavCSd6aL1sTIp-4k4cGiZ4KO7/view",
+   "bottomLine": "The reported Chinese space-based interceptor test is best read as a signal that space is becoming an active warfighting domain, not as a proven operational breakthrough: the core facts (a test occurred, Shiyan-33 was used, a surface-to-air missile was launched to mask it) rest largely on anonymous sourcing and one on-record admiral, and the intercept outcome is unverified. It matters to U.S. interests because it strengthens the Pentagon's case for a $1.5 trillion budget and for Golden Dome and counterspace investment, at a moment when Congress is divided on both the size of that request and the wisdom of space-based interceptors. Policymakers should treat the event as a reason for disciplined verification and targeted investment rather than for either alarm or dismissal.",
+   "short": "China's space weapon test",
+   "blurb": "An unconfirmed orbital intercept fuels the $1.5T budget fight.",
+   "points": [
+    "Pentagon confirmed a test but released no details",
+    "No government has confirmed an intercept",
+    "U.S. admits its own on-orbit weapons too"
+   ]
+  },
+  {
    "slug": "ai-federal-intrusions",
    "date": "2026-12-04",
    "title": "Unattributed AI-Driven Intrusions Expose Federal Cyber Gaps",
