@@ -64,6 +64,13 @@
     "title": "104 ELIZABETH HOLMES EMAILS: Her Words vs What Her Lab Said COMPARED",
     "date": "2026-12-05",
     "thumb": "assets/ep-theranos-emails.jpg"
+   },
+   {
+    "id": "qTw2Jo3YE1M",
+    "ep": "EP06",
+    "title": "188 ELIZABETH HOLMES EMAILS: Pt 2 How Theranos Faked Demos (EVERY EMAIL)",
+    "date": "2026-12-07",
+    "thumb": "assets/ep-theranos-demos.jpg"
    }
   ]
  },
@@ -176,6 +183,22 @@
   ]
  },
  "deepDives": [
+  {
+   "slug": "shutdown-ukraine-aid",
+   "date": "2026-12-08",
+   "title": "Shutdown Brinkmanship Threatens Ukraine Aid and European Force Posture",
+   "words": 3267,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1fhw9gf1Z6biTMZcjWIeNgrwj9lETVWPs/view",
+   "bottomLine": "The December 7 draft Pentagon memo is a conditional contingency, not a decided plan: it would suspend Ukraine support and begin redeploying forces from Europe only if funding lapses at 11:59 p.m. ET on December 11. It functions chiefly as leverage in a budget standoff over Ukraine, Iran war funding and NATO posture, and its real stakes are whether a lapse would test statutory troop floors and undercut U.S. credibility with allies. Its legal reach is untested and its outcome depends on congressional deal-making in the next 72 hours.",
+   "short": "Shutdown threat to Ukraine aid",
+   "blurb": "Draft memo would halt Ukraine aid if funding lapses Dec. 11.",
+   "points": [
+    "Memo is unsigned; triggers only on a Dec. 11 lapse",
+    "EUCOM near 76,000-troop legal floor at ~78,000",
+    "Iran war limits, not Ukraine, could stall a deal"
+   ]
+  },
   {
    "slug": "uae-rsf-training",
    "date": "2026-12-07",

@@ -1,0 +1,249 @@
+{
+ "slug": "shutdown-ukraine-aid",
+ "date": "2026-12-08",
+ "title": "Shutdown Brinkmanship Threatens Ukraine Aid and European Force Posture",
+ "words": 3267,
+ "from": "PENTAGON READIES UKRAINE AID HALT IF US SHUTS DOWN OVER BUDGET",
+ "bottomLine": "The December 7 draft Pentagon memo is a conditional contingency, not a decided plan: it would suspend Ukraine support and begin redeploying forces from Europe only if funding lapses at 11:59 p.m. ET on December 11. It functions chiefly as leverage in a budget standoff over Ukraine, Iran war funding and NATO posture, and its real stakes are whether a lapse would test statutory troop floors and undercut U.S. credibility with allies. Its legal reach is untested and its outcome depends on congressional deal-making in the next 72 hours.",
+ "summary": [
+  {
+   "title": "The memo is unsigned and conditional",
+   "points": [
+    "Draft Hegseth memo, reported by Reuters and WSJ on Dec. 7, is unsigned and not formally issued.",
+    "A Pentagon official told The Hill it would be signed immediately only if a lapse occurs.",
+    "The memo cites 'insufficient funding for the Joint Force' as its stated rationale.",
+    "Neither the White House nor the Pentagon has released an official text."
+   ],
+   "plain": "The order is written but locked in a drawer. It only gets used if the government runs out of money. Nobody has signed it yet."
+  },
+  {
+   "title": "Trump's threat ties Ukraine to budget leverage",
+   "points": [
+    "Trump's Dec. 7 Truth Social post said a shutdown would force troop moves from Asia, Europe (including Ukraine and NATO) and Africa.",
+    "He said no further foreign aid would go to Ukraine, Japan or South Korea if funding lapses.",
+    "He blamed Democrats and did not explain why a shutdown would require overseas withdrawals.",
+    "Trump has made similar troop-withdrawal threats in both terms."
+   ],
+   "plain": "The president is saying, in effect, 'if you don't pay the bills, I'll bring soldiers home from far away places.' Critics say the link between paying bills and moving troops is not clear."
+  },
+  {
+   "title": "Legal floor and shutdown guidance create real constraints",
+   "points": [
+    "The FY2026 NDAA bars EUCOM force levels below 76,000 for more than 45 days without certification and NATO consultation.",
+    "DoD IG and Stars and Stripes put EUCOM at about 78,000 assigned personnel as of Sept. 30, near the floor.",
+    "The Pentagon's January shutdown guidance keeps operations running 'for the safety of human life or the protection of property.'",
+    "Whether the memo's redeployment breaches the floor is untested in court or by GAO."
+   ],
+   "plain": "Congress has written a rule saying the U.S. must keep a minimum number of troops in Europe. The Pentagon also has its own rulebook for shutdowns. Both could limit what the memo can actually do."
+  },
+  {
+   "title": "A Senate-House deal is the decisive variable",
+   "points": [
+    "Current stopgap runs through 11:59 p.m. ET Friday, Dec. 11; a lapse would begin Dec. 12.",
+    "House GOP leaders are preparing a bare-bones CR through March 19, 2027 plus full-year MilCon-VA and Legislative Branch bills.",
+    "Thune filed cloture Dec. 3 on H.R. 2913, the House-passed Ukraine aid and Russia sanctions bill; Monday's procedural vote was postponed by unanimous consent.",
+    "Democrats (Duckworth, Kaine, Merkley) seek limits on Iran war funding; the White House has not said whether it would sign one."
+   ],
+   "plain": "Whether the threat becomes real depends on whether the House and Senate agree on one spending bill in time. Right now they have different plans and no final text."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic options",
+   "points": [
+    "A lapse could disrupt intelligence sharing, munitions and logistics to Ukraine, the first effects the Pentagon describes.",
+    "Public support for Ukraine aid is at record lows: 49% back arms aid (Chicago Council, Nov. 2026), though 51% back intelligence sharing (Economist/YouGov, Oct. 2026).",
+    "Past shutdowns cost travel and related sectors an estimated $6.1 billion (U.S. Travel, 2025 lapse).",
+    "Options: short CR to buy negotiating time; carve-out language protecting Ukraine and Europe posture; congressional certification fights if the memo is signed."
+   ],
+   "plain": "If the money runs out, Ukraine could lose some help fast and U.S. troops in Europe might move, which would worry allies. Leaders have a few ways to prevent that: pass a short patch, protect key programs in the deal, or let Congress push back."
+  }
+ ],
+ "context": [
+  {"label": "Right now", "text": "A draft Pentagon memo, reported Dec. 7, would suspend Ukraine support and begin European force redeployment if funding lapses after Dec. 11. Trump publicly endorsed the threat, and Senate and House leaders have not yet agreed on a vehicle."},
+  {"label": "How we got here", "text": "The Antideficiency Act framework dates to 1980–81, and shutdowns have occurred repeatedly since, including a 43-day lapse in fall 2025. Prior Ukraine aid pauses and European drawdown threats under Trump provide a pattern, though the 2020 Germany episode is described only in secondary sources."},
+  {"label": "The politics", "text": "Democrats won both chambers in November's midterms and will control Congress in January, which gives Democrats a reason to prefer a March extension. Republicans face blame risk: polling in 2025 assigned more responsibility to Trump and congressional Republicans than to Democrats."},
+  {"label": "The people", "text": "Hegseth controls the memo's signature; Trump drives the public threat; Thune leads Senate negotiations and wants a broader package; Speaker Johnson and Approps Chair Cole are pushing a bare-bones House CR; Schumer and Duckworth are pressing Iran war limits; Kaine, Merkley and Van Hollen push the same line from the Democratic side."},
+  {"label": "Why now, and what's next", "text": "The deadline is 11:59 p.m. ET Dec. 11, with House Rules Committee action expected Dec. 9–10. Lame-duck dynamics before January's Democratic majority shape each side's incentives, and several BLS releases could be affected by a lapse starting Dec. 12."},
+  {"label": "The culture and the public", "text": "Ukraine aid support has fallen sharply, especially among independents, which makes the leverage play politically cheap for some and costly for others. Public attention to shutdowns has been high since the 2025 lapse, and travel and holiday-season disruption will shape reactions."}
+ ],
+ "sections": [
+  {
+   "title": "The memo is unsigned and conditional",
+   "paragraphs": [
+    "The draft memo, reported by Reuters (Phil Stewart) and the Wall Street Journal on December 7, is addressed to the Joint Chiefs chairman, service chiefs and combatant commands. It directs European Command and other Department of War components to suspend all activities in support of Ukraine and to begin redeploying forces under the \"fifth option\" from a September 18, 2026 EUCOM submission. Its stated rationale is \"insufficient funding for the Joint Force.\" The document is unsigned, and neither the White House nor the Pentagon has released an official text. Reuters and the WSJ are the basis for what is known about it; the memo's exact wording has not been independently confirmed.",
+    "Control and trigger are what make it conditional. A Pentagon official told The Hill the memo would be signed \"immediately\" if funding lapses. The trigger is the expiry of the stopgap signed September 2 (P.L. 119-103) at 11:59 p.m. ET on Friday, December 11, with a lapse beginning Saturday, December 12. Until a lapse occurs, the memo has no operative effect. Its signatory is Defense Secretary Hegseth, but the decision to sign rests on a funding event that Congress controls, not on any action the Pentagon has taken.",
+    "That conditionality points to its main function. A plan intended for execution would not need a funding trigger, and the Pentagon's own January shutdown guidance keeps operations running \"for the safety of human life or the protection of property.\" The memo's rationale is also contested: a shutdown does not itself change appropriations law, and the document does not say how a redeployment would be paid for or under what authority. Defense observers quoted by CTC News question whether it is a negotiating tactic or a real plan. The stronger reading is that it is leverage aimed at a Congress still deadlocked over a stopgap, Ukraine aid and Iran war funding.",
+    "The threat also reads as continuous with Trump's habit of tying force posture to other demands. In his December 7 Truth Social post he said a shutdown would force troop moves from \"Asia, Europe (including Ukraine and NATO), Africa,\" and that no further foreign aid would go to Ukraine, Japan or South Korea. He blamed Democrats and did not explain why a shutdown would require overseas withdrawals. He has made similar troop-withdrawal threats in both terms. The novel element is the explicit link to appropriations."
+   ],
+   "why": "the memo's conditional status means its real stakes lie in whether a lapse would test the statutory troop floor and disrupt U.S. support to Ukraine, not in any settled decision to withdraw."
+  },
+  {
+   "title": "Trump's threat ties Ukraine to budget leverage",
+   "paragraphs": [
+    "Trump's December 7 Truth Social post did not invent a new tactic. It applied an old one. In his first term and again in this one, he has repeatedly tied the size and location of American forces abroad to disputes with allies and with Congress, most visibly through threats to cut troops in Europe and Asia. Reuters and others have noted that these threats recur on a regular cycle, usually when Trump is seeking a concession. The December post follows that template: name the most sensitive commitments (Ukraine, NATO, Japan, South Korea) and make them the price of a domestic fight.",
+    "What is new is the explicit linkage to appropriations. Earlier threats were framed as policy choices about burden-sharing or aid levels. This one ties a withdrawal to a lapse in funding, and it does so in a way that makes the outcome depend on congressional votes rather than presidential will. Trump blamed Democrats, saying the lapse would force the moves, but he did not explain why a shutdown would require pulling troops stationed overseas. That gap is the core of the critique. Shutdown guidance from the Pentagon in January says operations continue \"for the safety of human life or the protection of property,\" and an unsigned memo cannot override appropriations law on its own. The threat therefore works mainly as a signal, not as a mechanism.",
+    "The political context helps explain the choice of target. Ukraine aid has lost support at home: the Chicago Council's November 2026 poll found 49 percent backing arms and military supplies, down from 58 percent in July, with independents showing the steepest drop. Ukraine is thus a cheaper point of pressure than most, because fewer voters would object to cutting it. Intelligence sharing polls better, at 51 percent in an October Economist/YouGov survey, which is one reason the Pentagon's first listed effect, a halt to intelligence, munitions and logistics support, carries more weight than the headline numbers suggest.",
+    "Timing matters too. The threat arrived four days before the funding deadline, during the window when House Republicans, Senate leaders and Democrats were still negotiating a stopgap and an Iran-war restriction. Democrats take control of both chambers in January, and the lame-duck period is short, so the administration has an incentive to force a deal before then. A threat aimed at allies and at Ukraine lands on a Congress already divided over Iran and Ukraine, which is why it can be read either as a negotiating device or as a real plan."
+   ],
+   "why": "The threat turns the question of American commitments abroad into a bargaining chip in a domestic appropriations fight, and if the linkage is repeated, allies will have reason to treat any U.S. security pledge as contingent on the next budget vote."
+  },
+  {
+   "title": "Legal floor and shutdown guidance create real constraints",
+   "paragraphs": [
+    "The FY2026 National Defense Authorization Act, signed Dec. 18, 2025 as P.L. 119-60, bars U.S. force levels in Europe under U.S. European Command from falling below 76,000 for more than 45 days unless the Secretary of Defense and the EUCOM commander certify to Congress, NATO allies are consulted, and a 60-day period passes after assessments go to Congress (Stars and Stripes, Nov. 15, 2026; WTTL). Any lapse-period drawdown would have to clear that process, or be framed to avoid it. The statute is a real constraint on a fast, large cut, but it contains a waiver path and a clock that a determined executive could try to use.",
+    "The count is the first problem. DoD Inspector General and Stars and Stripes put EUCOM at about 78,000 personnel assigned as of Sept. 30, down from about 90,000 at the start of fiscal 2025. Other estimates of 80,000 to 100,000 U.S. troops in Europe include rotational and deployed forces. The floor appears to apply to assigned strength, so the gap between roughly 78,000 and the 80,000-to-100,000 range is not a cosmetic dispute. A move that appears modest against total presence could still put assigned strength under 76,000. Neither the Pentagon nor the memo has said which measure it uses.",
+    "The shutdown guidance cuts the other way. The Pentagon's January plan says operations continue \"as necessary for the safety of human life or the protection of property,\" as reported by The Hill. That language protects combat, force protection and some logistics, which makes it hard to read as authority for a broad, deliberate withdrawal. But it also gives the department a legal-sounding basis to argue that some redeployments and suspended assistance are operational necessities rather than policy choices. Analysts quoted by The Hill and others disagree on which reading governs, and no court or the Government Accountability Office has ruled.",
+    "The memo also does not explain its legal footing. Whether suspending Ukraine support or moving troops would breach NATO commitments is unclear, and the Pentagon has not said how the move would be paid for. Democrats in Congress, who take control in January, have every incentive to press certification and reporting demands. The Senate-House negotiations this week will shape how far the lame-duck Congress is willing to go in defining the floor's reach."
+   ],
+   "why": "the 76,000 floor and its certification rules are the main legal brake on a lapse-period withdrawal, and whether they hold depends on counting method and on a legal reading that no one has yet tested."
+  },
+  {
+   "title": "A Senate-House deal is the decisive variable",
+   "paragraphs": [
+    "The decisive variable in whether the Pentagon memo ever takes effect is whether Congress passes a stopgap before 11:59 p.m. ET on Friday, Dec. 11. Two vehicles are in play. House Republican leaders, Speaker Mike Johnson and Appropriations Chair Tom Cole, are preparing a bare-bones continuing resolution through March 19, 2027, paired with full-year Military Construction-VA and Legislative Branch bills, with possible Rules Committee action on Dec. 9 or 10. Cole calls it \"largely a Senate deal.\" In the Senate, Majority Leader John Thune filed cloture on Dec. 3 on H.R. 2913, a House-passed Ukraine aid and Russia sanctions bill, as the stopgap vehicle. Monday's procedural vote was postponed by unanimous consent secured by Sen. Jon Husted, and no new time has been set. House GOP warnings that a broader \"Christmas tree\" bill could fail in their chamber add to the friction.",
+    "The Iran war is the sticking point. Sens. Tammy Duckworth, Tim Kaine and Jeff Merkley have proposed barring stopgap money for force against Iran absent authorization, with a defensive carve-out. Thune has called the idea workable to consider, Sen. Roger Wicker says it \"needs more work,\" and Speaker Johnson opposes limits. Schumer has not explicitly demanded such a provision, and the White House has not said whether it would sign one. Sen. Susan Collins is open to \"reasonable restrictions.\" That gap, not Ukraine itself, is what could stall a deal.",
+    "The likeliest outcome is a short-term patch. Both parties have strong incentives to avoid a shutdown during the lame-duck period, and Democrats will control both chambers in January, which gives them reason to wait for a longer deal on their own terms. The White House has reportedly sought a stopgap into March 31, while Democrats prefer February; Thune has not ruled out a one-week extension, a sign that a brief bridge is on the table. Sen. Mike Rounds expects a continuing resolution running into February or March. In that scenario the Ukraine and Europe threat functions as a bargaining chip, traded away once a vehicle passes. Analysts quoted in the reporting also expect a narrow stopgap now and a separate package later, though that remains speculation.",
+    "The risk of a brief lapse is real, however. Vote scheduling has already slipped, the Senate and House texts had not been reconciled as of Monday night, and the Iran provision could hold up both. A lapse of a few days would likely start on Saturday, Dec. 12, during a heavy travel period. Even a short lapse would give Hegseth the trigger his memo requires, though a Pentagon official has said it would be signed only on an actual lapse, and the January shutdown guidance keeps \"worldwide\" operations running for life and property."
+   ],
+   "why": "the memo's consequences hinge less on Pentagon policy than on whether a few hours of congressional calendar slip past the deadline, and that is the point on which the Ukraine threat either becomes a bargaining chip or a live test of U.S. commitments."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic options",
+   "paragraphs": [
+    "A lapse would hit Ukraine first, and the Pentagon has said so. A draft memo cites intelligence sharing, munitions and logistics as the first effects. These are the flows most sensitive to delay, because Ukrainian units depend on timely targeting data and resupply, and a pause of even a few weeks degrades both. Public opinion offers little cover for Kyiv. The Chicago Council found 49% of Americans back arms aid, its lowest reading, though Economist/YouGov found 51% backing intelligence sharing, which suggests the cut to intelligence is the element most likely to draw bipartisan objection. The second effect, a European drawdown of \"nearly or ALL\" NATO-based forces in the official's words, is the costlier and less reversible step, and the sources do not establish its size. Assigned strength was about 78,000 as of Sept. 30, close to the 76,000 statutory floor, so even a modest cut could cross it.",
+    "The allied credibility cost is likely to be larger than the battlefield effect. Neither the White House nor the Pentagon has reported consultation with NATO or the Ukraine Contact Group, and the memo does not address whether redeployment would breach alliance commitments. European governments that have already watched Trump threaten drawdowns in both terms would read a shutdown-linked withdrawal as a sign that U.S. force posture is now a budget variable. That perception is hard to reverse even if the memo is never signed. Trump blamed Democrats and did not explain why a funding lapse would require overseas withdrawals, which leaves allies to infer the logic themselves.",
+    "For policymakers, the most feasible option is the least ambitious: a short continuing resolution that buys time, since House GOP leaders are already drafting a bill through March 19 and the White House has floated March 31. It carries low risk to Ukraine and Europe but leaves the Iran-war restriction dispute unresolved. A second option, carve-out language protecting intelligence sharing, munitions deliveries and the European posture from any lapse-period order, is more protective and bipartisan in principle, but it requires Thune, Johnson and Democrats to agree on text in 72 hours, which the current postponement makes doubtful. The riskiest path is to let the deadline pass and rely on Pentagon shutdown guidance to limit the damage, since that guidance's \"safety of human life or protection of property\" language is unlikely to cover Ukraine support cleanly. If the memo were signed, certification fights under the NDAA would follow, with courts untested.",
+    "Past lapses show that the economic cost is real but bounded. The 43-day 2025 shutdown cost travel and related sectors an estimated $6.1 billion, according to U.S. Travel, and a December lapse would land in the busy holiday travel period. Those costs matter to the public, but they are not the main risk in this episode."
+   ],
+   "why": "a lapse would turn Ukraine and European force posture into budget hostages, and the allied trust lost in that process would outlast any funding fight."
+  }
+ ],
+ "watch": [
+  "Dec. 9–10: House Rules Committee action on the GOP stopgap through March 19, 2027.",
+  "Dec. 9–11: Whether the Senate reschedules its procedural vote on H.R. 2913 and publishes final text.",
+  "Dec. 11, 11:59 p.m. ET: funding deadline; watch for any signed or leaked version of the Pentagon memo.",
+  "Whether the White House accepts or rejects Democratic limits on Iran war funding.",
+  "Any statements from NATO, Ukraine or Congressional certification demands if a drawdown is ordered."
+ ],
+ "people": [
+  {
+   "name": "Ladda Tammy Duckworth",
+   "role": "U.S. SENATOR (D-ILL.) SINCE 2017; ARMED SERVICES, FOREIGN RELATIONS, COMMERCE AND VETERANS' AFFAIRS MEMBER",
+   "lede": "Duckworth is the lead Senate author of the Iran War Accountability amendment, which would bar Pentagon funds for offensive force against Iran absent congressional authorization, and she has said she will vote against any stopgap that omits it. She wants the restriction attached to the December 11 funding package, arguing that Congress should use its power of the purse to end a war she calls unauthorized and unconstitutional.",
+   "blocks": [
+    {"heading": "Who they are", "text": "Duckworth is a Democratic senator from Illinois and an Army National Guard veteran who flew helicopters in Iraq. In 2004 her Black Hawk was hit by a rocket-propelled grenade, and she lost both legs and some use of her right arm, becoming the first female double amputee from the Iraq War. She served in the House from 2013 to 2017 and won her Senate seat in 2016 by defeating Republican incumbent Mark Kirk; she is set to become Illinois's senior senator when Dick Durbin retires in 2027."},
+    {"heading": "Personality and style", "text": "Duckworth's public record shows a persistent, procedural legislator who keeps returning to the same tool, having first introduced her Iran funding limit in June and then in November before the current version. Her own words are blunt, describing the war as an unjustified, unconstitutional and deeply unpopular conflict and accusing Democratic leaders of being largely missing in action on it. Reporting on her December 2026 push describes her as willing to hold out for the restriction, while her own framing stresses pragmatism, saying the question is what can be achieved now to avoid a shutdown and that another attempt comes in March."},
+    {"heading": "Career highlights", "items": [
+     "1992: Commissioned as an officer in the Army Reserve and chose helicopter flying, one of the few combat jobs open to women then.",
+     "2004: Lost both legs and injured her right arm when her Black Hawk was hit by a rocket-propelled grenade in Iraq.",
+     "2006-2009: Served as director of the Illinois Department of Veterans Affairs after an unsuccessful 2006 House run.",
+     "2009-2011: Served as assistant secretary for public and intergovernmental affairs at the Department of Veterans Affairs.",
+     "2013-2017: Represented Illinois's 8th congressional district in the U.S. House after winning election in 2012.",
+     "2017-present: U.S. Senator from Illinois, elected in 2016 over incumbent Republican Mark Kirk."
+    ]},
+    {"heading": "Current involvements", "items": [
+     "Co-leads the Iran War Accountability amendment with Sens. Tim Kaine and Jeff Merkley, cosponsored by Shaheen, Coons, Warren, Gillibrand, Alsobrooks and Durbin.",
+     "Negotiating with the White House over edits to the amendment, which her office said were received over the weekend, while Republican leaders have taken the text to the administration.",
+     "Held a December 8 press conference with Kaine, Merkley and Shaheen urging Congress to include the amendment in the stopgap.",
+     "Has said she will vote against a temporary funding deal that omits the restrictions, though colleagues would decide for themselves.",
+     "Serves on the Senate Armed Services, Commerce, Science and Transportation, Foreign Relations and Veterans' Affairs committees."
+    ]},
+    {"heading": "Big wins", "items": [
+     "Her amendment drew support from a broad Democratic caucus and from some Republicans, according to Senate Democrats' own accounts and reporting by Coons, who called it broadly popular.",
+     "Her 2016 Senate victory over an incumbent Republican, as reported in her encyclopedia record.",
+     "Led a Senate effort in 2026 calling for an Army investigation into the detonation of lead azide at an Iowa ammunition plant, which the EPA said produced soil samples at or below typical background lead levels.",
+     "Was a co-sponsor of the bipartisan war powers resolution vote that passed more than five months ago, which she has cited as evidence of Congress's authority."
+    ]},
+    {"heading": "Controversies", "items": [
+     "Critics, including Adam Johnson writing in The Intercept, say Democratic leaders have done more posturing than actually working to end the war, a view that reflects broader critiques of the caucus rather than a direct attack on Duckworth.",
+     "Senator John Kennedy, a Republican, called any agreement a fiction because the administration has described the war from the outset as defensive.",
+     "Duckworth and Kaine argue a naval blockade is an offensive operation, while Thune has said the blockade language creates a lot of heartburn; the White House has not said whether it would accept the restriction.",
+     "Her office has described the amendment's scope in terms the text does not fully match, a point raised by reporting on the amendment's wording."
+    ]},
+    {"heading": "Who they align with", "items": [
+     "Allies in the Iran amendment: Sens. Tim Kaine and Jeff Merkley, with cosponsors Jeanne Shaheen, Chris Coons, Elizabeth Warren, Kirsten Gillibrand, Angela Alsobrooks and Dick Durbin.",
+     "Democratic caucus leadership: Schumer was reelected leader 38-12 on December 1, and Duckworth has said her colleagues have been receptive in caucus briefings, though Schumer has not publicly endorsed the amendment.",
+     "Some moderate Republicans and Republican leadership figures who have engaged with the amendment, including Sen. Josh Hawley, reported as seeing such measures as workable, and Sen. Susan Collins, reported as open to reasonable restrictions.",
+     "Rivals in this fight: Speaker Mike Johnson, who opposes limits on the war, and Senate Armed Services Chair Roger Wicker, who says the amendment needs more work.",
+     "Opponents of the restriction on the administration side: President Trump, who has said the blockade will continue as long as needed, and Defense Secretary Hegseth, who controls the Pentagon memo at the center of this standoff."
+    ]}
+   ]
+  }
+ ],
+ "sources": [
+  "How Trump Violated the Law to Pay the Military",
+  "Government Shutdowns: Applying the Antideficiency Act to a Lapse in",
+  "2025 United States federal government shutdown",
+  "Past Government Shutdowns: Key Resources",
+  "Past Government Shutdowns: Key Resources Updated September 30, 2025",
+  "Past Government Shutdowns: Key Resources Updated March 24, 2026",
+  "Past Government Shutdowns: Key Resources Updated December 20, 2024",
+  "Past Government Shutdowns: Key Resources Updated September 16, 2026",
+  "Trump threatens removal of US troops from around the world if government shuts down - ABC News",
+  "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms - The Washington Post",
+  "The 2025 (FY2026) Government Shutdown: Economic Effects",
+  "Government Shutdowns: Causes and Effects",
+  "Who's winning the blame game over the shutdown? Here's what a new AP-NORC poll shows",
+  "Exclusive: Schumer-linked PAC tells Dems they're \"winning\" shutdown fight",
+  "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+  "Hegseth Readies Memo to Suspend All Pentagon Support for Ukraine if Government Shuts Down",
+  "BBC Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+  "Hegseth readies memo to suspend all Ukraine support if government shuts down",
+  "Hegseth memo halts Ukraine aid if shutdown hits — The World Signal",
+  "Hegseth memo would halt Ukraine support in a shutdown",
+  "Trump Threatens Ukraine Aid Cut Over Shutdown Standoff",
+  "House, Senate GOP clash over rival bids to prevent shutdown",
+  "Government shutdown December 11, 2026: countdown and what closes · GOV.HOUSE",
+  "Government shutdown December 2026: the December 11 funding deadline explained · GOV.HOUSE",
+  "House and Senate Republicans Clash Over Shutdown Deadline",
+  "Congress races to avoid government shutdown by Friday deadline amid Iran war and farm bill disputes",
+  "House and Senate Clash Over Rival Spending Bills Ahead of Dec. 11 Government Shutdown Deadline",
+  "Congress Runs Out of Time for Spending Deal Before Dec. 11 Deadline - Time News",
+  "Government Shutdown 2026 Update: Stopgap Bill Signed Into Law",
+  "Government Shutdown December 2026 Latest Updates",
+  "US government shutdown could trigger Ukraine aid freeze, Europe troop withdrawal",
+  "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says By Reuters",
+  "Hegseth drafts memo to halt Ukraine aid and pull US troops from Europe in a shutdown",
+  "Hegseth readies order to abandon ally as Trump uses troops as leverage in shutdown fight - Raw Story",
+  "Senate Postpones Stopgap Vote as Friday Deadline Nears - Global 1 News",
+  "Shutdown Deal Hinges on Cutting Off Iran War Funds"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+  "https://www.lawfaremedia.org/article/how-trump-violated-the-law-to-pay-the-military",
+  "https://www.congress.gov/crs_external_products/R/PDF/R48930/R48930.3.pdf",
+  "https://en.wikipedia.org/wiki/2025_United_States_federal_government_shutdown",
+  "https://www.congress.gov/crs-product/R41759",
+  "https://www.congress.gov/crs_external_products/R/PDF/R41759/R41759.40.pdf",
+  "https://www.congress.gov/crs_external_products/R/PDF/R41759/R41759.44.pdf",
+  "https://www.congress.gov/crs_external_products/R/PDF/R41759/R41759.39.pdf",
+  "https://www.congress.gov/crs_external_products/R/PDF/R41759/R41759.45.pdf",
+  "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761",
+  "https://washingtonpost.com/business/2026/12/05/government-funding-shutdown-deadline-trump-iran-war/6f811252-f0ad-11f1-9a60-dca748881cec_story.html",
+  "https://www.congress.gov/crs-product/R48832",
+  "https://www.brookings.edu/articles/what-is-a-government-shutdown-and-why-are-we-likely-to-have-another-one/",
+  "https://www.pbs.org/newshour/politics/whos-winning-the-blame-game-over-the-shutdown-heres-what-a-new-ap-norc-poll-shows",
+  "https://www.axios.com/2025/10/07/schumer-pac-polling-memo-democrats-winning-shutdown-mesaging-war",
+  "https://www.yahoo.com/news/politics/articles/pentagon-prepares-pull-troops-europe-031853864.html",
+  "https://political.org/2026/12/07/hegseth-readies-memo-to-suspend-all-pentagon-support-for-ukraine-if-government-shuts-down/",
+  "https://www.shango.media/bbc-pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-us-government-shuts-down-12126214",
+  "https://www.yahoo.com/news/politics/articles/hegseth-readies-memo-suspend-ukraine-010339615.html",
+  "https://theworldsignal.com/article/hegseth-memo-halts-ukraine-aid-if-shutdown-hits",
+  "https://globaleye24.com/news/hegseth-memo-would-halt-ukraine-support-in-a-shutdown-4493",
+  "https://ctcnews.ca/2026/12/08/trump-threatens-ukraine-aid-cut-shutdown-standoff/",
+  "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/",
+  "https://gov.house/government-shutdown/",
+  "https://gov.house/budget-taxes/december-11-funding-deadline-shutdown/",
+  "https://tldrdailynews.com/news/top-news/politics/house-and-senate-republicans-clash-over-shutdown-deadline-q6wivimh0m",
+  "https://tldrdailynews.com/news/nation/politics/congress-races-to-avoid-government-shutdown-by-friday-deadline-amid-iran-war-and-farm-bill-disputes-vogzz27754",
+  "https://www.yoopya.com/news/us/congress-government-shutdown-deadline-december-11-2026",
+  "https://time.news/congress-runs-out-of-time-for-spending-deal-before-dec-11-deadline/",
+  "https://govtschemes.org/government-shutdown-2026-update/",
+  "https://allaboutlawyer.com/government-shutdown-december-12-2026/",
+  "http://www.jpost.com/international/article-917457",
+  "https://www.investing.com/news/economy-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says-5072313",
+  "https://www.inquisitr.com/hegseth-memo-ukraine-aid-shutdown-europe-troops/",
+  "https://www.rawstory.com/hegseth-ukraine-2678653829/",
+  "https://global1.news/senate-postpones-stopgap-vote-friday-deadline-four-days-away",
+  "https://www.hngn.com/articles/274070/20261207/iran-war-limits-emerge-price-shutdown-deal.htm"
+ ]
+}
