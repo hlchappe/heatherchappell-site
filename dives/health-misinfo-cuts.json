@@ -1,0 +1,223 @@
+{
+ "slug": "health-misinfo-cuts",
+ "date": "2026-12-08",
+ "title": "Federal Health Misinformation Defenses Dismantled Amid Rising Measles Harms",
+ "words": 3183,
+ "from": "THE HEALTH DEPARTMENT BUILT A SYSTEM TO FIGHT MISINFORMATION. THEN TRUMP DISMANTLED IT.",
+ "summary": [
+  {
+   "title": "Federal counter-misinformation capacity has been largely dismantled",
+   "points": [
+    "CDC misinformation team led by Christopher Voegeli was permanently dissolved after his March 2025 departure, per ProPublica.",
+    "Planned CDC raw milk campaign, with videos already shot, was cancelled in March 2025 'due to the sensitive nature of the topic.'",
+    "NIH staff were reportedly directed in March 2025 to list misinformation-related grants and contracts; HHS denies a banned-terms list.",
+    "CDC staff fell by 3,369 (over 26%) since January 2025, per HHS figures shared with Congress in April 2026."
+   ],
+   "plain": "The government used to have a team that looked for false health rumors and answered them. That team is gone, and the campaign to correct a dangerous myth about raw milk was canceled."
+  },
+  {
+   "title": "The motive is disputed: directive versus self-censorship",
+   "points": [
+    "Voegeli says a CDC official reviewed key-term lists line by line, flagging 'vaccines and raw milk,' and staff were told not to discuss topics raised by Trump, RFK Jr. and Oz.",
+    "An unnamed agency official told ProPublica career staff killed the campaign out of fear of retribution; no written order has been published.",
+    "Former NIH program director Wen-Ying Sylvia Chou called the behavior 'anticipatory compliance' and resigned in January 2026.",
+    "HHS spokesperson Emily Hilliard denies a banned-terms list; HHS did not answer questions about RFK Jr.'s role."
+   ],
+   "plain": "People inside the agencies say they were told to stay quiet, or chose to stay quiet to stay safe. The people in charge say no such order existed. No document settles it yet."
+  },
+  {
+   "title": "Measles and trust harms are real and rising, but causation is contested",
+   "points": [
+    "CDC counted 6,943 confirmed measles cases and 12 deaths as of Dec. 3, 2026; states report 15-17 deaths.",
+    "PAHO determined in November 2026 that the U.S. lost measles elimination status.",
+    "KFF (Feb 2026) found 47% trust CDC on vaccines, down 10+ points; de Beaumont (June 2026) found 50% trust CDC recommendations, down from 77%.",
+    "Measles outbreak costs estimated at about $83M for 2026 (Johns Hopkins); no source quantifies how much is attributable to cut misinformation work."
+   ],
+   "plain": "More children are getting measles, and fewer people trust the health agency. Experts think bad information plays a part, but nobody has measured exactly how much."
+  },
+  {
+   "title": "The legal line on government messaging remains untested",
+   "points": [
+    "Murthy v. Missouri (June 2024, 6-3) was decided on standing; the Court did not decide when government pressure becomes unconstitutional coercion.",
+    "Trump's Jan. 20, 2025 EO 14149 cites 'censorship' under the guise of combating misinformation as its basis for ending such work.",
+    "NRA v. Vullo (2024) reaffirmed limits on coercing private entities, but no post-2025 court has ruled on federal health messaging.",
+    "The Fifth Circuit noted that simply following up with platforms about moderation generally does not violate the First Amendment."
+   ],
+   "plain": "The law says the government can share information with companies but cannot bully them into censoring speech. Nobody has yet tested where the line falls for health messages."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "points": [
+    "Democrats take both chambers in January 2027 and have signaled oversight of Kennedy's vaccine policies and the NIH grant list.",
+    "Interstate Milk Freedom Act (Massie-Pingree, March 2026) and state raw milk bills show bipartisan movement; FDA could revoke the interstate sales ban.",
+    "Estimated economic exposure is large: GWU modeled $5.4B in state GDP losses from a proposed CDC cut, though modeled figures are not observed outcomes.",
+    "Options include restoring a narrow outbreak-linked communications function within CDC, requiring disclosure of grant cancellations, and having Congress set FY2027 appropriations language protecting the function."
+   ],
+   "plain": "Congress and the states can decide whether to rebuild health information work, ask for paperwork about what was cut, or leave it alone. Each choice has costs for children's health and government budgets."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "ProPublica's December 2026 reporting says CDC and NIH misinformation work was dissolved or frozen after the 2024 election. Measles is resurgent, with the U.S. having lost elimination status in November 2026."
+  },
+  {
+   "label": "How we got here",
+   "text": "The Biden-era effort followed the 2020 WHO 'infodemic' warning and a 2021 Surgeon General advisory calling misinformation an urgent threat. It drew litigation over government contacts with platforms, culminating in Murthy v. Missouri."
+  },
+  {
+   "label": "The politics",
+   "text": "The administration cites EO 14149 and frames prior programs as censorship; critics frame the cuts as abandoning public health. Trust in CDC has shifted with partisan control of HHS."
+  },
+  {
+   "label": "The people",
+   "text": "Christopher Voegeli wants a public account of the team's dismantling and is writing a book. Wen-Ying Sylvia Chou wants accountability for 'anticipatory compliance.' RFK Jr. and HHS spokesperson Emily Hilliard defend the changes and deny banned-term lists."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "Democrats assume House control in January 2027, creating the first realistic oversight window. Measles case counts and any FY2027 appropriations language are the next near-term markers."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Public trust in health agencies is splitting along partisan lines, and raw milk has become a symbol of individual choice versus government guidance. Public health groups say they have lost ground on the issue."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Federal counter-misinformation capacity has been largely dismantled",
+   "paragraphs": [
+    "The federal capacity to track and answer health misinformation was built mainly during COVID-19. At the CDC, a team led by Christopher Voegeli analyzed news coverage and social media for false claims, assigned risk levels to themes such as claims that vaccines harm children or cause miscarriages, and reported findings across agencies. The Biden administration's Insights Team, formed in 2021 after a 2020 WHO call to action against the \"infodemic,\" was part of a wider federal effort that paralleled programs in the UK, Austria and Germany. A CDC-supported group of health influencers had shot videos countering raw milk claims and was ready to launch when the 2024 election occurred.",
+    "What is confirmed is narrower than the headline suggests. ProPublica reports that Voegeli's team was permanently dissolved after he left the CDC in March 2025, and that the raw milk campaign was cancelled that same month \"due to the sensitive nature of the topic.\" At least two influencers posted their videos anyway, after scrubbing CDC references. The CDC has also lost 3,369 staff, more than 26 percent, since January 2025, according to HHS figures shared with Congress in April 2026. Staffing losses are not specific to misinformation work, so they show the wider capacity loss, not the team's fate.",
+    "Other claims rest on thinner ground. ProPublica reports that in March 2025 NIH staff were directed to list grants and contracts related to fighting misinformation or disinformation. HHS spokesperson Emily Hilliard denies that NIH had a list of banned terms. No list has been published, and the number of projects cancelled and their dollar value have not been confirmed. Whether the freeze reflected a written directive from political leaders or a decision by career staff is also unresolved. Voegeli describes line-by-line flagging of key terms, including \"vaccines and raw milk.\" An unnamed agency official told ProPublica that career staff killed the campaign out of fear of retribution. HHS did not answer questions about RFK Jr.'s role, and no written order is public.",
+    "The capacity that remains is unclear. The record does not show whether any CDC or NIH office has rebuilt a listening or rapid-response function since Voegeli's departure, or whether his team's work continues under other offices. Any answer on that point should be treated as provisional until the agencies are asked directly."
+   ],
+   "why": "the function is gone from the federal agencies that would normally monitor the threats now showing up in outbreak data, and no public record yet shows who decided to end it or whether it can be restored."
+  },
+  {
+   "title": "The motive is disputed: directive versus self-censorship",
+   "paragraphs": [
+    "Two accounts explain why the CDC and NIH misinformation work stopped, and neither has been confirmed on the record. The first is that leadership gave instructions. Christopher Voegeli, who led the CDC's Health Information Integrity Team until March 2025, told ProPublica that days after the November 2024 election CDC leaders told staff to strike references to issues raised by Trump, RFK Jr. and Oz on the campaign trail. He said a CDC official went through the key-term list line by line and flagged \"vaccines and raw milk\" for removal. His account is firsthand and specific, but it is one person's recollection of meetings, and it names no one who gave the order.",
+    "The second account is that career staff acted on their own. An unnamed agency official told ProPublica the raw milk campaign was killed out of fear of retribution. Wen-Ying Sylvia Chou, a former NIH program director who resigned in January 2026, described the behavior as \"anticipatory compliance,\" saying staff calculated that avoiding anything controversial might keep them safe from the incoming administration. This version fits a pattern in which officials pull back before being told to. Its weakness is that both sources are anonymous or former staff, and HHS did not answer ProPublica's questions about whether Secretary Kennedy's office played any role.",
+    "HHS spokesperson Emily Hilliard denies that NIH kept a banned-terms list and says HHS will share accurate health information. ProPublica reports that in March 2025 NIH staff were directed to list grants and contracts related to misinformation, a claim HHS disputes or does not address directly. The White House declined comment. The context matters: the administration's January 20, 2025 order on federal censorship supplied the political vocabulary for ending the work, which makes a directive more plausible to critics and a legitimate policy correction more plausible to supporters. The sequence of events alone does not settle which account is right.",
+    "The decisive evidence is not public. No written order to strike terms, cancel the team's work or stop the raw milk campaign has been published, and the NIH grant list, its count and its dollar value are not confirmed. Without those documents, the choice between directive and self-censorship rests on credibility, not proof. Any briefing should attribute each version to its source and state that the question remains open."
+   ],
+   "why": "whether the retreat was ordered or self-imposed determines whether the fix is a change in leadership direction or a restoration of institutional confidence, and the record that would tell us which one is not yet available."
+  },
+  {
+   "title": "Measles and trust harms are real and rising, but causation is contested",
+   "paragraphs": [
+    "Measles is the clearest outcome measure. The CDC counted 6,943 confirmed cases and 12 measles-associated deaths as of December 3, 2026, and the agency says those counts may change. States report at least 15 to 17 deaths. The gap is disputed: Health Secretary Robert F. Kennedy Jr. contested Pennsylvania's death announcements in August, and PolitiFact covered that dispute. The difference likely reflects how deaths are attributed and when they are reported, but the public record does not settle it. In November 2026, the Pan American Health Organization determined that the United States no longer holds measles elimination status, a decision KFF dates to November 17. The CDC's own health advisory of December 4 confirmed the status change.",
+    "Trust has moved in the same direction, and more sharply on partisan lines. A KFF survey fielded January 13 to 20, 2026, found 47 percent of adults trust the CDC \"a fair amount\" on vaccine information, down more than 10 points since early 2025. A de Beaumont Foundation and Harvard Chan School survey fielded March 19 to April 1, 2026, found 50 percent trust CDC recommendations, down from 77 percent in spring 2025. Democratic trust fell from 92 to 34 percent, while Republican trust rose from 63 to 67 percent. Both surveys show state health departments trusted more than the CDC. De Beaumont's Brian Castrucci reads the pattern as trust tracking the party in power; HHS, citing Kennedy, says schedule changes are rebuilding trust. Only the first reading fits the partisan split. The 77-to-half figure circulates in aggregator pages without a primary poll cited, so it should be checked against the de Beaumont release before it is used.",
+    "Costs are also uncertain. Johns Hopkins' cost tool, reported by CNBC on November 11, 2026, put 2026 outbreak costs near $83 million, yet the same university's tool page shows $87 million in public-health costs. A Pennsylvania estimate of $16 million in taxpayer costs plus $7 million in lost productivity came from outside economists, and the state health department has not issued its own figure. A 2026 PNAS model estimated a $244.2 million national burden from declining MMR coverage, and its authors say they likely understate it.",
+    "The causal question is the hard one. Counter-messaging cuts are plausible contributors to falling confidence and vaccine hesitancy, and the measles and trust trends are real. But no source reviewed quantifies how much of either trend traces to the dismantling of CDC and NIH misinformation work, as opposed to vaccine-policy changes, staff losses, funding cuts, or the broader erosion of trust that predates 2025. Any briefing claim that the retreat caused specific deaths would go beyond the evidence."
+   ],
+   "why": "the outcome trends are documented, but the attribution that would justify or reverse policy is not, and the decisive data are not yet public."
+  },
+  {
+   "title": "The legal line on government messaging remains untested",
+   "paragraphs": [
+    "The legal question at the center of this retreat has never been settled, and that matters for how much weight the administration's stated reasons can bear. Trump's January 20, 2025 order, EO 14149, \"Restoring Freedom of Speech and Ending Federal Censorship,\" says the federal government infringed on speech \"under the guise of combatting 'misinformation,' 'disinformation,' and 'malinformation'.\" That is the legal footing cited for ending such work. But the order describes a policy judgment about past conduct. It does not identify a court holding that the CDC's team, its key-term lists or its planned raw milk campaign were unconstitutional.",
+    "The closest precedent is Murthy v. Missouri, decided June 26, 2024, by a 6-3 vote with Justice Amy Coney Barrett writing for the majority. The Court ruled that the plaintiffs lacked standing and did not reach the merits. It never said when government pressure on platforms becomes unconstitutional coercion. Justice Alito's dissent, joined by Thomas and Gorsuch, said officials \"browbeat\" platforms and called the effort \"subtle and sophisticated.\" Scholars still divide over which reading is right. Reason's Thomas Hazlett read the ruling as a green light for jawboning to resume. Accountable Tech welcomed cooperation on public health emergencies. Neither reading is a holding that health information-sharing is illegal.",
+    "The Fifth Circuit's narrowing of the lower-court injunction points the same way. It found some coercion but removed most of the district court's restrictions, and it said that simply following up with social media companies about moderation generally does not violate the First Amendment. A federal health agency that shares its concerns about false claims with the public, or that funds public messaging, sits well inside that space. NRA v. Vullo (May 2024) reaffirmed that officials may not use threats to coerce private entities, but it concerned a regulator pressuring a private party, not agency-run public education. No court has yet ruled on federal health messaging after 2025, so the coercion line is untested for the conduct now at issue.",
+    "The practical upshot is that the dismantling rests on policy, not law. Murthy's logic actually cuts against a blanket ban: the Court found platforms often moderated on their own judgment, and the government may share information without crossing a constitutional line. Any shift away from this work was a choice, and officials who argue it was legally required will need to show a legal basis that the courts have not yet supplied."
+   ],
+   "why": "until a court or Congress tests the line, agencies can narrow public-health communication on the strength of a political order, with no judicial ruling to check the reasoning."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "paragraphs": [
+    "The most realistic lever is appropriations language. Congress sets CDC funding through annual bills, and Democrats take both chambers in January 2027, which gives them a clear vehicle for FY2027 riders that name the outbreak-linked communications and \"listening\" function and require notice before grant cancellations in that area. That is the narrowest option and the easiest to defend politically, because it does not revive the broader counter-misinformation apparatus that the executive order of January 20, 2025 targets. Oversight is the second lever.",
+    "Democrats have already signaled scrutiny of Kennedy's vaccine policies and of the NIH grant list, and a formal request for the March 2025 list would force HHS either to produce it or to explain why it does not exist. Neither lever works quickly. Appropriations run on the fiscal calendar, and oversight produces documents on the timetable of agencies that have so far declined to answer ProPublica's questions.",
+    "The executive branch has levers too, but they point in the opposite direction. The administration's stated basis is EO 14149 and its April 2025 fact sheet, which frame the earlier work as suppression of conservative viewpoints. Any attempt to rebuild a misinformation unit inside CDC would meet that framing directly, so a more durable path is to rebuild the function under a different name: rapid outbreak communication, guidance clarity, and state-partner coordination, which about 80 percent of CDC domestic funding already flows to. Whether that label holds depends on who runs it, and that is the variable no current source can settle.",
+    "On raw milk, the bipartisan terrain is less hostile to change than the health-messaging fight. The Massie-Pingree Interstate Milk Freedom Act (March 2026) would bar federal restriction of interstate raw milk movement, and more than three dozen state bills have been introduced in 18 states. FDA could revoke the interstate sales ban by rule, which would move faster than legislation but would invite the opposite criticism from public-health groups. Policymakers should expect that any raw milk decision will be read as a verdict on the cancelled campaign, whatever its intent.",
+    "The legal ground is firmer for policymakers who want to act than for those who want to stop action. Murthy v. Missouri was decided on standing, so it left the coercion line unsettled, and no post-2025 court has ruled on federal health messaging. The Fifth Circuit's point that ordinary follow-up with platforms generally does not violate the First Amendment cuts against treating a neutral information function as unlawful. The effects of any option are uncertain. Economic modeling from GWU, which projects $5.4 billion in state GDP losses from a proposed CDC cut, measures what was requested, not what happened. Trust figures have moved with partisan control of HHS, so a 2027 change in leadership could shift them faster than any program does."
+   ],
+   "why": "The options that work fastest are the ones Congress can attach to must-pass spending bills, and their value depends on whether the public record ever shows what was actually cancelled."
+  }
+ ],
+ "bottomLine": "The dismantling of CDC and NIH misinformation-tracking and counter-messaging work after November 2024 is a deliberate or self-imposed retreat from a public health function that many experts consider essential. Its real significance lies in the trust and outbreak-response consequences emerging as measles resurgence and falling confidence in CDC advice unfold. Whether the retreat was a directive or an act of anticipatory self-censorship remains unresolved on the public record.",
+ "watch": [
+  "House oversight hearings and document requests after January 3, 2027, on the NIH misinformation grant list and CDC directives.",
+  "FY2027 CDC appropriations language, including whether Congress protects misinformation or communications functions.",
+  "CDC measles case and death updates through early 2027, and whether PAHO's elimination finding triggers new federal action.",
+  "Release of Voegeli's book or any further on-record accounts that could confirm or refute the directive claim.",
+  "Court rulings on the layoff lawsuit, ACIP challenges and any suit testing post-2025 federal messaging conduct."
+ ],
+ "sources": [
+  "Bennet, Warnock, Colleagues Demand Secretary Kennedy Allow CDC Experts to Do Their Jobs Amid Global Health Emergencies - U.S. Senator Michael Bennet",
+  "Kennedy overhauls HHS staff ahead of 2026 elections",
+  "1 Curriculum Vitae for Christopher Voegeli, PhD, MPH Experience",
+  "Cdc",
+  "MPH: The CDC communicator",
+  "Measles Cases and Outbreaks",
+  "Can the U.S. regain its measles elimination status? Here's what to know",
+  "Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting",
+  "The U.S. loses measles elimination status after death count rises to 10 in 2026",
+  "U.S. Officially Loses Measles Elimination Status as Outbreaks Continue",
+  "Supreme Court rejects challenge to Biden administration's contacts with social media companies - CBS News",
+  "Murthy v. Missouri",
+  "Confronting Health Misinformation",
+  "Surgeon General Vivek Murthy issues advisory on dangers of health misinformation amid rise in covid-19 cases - The Washington Post",
+  "Surgeon general’s advisory calls for ‘whole-of-society effort’ to limit the spread of health misinformation",
+  "Vivek Murthy, US Surgeon General, warns of dangers of misinformation amid misleading vaccine claims",
+  "U.S. Surgeon General Vivek Murthy raised the alarm on Thursday over a growing wave of misinformation about COVID-19 and related vaccines.",
+  "Surgeon general urges social platforms to crack down on COVID misinformation",
+  "U.S. Surgeon General Issues Advisory During COVID-19 Vaccination Push Warning American Public About Threat of Health Misinformation",
+  "United States Champions Free Expression, Ceases Censorship Frameworks - United States Department of State",
+  "Protecting and Championing Free Speech at the State Department - United States Department of State",
+  "Supreme Court Rules in Murthy v. Missouri",
+  "High Court Murthy Case Accepts Social Media Companies’ Autonomy",
+  "Push for raw milk intensifies across the US, despite illness outbreaks and scientists’ warnings",
+  "No. 23-411 In the Supreme Court of the United States",
+  "23-411 Murthy v. Missouri (06/26/2024)",
+  "How Dr. Oz's appeal to get measles vaccine may differ from RFK Jr.'s messaging - ABC News",
+  "Center for Health Policy Research",
+  "New Research: Proposed CDC Budget Cuts Harm Public Health and State and Local Economies",
+  "Poll reveals plunging trust in CDC guidance but broad backing for childhood vaccines",
+  "Poll: Americans increasingly trust career scientists, not leaders, at CDC, NIH, and FDA",
+  "Trust in federal government drops when it comes to childhood vaccines, poll suggests",
+  "New Cost Estimate Tool to Aid U.S. Measles Outbreak Response",
+  "Assessment of Economic Burden of Concurrent Measles and Rubella Outbreaks, Romania, 2011–2012",
+  "Health Information Purges, Suppression, and Distortion",
+  "Trump orders government not to infringe on Americans' speech, calls for censorship investigation"
+ ],
+ "links": [
+  "https://www.propublica.org/article/health-misinformation-spread-cdc-hhs-trump",
+  "https://www.bennet.senate.gov/2026/05/26/bennet-warnock-colleagues-demand-secretary-kennedy-allow-cdc-experts-to-do-their-jobs-amid-global-health-emergencies/",
+  "https://www.axios.com/2026/02/13/kennedy-rfk-hhs-staff-cuts-2026-elections",
+  "https://www.asc.upenn.edu/sites/default/files/2025-04/Chris_Voegeli_CV_FINAL_040325.pdf",
+  "https://stacks.cdc.gov/view/cdc/123310/cdc_123310_DS1.pdf",
+  "https://www.kumc.edu/school-of-medicine/campuses/wichita/about/support-services/public-affairs/publications/embark-population-health/mph-the-cdc-communicator-x34313.html",
+  "https://www.cdc.gov/measles/data-research/index.html",
+  "https://www.pbs.org/newshour/health/can-the-u-s-regain-its-measles-elimination-status-heres-what-to-know",
+  "https://www.cdc.gov/han/php/notices/han00534.html",
+  "https://abcnews4.com/news/state/the-us-loses-measles-elimination-status-after-death-count-rises-to-10-in-2026-cdc-us-centers-for-disease-control-and-prevention",
+  "https://publichealth.jhu.edu/ivac/2026/us-officially-loses-measles-elimination-status",
+  "https://www.cbsnews.com/news/supreme-court-biden-social-media-censorship-case/",
+  "https://en.wikipedia.org/wiki/Murthy_v._Missouri",
+  "https://www.hhs.gov/sites/default/files/surgeon-general-misinformation-advisory.pdf",
+  "https://www.washingtonpost.com/politics/surgeon-general-vivek-murthy-issues-advisory-on-dangers-of-health-misinformation-amid-rise-in-covid-19-cases/2021/07/15/a3e6d5ae-e591-11eb-8aa5-5662858b696e_story.html",
+  "https://www.cip.uw.edu/2021/07/19/surgeon-general-murthy-advisory-health-misinformation/",
+  "https://www.cnn.com/2021/07/15/politics/surgeon-general-vaccine-misinformation-advisory",
+  "https://www.nbcnews.com/tech/tech-news/misinformation-serious-threat-public-health-surgeon-general-warns-rcna1428",
+  "https://www.axios.com/2021/07/15/coronavirus-misinformation-surgeon-general-murthy",
+  "https://www.hhs.gov/about/news/2021/07/15/us-surgeon-general-issues-advisory-during-covid-19-vaccination-push-warning-american.html",
+  "https://www.state.gov/releases/office-of-the-spokesperson/2025/09/united-states-champions-free-expression-ceases-censorship-frameworks",
+  "https://www.state.gov/protecting-and-championing-free-speech-at-the-state-department",
+  "https://www.lawfaremedia.org/article/supreme-court-rules-in-jawboning-case",
+  "https://news.bloomberglaw.com/us-law-week/high-court-murthy-case-accepts-social-media-companies-autonomy",
+  "https://www.cnn.com/2026/04/29/health/raw-milk-legislation-outbreak",
+  "https://www.supremecourt.gov/DocketPDF/23/23-411/294255/20231226143930837_Murthy%20v.%20Missouri%20--%20SCOTUS%20Amicus%20FINAL.pdf",
+  "https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf",
+  "https://abcnews.com/Health/dr-ozs-appeal-measles-vaccine-differ-rfk-jrs/story?id=129988461",
+  "https://accountablehealth.gwu.edu/sites/g/files/zaxdzs6441/files/2025-09/cdc_economic_impact_report_0.pdf",
+  "https://publichealth.gwu.edu/new-research-proposed-cdc-budget-cuts-harm-public-health-and-state-and-local-economies",
+  "https://www.cidrap.umn.edu/childhood-vaccines/poll-reveals-plunging-trust-cdc-guidance-broad-backing-childhood-vaccines",
+  "https://www.cidrap.umn.edu/public-health/poll-americans-increasingly-trust-career-scientists-not-leaders-cdc-nih-and-fda",
+  "https://www.cidrap.umn.edu/childhood-vaccines/trust-federal-government-drops-when-it-comes-childhood-vaccines-poll-suggests",
+  "https://publichealth.jhu.edu/ivac/2026/new-cost-estimate-tool-to-aid-us-measles-outbreak-response",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6537719/",
+  "https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=3361&context=faculty_publications",
+  "https://firstamendment.mtsu.edu/post/trump-orders-government-not-to-infringe-on-americans-speech-calls-for-censorship-investigation/"
+ ]
+}

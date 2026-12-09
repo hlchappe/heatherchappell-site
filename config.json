@@ -184,6 +184,38 @@
  },
  "deepDives": [
   {
+   "slug": "houthi-riyadh-tower",
+   "date": "2026-12-08",
+   "title": "Houthi Strike on Riyadh Tower Signals Escalating Saudi-Houthi War",
+   "words": 3174,
+   "topic": "World",
+   "url": "https://drive.google.com/file/d/1mpcHqUt9mYM1DouvSjjRXhHc3J9o1b0t/view",
+   "bottomLine": "The 9 December strike on Kingdom Centre Tower is less a single incident than the latest step in a tit-for-tat campaign that has moved from peripheral sites to central Riyadh in five weeks. Houthi strikes are explicitly conditioned on Saudi and coalition action against Sanaa, so the trajectory will be set by Riyadh's next move as much as by Houthi intent. For Washington, the risk is a drift toward direct involvement it has so far resisted, with direct consequences for Red Sea shipping, oil prices and Gulf partner confidence.",
+   "short": "Houthis hit Riyadh tower",
+   "blurb": "Strike on Kingdom Centre injures 13 as attacks near Riyadh's core.",
+   "points": [
+    "Fifth Riyadh tower incident in five weeks",
+    "Houthis tie each strike to Saudi action on Sanaa",
+    "Damage and weapon type still unconfirmed"
+   ]
+  },
+  {
+   "slug": "health-misinfo-cuts",
+   "date": "2026-12-08",
+   "title": "Federal Health Misinformation Defenses Dismantled Amid Rising Measles Harms",
+   "words": 3183,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1Dsdcg2SeLCc5cS9VpfH1VW4qBSv1ftQ1/view",
+   "bottomLine": "The dismantling of CDC and NIH misinformation-tracking and counter-messaging work after November 2024 is a deliberate or self-imposed retreat from a public health function that many experts consider essential. Its real significance lies in the trust and outbreak-response consequences emerging as measles resurgence and falling confidence in CDC advice unfold. Whether the retreat was a directive or an act of anticipatory self-censorship remains unresolved on the public record.",
+   "short": "CDC misinformation team gone",
+   "blurb": "Health misinformation work ended as measles cases climb.",
+   "points": [
+    "CDC misinformation team dissolved in March 2025",
+    "U.S. lost measles elimination status in Nov. 2026",
+    "No public order shows who ended the work"
+   ]
+  },
+  {
    "slug": "shutdown-ukraine-aid",
    "date": "2026-12-08",
    "title": "Shutdown Brinkmanship Threatens Ukraine Aid and European Force Posture",
