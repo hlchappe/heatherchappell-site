@@ -1,0 +1,216 @@
+{
+ "slug": "iran-industrial-cyberattacks",
+ "date": "2026-12-09",
+ "title": "Iran-Linked Industrial Cyberattacks: Attribution Gap and Infrastructure Exposure",
+ "words": 3245,
+ "from": "UK SAYS IRAN HIGHLY LIKELY BEHIND CYBERATTACK ON INDUSTRIAL DEVICES",
+ "bottomLine": "The UK has publicly attributed a July 2026 industrial cyberattack to Iranian state actors, while Washington has not formally named anyone for the summer water-sector campaign despite strong indicators pointing to Iran. The core issue is not whether Iranian-linked actors are probing US industrial control systems, which is well documented, but whether the US will close the gap between technical evidence and public attribution in time to shape deterrence, and whether weak, low-sophistication exposures in water and energy systems will keep producing real-world disruption.",
+ "summary": [
+  {
+   "title": "The UK has attributed; the US has not",
+   "points": [
+    "UK Security Minister Dan Jarvis said on 9 Dec 2026 that Iranian state actors 'highly likely' carried out a July attack disrupting a UK company.",
+    "Jarvis did not name the company, devices, or Iranian unit; no technical attribution document has been published.",
+    "Washington has not publicly accused any group or country of the summer water-sector attacks, though officials reportedly consider Iran likely."
+   ],
+   "plain": "Britain has said out loud who it thinks did a hacking attack. The United States has not said that about its own water attacks yet, even though many experts think Iran is responsible."
+  },
+  {
+   "title": "Scale of the summer campaign is contested",
+   "points": [
+    "Dragos reports more than 2,000 PLCs at over 100 utilities in multiple states, with a second wave using TURNTAG malware against roughly 300 CompactLogix controllers.",
+    "CISA and the FBI/EPA alert cite at least seven states reporting water-utility incidents from 27 July, while other counts reach 12 states.",
+    "Dragos's figures are vendor counts and have not been independently verified; controller and facility totals differ across sources."
+   ],
+   "plain": "Different reports disagree about how many water systems were hacked and how big the attack was. Officials and private researchers are not yet giving the same numbers."
+  },
+  {
+   "title": "Low-sophistication exposure drives the threat",
+   "points": [
+    "Advisory AA26-097A (April 2026, updated July 22 and 23) says Iranian-affiliated actors have disrupted PLCs since at least March 2026.",
+    "The 2023 CyberAv3ngers campaign succeeded largely through default or missing passwords on internet-exposed Unitronics devices.",
+    "CISA urges owners to remove publicly exposed PLCs from the internet as soon as possible."
+   ],
+   "plain": "The attackers often get in through easy doors, like default passwords and devices left open to the internet. Fixing those basics would block much of the damage."
+  },
+  {
+   "title": "US federal capacity and legal authority are weakening",
+   "points": [
+    "Congress cut CISA's budget by $135 million this year, and reporting says DHS cyber specialists were reduced and state cybersecurity grant funding was not renewed.",
+    "EPA's authority to mandate water cybersecurity was blocked after a 2023 memo was withdrawn under state lawsuits.",
+    "CISA 2015 information-sharing liability protections expire 11 December 2026 unless extended."
+   ],
+   "plain": "The government is cutting back the people and legal tools that help protect water systems, just as the threat is growing."
+  },
+  {
+   "title": "Implications for US interests and realistic policy options",
+   "points": [
+    "Formal US attribution, likely via a joint advisory or indictment, is the main lever for deterrence, but no date is scheduled.",
+    "Sanctions and Rewards for Justice tools already exist against IRGC cyber officials (Feb 2024 OFAC action); new designations are plausible.",
+    "Near-term priorities: remove exposed PLCs, enforce baseline standards, secure the CISA 2015 extension, and coordinate attribution with the UK and Five Eyes partners."
+   ],
+   "plain": "The US has tools to respond, like naming the attackers, placing sanctions, and making utilities secure their systems. Using them quickly and together with allies would send a clearer message."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "Dragos has named a new actor, STRUVITE, linked to July disruptions at more than 100 US utilities, and the UK has tied an unrelated July industrial attack to Iran. Neither the UK nor Washington has published technical evidence that resolves whether these are the same operators."
+  },
+  {
+   "label": "How we got here",
+   "text": "Iranian-linked activity against US water and industrial systems dates to at least 2013 and escalated with the 2023 CyberAv3ngers campaign, which led to Treasury sanctions on six IRGC cyber officials in February 2024. Similar tactics were used against Israeli targets in 2020 and 2023."
+  },
+  {
+   "label": "The politics",
+   "text": "The administration has not attributed the summer attacks publicly, and reporting suggests a reluctance to contradict the president's remarks, which reportedly downplayed Iran's role. Congress is split between a Democratic water-security bill and a GOP standards approach, both stalled."
+  },
+  {
+   "label": "The people",
+   "text": "Dan Jarvis wants to show UK resolve and deterrence through graded public attribution. Dragos seeks to position itself as a threat-intelligence authority. Congressional sponsors Schiff and Klobuchar and Rep. Crawford want binding water-cyber standards, while Iran's government denies involvement."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The UK announcement landed alongside its National Cyber Action Plan and an espionage charge against Siavash Rastinifard, with a court date on 18 December. CISA 2015 protections expire 11 December, and a Dragos briefing is set for 16 December, while the US-Iran conflict continues."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Water is a highly trusted public service, so disruptions and boil-water notices can erode public confidence quickly even when physical harm is limited. Public opinion data on water cybersecurity is not yet available."
+  }
+ ],
+ "sections": [
+  {
+   "title": "The UK has attributed; the US has not",
+   "paragraphs": [
+    "On 9 December 2026, Security Minister Dan Jarvis told the launch of the National Cyber Action Plan that Iranian state actors \"highly likely\" carried out an offensive cyber attack in July that disrupted a UK company. The wording is graded. \"Highly likely\" is the UK's standard for a probable judgment short of certainty, and Jarvis stopped there. He did not name the company, the devices, or the Iranian unit responsible, and no technical attribution document has been published. The UK government has not confirmed that the July disruption is the same event as a Telegraph-reported four-day outage at a small gas-fired generator, which Iran-linked APT Iran denied.",
+    "Washington's position is the opposite on the question that matters most. The April 7 joint advisory AA26-097A, issued by CISA, the FBI, NSA, EPA and partners, already assessed that \"a group of Iranian-affiliated APT actors\" was conducting disruptive activity against US infrastructure. But for the summer water wave, the government has not publicly accused any group or country. Officials have reportedly told Nextgov and TechCrunch that US intelligence considers Iran likely but has \"fallen short of concrete attribution.\" The Washington Post reported in August that intelligence agencies were \"confident\" the IRGC was responsible; that report rests on anonymous sources and the government has not confirmed it.",
+    "Three explanations are in circulation. The first is evidentiary: the chain from an IRGC-linked persona to the July activity is contested, and Dragos says STRUVITE shows only \"technical overlap\" with CyberAv3ngers and no clear link. The second is political: one source said there may be reluctance to attribute in a way that contradicts the president's public remarks, and Trump has blamed states, not Iran, for the Minnesota hacks. That is secondhand and I did not retrieve his own statement. The third is capacity and process, since cuts at CISA and the lack of a formal attribution decision have slowed a product that would normally follow a joint advisory.",
+    "A formal US attribution would require a government-owned technical record tying the July activity to a named Iranian entity, cleared for release, probably through a joint advisory with UK and Five Eyes partners or a Justice Department indictment. It would convert a set of anonymous assessments into a public record, enable sanctions and Rewards for Justice offers against named individuals, and make the policy response to the water sector concrete. Without it, the UK's graded judgment remains the most explicit allied statement on the record."
+   ],
+   "why": "the UK has put a name on the threat in public and the US has not, and each week without a US statement leaves utilities, regulators and Tehran to act on an attribution the government itself has not yet made."
+  },
+  {
+   "title": "Scale of the summer campaign is contested",
+   "paragraphs": [
+    "The size of the summer campaign depends on who is counting, and the figures differ by an order of magnitude. Dragos, the private security firm that first disclosed the activity, says two waves in late July reached more than 2,000 programmable logic controllers (PLCs) at more than 100 utilities across several US states. Its second wave, which used the TURNTAG malware, reportedly altered configuration values on about 300 Rockwell CompactLogix controllers. These are vendor counts. Dragos has not published a dataset that outside researchers can check, and no government agency has confirmed them.",
+    "The government floor is lower and more specific. The April 2026 joint advisory AA26-097A, updated on July 22 and publicized on July 23, documents Iranian-affiliated disruption of PLCs since at least March 2026. A July 30 FBI and EPA alert, reference PSA I-073026-PSA, said water and wastewater utilities in at least seven states had reported incidents since July 27. Reporting elsewhere cites at least 12 states, and TechCrunch and NYT figures of \"at least 100\" facilities in July are not reconciled with the federal count. The confirmed floor, then, is seven states and a set of documented incidents, not the 100-plus figure that circulates in headlines. The most serious confirmed physical effects are one Georgia utility that lost water pressure and issued a boil-water warning, and one plant taken fully offline. CSIS judged that no reports showed degraded water quality.",
+    "Aggregator and secondary sites repeat the Dragos and wire numbers without adding evidence. One September piece claiming 100 utilities could not be traced to a primary source, and vendor cost estimates of $500,000 to $5 million per incident come from a blog that itself says loss is unconfirmed. Such figures should not appear in any US or allied document as established fact.",
+    "The discrepancies matter for policy in three ways. A 2,000-device, 100-utility campaign argues for emergency federal spending and mandates; a seven-state, mostly low-impact campaign argues for targeted enforcement and exposure reduction. Attribution also depends on scale: a campaign that is broad but shallow fits the opportunistic, low-sophistication pattern Iran has shown since 2023, while a larger footprint would strain claims that these are isolated operations. Finally, if officials cite inflated numbers and the counts are later revised down, Washington risks losing credibility just as it needs public support for attribution and new rules."
+   ],
+   "why": "Policymakers should publish only the verified floor and label vendor figures as vendor figures, because an overstated count would undermine the case for both attribution and regulation when it is most needed."
+  },
+  {
+   "title": "Low-sophistication exposure drives the threat",
+   "paragraphs": [
+    "The attacks that have hit US water and industrial systems this year have relied far more on access than on skill. CISA's advisory AA26-097A, first issued on 7 April 2026 and updated on 22 July, says Iranian-affiliated actors have been disrupting PLCs across multiple critical infrastructure sectors since at least March 2026. The method has been to log into devices that are reachable from the internet and change their settings. Dragos, which named the actor STRUVITE on 9 December, describes the activity in similar terms. Its own framing, that disrupting industrial equipment at scale \"now depends on exposure, not skill,\" is a vendor opinion, but the pattern behind it is documented across the record.",
+    "The 2023 CyberAv3ngers campaign makes the point clearly. Its operators reached Unitronics Vision PLCs by authenticating with default or no passwords, which is how the Aliquippa, Pennsylvania, defacement happened in November 2023. Mandiant's John Hultquist has argued the group routinely exaggerates shallow intrusions, and CSIS has noted that most impacts have been minor and that operators often did not understand the processes they touched. The one serious consequence in the 2026 wave, a Georgia pump station that lost pressure and prompted a boil-water warning, followed the same logic: exposed equipment, no meaningful authentication, and little resilience when something went wrong.",
+    "That is why hardening priorities should start with exposure, not with exotic defences. CISA's instruction to owners to pull publicly exposed PLCs off the internet \"as soon as possible\" addresses the root condition directly, and it costs little compared with monitoring or detection. Default credentials, unnecessary remote access and missing segmentation are the basic faults the advisories keep returning to. Manufacturers carry a share of this. The 2023 advisory states that it is ultimately the device maker's responsibility to ship products that are secure by design and by default. Where vendors ship equipment that is reachable and easy to take over, the burden of exposure falls on small utilities that lack the staff to fix it.",
+    "The political and budget context makes the problem harder to close. Congress cut CISA's budget by $135 million this year, and reporting says DHS has reduced cyber specialists and that state cybersecurity grant funding was not renewed. Small municipal operators, who run much of the affected water infrastructure, say they cannot afford the time, money or expertise to keep systems updated. Slate's Tatyana Bolton argues that budget cuts are not the main cause and that the real gap is the absence of baseline sector standards. Her view and the funding critique are both plausible, and the two are linked: without an enforceable floor, hygiene depends on local capacity that is unevenly distributed."
+   ],
+   "why": "if the threat rests on exposed, poorly secured controllers rather than advanced capability, the cheapest and fastest gains come from removing those exposures, and the policy question becomes who is required to do it."
+  },
+  {
+   "title": "US federal capacity and legal authority are weakening",
+   "paragraphs": [
+    "Whether capacity cuts cause the vulnerability is hard to prove, and the strongest evidence points elsewhere. Slate's Tatyana Bolton, of the OT Cybersecurity Coalition, downplays budget cuts as the root problem and points instead to the absence of baseline sector standards. The attacks that matter most exploited default or missing passwords on internet-exposed controllers, a hygiene failure that predates any recent cut. Congress trimmed CISA's budget by $135 million this year, far less than the $495 million the administration sought, but reporting also says DHS has reduced cyber specialists and has not sought to renew state cybersecurity grant funding. Those choices matter most for smaller utilities that depend on federal help to find and fix exposed devices.",
+    "The legal gap is more direct. EPA is the federal regulator for water-sector risk, yet it cannot easily mandate cybersecurity. In 2023 it had to withdraw a memorandum after several states sued, and an Eighth Circuit injunction brought by the Iowa, Arkansas and Missouri attorneys general later blocked a related EPA measure, which the agency then withdrew. Any federal mandate will therefore face the same state challenge unless Congress writes the authority into statute. That is the core argument for the legislation, and it is why the choice of vehicle matters as much as the substance.",
+    "Two bills compete. The Water Cyber Shield Act, introduced in the Senate by Schiff and Klobuchar in August 2026, would expand EPA's assessment authority, let it set enforceable baseline standards, and provide $300 million in funding. A House version followed on December 4, led by Democrats including Rep. Doris Matsui. Slate's read is that it is unlikely to pass as a standalone bill and may move only through appropriations. The Republican alternative, Rep. Rick Crawford's H.R. 7922 and H.R. 2594, would create an EPA-certified standards body rather than direct enforcement. It has been stalled in committee since April 2025, though AWWA backs its approach. A bipartisan Deluzio–Finstad bill, which doubles certain grant funding, sits between the two camps and may have the easiest path.",
+    "The appropriations route is therefore the realistic vehicle, and the calendar is tight. The House continuing resolution, introduced December 8 by Cole and DeLauro, would fund government through March 19, 2027. It is also reported to extend the CISA 2015 information-sharing protections, which otherwise expire December 11, 2026. A White House memo of December 8 directs regulators to encourage voluntary sharing as a fallback, but voluntary sharing is weaker than statutory liability protection, and some practitioners remain uncertain about the legal position during earlier lapses. Midterm politics, with a Congress that has already cut CISA, makes new standalone mandates harder to pass before the next cycle."
+   ],
+   "why": "unless the CISA 2015 extension and a funded baseline-standards authority are secured in the year-end package, the federal government will go into 2027 with weaker information-sharing protection and no clear legal power to make water utilities fix the exposures that the summer campaign exploited."
+  },
+  {
+   "title": "Implications for US interests and realistic policy options",
+   "paragraphs": [
+    "The most immediate choice is when and how to attribute. Washington can keep its current posture, in which officials privately regard Iran as the likely actor but publicly name no one, or it can move toward a joint advisory with the UK and other Five Eyes partners. Silence has costs. It leaves utilities without a clear threat owner, lets the president's public remarks, which reportedly blamed the states and doubted Iran was responsible, shape the official record, and invites the reading that Iran can act without consequence. A formal attribution, most likely in a joint advisory or an indictment, would be the strongest deterrence tool available, but none is scheduled, and an indictment could take far longer than a joint advisory. The cleanest path is an advisory that states a graded judgment, as London did, and reserves names for when evidence supports them.",
+    "Sanctions and reward offers are the second lever. Treasury sanctioned six IRGC Cyber-Electronic Command officials in February 2024 and the State Department has offered up to $10 million, so the tools and the precedent already exist. New designations are plausible and carry relatively low cost, but sanctions on individuals rarely stop a campaign that relies on cheap, exposed devices. They work best as a signal bundled with attribution and with the UK's stated willingness to act \"covertly and overtly.\" Infrastructure hardening is slower but addresses the actual weakness. The 2023 and 2026 campaigns both succeeded largely through default or missing passwords and internet-exposed controllers, so mandatory removal of exposed PLCs and baseline authentication standards would do more than any single strike. The obstacle is legal: EPA's earlier attempt to mandate water cybersecurity was withdrawn after state lawsuits, and the competing bills, the Schiff-Klobuchar Water Cyber Shield Act and Rep. Crawford's standards-body approach, are unlikely to pass soon. Appropriations is the realistic vehicle.",
+    "Information sharing is the most time-sensitive item. The CISA 2015 liability protections lapse on 11 December 2026 unless extended, and the House continuing resolution would carry an extension to March 2027. Losing those protections would chill exactly the voluntary reporting that surfaced this campaign, so an extension should be treated as the first priority, with a White House memo encouraging voluntary sharing as a fallback. Capacity concerns sit underneath all of this: budget cuts and reduced specialist staffing make it harder to deliver the free assessments that smaller utilities depend on.",
+    "For the next three to six months, I would sequence the work as follows. First, secure the CISA 2015 extension before the 11 December lapse. Second, press utilities to remove exposed PLCs and enforce default-password changes now, since that is the cheapest near-term reduction in risk. Third, coordinate with London on a shared attribution statement, using graded language, so that the UK and US do not appear to diverge. Fourth, prepare sanctions or indictments as a follow-on, timed to evidence rather than politics. Fifth, use the appropriations cycle to attach baseline standards, which is more likely to succeed than standalone legislation."
+   ],
+   "why": "the technical record already points toward Iran, and the gap between that evidence and an official US judgment is what lets low-cost intrusions into water and power systems continue to produce real disruption."
+  }
+ ],
+ "watch": [
+  "16 Dec 2026: Dragos advisory briefing on STRUVITE and TURNTAG, possibly with new indicators.",
+  "11 Dec 2026: CISA 2015 liability protections expire unless the House CR or another vehicle extends them.",
+  "18 Dec 2026: Siavash Rastinifard court date, relevant to the UK-Iran diplomatic track.",
+  "Any US formal attribution, joint Five Eyes advisory, or DOJ indictment naming Iranian units.",
+  "Possible UK sanctions or measures tied to the July attack, which Jarvis hinted at without specifying."
+ ],
+ "sources": [
+  "Hacks on water facilities more widespread than previously thought, new research finds : NPR",
+  "Mapping Iranian Cyberattacks on U.S. Water Systems",
+  "A brief timeline of Iranian cyberattacks on U.S. companies, political figures, water systems and more - CBS News",
+  "Triton (malware)",
+  "Sandworm (hacker group)",
+  "IRGC-Affiliated Cyber Actors Exploit PLCs in Multiple Sectors, Including US Water and Wastewater Systems Facilities",
+  "Iranian-Affiliated Cyber Actors Exploit Programmable Logic ...",
+  "CISA and Partners Release Joint Advisory on IRGC-Affiliated Cyber Actors Exploiting PLCs",
+  "Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure",
+  "The Iranian Cyber Threat to U.S. Critical Infrastructure",
+  "U.S. investigating if Iran was behind cyberattack on water systems in 7 states, including Minnesota and Michigan - CBS News",
+  "Deluzio, Finstad Reintroduce ‘Water Authority Cybersecurity Protection Act’ Following Recent Hacks on Water Systems Across America",
+  "The Cybersecurity Information Sharing Act of 2015: Expiring Provisions",
+  "Privacy and Civil Liberties Final Guidelines: Cybersecurity Information Sharing Act of 2015 - November 2026",
+  "federal government",
+  "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+  "Iranian state actors likely behind July cyberattack disrupting UK company, security minister says - ABC News",
+  "Cyberattacks on the U.S. water sector are exposing vulnerabilities during Iran war : NPR",
+  "US and FBI/Pentagon warn of Iran-linked cyberattacks targeting US water and critical infrastructure",
+  "Former NSA chief warns Iranian hackers are \"hitting hard\" with AI",
+  "Iran 'highly likely' to be behind global cyber attack on industrial devices, UK says",
+  "UK security minister says Iran 'highly likely' behind global cyberattack in July",
+  "UK says Iran 'highly likely' ran July's cyberattack on industrial devices",
+  "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company",
+  "UK Security Minister Says Iran 'Highly Likely' Behind a Cyberattack in July",
+  "UK Says Iran 'Highly Likely' Behind July Cyberattack on Industrial Devices",
+  "Iran ‘highly likely’ behind cyberattack on U.K. company: Britain security minister",
+  "Arab News",
+  "Water Utility Hackers Hit Devices Worldwide; UK Points to Iran",
+  "Dragos Identifies Turntag, Simple and Likely AI-Assisted Malware Used on 300+ Controllers in July Water Utility Attacks — wpnews",
+  "July Water Hacks Hit Thousands of Industrial Devices in More Than Two Dozen Countries, Dragos Says",
+  "Turntag Reveals the New Weakness in Industrial Cybersecurity - Artiverse",
+  "Dragos Ties TURNTAG Malware to Undisclosed Second Wave of Attacks on Industrial Devices",
+  "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded — wpnews",
+  "UK £2.5B Offensive Cyber + Turntag Malware: AI-Coded?",
+  "Turntag: Python PLC-manipulation malware (built on Pylogic) used by Iran-linked 'Struvite' in July 2026 attacks on US water utilities; assessed by Dragos as simple and likely LLM-assisted"
+ ],
+ "links": [
+  "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+  "https://www.csis.org/analysis/mapping-iranian-cyberattacks-us-water-systems",
+  "https://www.cbsnews.com/news/iranian-cyberattacks-timeline-u-s-companies-water-systems-minnesota-hacked/",
+  "https://en.wikipedia.org/wiki/Triton_(malware)",
+  "https://en.wikipedia.org/wiki/Sandworm_(hacker_group)",
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-335a",
+  "https://www.cisa.gov/sites/default/files/2026-04/AA26-097A-Iranian-Affiliated-Cyber-Actors-Exploit-Programmable-Logic-Controllers-Across-US-Critical-Infrastructure_508c.pdf",
+  "https://www.cisa.gov/news-events/alerts/2023/12/01/cisa-and-partners-release-joint-advisory-irgc-affiliated-cyber-actors-exploiting-plcs",
+  "https://www.cisa.gov/sites/default/files/2026-07/aa26-097a-iranian-affiliated-cyber-actors-exploit-programmable-logic-controllers-across-us-critical-infrastructure_508c.pdf",
+  "https://www.csis.org/analysis/iranian-cyber-threat-us-critical-infrastructure",
+  "https://www.cbsnews.com/news/us-investigating-iran-cyberattack-minnesota-water-systems/",
+  "https://deluzio.house.gov/media/press-releases/deluzio-finstad-reintroduce-water-authority-cybersecurity-protection-act",
+  "https://www.congress.gov/crs-product/IF12959",
+  "https://www.cisa.gov/sites/default/files/2026-11/CISA-2015-pcl-final-guidelines-periodic-review-november-2026-508.pdf",
+  "https://www.congress.gov/crs_external_products/IF/HTML/IF12959.html",
+  "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says",
+  "https://abcnews.com/International/iranian-state-actors-july-cyberattack-disrupting-uk-company/story?id=138783542",
+  "https://www.npr.org/2026/08/12/nx-s1-5927437/cyberattack-water-iran-war",
+  "https://intelrift.com/en/intel/iran-cyber-water-systems-us-warning",
+  "https://www.axios.com/2026/12/02/irans-hackers-are-building-out-an-ai-arsenal",
+  "https://www.thenationalnews.com/news/uk/2026/12/09/iran-highly-likely-behind-global-cyber-attack-on-industrial-devices-uk-claims/",
+  "https://www.iranintl.com/en/202612096613",
+  "https://mlq.ai/news/uk-says-iran-highly-likely-ran-julys-cyberattack-on-industrial-devices/",
+  "https://www.local10.com/business/2026/12/09/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company/",
+  "https://www.usnews.com/news/world/articles/2026-12-09/uk-security-minister-says-iran-highly-likely-behind-a-cyberattack-in-july",
+  "https://thedefensepost.com/2026/12/09/uk-iran-cyberattack/",
+  "https://www.ctvnews.ca/world/article/iran-highly-likely-behind-cyberattack-on-uk-company-britain-security-minister/",
+  "https://www.arabnews.com/world/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company-3015829",
+  "https://www.hngn.com/articles/274094/20261209/water-utility-hackers-hit-devices-worldwide-uk-points-iran.htm",
+  "https://wpnews.pro/news/dragos-identifies-turntag-simple-and-likely-ai-assisted-malware-used-on-300-in",
+  "https://unbiasedheadlines.com/article/july-water-hacks-hit-thousands-of-industrial-devices-in-more-than-two-dozen",
+  "https://www.artiverse.ca/turntag-reveals-the-new-weakness-in-industrial-cybersecurity/",
+  "https://www.brinztech.com/breach-alerts/brinztech-alert-dragos-ties-turntag-malware-to-undisclosed-second-wave-of-attacks-on-industrial-devices",
+  "https://wpnews.pro/news/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-ai",
+  "https://explainx.ai/blog/uk-2-5-billion-offensive-cyber-iran-turntag-water-malware-likely-ai-coded-dragos-december-2026",
+  "https://intel.threadlinqs.com/threat/TL-2026-7799"
+ ]
+}

@@ -184,6 +184,38 @@
  },
  "deepDives": [
   {
+   "slug": "aba-accreditation-loss",
+   "date": "2026-12-09",
+   "title": "ABA Loses Federal Law School Accreditation Power: Briefing",
+   "words": 3085,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1JvQf8GD4lLeTcBtDQC3oxKXVjdx63Kma/view",
+   "bottomLine": "The Education Department's December 9, 2026 termination of federal recognition for the ABA Council is less a routine accreditation decision than a test of whether federal leverage can reshape professional licensing gatekeeping. The stated grounds are governance independence and the timing of a DEI standard repeal, but the ABA disputes both, the advisory panel deadlocked, and the decision now turns on an appeal to Secretary McMahon. Its real stakes are legal-profession pipelines, state bar rules, and veterans' education benefits, most of which remain unresolved.",
+   "short": "ABA loses accreditor role",
+   "blurb": "Education Dept. ends ABA's law-school role; appeal now pending.",
+   "points": [
+    "Kent cites 26 instances of noncompliance",
+    "Appeal to McMahon stays the termination",
+    "4,500+ veterans' GI Bill benefits at risk"
+   ]
+  },
+  {
+   "slug": "iran-industrial-cyberattacks",
+   "date": "2026-12-09",
+   "title": "Iran-Linked Industrial Cyberattacks: Attribution Gap and Infrastructure Exposure",
+   "words": 3245,
+   "topic": "Cybersecurity",
+   "url": "https://drive.google.com/file/d/1YIhb3YaQP7xncUy19Efu6ETYjHKWDZn7/view",
+   "bottomLine": "The UK has publicly attributed a July 2026 industrial cyberattack to Iranian state actors, while Washington has not formally named anyone for the summer water-sector campaign despite strong indicators pointing to Iran. The core issue is not whether Iranian-linked actors are probing US industrial control systems, which is well documented, but whether the US will close the gap between technical evidence and public attribution in time to shape deterrence, and whether weak, low-sophistication exposures in water and energy systems will keep producing real-world disruption.",
+   "short": "Iran tied to industrial hacks",
+   "blurb": "UK blames Iran for a July hack; US still silent on water attacks.",
+   "points": [
+    "UK says Iran 'highly likely' behind July attack",
+    "Default passwords let attackers into PLCs",
+    "CISA 2015 protections expire 11 December"
+   ]
+  },
+  {
    "slug": "houthi-riyadh-tower",
    "date": "2026-12-08",
    "title": "Houthi Strike on Riyadh Tower Signals Escalating Saudi-Houthi War",

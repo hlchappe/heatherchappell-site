@@ -1,0 +1,284 @@
+{
+ "slug": "aba-accreditation-loss",
+ "date": "2026-12-09",
+ "title": "ABA Loses Federal Law School Accreditation Power: Briefing",
+ "words": 3085,
+ "from": "TRUMP ADMINISTRATION STRIPS AMERICAN BAR ASSOCIATION’S ABILITY TO ACCREDIT LAW SCHOOLS",
+ "bottomLine": "The Education Department's December 9, 2026 termination of federal recognition for the ABA Council is less a routine accreditation decision than a test of whether federal leverage can reshape professional licensing gatekeeping. The stated grounds are governance independence and the timing of a DEI standard repeal, but the ABA disputes both, the advisory panel deadlocked, and the decision now turns on an appeal to Secretary McMahon. Its real stakes are legal-profession pipelines, state bar rules, and veterans' education benefits, most of which remain unresolved.",
+ "summary": [
+  {
+   "title": "Federal recognition is terminated, but not yet final",
+   "points": [
+    "Under Secretary Nicholas Kent terminated Council recognition 'effective immediately' on December 9, 2026, citing 26 instances of noncompliance.",
+    "The Council has 10 business days to give notice and 30 days to file an appeal to Secretary McMahon.",
+    "An appeal stays the decision; a court would need to order a pause if the Council goes that route.",
+    "No appeal timeline has been published by the Secretary."
+   ],
+   "plain": "The ABA lost its official stamp from the government, but it can still ask a higher boss to reverse the decision. While that appeal is pending, the stamp is paused rather than gone."
+  },
+  {
+   "title": "The independence finding is the contested legal core",
+   "points": [
+    "Kent cites lack of separation between the Council and the ABA's Section of Legal Education, under the 1992 HEA rule and 34 CFR 602.14(b).",
+    "The ABA says federal rules require only that they operate separately and independently, and the Council says it complies.",
+    "Kent also cited slow repeal of diversity Standard 206; the Council voted to repeal it in September 2026, which the Department says was too late.",
+    "Staff recommended denial in a July 30, 2026 report; NACIQI deadlocked in September and made no recommendation."
+   ],
+   "plain": "The government says the ABA's law-school arm is not separate enough from the rest of the ABA, and that it moved too slowly on a rule it disliked. The ABA says it is separate enough and moved in time."
+  },
+  {
+   "title": "Bar admission and legal-market effects are the real exposure",
+   "points": [
+    "Most states tie bar eligibility to ABA-approved degrees; Ohio's rule references federal recognition, a specific pressure point.",
+    "Texas (January 2026) and Florida (January 15, 2026) already moved away from ABA-only reliance.",
+    "Mid-to-large firms account for nearly 30% of entry-level legal jobs and overwhelmingly prefer ABA-accredited graduates (NALP).",
+    "Applications to ABA-accredited schools rose 8% in the 2026 cycle, so enrollment is not the immediate risk."
+   ],
+   "plain": "Being approved by the ABA is like a passport stamp that many states and big law firms require. If the stamp becomes less trusted, schools and graduates may need other ways to prove they are ready to practice."
+  },
+  {
+   "title": "Veterans' benefits and small schools carry the sharpest unanswered risk",
+   "points": [
+    "The Department says GI Bill benefits are unaffected and defers to the VA, which has not responded publicly.",
+    "Lawmakers Blumenthal and Takano cite more than 4,500 veterans at risk; former FBI agent Asha Rangappa warned it will hurt veterans.",
+    "Freestanding schools that rely solely on ABA recognition have 18 months (about June 2028) to find another accreditor.",
+    "Reported counts of affected freestanding schools range from about half a dozen to just over a dozen, and no list has been published."
+   ],
+   "plain": "Schools that have no other official stamp get 18 months to find a new one. Veterans who use GI Bill money could be affected if their school loses its approval, and nobody has yet confirmed whether they would be."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "points": [
+    "The case tests whether federal recognition can be used to shape professional licensing gatekeeping, a precedent with reach beyond law.",
+    "Realistic paths: McMahon affirms, reverses, or stays the decision pending a Council restructuring; a court challenge follows an adverse ruling.",
+    "A negotiated fix, such as a restructured Council independence arrangement, is possible but has not been signaled.",
+    "Officials should press for a published timeline, the full text of the 26 findings, and a VA position on GI Bill eligibility before deciding."
+   ],
+   "plain": "This is about who gets to decide whether a law school is good enough, and whether the government should be able to use its approval power to push schools and states in certain directions. Officials need facts, a timeline, and a plan for students and veterans before the fight is over."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "On December 9, 2026, Under Secretary Kent ended federal recognition of the ABA Council, citing lack of independence and slow repeal of a DEI standard. The Council says it has no legal basis to be denied and is appealing to Secretary McMahon."
+  },
+  {
+   "label": "How we got here",
+   "text": "The ABA has been recognized as the federal law-school accreditor since 1952, during the G.I. Bill era. A 1992 law required recognized accreditors to be separate from related trade associations, and a 1995 DOJ antitrust suit ended with a consent decree expiring in 2006."
+  },
+  {
+   "label": "The politics",
+   "text": "The April 2025 executive order directed the Education Secretary to assess suspending or terminating ABA recognition, and critics call the decision political retribution tied to ABA litigation. The Department and conservative supporters frame it as ending a monopoly on gatekeeping."
+  },
+  {
+   "label": "The people",
+   "text": "Kent is the decision-maker and says the decision is his alone. Assistant Secretary David Barker has framed accreditation as a cartel that needs competition. Carla Pratt and Barbara Howard lead the ABA's opposition, while Blumenthal and Takano speak for veterans and Democrats."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The termination came after a July 2026 staff denial recommendation and a September NACIQI deadlock. The appeal notice is due around December 23, 2026, and the 18-month transition for freestanding schools would end around June 2028."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "The debate pits 'merit and competition' against 'diversity and independence' framings. Coverage polarizes along partisan lines, and there is no reliable national poll on the decision."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Federal recognition is terminated, but not yet final",
+   "paragraphs": [
+    "On December 9, 2026, Under Secretary of Education Nicholas Kent ended the Department's recognition of the ABA Council \"effective immediately,\" citing 26 instances of noncompliance. The letter was addressed to Jennifer Rosato Perea, the Council's managing director, and the Department posted it online. Kent wrote that the decision \"is mine alone and is based solely on the record before me.\" The termination is therefore a federal action with immediate formal effect, but its practical reach is still being settled.",
+    "The appeal mechanics come from 34 CFR 602.37, as summarized in secondary sources. The Council must give notice within 10 business days and file its appeal within 30 days, with the appeal going to Secretary Linda McMahon. Filing an appeal stays the decision, so the termination does not take practical effect while McMahon considers it. Only a court order could lift that stay if the Council sought one before she ruled. The Department has published no timeline for her review, and the ABA Council's chair, Carla Pratt, has said there is \"no legal basis to deny recognition\" and that the Council will appeal.",
+    "That procedural design makes the real outcome depend on two decision points, neither yet taken. The first is McMahon's ruling, which will set the standard she applies to the independence and timeliness findings. The second, if she affirms, is whether a court will be asked to intervene. Judicial review of recognition decisions has historically been deferential, but this record is unusually thin: the Department's staff recommended denial in a July 30 report, while the advisory panel, NACIQI, split evenly in September and offered no recommendation. The Department's case therefore rests on the Secretary's own judgment rather than on a consensus endorsement.",
+    "The politics around the decision make the procedure more consequential than usual. Assistant Secretary David Barker has said accreditors inject political preferences where there is no competition, and critics, including Democratic lawmakers, call the move political retribution. The Department rejects that framing and locates its case in governance. Those competing narratives will shape how a reviewing body reads the record, which is why the appeal, not the letter itself, will determine how the matter is understood."
+   ],
+   "why": "the termination is only as final as McMahon's ruling and any court challenge that follows, so the Council's appeal decision and the Secretary's timetable are the first things to watch."
+  },
+  {
+   "title": "The independence finding is the contested legal core",
+   "paragraphs": [
+    "The independence finding is the hinge of the case, and how strictly \"separate and independent\" is read will largely decide whether the termination holds. Congress added the requirement in 1992, amending the Higher Education Act so that a Department-recognized accreditor must be separate from its related trade association. The Department's implementing rule followed in 1994 (34 C.F.R. 602.14). Under that framework, the Department found the ABA out of compliance in 1997, and the ABA responded by making the Council the final decision-maker. Under Secretary Nicholas Kent now invokes the same test, arguing that the Council still lacks separation from the ABA's Section of Legal Education and that its governance is not independent enough to satisfy 34 C.F.R. 602.14(b). His letter treats that failure as sufficient on its own.",
+    "The ABA's answer is that the statute asks only that the accreditor operate separately and independently, not that it be structurally detached. ABA President Barbara Howard said federal rules require that the bodies operate separately, and the Council says it \"is confident it complies with the Higher Education Act.\" The gap between a structural reading and an operational one is where the appeal will be fought. A narrow reading favors the Council; a strict reading favors the Department. Reporting on which specific governance facts Kent relied on, such as council elections, control of Section funds, or House of Delegates review of standards, comes from secondary outlets and has not been checked against the letter itself.",
+    "The process weakens the appearance of a neutral record. Career staff's final report of July 30, 2026 recommended denial, but the National Advisory Committee on Institutional Quality and Integrity, the bipartisan panel that normally advises on recognition, split in September and made no recommendation. Kent therefore acted without the advisory consensus that usually accompanies a decision of this weight. The Department says the decision rests solely on the record, and Kent has said it is \"mine alone.\" Critics read the missing recommendation as evidence that the outcome was pre-set, while Kent's defenders see the deadlock as irrelevant to a question of statutory compliance.",
+    "The timing sharpens the dispute. Kent also cited slow repeal of diversity Standard 206, which the Council voted to repeal in September 2026, after the Department had already moved against it. The Council points to that repeal as proof of responsiveness; the Department treats it as too late. Whether the independence charge is a legal finding or a vehicle for a contested policy objective will shape how a reviewing body, and any court, approaches the record."
+   ],
+   "why": "the outcome will set how strictly federal law can be applied to accreditors that are affiliated with professional associations, a standard with consequences well beyond the ABA."
+  },
+  {
+   "title": "Bar admission and legal-market effects are the real exposure",
+   "paragraphs": [
+    "The near-term danger from the December 9 termination is to bar admission rules and hiring norms, not to enrollment. Applications to ABA-accredited schools rose 8% in the 2026 cycle, and LSAC data show applications for fall 2027 up 12.4% as of November 23. Students are not fleeing law school. The question is whether the credential they earn still opens the doors it has opened for decades.",
+    "That credential matters most in bar admission. Most states tie eligibility to an ABA-approved degree, and Ohio's rule explicitly references federal recognition, which makes Ohio a specific pressure point. Texas and Florida had already moved away from ABA-only reliance, Florida in January 2026 with an effective date of October 1, 2026, and Alabama, Tennessee and Ohio have proposals or reviews in progress. Texas Chief Justice-elect Maggie Ellis, a Democrat, has said she wants to revisit the Texas move, which suggests the question is not settled along party lines. Whether state supreme courts drop or keep ABA references will shape the outcome more than the Department's letter will. No court guidance has yet been issued on how \"federally recognized\" language should apply after this decision.",
+    "Hiring norms are the second channel. NALP reports that mid-to-large firms account for nearly 30% of entry-level legal jobs and that they \"overwhelmingly prefer or require\" ABA-accredited graduates. Chemerinsky of Berkeley Law said the decision \"is going to cause chaos in terms of bar admissions and standards for law schools.\" Critics of the ABA, including Cato's Walter Olson, have long described accreditation as a cartel that keeps costs high, and Texas Supreme Court Justice Chandler has said there is little evidence that ABA accreditation produces better outcomes. The empirical debate remains unresolved. ABA-aligned authors cite a 2024 bar passage rate of 67% for graduates of approved schools, roughly three times the rate for non-approved schools, while critics argue the gap reflects incoming LSAT scores, financial support and study time rather than accreditation itself."
+   ],
+   "why": "the decision's practical reach will be set less by federal recognition than by whether state bars and large employers keep treating the ABA's approval as a shorthand for competence."
+  },
+  {
+   "title": "Veterans' benefits and small schools carry the sharpest unanswered risk",
+   "paragraphs": [
+    "The Department of Education says the termination will not cost any veteran his or her GI Bill benefits. That claim is the most consequential thing in the decision and the least verified. The Department has deferred the mechanism to the Department of Veterans Affairs, and the VA has not issued a public statement. Veterans' advocates are not reassured. Veterans Education Success's Barmak Nassirian called the assurance \"false reassurance,\" and Sens. Richard Blumenthal (D-Conn.) and Rep. Mark Takano (D-Calif.) wrote to Secretary McMahon and VA Secretary Doug Collins warning that more than 4,500 veterans' benefits are at risk. Former FBI agent Asha Rangappa said the move \"is going to hurt veterans.\" The Council's own position is that the decision would in fact block some veterans, since the Council argues it is currently the only accreditor that meets the statutory test for law school GI Bill eligibility. Until the VA answers in writing, officials should treat the Department's reassurance as a claim, not a finding.",
+    "The small-school transition is the second open question. Schools that rely solely on ABA Council recognition have 18 months, roughly until June 2028, to secure another accreditor. Most law schools are not in that position, because they hold separate institutional accreditation from a university. The number that are is not settled: AP cites about half a dozen stand-alone schools, other outlets say just over a dozen, and no list of affected institutions has been published. Those schools would have to find a new programmatic accreditor, and no alternative national accreditor has been identified or has applied for recognition. Without a candidate, the 18-month clock runs against a process that does not yet exist.",
+    "The timing adds pressure. The decision landed while the appeal window is still open, and an appeal stays the termination until Secretary McMahon rules. The Department has not published a timeline for that ruling, so schools, students and veterans cannot plan around a date. The politics cut across the usual lines. Supporters, including former DOJ chief of staff Chad Mizelle, describe the decision as breaking a monopoly. Critics, including Berkeley Law Dean Erwin Chemerinsky, predict chaos in bar admissions and school standards. Both camps frame the question around the ABA, but the people most exposed are the students and veterans who enrolled expecting the current rules to hold."
+   ],
+   "why": "If the Department's GI Bill assurance proves wrong, the first people to pay for a dispute over accreditor independence will be veterans and students at small schools, not the ABA."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "paragraphs": [
+    "The larger question here is precedent and process, not only the ABA. The Department's theory, stated bluntly by Assistant Secretary David Barker, is that accreditors \"feel free to inject their own political preferences\" when there is no competition, and he has described the system as \"like a cartel.\" If federal recognition can be withdrawn on independence and timeliness grounds, it becomes a lever over any professional accreditor. The ABA's critics, including the FTC's December 2025 letters calling it a \"monopoly,\" see that as overdue. Its defenders, including Berkeley's Erwin Chemerinsky, warn of chaos. Both sides are reading the same record for a precedent they want, which is why the process around the decision matters as much as its result.",
+    "Policymakers have four realistic options. The first is to wait. The Council has 10 business days to give notice and 30 days to file, and the appeal stays the decision, so the Secretary's ruling is the real next event. No timeline has been published, and waiting preserves the status quo while the record is tested. The second is to seek a negotiated restructuring. The Council has said it complies, but Carla Pratt's \"no legal basis\" language does not rule out a settlement on governance, and an arrangement that satisfies the independence finding would take the sharpest edge off the dispute. No such signal has come from the Department. The third is to prepare transition and veterans' guidance now, whatever the appeal produces. The Department says GI Bill benefits are unaffected and defers to the VA, which has not responded publicly, and freestanding schools have until roughly June 2028 to find another recognized accreditor. Clear guidance on both would reduce the exposure that Blumenthal and Takano have flagged for more than 4,500 veterans. The fourth is to engage state supreme courts and bar authorities directly, since bar admission is a state matter. Ohio's rule references federal recognition, Texas and Florida have already moved away from ABA-only reliance, and Tennessee, Alabama and Iowa are reviewing. Decisions there, not in Washington, will determine whether the termination changes who can practice law.",
+    "The historical and political context cuts in both directions. The ABA has been the national gatekeeper since 1952, and Congress's 1992 independence rule has been applied to it since the 1990s, which gives the Department a legal footing that is not new. But the Department's own staff recommended denial, the advisory panel split and made no recommendation, and the sequence of executive pressure from EO 14279 in April 2025 onward gives critics a retaliation argument the Department rejects. Those optics will shape how courts and states read the outcome."
+   ],
+   "why": "the decision will be read as a template for federal control over professional licensing, and the answers to the appeal, the veterans' question, and state bar rules will determine whether that template holds."
+  }
+ ],
+ "watch": [
+  "Whether the Council files its notice of intent by about December 23, 2026",
+  "Whether Secretary McMahon sets an appeal timeline or stays the decision",
+  "Whether any court challenge to the termination is filed, and whether a stay is sought",
+  "State supreme court actions on ABA references, especially Ohio, Tennessee, Iowa and Alabama",
+  "VA guidance on GI Bill eligibility and any list of affected freestanding schools"
+ ],
+ "people": [
+  {
+   "name": "Erwin Chemerinsky",
+   "role": "DEAN AND JESSE H. CHOPER DISTINGUISHED PROFESSOR OF LAW, UC BERKELEY SCHOOL OF LAW",
+   "lede": "As Berkeley Law's dean, he is the most prominent academic voice warning that the Education Department's termination of the ABA Council's federal recognition will cause chaos in bar admissions and law school standards. He wants the federal action reversed or at least its disruption contained, and he has argued the ABA's accreditation standards should rest on professional rather than political grounds.",
+   "blocks": [
+    {
+     "heading": "Who they are",
+     "text": "Chemerinsky is a constitutional law scholar who has led Berkeley Law since July 1, 2017, after founding UC Irvine's law school as its first dean. He is the author of many books and hundreds of law review articles, and writes regular columns for the ABA Journal, the Sacramento Bee and the Daily Journal. He has argued cases before the U.S. Supreme Court and is a longtime voice on constitutional law, civil rights and accreditation."
+    },
+    {
+     "heading": "Personality and style",
+     "text": "Public statements show a combative, outspoken style. He calls arguments he opposes 'frivolous' and says courts have found things unlawful when he believes they are, as in his November 2026 remarks that the arguments against Governor Newsom's commutations were frivolous. Critics, including the Justice Department in a September 2026 findings letter, have accused him of admitting in a recorded interview to 'unstated affirmative action' in faculty hiring and of advising schools on how to present race-conscious practices; Berkeley Law and Chemerinsky have not been adjudicated on those claims in the public record reviewed here, and the Justice Department's letter is an agency position. He has also said in an earlier episode that he would defend the right to speak in principle while condemning a student bylaw, which shows a preference for drawing distinctions in public."
+    },
+    {
+     "heading": "Career highlights",
+     "items": [
+      "1980-1983: Assistant professor at DePaul University College of Law.",
+      "1983-2004: Professor at the University of Southern California Law School, including Sydney M. Irmas Professor of Public Interest Law.",
+      "2004-2008: Alston and Bird Professor of Law and Political Science at Duke University School of Law.",
+      "2008-2017: Founding dean of the UC Irvine School of Law.",
+      "2017: Became 13th dean of UC Berkeley School of Law, succeeding interim dean Melissa Murray.",
+      "2021-2022: President of the Association of American Law Schools."
+     ]
+    },
+    {
+     "heading": "Current involvements",
+     "items": [
+      "Dean of UC Berkeley School of Law, with his tenure extended through June 30, 2029, according to an April 2026 law school announcement.",
+      "Serves on the ABA Council's Special Advisory Committee on Accreditation, according to a biography the ABA-linked material lists.",
+      "Leads the response from legal education to the Education Department's December 9, 2026 termination of the ABA Council's federal recognition, saying it 'is going to cause chaos in terms of bar admissions and standards for law schools.'",
+      "Counsel for plaintiffs in litigation over canceled federal research grants; the Supreme Court declined in November 2026 to hear the administration's appeal.",
+      "Columnist for the ABA Journal, Sacramento Bee and Daily Journal, and a commentator on pending Supreme Court cases, including a December 9, 2026 argument on third-country deportations."
+     ]
+    },
+    {
+     "heading": "Big wins",
+     "items": [
+      "Named the most influential person in legal education in the United States by National Jurist magazine in 2017.",
+      "Elected a fellow of the American Academy of Arts and Sciences in 2016.",
+      "Supreme Court declined in November 2026 to revive the administration's cuts to research grants, a ruling Chemerinsky said he was 'obviously delighted' by, as counsel for the plaintiffs.",
+      "Extended as Berkeley Law dean through June 2029, with alumni, faculty and friends pledging support for stability."
+     ]
+    },
+    {
+     "heading": "Controversies",
+     "items": [
+      "The U.S. Justice Department's September 2026 findings letter on Title VI accuses Berkeley Law of using race in admissions and cites Chemerinsky's recorded remarks; the school and Chemerinsky have not been found in violation in any final adjudication in the public record reviewed here.",
+      "In 2023, more than 200 Berkeley Law alumni asked him to act against a Wall Street Journal op-ed by a colleague; he said the op-ed was protected speech but that the op-ed did not speak for the school.",
+      "A student group, Law Students for Justice in Palestine, is suing the University of California over its denial of recognition, a dispute in which Chemerinsky had earlier criticized the club's speaker bylaw.",
+      "Critics of the ABA accreditation decision, including Democrats and some commentators, frame the federal action as political retribution; Chemerinsky has himself warned of chaos in bar admissions."
+     ]
+    },
+    {
+     "heading": "Who they align with",
+     "items": [
+      "Allies: the ABA Council's leadership, including chair Carla Pratt, which is appealing the termination to Education Secretary Linda McMahon; the ABA's opposition more broadly.",
+      "Allied legal and academic voices: fellow contributors to accreditation debates and the Association of American Law Schools, which he led in 2021-2022.",
+      "Allied on constitutional litigation: plaintiffs in the canceled federal research grant cases and advocates for the Newsom commutation plan.",
+      "Factions opposed to him: the Trump administration, including Under Secretary Nicholas Kent, who issued the ABA termination, and Assistant Secretary David Barker, who has framed accreditation as a cartel that needs competition (rival).",
+      "Rivals and critics: the U.S. Justice Department, which issued the September 2026 Title VI findings against Berkeley Law (rival), and conservative commentators who backed the ABA termination, including former DOJ chief of staff Chad Mizelle (rival)."
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Trump administration revokes American Bar Association’s role accrediting law schools",
+  "U.S. Department of Education Terminates the Council of the Section of Legal Education and Admissions to the Bar of the American Bar Association as a Federally Recognized",
+  "How to Break the American Bar Association’s Accreditation Monopoly",
+  "Accreditation Information Produced By United States Law Schools To The American Bar Association Should Be Made Available To The Public From Both Law and Policy Perspectives",
+  "Justice Department Asks Court to Hold American Bar Association in Civil Contempt - ABA Acknowledges Consent Decree Violations and Agrees to Pay $185,000",
+  "#06-390: 06-23-06 Justice Department Asks Court to Hold American Bar Association in Civil Contempt",
+  "Education Dept. strips American Bar Association’s ability to oversee law schools - The Washington Post",
+  "The 10 Texas Law Schools Face Uncertainty as the State Seeks Comments on the Continued Viability of ABA Accreditation",
+  "ABA Accreditation Protects Law Students, Leaves Politics Aside",
+  "Florida Supreme Court Abandons Requirement of ABA-Accredited J.D. for Its Bar Membership",
+  "Florida, Ohio Consider Dropping ABA After Texas Cuts Ties (2)",
+  "Trump administration revokes US bar association's role accrediting law schools in escalating feud",
+  "Trump administration strips American Bar Association’s ability to accredit law schools",
+  "American Bar Association stripped of federal law school accreditor status",
+  "Trump administration strips American Bar Association's authority to accredit law schools",
+  "Trump administration revokes American Bar Association's accreditation power",
+  "American Bar Association stripped of ability to accredit law schools - AOL",
+  "Education Department Cuts Off ABA As Federal Law School Accreditor After 26 Violations",
+  "ABA Stripped of Law School Accreditation Authority",
+  "Education Department revokes American Bar Association’s ability to accredit law schools",
+  "ABA Accreditation: Education Department Ends ABA's 74-Year Role as Law School Accreditor",
+  "ABA Stripped of Law School Accreditor Role: What Changes",
+  "Education Department Ends the American Bar Association's Run as Law School Accreditor: Nearly 200 Schools Get 18 Months to Find a New One",
+  "ABA Council Loses Federal Recognition as Law School Accreditor After 26 Compliance Failures - Lynnwood Times",
+  "ABA accreditation: what the December 9 decision changes for law students, federal aid and bar admission",
+  "Department of Education Terminates Recognition of ABA Council as Accreditor • TaxProf Blog",
+  "ABA Legal Ed council votes to loosen faculty, course requirements in accreditation standards",
+  "Education Department ends the ABA's federal role as law school accreditor",
+  "Trump Administration Revokes ABA Law School Accreditor Status",
+  "Education Department Ends ABA's Federal Recognition as Law School Accreditor, ABA Says It Will Appeal",
+  "U.S. ends ABA’s 74-year role accrediting law schools",
+  "ABA Loses Its Federal Seal. What It Means for Law Students and the Bar",
+  "US Education Department Terminates ABA Council's Federal Recognition as Law School Accreditor - Santa Monica Observer",
+  "Education Department takes first step to strip ABA of accreditation authority",
+  "The Threat to ABA Accreditation of Legal Education and Its Impact on Licensing of Lawyers - New York State Bar Association",
+  "Why All the Controversy Over ABA Accreditation of Law Schools?"
+ ],
+ "links": [
+  "https://www.nbcnews.com/politics/trump-administration/education-department-american-bar-association-law-school-accreditor-rcna613837",
+  "https://www.ed.gov/about/news/press-release/us-department-of-education-terminates-council-of-section-of-legal-education-and-admissions-bar-of-american-bar-association-federally-recognized",
+  "https://www.heritage.org/conservatism/report/how-break-the-american-bar-associations-accreditation-monopoly",
+  "https://lawecommons.luc.edu/cgi/viewcontent.cgi?article=2084&context=lclr",
+  "https://www.justice.gov/archive/atr/public/press_releases/2006/216804.htm",
+  "https://www.justice.gov/archive/opa/pr/2006/June/06_at_390.html",
+  "https://www.washingtonpost.com/education/2026/12/09/education-dept-strips-american-bar-associations-ability-oversee-law-schools/",
+  "https://law.uh.edu/news/summer2025/ABA.asp",
+  "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/aba-accreditation-protects-law-students-leaves-politics-aside",
+  "https://lawreview.law.miami.edu/florida-supreme-court-abandons-requirement-of-aba-accredited-j-d-for-its-bar-membership/",
+  "https://news.bloomberglaw.com/litigation/florida-ohio-consider-dropping-aba-after-texas-cuts-ties",
+  "https://www.yahoo.com/news/politics/articles/american-bar-association-stripped-ability-213535107.html",
+  "https://www.seattletimes.com/nation-world/nation-politics/trump-administration-strips-american-bar-associations-ability-to-accredit-law-schools/",
+  "https://www.yahoo.com/news/politics/articles/american-bar-association-stripped-federal-020055082.html",
+  "https://www.bozemandailychronicle.com/wire/national/trump-administration-strips-american-bar-associations-authority-to-accredit-law-schools/article_d7bd0052-9fac-5927-95c3-f13280c17b61.html",
+  "https://www.courthousenews.com/trump-administration-revokes-american-bar-associations-accreditation-power/",
+  "https://www.aol.com/articles/american-bar-association-stripped-ability-213249000.html",
+  "https://thecollegeinvestor.com/94007/education-department-terminates-aba-council-accreditor/",
+  "https://www.law.com/2026/12/09/aba-stripped-of-law-school-accreditation-authority/",
+  "https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/",
+  "https://legaldesire.com/aba-law-school-accreditation-education-department/",
+  "https://www.momentslog.com/issue/news/aba-law-school-accreditation-revoked-what-it-means",
+  "https://gsmglobalnews.com/article/d20261209-abaaccred1.html",
+  "https://lynnwoodtimes.com/2026/12/09/aba-council/",
+  "https://kohenavocats.com/en/aba-accreditation-december-9-decision-law-students-federal-aid-bar-admission/",
+  "https://taxprofblog.aals.org/2026/12/09/department-of-education-terminates-recognition-of-aba-council-as-accreditor/",
+  "https://www.abajournal.com/web/article/legal-ed-council-votes-to-loosen-faculty-course-requirements-in-accreditation-standards",
+  "https://mlq.ai/news/education-department-ends-the-abas-federal-role-as-law-school-accreditor/",
+  "https://ctcnews.ca/2026/12/09/american-bar-association-trump-administration-revokes-aba-law-school/",
+  "https://unbiasedheadlines.com/article/education-department-ends-abas-federal-recognition-as-law-school-accreditor-aba",
+  "https://www.staradvertiser.com/2026/12/09/breaking-news/u-s-ends-abas-74-year-role-accrediting-law-schools/",
+  "https://thisnewsroom.com/aba-law-school-accreditation-education-department/",
+  "https://www.smobserved.com/story/2026/12/11/news/us-education-department-terminates-aba-councils-federal-recognition-as-law-school-accreditor/10264.html",
+  "https://www.highereddive.com/news/education-department-takes-first-step-to-strip-aba-of-accreditation-authori/828656/",
+  "https://nysba.org/the-threat-to-aba-accreditation-of-legal-education-and-its-impact-on-licensing-of-lawyers/",
+  "https://bradwendel.substack.com/p/why-all-the-controversy-over-aba"
+ ]
+}
