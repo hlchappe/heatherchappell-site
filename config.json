@@ -184,6 +184,38 @@
  },
  "deepDives": [
   {
+   "slug": "cia-ai-intel-sharing",
+   "date": "2026-12-10",
+   "title": "CIA's Classified AI Intelligence Sharing: Unconfirmed, Unexplained, Consequential",
+   "words": 3259,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1b8IljD26kCRJyxtoBz-ASx-K3g-yvOlI/view",
+   "bottomLine": "The core story is that the CIA has reportedly begun sharing classified economic intelligence on China's AI sector with leading U.S. AI developers, through a unit no official has acknowledged, in tension with a 2022 executive order barring collection of foreign commercial secrets for U.S. firms' advantage. The central facts rest on one newspaper's anonymous sources; the recipients, classification level, legal authority and congressional role are all unconfirmed. Whatever the eventual details, the episode exposes a policy vacuum that matters to U.S. competitiveness, intelligence legitimacy and relations with Beijing.",
+   "short": "CIA briefs AI labs on China",
+   "blurb": "CIA reportedly shares China AI intel with US labs, despite a 2022 ban.",
+   "points": [
+    "Rests on one paper's anonymous sources",
+    "EO 14086 calls this 'not a legitimate objective'",
+    "Beijing voices 'serious concern', no countermeasures"
+   ]
+  },
+  {
+   "slug": "usda-palantir-roots",
+   "date": "2026-12-10",
+   "title": "USDA's Palantir ROOTS: Employee Tracking Under Thin Oversight",
+   "words": 3237,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1iIxDxH_0lowTGjbXzyOqPtxDCTCPdlr6/view",
+   "bottomLine": "ROOTS is a sole-source employee location-tracking system built on Palantir's platform, launched with little public disclosure and no on-record defense from USDA or Palantir. Its core facts rest on a single outlet's reporting, so the real story is the gap between USDA's stated 'does not collect personal information' posture and the location logs its own email describes. That gap, combined with a broader $300M Palantir relationship and the absence of a published Privacy Act notice, makes this a governance and data-control question that Congress, the courts and the IG have yet to test.",
+   "short": "USDA tracks staff via Palantir",
+   "blurb": "USDA's Palantir tool logs 13,000 workers' locations; no privacy notice.",
+   "points": [
+    "Location tracking of 13,000 staff began Dec. 7",
+    "Sole-source award; dollar figures don't add up",
+    "No Privacy Act notice found for ROOTS"
+   ]
+  },
+  {
    "slug": "aba-accreditation-loss",
    "date": "2026-12-09",
    "title": "ABA Loses Federal Law School Accreditation Power: Briefing",

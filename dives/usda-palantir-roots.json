@@ -1,0 +1,221 @@
+{
+ "slug": "usda-palantir-roots",
+ "date": "2026-12-10",
+ "title": "USDA's Palantir ROOTS: Employee Tracking Under Thin Oversight",
+ "words": 3237,
+ "from": "USDA DEPLOYS PALANTIR ROOTS PROGRAM",
+ "bottomLine": "ROOTS is a sole-source employee location-tracking system built on Palantir's platform, launched with little public disclosure and no on-record defense from USDA or Palantir. Its core facts rest on a single outlet's reporting, so the real story is the gap between USDA's stated 'does not collect personal information' posture and the location logs its own email describes. That gap, combined with a broader $300M Palantir relationship and the absence of a published Privacy Act notice, makes this a governance and data-control question that Congress, the courts and the IG have yet to test.",
+ "summary": [
+  {
+   "title": "Location tracking of 13,000 employees is now live",
+   "points": [
+    "ROOTS went live in November 2026; location tracking of about 13,000 Farm Production and Conservation staff began Monday, December 7.",
+    "USDA's November email says the platform gives 'the department (and the White House)' detailed employee location information.",
+    "USDA's spokesperson says reporting duty-station location is 'common practice' and that the agency 'does not collect personal information.'",
+    "That denial is contested: location logs tied to named employees are personal data, and USDA has not explained storage or access."
+   ],
+   "plain": "The government now knows where about 13,000 workers are during the day, using a computer system. The agency says it is normal and that it does not collect personal information, but it has not said exactly what is recorded or who can see it."
+  },
+  {
+   "title": "Sole-source award bypassed competition on thin public justification",
+   "points": [
+    "Contract language asks Palantir to 'design, configure, deploy and manage' a return-to-office tracking tool.",
+    "The sole-source rationale cites 'unacceptable delays and significant duplication' from choosing any other firm.",
+    "Reported spending is about $9M obligated against a $13M project cap, inside a blanket agreement of up to $300M.",
+    "Dollar figures are internally inconsistent across outlets; the contract number and the primary justification document remain unverified."
+   ],
+   "plain": "USDA picked Palantir without asking other companies to bid, saying anyone else would be too slow. The price figures reported so far do not all add up, and the official paperwork has not been checked."
+  },
+  {
+   "title": "Privacy Act compliance is the central unresolved legal question",
+   "points": [
+    "No Privacy Act System of Records Notice or Privacy Impact Assessment has been found for ROOTS.",
+    "The Privacy Act of 1974 restricts how agencies collect and consolidate personal records; EPIC argues the 1988 matching amendments bar broad centralized consolidation.",
+    "USDA's SNAP data demands were previously suspended over Privacy Act disclosure failures, a direct precedent.",
+    "No court has ruled on ROOTS; a federal-employee location system is the likeliest target for a challenge."
+   ],
+   "plain": "The main law meant to protect people's personal records requires the government to publish a notice describing any new system that keeps them. Nobody has found one for this system, which is a serious question."
+  },
+  {
+   "title": "Palantir's data-scope denials conflict with its expanding federal footprint",
+   "points": [
+    "Palantir says it is 'not building a master database' and is 'neither conducting nor enabling mass surveillance of American citizens' (June 2025).",
+    "Palantir's SVP Lauren Penneys says the USDA work has no surveillance component, but FedScoop's account covers the BPA, not ROOTS tracking.",
+    "Palantir's Q2 2026 revenue was $1.9B, up 93%, creating strong commercial incentive to win large federal deals.",
+    "Wyden and Ocasio-Cortez said Palantir's 2025 response gave no real answers; ROOTS adds an employee-tracking function the denials do not address."
+   ],
+   "plain": "The company says it does not build secret databases of people. But its government work keeps growing, and the denials were not specific enough to cover a system like this one."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "points": [
+    "The key near-term decision point is the FY2027 option exercise after October 1, 2026, plus any new spending disclosures.",
+    "Realistic levers: congressional letters demanding the justification and SORN, an IG review of the sole-source award, and labor grievances.",
+    "If VA and SSA adopt similar systems, ROOTS becomes a governmentwide pattern rather than a USDA one-off.",
+    "Policymakers should require a published Privacy Act notice, a privacy impact assessment and a clear retention and access policy before further expansion."
+   ],
+   "plain": "This matters for how much the government can watch its own workers, and how much one private company can end up controlling. Officials can ask for the paperwork now, before the system grows."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "ROOTS began tracking about 13,000 USDA field-agency employees' locations on December 7, 2026, after a November launch. USDA and Palantir have not given an on-record explanation, and the sole account of the rollout comes from one outlet."
+  },
+  {
+   "label": "How we got here",
+   "text": "Palantir's USDA relationship dates to a March 2026 sole-source notice on return-to-office enforcement, followed by an April $300M blanket agreement and a May 1 start. The Privacy Act of 1974 was written to prevent exactly the national databank proposal that preceded it."
+  },
+  {
+   "label": "The politics",
+   "text": "Democrats such as Wyden and Ocasio-Cortez have challenged Palantir's federal data work, while several Republicans have voiced privacy concerns without taking positions. No congressional letter specifically on ROOTS has been found."
+  },
+  {
+   "label": "The people",
+   "text": "Secretary Brooke Rollins promotes the broader farm-data deal and its efficiency goals. Chief Data and AI Officer Christopher Alvares is linked to the sole-source justification. Palantir's Alex Karp and Ali Monfre want federal scale and deny surveillance intent. Wyden and Ocasio-Cortez seek accountability on data consolidation."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The story's December surge is a second wave of coverage on a contract known since spring. The next dates that matter are the October 1, 2026 fiscal-year turn, possible FY2027 option exercise, and any congressional or IG response."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Federal workers and farm communities are reacting with suspicion, though no poll on ROOTS or on Palantir-USDA exists. Advocacy outlets frame the system as surveillance, while agency and company statements frame it as routine management."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Location tracking of 13,000 employees is now live",
+   "paragraphs": [
+    "Since the first week of December, the U.S. Department of Agriculture has been tracking where about 13,000 employees of its Farm Production and Conservation agencies are each day. The Washington Sun reported that the platform, called ROOTS, went live in November, and that location tracking began on Monday, December 7, 2026. A November USDA email quoted by the Sun says the platform gives \"the department (and the White House)\" detailed information on where those employees are located, and that the data will \"confirm employee locations in compliance with return to office policies.\" That is the clearest statement of what ROOTS does: it turns a return-to-office policy into a location feed for named employees.",
+    "USDA's answer to the question of personal data is narrower than the question itself. A department spokesperson told Agri-Pulse on December 9 that reporting employees' duty stations \"is common practice across the federal government\" and that USDA \"does not collect personal information.\" That may be accurate as a description of individual records, but it does not address what the Sun describes: location logs tied to identifiable staff. A system that shows where a named person is on a given day holds personal data by any ordinary definition. USDA has not said what fields ROOTS captures, how long they are kept, or who beyond the department can see them. The denial answers a question no one has fully asked while leaving the operative one open.",
+    "The factual base for this story is thinner than its coverage suggests. Nearly every account of ROOTS traces back to one Washington Sun report, which relied on one anonymous employee who learned from IT staff to report to Palantir directly, plus internal USDA emails and contracting records. Aggregators and advocacy sites have repeated and embellished that core. The Sun reported that neither USDA nor Palantir had responded to its questions, and no on-record statement on ROOTS has surfaced since. Until a second independent outlet or an official document confirms the launch date, the scope and the data fields, the account should be treated as credible but single-sourced.",
+    "The timing matters for context. The Lever first reported in March 2026 that USDA had turned to Palantir for return-to-office enforcement, and the contract reportedly started May 1. ROOTS is therefore not a secret hire that surfaced in December, though the public attention that followed in December is new. The broader return-to-office fight also runs through the courts, where a Northern California judge's October 2026 order on about 2,600 relocations concerns reorganization rather than tracking. Advocacy pieces also link ROOTS to immigration enforcement and to farmer data, but the sources reviewed document neither link, and those claims should be kept out of any official account."
+   ],
+   "why": "a federal agency can now see where its own employees are every day, and the department's only public answer is a denial that does not explain what is stored, retained or shared."
+  },
+  {
+   "title": "Sole-source award bypassed competition on thin public justification",
+   "paragraphs": [
+    "The procurement path for ROOTS runs through three public steps. In March 2026, The Lever reported that USDA had hired Palantir for return-to-office enforcement on the basis of a sole-source justification posted before any dollar figure appeared. In April, USDA announced a blanket purchase agreement with Palantir of up to $300 million, which FedScoop says formalized the department's work on the National Farm Security Action Plan and \"One Farmer, One File.\" The ROOTS work itself started May 1, according to American Prospect, and went live in November, according to the Washington Sun. The Sun's and the Prospect's dates may both be accurate, one marking the award and the other the start of work, but the sequence has not been confirmed against primary records.",
+    "The money is unsettled. The Sun reports about $9 million obligated, following a roughly $5 million option exercised at the end of September, under a project capped at $13 million. The Prospect cites a $3.9 million initial obligation and a potential of $13.3 million over the next fiscal year. Those figures cannot all describe the same thing at the same moment, and the Sun's own numbers do not reconcile with its $13 million cap. Until the contract number and obligation history are pulled from the federal procurement record, any headline total should be treated as an estimate.",
+    "The contract justification is the document that matters most. The Sun quotes its rationale: choosing any firm other than Palantir would have caused \"unacceptable delays and significant duplication.\" The statement is the entire public case for skipping competition, and it does not say what duplication, with which existing system, or what delay. USDA's Chief Data and AI Officer, Christopher Alvares, is reported to have signed the justification, and he has argued to The Register that no competitor combines the required capabilities. Those claims cannot be tested without the full justification file, which should show what was considered, what was ruled out and whether the ROOTS requirement was separated from the wider Palantir framework.",
+    "Context shapes how much weight the justification can bear. Sole-source awards of this kind are common in federal technology buying, and Washington Technology reports that roughly half of Palantir's federal dollars came through no-compete deals, so the pattern is not unique to USDA. What distinguishes this award is its subject: a tool that tracks where 13,000 employees are each day, bought without competition, and launched with no published defense from USDA or Palantir."
+   ],
+   "why": "a sole-source file that cannot be checked turns a contracting decision into an unexamined claim about the government's only practical option, and that is the weakest link in the case for ROOTS."
+  },
+  {
+   "title": "Privacy Act compliance is the central unresolved legal question",
+   "paragraphs": [
+    "The central legal question about ROOTS is whether USDA has complied with the Privacy Act of 1974. No System of Records Notice or Privacy Impact Assessment for the platform has been found in the public record. That absence is the test. The Act requires agencies that keep records about individuals in a system of records to publish a notice describing the system, its purpose and its routine uses. A location log tied to named employees is personal information, and if it is retrieved by name or employee identifier, the notice requirement applies. Until a notice appears in the Federal Register, the compliance question cannot be answered on the public record, whatever USDA says about its practices.",
+    "The Act has known gaps, and critics have documented them. Congress passed it in the final hours of the 93rd Congress and President Gerald Ford signed it on December 31, 1974, after the Johnson administration's proposed national databank had drawn opposition. Its text is riddled with exceptions for law and immigration enforcement, according to Rep. Lori Trahan's February 2026 House report, which also argues the Act does not contemplate emerging technology or expanding executive power. A 1983 House Government Operations report found that OMB's interest in the Act had steadily declined after 1975. The Privacy Act is therefore a weaker constraint than its reputation suggests, and its enforcement has depended heavily on agencies policing themselves.",
+    "EPIC reads Congress's 1988 computer matching amendments as barring broad consolidation of personal data and centralized interagency databases. That is an advocacy group's interpretation, not a court holding, and no primary text has been found that confirms it. It is still the argument most likely to be pressed against a centralized employee-tracking system.",
+    "The SNAP dispute is the closest precedent, and it should be stated carefully. USDA was forced to suspend a SNAP data demand once before after failing to disclose information the Privacy Act required, according to EPIC's comments on a Federal Register notice. USDA's position in later notices is that consolidating records is the most efficient way to meet publication requirements. That dispute is unresolved in the sources reviewed, and it is a different program, so it shows a pattern of contested notices rather than a proven violation."
+   ],
+   "why": "a federal employee location system that operates without a published notice would be the first test of whether the Privacy Act can still constrain an agency's data consolidation under a Palantir-built platform."
+  },
+  {
+   "title": "Palantir's data-scope denials conflict with its expanding federal footprint",
+   "paragraphs": [
+    "Palantir's public position is that it does not build mass-surveillance tools. In June 2025, after Sen. Ron Wyden and Rep. Alexandria Ocasio-Cortez wrote to CEO Alex Karp about its work with the IRS, the company replied that \"Palantir is not building a master database, and Palantir is neither conducting nor enabling mass surveillance of American citizens.\" Wyden said the reply answered none of the questions. The denial was framed around a database of citizens' records, not around the tracking of a government workforce's physical whereabouts, so it does not address ROOTS directly.",
+    "The ROOTS function is different in kind. It records where about 13,000 Farm Production and Conservation employees are each day, for return-to-office enforcement, and its stated audience includes the White House. Palantir's SVP Lauren Penneys has said its USDA work carries no surveillance component, but FedScoop's account concerns the broader agreement, not the employee-tracking task order. Palantir has not said on the record what ROOTS collects, how long it keeps it, or who at the company can read it. The gap between a denial about citizen databases and a live system logging named employees is the claim a reporter or committee would need to test.",
+    "The commercial stakes are large. Palantir reported $1.9 billion in second-quarter 2026 revenue, up 93 percent, a figure that is company-wide rather than USDA-specific. GovTribe data reported by Washington Technology indicates roughly half of recent federal dollars flowed through no-compete contracts. A firm with that growth profile has every reason to keep winning sole-source federal work, and a reputational concession on data scope would carry real cost. That incentive does not prove wrongdoing, but it explains why the company's denials are general and its specifics are scarce.",
+    "Some critics go further, linking the USDA work to ICE targeting and to Trump-family financial interests. Those links are not established for USDA. The Palantir–ICE documents cited in the April 2026 Goldman, Velázquez and Wyden letter concern DHS, not USDA, and no source reviewed shows ROOTS data flowing to immigration enforcement. Claims that the President holds a personal stake in Palantir were not verified in primary filings. These should be kept out of any argument about ROOTS and treated as separate questions.",
+    "The history matters here. The Privacy Act of 1974 was written in reaction to earlier proposals for a national databank, and it has long been criticized for its exemptions and for failing to keep pace with technology. Against that background, a contractor-run location system for federal workers, justified in a sole-source notice and not yet matched by a published privacy notice, is the kind of arrangement that law was meant to prevent."
+   ],
+   "why": "Palantir's blanket denials cannot settle whether a system that tracks named federal employees falls within what the company says it does, and only a specific, published account of ROOTS data can answer that."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "paragraphs": [
+    "The risks here run along three lines: privacy, competition and institutional trust. On privacy, the question is not whether USDA can report where staff work, which agencies have always done in some form, but whether named location logs are kept, for how long, and who can read them. USDA says it \"does not collect personal information,\" yet location records tied to named employees are personal data by any ordinary reading. On competition, a non-competitive award justified by \"unacceptable delays and significant duplication\" is hard to test without the sole-source file, and that file has not been produced publicly. On trust, the department's own email says the data serves \"the department (and the White House),\" which makes the gap between what is said and what is collected an institutional credibility problem, not only a legal one.",
+    "Four scenarios are realistic over three to six months. In the base case, the program runs quietly, a spending update appears, and the FY2027 option decision after October 1, 2026 becomes the next visible checkpoint. In the oversight case, House or Senate Democrats press USDA for the justification, the retention policy and a Privacy Act System of Records Notice; the absence of a notice would itself become the story. In the labor case, employee grievances or an inspector general or OPM review follow, with the American Federation of Government Employees the most likely channel, though no union objection has yet been documented. In the expansion case, Veterans Affairs and the Social Security Administration adopt similar tools, and ROOTS becomes a governmentwide pattern. Those agencies have reportedly sought comparable programs, and Veterans Affairs ties its effort to the USE IT Act's 60 percent space-utilization requirement. That statutory rationale gives USDA and its peers a defensible footing that critics will have to answer directly, not simply by calling it surveillance. Recent federal fights over SNAP data, in which Congress and courts pressed on Privacy Act compliance, show that disclosure failures tend to surface through litigation and letters rather than voluntary disclosure.",
+    "Policymakers should ask for four documents: the signed sole-source justification, the ROOTS contract and task order, any Privacy Act System of Records Notice or privacy impact assessment, and a written statement of data fields, retention periods and access rights. Those papers would settle whether the \"personal information\" denial holds, whether competition was properly waived, and whether the program has any legal footing before it expands."
+   ],
+   "why": "a location-tracking system for 13,000 employees, built on a platform that also holds a $300 million farm-data relationship, will set the template for how federal workforce and citizen data are governed, and it is being built before anyone has published the rules."
+  }
+ ],
+ "watch": [
+  "Whether USDA publishes a Privacy Act System of Records Notice or privacy impact assessment for ROOTS in the Federal Register.",
+  "Release of the SAM.gov sole-source justification and the actual ROOTS contract number and award date.",
+  "FY2027 option exercise and updated obligation figures after the October 1, 2026 fiscal-year turn.",
+  "Any congressional letter from House Agriculture, Oversight or Senate HSGAC on ROOTS or the $300M agreement.",
+  "Whether VA or SSA announce similar employee-tracking contracts, signaling a governmentwide pattern."
+ ],
+ "sources": [
+  "Palantir Technologies Inc. - Form 10-Q - FY2026",
+  "CONTRACT to PALANTIR TECHNOLOGIES INC.",
+  "Palantir Technologies Inc. - Form 8-K - FY2026",
+  "Federal Register :: Privacy Act of 1974; System of Records",
+  "A Bipartisan Blueprint for Modernizing the Privacy Act",
+  "Federal Register :: Privacy Act of 1974; Systems of Records USDA/OIG-1 through USDA/OIG-9",
+  "University of Washington School of Law University of Washington School of Law",
+  "This section of the FEDERAL REGISTER contains documents other than rules or",
+  "Federal Register :: Privacy Act of 1974, as Amended; Systems of Records",
+  "Goldman, Wyden, Velázquez Demand Answers on ICE Use of Palantir-developed Technologies to Fuel Mass Surveillance",
+  "States sue USDA over efforts to gather food stamp data on tens of millions of people",
+  "Lawsuit challenges USDA demand for food stamp data as some states prepare to comply",
+  "USDA says demand for sensitive food stamp data from states is on hold",
+  "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28",
+  "June 17, 2025 Alex Karp Chief Executive Officer Palantir Technologies",
+  "Palantir Technologies Inc. - Form DEF 14A - FY2026",
+  "Palantir Technologies Inc. - Form PX14A6G - FY2026",
+  "Democratic lawmakers press USDA for answers on sensitive data collection",
+  "August 7, 2025 The Honorable Brooke Rollins The Honorable William “Bill” Beam",
+  "April 14, 2026 The Honorable Markwayne Mullin Secretary",
+  "USDA Is Tracking Workers With a New Palantir-Backed Platform - The Washington Sun",
+  "USDA secretly hires Palantir to collect data on employees, and staffers say they were blindsided: 'Sick and tired of being treated like a criminal'",
+  "USDA Deploys Palantir-Backed Tracking System for Employees Without Prior Disclosure",
+  "USDA Hires Palantir to Surveil Its Employees · hn.today",
+  "USDA Deploys Palantir's ROOTS System to Monitor Staff Locations — Briev",
+  "USDA Hired Palantir to Track Its Employees—Without Telling Anyone",
+  "USDA Uses Palantir to Track Employees Without Disclosure",
+  "USDA Tracks Workers With Mandatory Palantir Tool - Joe.My.God.",
+  "USDA Secretly Hires Palantir to Surveil Its Employees - Communick News",
+  "Palantir Secures USDA Contract to Consolidate Farmer Data, Modernize Programs",
+  "USDA, Palantir Sign $300M BPA to Support National Farm Security",
+  "US farms have new steward for their safety nets: Palantir",
+  "Palantir Gets an Initial $3.9 Million to Spy on Federal Workers - The American Prospect",
+  "Agriculture Department kicks off $300M Palantir deal on IT, national security work",
+  "Serving America’s Farmers: Palantir’s Partnership Supporting USDA",
+  "One farmer, one file, one surveillance contract: Palantir and USDA join forces. — Beef News"
+ ],
+ "links": [
+  "https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000028/pltr-20260331.htm",
+  "https://www.usaspending.gov/award/CONT_AWD_19AQMM26F0792_1900_47QTCA24D004L_4732",
+  "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000004/a2025q4ex991earningsrelease.htm",
+  "https://www.federalregister.gov/documents/2026/06/29/2026-12997/privacy-act-of-1974-system-of-records",
+  "https://trahan.house.gov/uploadedfiles/2026.02_trahan_privacy_act_report.pdf",
+  "https://www.federalregister.gov/documents/2015/08/13/2015-19854/privacy-act-of-1974-systems-of-records-usdaoig-1-through-usdaoig-9",
+  "https://digitalcommons.law.uw.edu/cgi/viewcontent.cgi?article=2111&amp=&context=faculty-articles",
+  "https://data.nass.usda.gov/About_NASS/Privacy/NASS_SORN_FR.pdf",
+  "https://www.federalregister.gov/documents/2001/11/16/01-28727/privacy-act-of-1974-as-amended-systems-of-records",
+  "https://goldman.house.gov/media/press-releases/goldman-wyden-velazquez-demand-answers-ice-use-palantir-developed-technologies",
+  "https://www.npr.org/2025/07/28/nx-s1-5482842/snap-usda-privacy-lawsuit",
+  "https://www.npr.org/2025/05/22/nx-s1-5407994/usda-doge-snap-nutrition-privacy",
+  "https://www.npr.org/2025/06/03/nx-s1-5422265/snap-usda-data-lawsuit-privacy",
+  "https://oag.ca.gov/system/files/attachments/press-docs/2026-01-09%20SNAP%20Data%20-%20Motion%20to%20Enforce%20or%20Expand%20Preliminary%20Injunction.pdf",
+  "https://www.finance.senate.gov/imo/media/doc/wyden_aoc_palantir_letter_061725.pdf",
+  "https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000019/pltr-20260423.htm",
+  "https://www.sec.gov/Archives/edgar/data/0001321655/000121465926005220/o429261px14a6g.htm",
+  "https://www.npr.org/2025/06/18/nx-s1-5437005/usda-snap-democrats-data",
+  "https://mcclaindelaney.house.gov/sites/evo-subsites/mcclaindelaney.house.gov/files/evo-media-document/08072025-letter-to-usda-and-farm-service-agency.pdf",
+  "https://goldman.house.gov/sites/evo-subsites/goldman.house.gov/files/evo-media-document/final-april-2026-letter-to-dhs-ice-re-oversight-of-palantir-data-surveillance-contracts.pdf",
+  "https://www.washingtonsun.com/administration/usda-tracking-workers-palantir-platform",
+  "https://wegotthiscovered.com/news/usda-secretly-hires-palantir-to-collect-data-on-employees-and-staffers-say-they-were-blindsided-sick-and-tired-of-being-treated-like-a-criminal/",
+  "https://frnt.com/story/99044/usda-deploys-palantir-backed-tracking-system-for-employees-without-prior-disclosure",
+  "https://hn.today/s/usda-hires-palantir-to-surveil-its-employees",
+  "https://briev.ai/story/usda-deploys-palantir-s-roots-system-to-monitor-staff-e71ad9b6",
+  "https://khanlist.com/story/usda-hired-palantir-to-track-its-employees-without-telling-b396dfba",
+  "https://www.newsminimalist.com/articles/usda-uses-palantir-to-track-employees-without-disclosure-1d59ea25",
+  "https://www.joemygod.com/2026/12/usda-tracks-workers-with-mandatory-palantir-tool/",
+  "https://communick.news/post/7591056",
+  "https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2026/04/23/palantir-secures-usda-contract-data",
+  "https://www.govconwire.com/articles/usda-palantir-bpa-national-farm-security",
+  "https://www.theregister.com/on-prem/2026/04/23/us-farms-have-new-steward-for-their-safety-nets-palantir/5228344",
+  "https://prospect.org/2026/05/18/palantir-federal-workers-surveillance-usda-social-security-veterans-affairs/",
+  "https://fedscoop.com/palantir-deal-with-agriculture-department-usda-farmers/",
+  "https://artistscolony.substack.com/p/serving-americas-farmers-palantirs",
+  "https://beefnews.org/one-farmer-one-file-one-surveillance-contract-palantir-and-usda-join-forces/"
+ ]
+}

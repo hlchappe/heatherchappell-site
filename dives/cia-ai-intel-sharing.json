@@ -1,0 +1,220 @@
+{
+ "slug": "cia-ai-intel-sharing",
+ "date": "2026-12-10",
+ "title": "CIA's Classified AI Intelligence Sharing: Unconfirmed, Unexplained, Consequential",
+ "words": 3259,
+ "from": "CIA SHARES TOP SECRET ECONOMIC INTEL ON CHINA’S AI INDUSTRY WITH LEADING US AI FIRMS",
+ "bottomLine": "The core story is that the CIA has reportedly begun sharing classified economic intelligence on China's AI sector with leading U.S. AI developers, through a unit no official has acknowledged, in tension with a 2022 executive order barring collection of foreign commercial secrets for U.S. firms' advantage. The central facts rest on one newspaper's anonymous sources; the recipients, classification level, legal authority and congressional role are all unconfirmed. Whatever the eventual details, the episode exposes a policy vacuum that matters to U.S. competitiveness, intelligence legitimacy and relations with Beijing.",
+ "summary": [
+  {
+   "title": "The core claim rests on anonymous sourcing",
+   "points": [
+    "The Washington Post reported Dec. 8, 2026, citing one current and two former U.S. officials.",
+    "The Post could not independently confirm which firms received classified material or how detailed it was.",
+    "CIA declined to comment; ODNI did not respond; no named firm has confirmed participation.",
+    "Several outlets re-reported the same account without new sourcing."
+   ],
+   "plain": "A big newspaper said some secret helpers told it a secret thing happened. The people who could confirm it have not said yes or no. So right now it is a serious claim, not a proven fact."
+  },
+  {
+   "title": "The program collides with a stated legal prohibition",
+   "points": [
+    "Obama's 2014 directive barred foreign intelligence collection to benefit U.S. commercial interests.",
+    "Biden's EO 14086 (October 2022) calls collecting foreign trade secrets for U.S. firms' competitive edge \"not a legitimate objective.\"",
+    "CIA has not explained how the new unit fits either instrument.",
+    "One outlet argues EO 14086 governs electronic collection, so its reach is contested."
+   ],
+   "plain": "There is a house rule that says don't do this. If the agency is doing it anyway, someone needs to explain why the rule doesn't apply."
+  },
+  {
+   "title": "Historical precedent makes the distinction the real fight",
+   "points": [
+    "In 1993 DCI James Woolsey said economic intelligence was the 'hottest current topic' and CIA 'helped protect' technology secrets.",
+    "Woolsey later insisted in 1994–95 that CIA was 'not in the business of spying for private firms.'",
+    "Adm. Stansfield Turner ran a program passing useful intelligence to Commerce for bidding; successors reversed it.",
+    "Economic Espionage Act (1996) targets theft by foreign actors, not government sharing."
+   ],
+   "plain": "This has happened before in different forms, and officials then said they weren't doing it. The fight is over where the line is between protecting national security and helping companies win deals."
+  },
+  {
+   "title": "Beijing's reaction turns a policy question into a diplomatic one",
+   "points": [
+    "Chinese Foreign Ministry spokesperson Mao Ning said Dec. 9 that Beijing had 'serious concern' (translations vary).",
+    "Beijing accused U.S. agencies of 'blurring the lines between security and competition' without offering evidence.",
+    "Beijing announced no countermeasures; in September its commerce ministry had threatened action after Ellis's remarks.",
+    "China's 'politicizing' framing is self-interested but will shape how allies read the story."
+   ],
+   "plain": "When a country is accused of spying to help its companies, the other country gets angry and says so. Both sides use the story to make their own case."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "points": [
+    "Legitimacy risk: reported favoritism toward select labs could erode trust in both intelligence and the AI industry.",
+    "Competitive risk: smaller U.S. developers and non-U.S. allied firms have no reported access, raising fairness questions.",
+    "Options: (a) publish a written legal framework; (b) brief intelligence committees in full; (c) codify or rescind the 2014 and 2022 orders; (d) keep the program quiet with weak oversight.",
+    "Upcoming vehicles include the House Intelligence hearing (Dec. 10), NDAA chip provisions, and possible Commerce testimony."
+   ],
+   "plain": "The government has to decide whether this is allowed, who gets to use it, and who checks it. Each choice has costs. Doing nothing is also a choice, and it leaves the most doubt."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "The Post's December 8 report says the CIA is sharing top-secret analysis and some intelligence on China's AI industry with OpenAI, Anthropic, Google, Meta and xAI, citing anonymous officials. No agency or company has confirmed it on the record. Beijing has publicly objected."
+  },
+  {
+   "label": "How we got here",
+   "text": "U.S. economic intelligence has a long, contested history stretching back to the 1990s under DCI Woolsey and before, with repeated official denials of sharing with named firms. The current program is being measured against the 2014 and 2022 presidential restrictions on exactly this kind of collection."
+  },
+  {
+   "label": "The politics",
+   "text": "Congress was reportedly notified, but no committee has publicly described what it was told. Bipartisan scrutiny of Nvidia-related China issues raises the stakes, and the 2027 congressional balance will shape how oversight proceeds. Commentators divide on whether the program is necessary competition or a favoritism risk."
+  },
+  {
+   "label": "The people",
+   "text": "CIA Director John Ratcliffe has defended agency handling of a separate Nvidia matter and briefed the Gang of Eight, but has not addressed the AI briefings. Deputy Director Michael Ellis publicly described expanded collection on Chinese AI firms in September. Former deputy director David Cohen argues the economic espionage ban should be scrapped with strict oversight. Each wants a different balance of secrecy, competition and legal clarity."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The story breaks amid a crowded China-AI agenda: the NDAA chip provisions heading toward final votes, a closed-door House Intelligence hearing on Dec. 10, and reported Commerce testimony on Dec. 17. Those forums are where the program's legal basis and scope could first be tested on the record."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Public and elite opinion is split between concern that AI competition is a security race and concern about government favoritism toward politically connected firms. Polling on China AI chip sales shows broad public support for pausing exports pending investigation, while U.S. and Chinese publics differ sharply in optimism about AI."
+  }
+ ],
+ "sections": [
+  {
+   "title": "The core claim rests on anonymous sourcing",
+   "paragraphs": [
+    "The core claim rests on a single newspaper's anonymous sourcing. The Washington Post reported on Dec. 8, 2026 that the CIA is sharing top-secret economic intelligence on China's AI sector with leading U.S. AI developers, citing one current and two former U.S. officials. The Post itself says it could not independently confirm which firms received classified material, how detailed it was, or at what classification level. Outlets including Fox News, SCMP, Gizmodo and Zero Hedge repeated the account, but none added independent sourcing, so the reporting is one story echoed many times.",
+    "Official confirmation is absent. The CIA declined to comment and did not explain how the arrangement fits the governing rules. The Office of the Director of National Intelligence did not respond. All five companies named in the reporting (OpenAI, Anthropic, Google, Meta and xAI) either declined to comment or did not respond, so none has confirmed participation. Silence from the agencies and the firms is not denial, but it leaves the central facts unverified.",
+    "A conflict-of-interest point also matters. The Post has a content partnership with OpenAI, one of the named recipients. The Post's own account does not disclose how that relationship was weighed in the reporting, and readers should weigh it when assessing a story that names OpenAI. This does not establish that the reporting is wrong, but it is the kind of disclosure a briefing reader should carry.",
+    "Moving the story from reported to confirmed would require on-record acknowledgment from the CIA or ODNI, a written legal basis or directive the agency can produce, and confirmation from at least some recipient firms of what they received and at what classification. Congressional confirmation would come through the intelligence committees, which have not publicly said what they were told. Hearings already scheduled, including a closed-door House Intelligence Committee session on Dec. 10 and possible Commerce testimony on Dec. 17, are the most likely places for a narrowing or confirmation."
+   ],
+   "why": "Policymakers should treat the core claim as credible but unproven, and should not repeat the recipient list or characterize the material as stolen trade secrets until an official or a named firm confirms it."
+  },
+  {
+   "title": "The program collides with a stated legal prohibition",
+   "paragraphs": [
+    "The governing text is narrow in form but broad in intent. The 2014 presidential directive, PPD-28 context, barred intelligence collection to benefit U.S. commercial interests, though its exact wording is known only through press characterizations. The October 2022 executive order, EO 14086, is more explicit: it says it is \"not a legitimate objective\" to collect foreign private commercial information or trade secrets \"to afford a competitive advantage to United States companies and United States business sectors commercially.\" Its scope is contested. One outlet argues the order governs electronic intelligence, which would leave human-source or other collection outside its reach. Nothing public resolves that reading.",
+    "The gap between that policy and reported practice is the core problem. The Washington Post reports that the CIA has a dedicated internal unit sharing top-secret analysis with leading AI developers, a current official and two former officials as sources. Deputy Director Michael Ellis, speaking at the Billington Cybersecurity Summit on Sept. 8, described expanded collection against Chinese private AI and chip firms but did not mention passing material to U.S. companies. The CIA has not explained how the arrangement fits either order. Silence is not a legal finding, and the agency has not claimed an exception.",
+    "Several legal questions remain open, and each would change the analysis. A presidential finding or written waiver could authorize the unit, but none has been published or cited by the Post. A rescission or amendment of the 2014 or 2022 instruments would also resolve the conflict, yet no source reports one. A narrower legal theory, for example that the sharing involves threat or strategy analysis rather than collection for commercial advantage, may be what the CIA or Justice Department would argue, but that is inference, not reporting. Whether the House and Senate intelligence committees were fully briefed or merely notified is also unestablished.",
+    "Context sharpens the stakes. The ban was written at a time when Washington publicly disavowed spying for private firms; in 1994 and 1995 then-DCI James Woolsey said the CIA was \"not in the business of spying for private firms.\" Cohen's October 2026 essay in Foreign Affairs argues the ban should be scrapped, with oversight and anti-favoritism rules, which shows the current debate is about changing the rule, not showing the program already complies with it. Beijing has used the episode to accuse Washington of \"blurring the lines between security and competition,\" and a Chinese reaction without evidence is easy to dismiss but hard to rebut without a documented legal basis."
+   ],
+   "why": "Without a published legal authority, the program rests on an unacknowledged exception to a prohibition the government itself wrote, and that gap, not the specific content of any briefing, is what will determine whether Congress, the courts and foreign governments treat the program as lawful intelligence work or as favoritism."
+  },
+  {
+   "title": "Historical precedent makes the distinction the real fight",
+   "paragraphs": [
+    "The lineage of U.S. economic intelligence runs back to the Cold War, when the CIA shared Soviet weapons-system plans with American defense contractors. The modern version began in February 1993, when DCI R. James Woolsey told Congress that economic intelligence was \"the hottest current topic\" in the field. That March he told the House Intelligence Committee the CIA had \"helped protect American economic and technological secrets.\" Woolsey's own figures for that year, reported through testimony, claimed the agency alerted policymakers to 51 cases worth about $28 billion in sales and later cited roughly $6.5 billion in contracts won. Duncan Campbell has contested those numbers as extralegal, and the case-level record is not public.",
+    "Two categories need separating. Verified precedent includes the Cold War defense-contractor sharing, the Woolsey-era alerts to policymakers, and Adm. Stansfield Turner's program passing useful CIA intelligence to the Commerce Department for use in bids, which successors reversed. Contested claims include the 1994 Airbus and Boeing (Saudi) and Thomson-CSF and Raytheon (Brazil SIVAM) cases, which allege NSA or CIA support. Boeing denies receiving classified intelligence, and the strongest support for the allegations comes from advocacy compilations and a conspiracy-oriented source. The 1995 French expulsion of five Americans, including a CIA station chief, is a documented episode of spying friction, but it does not establish that classified material reached a named U.S. firm. Commentators such as Arnaud Bertrand lean on these cases to call the 2026 reporting \"completely false\" as a break with precedent. That claim overreaches. The older record shows the line was contested, not that it was crossed in plain view.",
+    "Woolsey himself drew the line publicly. In November 1994 he said the CIA \"is not going to be in the business... of spying on foreign corporations for the benefit of domestic businesses,\" and in January 1995 he said, \"We are not in the business of spying for private firms.\" In a March 2000 Wall Street Journal op-ed he defended spying on European firms to expose bribery while insisting it was not \"industrial espionage.\" The distinction he drew, between exposing corruption or threats and aiding domestic commercial advantage, is the same one the 2026 reporting puts at issue. Whether the new unit has institutional continuity with the 1993 to 1995 work is unknown. No public record links the two, and the Post's anonymous sources do not describe a lineage.",
+    "The Economic Espionage Act, signed October 11, 1996, complicates the picture. It criminalized trade-secret theft and passed the House 399 to 3 and the Senate unanimously, but it targets theft by foreign and private actors rather than government sharing of intelligence. It therefore leaves the executive-branch question unanswered. The contemporary context sharpens that gap: Congress is weighing NDAA chip provisions, the Nvidia controversy has drawn bipartisan scrutiny, and David Cohen has argued in Foreign Affairs that the ban should be scrapped with safeguards against favoritism."
+   ],
+   "why": "the 1990s debate ended with officials disavowing economic spying while leaving room for exposing bribery and threats, and if the 2026 unit is what the Post describes, it moves across that line without any public finding or statute explaining why."
+  },
+  {
+   "title": "Beijing's reaction turns a policy question into a diplomatic one",
+   "paragraphs": [
+    "Beijing's response so far has been measured in form and sharp in content. On Dec. 9, Foreign Ministry spokesperson Mao Ning said China had \"noted the report\" and had \"serious concern.\" Translations differ: Bloomberg rendered the phrase as \"gravely concerned,\" and SCMP as \"serious concern.\" Mao accused U.S. agencies of \"blurring the lines between security and competition\" and of stealing other nations' trade secrets. She offered no evidence for the second charge and announced no countermeasures. The restraint is itself a signal. Beijing has used the same language in September, when its commerce ministry urged Washington to \"immediately stop all espionage\" and warned of countermeasures after Deputy Director Michael Ellis described collection against Chinese private AI and chip firms. Those warnings were never followed by a specific measure that the reporting identifies.",
+    "The likely escalation path is therefore diplomatic and rhetorical first. Beijing can cite the Post's account in future talks, press briefings and state media, and can point to the Ellis remarks as evidence of a pattern. Formal retaliation through the Counter-Espionage Law or new trade restrictions is possible but would require a more specific allegation than an anonymous newspaper report supplies. Chinese officials also have an interest in keeping the story framed as U.S. hypocrisy rather than as a fact they must prove, since the most persuasive version of their case is that Washington is doing what it accuses Beijing of doing.",
+    "That hypocrisy argument is where the credibility gap matters. U.S. officials have repeatedly accused China of espionage against American AI firms; a September 2026 NSA, FBI and CISA advisory warned of industrial-scale extraction of proprietary capabilities, and Anthropic disclosed about 24,000 fraudulent accounts linked to Chinese developers in February. If the CIA is in fact passing classified economic assessments to U.S. labs, Beijing will treat every U.S. espionage complaint as tainted, and third-country audiences may do the same. Commentators such as Arnaud Bertrand have already argued the Post's \"break with precedent\" framing is false given Cold War and 1990s cases, and that line of argument will travel faster than any official rebuttal.",
+    "Allies and third countries will read the episode through their own interests. European governments that have pressed for common rules on AI and export controls will ask whether Washington's commitments to a rules-based order cover its own intelligence services. Firms in allied countries, which have no reported access to the briefings, may see a fairness problem that makes U.S. promises on open markets harder to sell. Countries courted by both sides, particularly in the Global South, may treat the story as confirmation that the AI contest is a security competition in which they should hedge. Public opinion gaps reinforce this: a Gallup poll cited by Hudson Institute found 93% of Chinese respondents expected AI to benefit their country, against 37% of Americans, and Edelman's 2025 data reported 72% trust in AI in China versus 32% in the U.S. and other Western democracies. Beijing can use those numbers to argue that the U.S. is the destabilizing actor."
+   ],
+   "why": "Beijing's most effective response may be to need no new action at all, because the U.S. criticism of Chinese espionage has become harder to make credibly."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "paragraphs": [
+    "Any U.S. decision here trades off four interests that pull in different directions. Legitimacy is the first. If the CIA is giving classified analysis to a handful of labs, the agency loses credibility with the public, with Congress and with the firms left out, unless it can show a legal basis and a neutral method for choosing recipients. National security is the second. Sharing threat assessments about foreign copying of U.S. models has a documented precedent: a White House memo in April committed to warning labs about distillation attempts, and the NSA said on Dec. 8 it was working with labs to protect models. That is defensible. Commercial advantage is different, and the 2022 order draws that line explicitly.",
+    "Competitiveness cuts both ways. A U.S. lead in AI matters, and Rhodium Group reports Chinese developers' openness and cost advantages are eroding. But selective access can entrench the firms already closest to government, while smaller U.S. developers and allied companies have no reported path in. David Cohen's Foreign Affairs argument for scrapping the economic-espionage ban is the strongest case for change, and it is explicitly conditioned on congressional oversight and rules against favoritism. Diplomacy is the fourth interest. Beijing is already framing the episode as hypocrisy, and the U.S. has spent 2026 accusing China of industrial-scale extraction from American AI systems. Every week the program stays unexplained makes that charge easier for Beijing to turn back.",
+    "The sequence that serves these interests starts with the least controversial step. First, the executive branch should confirm in writing whether a presidential finding, waiver or amended directive governs the unit, and say how it squares with EO 14086. Second, the intelligence committees should receive a full briefing, not a notification, covering recipients, classification levels and selection criteria, with inspectors general reviewing the arrangement. Third, if the policy is worth keeping, Congress should codify or rescind the 2014 and 2022 instruments openly rather than leave them in tension. Public disclosure should follow the legal clarification, not precede it. Keeping the program quiet with weak oversight is the option that carries the most risk of a later leak-driven reversal. The House Intelligence hearing, NDAA chip provisions and any Commerce testimony give Congress the venues to start."
+   ],
+   "why": "this is less a question about one program than about whether the U.S. intelligence community can share economic intelligence with industry without that sharing being seen as the government picking winners."
+  }
+ ],
+ "watch": [
+  "Dec. 10: House Intelligence Committee closed-door hearing (Nvidia-related), possible follow-up on the AI briefings",
+  "Dec. 17: reported Commerce testimony; check whether the CIA program is raised on the record",
+  "NDAA final passage in House and Senate, including chip export and tracking provisions",
+  "Any written CIA, DOJ or White House legal opinion reconciling the program with EO 14086",
+  "Official on-record confirmation or denial from CIA or ODNI, or additional reporting identifying recipient firms"
+ ],
+ "sources": [
+  "CIA is sharing secret economic intelligence with top AI companies, officials say - The Washington Post",
+  "Technical intelligence",
+  "THE ECONOMIC ESPIONAGE ACT OF 1996",
+  "(DOC) Economic Espionage: Incentives and Disincentives",
+  "Lawmakers to probe Chinese spying in secret hearing with Nvidia CEO Jensen Huang - The Washington Post",
+  "Jensen Huang scandal",
+  "China ‘Gravely Concerned’ by Report That CIA Helps US AI Firms - Bloomberg",
+  "CIA shares China AI intelligence with OpenAI, Anthropic, Google and Meta",
+  "CIA Reportedly Shares Classified Intelligence on China’s AI Progress With Top U.S. AI Firms",
+  "Trump's CIA is Sharing Chinese Tech Secrets With U.S. AI Companies: Report",
+  "CIA reportedly shares top-secret China AI intelligence with US AI labs",
+  "The CIA Is Reportedly Sharing Top-Secret Intelligence With America's AI Giants To Keep China Behind",
+  "The CIA Has Been Quietly Feeding Top-Secret China Intel to Big AI, Breaking a Decades-Old Taboo",
+  "CIA Shares Top-Secret Intelligence on China with Leading U.S. AI Firms, Upending Decades-Old Policy: Report",
+  "CIA Briefings to US AI Firms on Chinese Developments Draw Beijing's Criticism",
+  "The CIA is now briefing OpenAI, Anthropic and Google on China's AI work - TechSpot",
+  "CIA is briefing leading US AI firms on China’s AI work, officials tell Washington Post — The Factum",
+  "CIA Briefs US AI Firms on China’s AI Work",
+  "CIA Shares China AI Intelligence With US Tech Firms (2026)",
+  "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
+  "CIA ‘shares top-secret intelligence with leading AI companies’",
+  "CIA Shares Secret AI Intel With US Firms, Breaking Longstanding Policy",
+  "CIA director reported Alice Huang’s Chinese intelligence ties to Congress leaders",
+  "NvidiaGate: The Counterintelligence Dimension, Part II",
+  "CIA Director Ratcliffe Confirms Briefing Congress on Nvidia Security Concerns",
+  "CIA Director Faces Blunt Questions Over Nvidia CEO’s Clearance and China Ties [WATCH]",
+  "Ratcliffe Broadly Confirms Alice Huang's Ties to China's Spies",
+  "CIA Head Ratcliffe Reignites Nvidia Spy Controversy In First Public Remarks On Alice Huang's China Intel Link",
+  "CIA Is Sharing Top-Secret China AI Intelligence With Five U.S. AI Companies, Officials Tell Washington Post",
+  "CIA Shares Top-Secret Economic Intelligence with Major AI Companies, Aimed at Competition with China — BigGo Finance",
+  "CIA Shares China AI Intelligence With U.S. Labs — Chip Dispatch",
+  "CIA Moves to Counter China in AI Race by Sharing Intelligence with Big Tech",
+  "CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s A - Benzinga",
+  "CIA sharing Chinese AI secrets with US labs",
+  "WashPost: CIA Sharing Secret Intelligence With US AI Firms",
+  "Google's secret NSA alliance: The terrifying deals between Silicon Valley and the security state - Salon.com"
+ ],
+ "links": [
+  "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+  "https://en.wikipedia.org/wiki/Technical_intelligence",
+  "https://law.uh.edu/hjil/articles/hjil-22-1-desmet.pdf",
+  "https://www.academia.edu/9439563/Economic_Espionage_Incentives_and_Disincentives",
+  "https://www.washingtonpost.com/technology/2026/12/10/lawmakers-probe-chinese-spying-secret-hearing-with-nvidia-ceo/",
+  "https://en.wikipedia.org/wiki/Jensen_Huang_scandal",
+  "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms",
+  "https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift",
+  "https://www.yahoo.com/news/politics/articles/cia-reportedly-shares-classified-intelligence-160748480.html",
+  "https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545",
+  "https://mlq.ai/news/cia-shares-top-secret-china-ai-intelligence-with-leading-us-ai-labs-washington-post-reports/",
+  "https://www.ibtimes.com/cia-shares-china-ai-intelligence-us-companies-3810679",
+  "https://americafirstreport.com/the-cia-has-been-quietly-feeding-top-secret-china-intel-to-big-ai-breaking-a-decades-old-taboo/",
+  "https://securityboulevard.com/2026/12/cia-shares-top-secret-intelligence-on-china-with-leading-u-s-ai-firms-upending-decades-old-policy-report/",
+  "https://wisevoter.com/world/2026/12/10/china-criticizes-cia-briefings-us-ai-firms",
+  "https://www.techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html",
+  "https://thefactum.ai/articles/f9420240-9167-4381-957e-5211b529f134",
+  "https://winbuzzer.com/2026/12/10/cia-reportedly-briefs-us-ai-firms-on-chinas-ai-work-xcxwbn/",
+  "https://factrail.ai/news/cia-china-ai-intelligence-sharing-us-tech-firms-december-2026",
+  "https://finwire.io/news/politics-news/cia-reportedly-sharing-top-secret-china-intel-with-american-ai-giants-in-major-policy-shift",
+  "https://globalcommunityweekly.substack.com/p/cia-shares-top-secret-intelligence",
+  "https://tldrdailynews.com/news/nation/politics-and-policy/cia-shares-secret-ai-intel-with-us-firms-breaking-longstanding-policy-l7fhnmafn",
+  "https://www.washingtontimes.com/news/2026/dec/6/cia-director-reported-alice-huangs-chinese-intelligence-ties-congress/",
+  "https://karolcummins.substack.com/p/nvidiagate-the-counterintelligence-d52",
+  "https://tldrdailynews.com/news/nation/politics/cia-director-ratcliffe-confirms-briefing-congress-on-nvidia-security-concerns-2efta9krzx",
+  "https://www.rvmnews.com/2026/12/cia-director-faces-blunt-questions-over-nvidia-ceos-clearance-and-china-ties-watch/",
+  "https://www.yahoo.com/news/politics/articles/ratcliffe-broadly-confirms-alice-huangs-134210518.html",
+  "https://alto.gab.com/feed/zerohedge/item/502567",
+  "https://unbiasedheadlines.com/article/cia-is-sharing-top-secret-china-ai-intelligence-with-five-us-ai-companies",
+  "https://finance.biggo.com/news/d7c6cc70-37f5-456b-9275-5c658dfa07ab",
+  "https://chipdispatch.com/articles/cia-now-shares-top-secret-china-ai-intelligence-with-openai-anthropic-and-google",
+  "https://news.jkn.co.kr/editions/english/post/1154213",
+  "https://www.benzinga.com/news/politics/26/12/63982575/cia-creates-secretive-unit-to-brief-openai-anthropic-google-meta-and-elon-musks-spacexsi-on-chinas-ai-advances-and-espionage-threats-report",
+  "https://rt-english.com/news/649855-cia-china-ai-secrets/",
+  "https://www.yahoo.com/news/politics/articles/washpost-cia-sharing-secret-intelligence-144827148.html",
+  "https://www.salon.com/2014/11/16/googles_secret_nsa_alliance_the_terrifying_deals_between_silicon_valley_and_the_security_state/"
+ ]
+}
