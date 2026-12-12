@@ -184,6 +184,38 @@
  },
  "deepDives": [
   {
+   "slug": "copyright-office-rider",
+   "date": "2026-12-12",
+   "title": "Funding Rider Would Shift Copyright Office Control to the White House",
+   "words": 3160,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1Ouw8o-4z4wL2y0wRvPIm_V7CZEoe-Qep/view",
+   "bottomLine": "A Republican rider riding on a must-pass stopgap would convert the Copyright Office from a Library of Congress-supervised legislative body into a presidentially appointed post, coming one day after the Office's AI training report and weeks before a key court date. The enacted text, its effective date and any Perlmutter fallout remain unconfirmed, but the move reopens a fight over who sets U.S. copyright rules for AI training. The stakes for AI firms, creators and U.S. policy credibility are high, and the process objections are strong.",
+   "short": "Copyright Office power grab",
+   "blurb": "A stopgap rider would hand the Copyright Office to the president.",
+   "points": [
+    "Rider rode a must-pass stopgap bill",
+    "Register would be presidentially appointed",
+    "Move follows the Office's AI training report"
+   ]
+  },
+  {
+   "slug": "scotus-acting-prosecutors",
+   "date": "2026-12-12",
+   "title": "Supreme Court to Test Presidential Control of Prosecutors Without Confirmation",
+   "words": 3275,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1qUnd2dpwax92r4vNduxJnDDLluCMr10I/view",
+   "bottomLine": "The Supreme Court's decision to hear the Nevada and New York cases turns a fight over acting U.S. attorneys into a test of how much control a president can exercise over federal prosecutors without Senate consent. The core legal question is whether the Federal Vacancies Reform Act lets an official who was not first assistant when a vacancy arose take over the office. A ruling will set terms for prosecutorial independence, Senate leverage and the next presidential transition, and it is likely to arrive by late June 2027.",
+   "short": "Acting prosecutors at SCOTUS",
+   "blurb": "Justices will decide how presidents can install unconfirmed prosecutors.",
+   "points": [
+    "Three circuits have split on the core question",
+    "Fight grew from moves around a 120-day clock",
+    "A ruling is likely by late June 2027"
+   ]
+  },
+  {
    "slug": "violent-crime-compact",
    "date": "2026-12-11",
    "title": "National Compact to Defeat Violent Crime: Ambition Outruns Legal Authority",

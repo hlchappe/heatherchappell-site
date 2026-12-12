@@ -1,0 +1,221 @@
+{
+ "slug": "scotus-acting-prosecutors",
+ "date": "2026-12-12",
+ "title": "Supreme Court to Test Presidential Control of Prosecutors Without Confirmation",
+ "words": 3275,
+ "from": "SUPREME COURT WILL REVIEW TRUMP'S USE OF UNCONFIRMED U.S. ATTORNEYS",
+ "bottomLine": "The Supreme Court's decision to hear the Nevada and New York cases turns a fight over acting U.S. attorneys into a test of how much control a president can exercise over federal prosecutors without Senate consent. The core legal question is whether the Federal Vacancies Reform Act lets an official who was not first assistant when a vacancy arose take over the office. A ruling will set terms for prosecutorial independence, Senate leverage and the next presidential transition, and it is likely to arrive by late June 2027.",
+ "summary": [
+  {
+   "title": "The circuits have split on the core question",
+   "points": [
+    "Third Circuit (Habba, Dec. 1, 2025) unanimously held she was not validly serving as first assistant when the vacancy arose.",
+    "Second Circuit ruled 2-1 against the Sarcone appointment; Judge Michael Park dissented in favor of the government's reading.",
+    "Ninth Circuit (Aug. 17, 2026, Judge Eric Miller, unanimous panel) barred Chattah's supervision of prosecutions.",
+    "The Court granted Nos. 26-304 (Jackson) and 26-348 (Sarcone) on Dec. 11, 2026 and consolidated them for one hour of argument."
+   ],
+   "plain": "Judges in three different courts looked at the same rule and mostly read it the same way. The Supreme Court now has to decide whether they were right, because the rule's wording is the only thing it can use to settle the argument."
+  },
+  {
+   "title": "Maneuvers around the 120-day clock drove the dispute",
+   "points": [
+    "Under 28 U.S.C. §546 an interim U.S. attorney serves 120 days; in Nevada, Chattah was made first assistant on July 28, 2025 as her interim term neared its end.",
+    "In New York, Sarcone's 120-day term expired July 14, 2025; the Northern District's judges declined to appoint a successor.",
+    "Judge Schofield ruled the Sarcone subpoenas to the NY attorney general invalid and barred him from the investigations.",
+    "The government says rulings put prosecutions in 14 judicial districts under a cloud; defenders say only two indictments were affected nationwide."
+   ],
+   "plain": "Think of it like a substitute teacher whose temporary pass runs out, who then gets given a new title to keep the classroom. The question is whether the new title was allowed."
+  },
+  {
+   "title": "The 2006 precedent is the government's strongest argument and its weakest point",
+   "points": [
+    "The 2006 PATRIOT Act reauthorization deleted the 120-day limit and court backstop; Congress reinstated both in 2007.",
+    "OIG found the 2006 removals of nine U.S. attorneys were tied to keeping officials in place without Senate confirmation; DOJ denied bypass intent.",
+    "Solicitor General Sauer says the practice has been used 'without meaningful objection for 25 years'; the Ninth Circuit found the evidence of congressional acquiescence too thin.",
+    "Congress reversed the 2006 change within a year, which critics read as a legislative rejection of the practice."
+   ],
+   "plain": "The government says everyone has done this for years. Critics answer that when Congress noticed, it passed a law to stop it. Which story the Court believes will matter a lot."
+  },
+  {
+   "title": "Senate leverage and the blue-slip standoff are at stake",
+   "points": [
+    "Democrats withheld blue slips for Habba, Halligan, Chattah and Schumer blocked Clayton and Nocella in 2025.",
+    "Senate confirmed 31 Trump U.S. attorneys in 2025, matching Biden's first-year total, suggesting a partial return to the confirmation route.",
+    "Nominee George Kelesis for Nevada reportedly asked to withdraw, saying DOJ had no intention of advancing him; Rosen and Cortez Masto allege obstruction.",
+    "Democrats are set to gain Senate control in January 2027, changing the confirmation calculus."
+   ],
+   "plain": "The Senate has a veto on who gets certain jobs, but only if it is allowed to use it. When the government moves around the Senate, the veto disappears, and the Court's ruling decides whether that move was allowed."
+  },
+  {
+   "title": "Options for policymakers: legislate, confirm, or accept the ruling",
+   "points": [
+    "Realistic paths: Congress amends FVRA or §546 (no pending bill found); the administration nominates and confirms; or DOJ splits duties among officials as commentators suggest.",
+    "A ruling limited to disqualification, without dismissing indictments, would reduce practical stakes compared with the Halligan dismissals of the Comey and James cases.",
+    "Mootness is live: if the Court reaches only Sarcone, the Nevada question may be resolved without a broad rule.",
+    "The decision is expected by end of June 2027, after the Senate changes hands in January."
+   ],
+   "plain": "Once the Court rules, the country has to live with the answer. Officials can then change the law, move more quickly to confirm people, or accept the new limits and find other ways to staff offices."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "Acting and interim U.S. attorneys in Nevada, New York, New Jersey, Virginia and Central California have been disqualified or challenged, and the Supreme Court has agreed to decide the question. Chattah remains in office pending appeal, and the Nevada nomination is in doubt."
+  },
+  {
+   "label": "How we got here",
+   "text": "Courts appointed interim U.S. attorneys from 1863 to 1985; the 1986 change gave the AG a 120-day interim power. The 2006 PATRIOT Act change, reversed in 2007, is the closest precedent for today's practice."
+  },
+  {
+   "label": "The politics",
+   "text": "The administration calls the practice a necessary tool and warns of chaos at the next transition. Democrats in the Senate have withheld blue slips and will gain control in January 2027, while Republicans have largely accepted the existing confirmation process."
+  },
+  {
+   "label": "The people",
+   "text": "Solicitor General D. John Sauer defends the government's reading of the FVRA. Sen. Jacky Rosen and Sen. Catherine Cortez Masto oppose Chattah. NY Attorney General Letitia James, whose office was subpoenaed, urges review. Judge Eric Miller, a Trump appointee, wrote the Ninth Circuit ruling against the practice."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The Court granted review on Dec. 11, 2026 and will hear argument in early 2027, with a decision expected by late June 2027. Senate control changes in January 2027, which will affect any new nominations, and the Kelesis nomination may affect mootness."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Public trust in the federal judiciary is at its lowest since 1972 (Gallup, 46%), and majorities view the justices as political. No polling specifically on U.S. attorney appointments was found, so public attention to the issue is unclear."
+  }
+ ],
+ "sections": [
+  {
+   "title": "The circuits have split on the core question",
+   "paragraphs": [
+    "The core dispute turns on two statutory provisions. Under 28 U.S.C. § 546, the attorney general may appoint an interim U.S. attorney for 120 days; after that, the district court may appoint one. Under the Federal Vacancies Reform Act of 1998, § 3345(a)(1) makes the first assistant to a vacant office the acting officer, and § 3347 makes that statute the exclusive means of filling the post. The government's position, put by Solicitor General D. John Sauer, is that nothing in the FVRA limits acting service to whoever held the first-assistant job when the vacancy arose. Challengers say the opposite: the first assistant must already hold that role on the vacancy date.",
+    "The Third Circuit took the challengers' side in the New Jersey case. On December 1, 2025, a unanimous panel, with Judge Michael Fisher writing, held that Alina Habba was not validly serving because she \"was not the First Assistant U.S. Attorney at the time the vacancy arose.\" The panel also said the delegation theory would let the Justice Department evade the FVRA's exclusivity provision. In the Nevada case, the Ninth Circuit ruled on August 17, 2026. Judge Eric Miller, a Trump appointee, wrote for a unanimous panel that the attorney general cannot create a de facto acting U.S. attorney by delegating all of the office's functions to someone else. The Second Circuit split 2-1 in the Sarcone matter in New York, and Judge Michael Park dissented in favor of the government's reading, noting that Justice Department lawyers had endorsed a similar reading in 2001.",
+    "The split is real, not a matter of labels. The circuits agree on the words of the statute but disagree on whether a later designation can satisfy them, and the outcome depends on that single timing question. The Solicitor General's petition frames the disagreement as a conflict with the Federal Circuit's 2022 patent ruling on delegation, which the Second Circuit did not follow; defendants respond that there is no conflict at all. The Court granted both cases on December 11, 2026 and consolidated them for one hour of argument, which signals it sees a question that needs a national answer. The government also has an interest in a ruling before the next presidential transition, which Sauer warns could be thrown into chaos."
+   ],
+   "why": "The Court's reading of the first-assistant timing rule will decide whether presidents can fill prosecutor posts without the Senate, a question that the 2025 maneuvers made urgent."
+  },
+  {
+   "title": "Maneuvers around the 120-day clock drove the dispute",
+   "paragraphs": [
+    "The dispute turns on a 120-day clock. Under 28 U.S.C. § 546, the attorney general may appoint an interim U.S. attorney who serves 120 days, after which the district court may appoint a successor. The sequence that brought the cases to the Supreme Court began with interim appointments in early 2025 and ended with officials kept in charge through a different designation once that clock ran out.",
+    "In Nevada, the government's filing puts the vacancy opening January 17, 2025, and Sigal Chattah's interim appointment came in March 2025. As the term neared expiration, the Justice Department named her first assistant on July 28, 2025, so she could keep running the office. In New York, Carla Freedman left February 17, 2025; John Sarcone was named interim effective March 17, 2025; his 120-day term expired July 14, 2025. The Northern District's judges then declined to appoint a successor, leaving the office vacant on the court's side. Judge Lorna Schofield later ruled that Sarcone lacked lawful authority to issue subpoenas to the New York attorney general's office and barred him from the investigations. The government's own petition, which says the Kinsella appointment was fired by President Trump, describes that firing as an attempt to keep Sarcone as the \"operative head\"; the challengers' account of it is not in the record I have.",
+    "Scale is where the claims diverge. The Solicitor General says the rulings cast \"a pall over prosecutions in 14 judicial districts,\" five of them in the Ninth Circuit. Nevada's public defenders say \"prosecutions in Nevada and elsewhere have continued unabated with only two affected indictments nationwide.\" Neither figure has been independently checked. The sharper fact is that the Ninth Circuit ruling was stayed pending appeal, so the disqualification has not fully taken effect. Congress's broader 2007 reversal of the 2006 change, which deleted the 120-day limit, shows how long the clock has mattered in Washington."
+   ],
+   "why": "whether the government can extend a 120-day interim through a first-assistant designation will decide if the statutory deadline still constrains presidents, or only binds them when they choose to be bound."
+  },
+  {
+   "title": "The 2006 precedent is the government's strongest argument and its weakest point",
+   "paragraphs": [
+    "The government's historical case rests on a practice it says is a quarter-century old and used by presidents of both parties. Solicitor General D. John Sauer calls it \"a critical tool that the Executive Branch has used without meaningful objection for 25 years.\" That claim is the government's, and it is contested. The longer record is less favorable to it. From 1863 to 1985, only federal courts could appoint an interim U.S. attorney, according to the Ninth Circuit's August 2026 opinion in the Nevada case. In 1986, Congress let the attorney general make a 120-day interim appointment, and courts kept a backstop. Those 123 years of court-only appointments are the main reason critics say the executive is reaching for a power Congress once withheld.",
+    "The 2006 episode is the sharpest test of the government's account. The USA PATRIOT Act reauthorization, signed March 9, 2006, deleted both the 120-day cap and the district-court backstop, a change Justice Department Inspector General reporting says the department requested. The same year, nine U.S. attorneys were removed. The inspector general found that a chief-of-staff email framed the move as a way to give home-state senators less deference, and it concluded that the recommendation to keep an official in place without confirmation was made in bad faith. The department denied any intent to bypass the Senate, and a January 2007 letter said it was committed to a confirmed U.S. attorney in every district. Whether 2006 is a real precedent or an anomaly is the core of the dispute.",
+    "Congress reversed the 2006 change in 2007, within about a year. Defenders of the government read the 2006 episode as one brief window in a long practice, while the government's critics read the reversal as a legislative rejection of the very approach now being defended. The Ninth Circuit took a similar view: it found the government's evidence of congressional acquiescence too thin to show the executive's \"evaded the statute on a handful of occasions\" practice was ever accepted by Congress.",
+    "The argument cuts both ways because the same record supports both sides. Historical practice can show that a power is settled, or it can show that the power was contested and repudiated when Congress noticed. A reasonable reader can find both in the 2006–2007 sequence, and the justices will have to decide which reading the statute and the record bear out. Public opinion adds little here: polling on the Court is broad, and no poll has asked about U.S. attorney appointments."
+   ],
+   "why": "If the Court treats 2006–2007 as a rejected experiment rather than a settled tradition, the government's historical claim weakens sharply, and any ruling will rest on the statute's text rather than on what presidents have gotten away with."
+  },
+  {
+   "title": "Senate leverage and the blue-slip standoff are at stake",
+   "paragraphs": [
+    "The blue slip is the Senate's most practical lever over U.S. attorney nominations, and the Supreme Court's ruling will determine how much of that leverage survives. Senate Judiciary Chair Chuck Grassley has said that a U.S. attorney or district judge nominee without a blue slip \"does not hv the votes to get confirmed on the Senate floor.\" Democrats have used that tool.",
+    "Sens. Cory Booker and Andy Kim blocked Alina Habba in New Jersey, Virginia's Mark Warner and Tim Kaine signaled they would withhold blue slips for Lindsey Halligan, and Sen. Chuck Schumer withheld his in April 2025 against Jay Clayton and Joseph Nocella Jr. for Manhattan and Brooklyn. Trump has called the practice \"not Constitutional\" and urged Majority Leader John Thune to end it; Thune has repeatedly rejected the idea, according to the Washington Examiner.",
+    "A ruling for the government would weaken that leverage in practice. If an official can run an office for months or years without confirmation, the blue slip stops being a veto and becomes a delay. A ruling for the challengers would restore the Senate's bargaining position, because the White House would again need home-state senators to sign off to get a prosecutor with full authority. The 2006 episode is the historical reference point. Justice Department records show that nine U.S. attorneys were removed that year, and the inspector general said the Department's own chief of staff wrote that avoiding the Senate route would give \"far less deference to home-State Senators.\" Congress reversed the change in 2007, a legislative judgment that critics cite as a rejection of the practice. The Department denied it intended to bypass the Senate.",
+    "The Kelesis episode cuts in both directions, and that is why the Court's reading matters. George Kelesis, nominated for Nevada in February 2026, has reportedly asked to withdraw, saying DOJ had no intention of advancing him. Sens. Jacky Rosen and Catherine Cortez Masto say the Department slow-walked his paperwork. The government's answer, in the Solicitor General's filing, is that Senate inaction was predictable. For the challengers, the episode suggests the administration preferred an acting official to a confirmable nominee, which undercuts the claim that the practice is a stopgap. For the government, it shows the Senate is the real bottleneck. Both readings are partisan claims, and the Court is unlikely to resolve them on the record. Democrats are set to gain Senate control in January 2027, which will change who controls the next round of blue slips before any decision arrives.",
+    "Public opinion offers little direct guidance on this question. Gallup's September 2026 poll put approval of the Supreme Court at 34 percent, and Marquette found 58 percent saying justices are motivated mainly by politics. No poll has asked about U.S. attorney appointments or confirmation bypass, so the political stakes are real but unmeasured. The Senate has not been quiet, though: Solicitor General D. John Sauer warned the lower-court rulings could \"threaten chaos for the next presidential transition,\" a warning that puts the confirmation process itself on the line."
+   ],
+   "why": "How the Court defines acting authority will decide whether the Senate's confirmation role remains a working check on federal prosecutors or becomes optional for any administration willing to use the workaround."
+  },
+  {
+   "title": "Options for policymakers: legislate, confirm, or accept the ruling",
+   "paragraphs": [
+    "Policymakers face three realistic paths, and the Court's ruling will largely decide which ones matter. If the justices affirm the Third, Second and Ninth Circuit readings, the first-assistant designation maneuver stops working and the administration must either nominate and confirm, or rely on court-appointed interim officials under 28 U.S.C. §546(d). The unsettled question there is whether the President can remove a court-appointed U.S. attorney; the executive branch took that position in a 2005 South Dakota dispute, and courts have not resolved it. If the Court reverses, presidents gain a durable way to run offices without Senate consent, and the Senate's main lever shrinks to blue slips, which Democrats have already used against Habba, Halligan and Chattah.",
+    "Congress can also act without waiting for the Court. Nothing in the research shows a pending bill to amend the FVRA or §546, and Majority Leader John Thune has repeatedly rejected ending the practice, so legislative action before June 2027 looks unlikely. The more practical near-term tool is confirmation. The Senate confirmed 31 Trump U.S. attorneys in 2025, matching Biden's first-year total, and that record suggests the confirmation route is available when the White House uses it. The Kelesis episode in Nevada cuts the other way: Senators Rosen and Cortez Masto allege DOJ slow-walked the nomination, the administration says Senate inaction was predictable, and the nominee reportedly asked to withdraw. Officials should expect both sides to use that record in front of the Court and in the incoming Senate.",
+    "Before the decision, officials should prepare for three operational risks. First, a ruling that reaches the merits could leave offices in Nevada, New York and other districts with questions about who can sign charging decisions, grand jury subpoenas and corporate resolutions. Second, the Court may reach only Sarcone and treat Nevada as moot, leaving the broader rule unsettled while lower courts keep ruling district by district. Third, Democrats take control of the Senate in January 2027 and will set the terms for any new blue slips, so any White House strategy built on the current Senate will need revision. The Court's decision is likely to come by late June 2027, which leaves the new Congress time to shape the response.",
+    "The public context makes the stakes harder to manage. Gallup's September 2026 survey found 34 percent of adults approve of the Court's job, and trust in the federal judiciary sits at 46 percent, its lowest since 1972. A ruling that appears to bless evasion of the Senate would feed a view that the justices are political, while a ruling against the administration will be cast by its allies as obstruction. Neither outcome is likely to settle the underlying fight over who controls federal prosecutors."
+   ],
+   "why": "the answer will determine whether the Senate's consent role over the officials who bring federal charges is enforceable, or whether it can be routed around by designation."
+  }
+ ],
+ "watch": [
+  "Argument calendar for the consolidated cases, expected early 2027 (exact date not yet set on the docket).",
+  "Whether the Court reaches the Nevada merits or treats it as moot given Kelesis's reported withdrawal.",
+  "Senate control changes in January 2027 and how the new majority handles U.S. attorney nominees and blue slips.",
+  "Status of the Third Circuit en banc petition in Habba and the Fourth Circuit Halligan appeal (Nos. 25-4673/4674).",
+  "Final decision expected by end of June 2027; any DOJ move to split duties or name new special attorneys before then."
+ ],
+ "sources": [
+  "Interim and Acting U.S. Attorneys Raise Open Legal Questions",
+  "Court Says Interim U.S. Attorney was Unlawfully Appointed",
+  "No. 26-348 IN THE Supreme Court of the United States ____________________",
+  "No. ________ In the Supreme Court of the United States",
+  "No. 26-304 IN THE Supreme Court of the United States ________________ UNITED",
+  "appointed",
+  "US Attorneys' Offices",
+  "Supreme Court to hear Trump appeal over U.S. attorney appointments",
+  "Alina Habba resigns as New Jersey US attorney after appeals court defeat - ABC News",
+  "Ex-Trump lawyer Alina Habba announces she's stepping down as U.S. attorney for N.J.",
+  "Alina Habba resigns from U.S. attorney's office after court found her appointment unlawful - CBS News",
+  "Supreme Court agrees to look at Trump's acting U.S. attorney appointments - CBS News",
+  "No. 26-304 In the Supreme Court of the United States",
+  "28 U.S. Code § 546 - Vacancies",
+  "Interim United States Attorneys - The George Mason Law Review",
+  "United States Attorney",
+  "FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT",
+  "Former Trump personal lawyer Alina Habba is unlawfully serving as the US attorney for New Jersey, appeals court says",
+  "Appeals court disqualifies Alina Habba, Trump's former personal lawyer, as acting U.S. attorney in New Jersey - CBS News",
+  "2006 dismissal of U.S. attorneys",
+  "2006 dismissal of U.S. attorneys timeline",
+  "Controversial invocations of the Patriot Act",
+  "OIG Special Report: An Investigation into the Removal of Nine U.S. Attorneys in 2006",
+  "Senator Feinstein Delivers Speech on Senate Floor Highlighting the Recent History of U.S. Attorney Firings - Press Releases - United States Senator for California",
+  "An Investigation into the Removal of Nine U.S. Attorneys in 2006",
+  "Congressional Record (Bound Edition), Volume 153 (2007), Part 6 - INTERIM APPOINTMENT OF UNITED STATES ATTORNEYS",
+  "Appeals court upholds ruling that disqualified Alina Habba from serving as New Jersey's top prosecutor",
+  "Habba Blocked as New Jersey US Attorney by Appeals Court (3)",
+  "White-Collar and Regulatory Enforcement: What Mattered in 2024 and What to Expect in 2025",
+  "BIG LAW'S SIXTH AMENDMENT: THE RISE OF CORPORATE WHITE-COLLAR",
+  "No. 25-4673 UNITED STATES COURT OF APPEALS FOR THE FOURTH CIRCUIT",
+  "Nos. 25-4673 (L) and 25-4674 IN THE UNITED STATES COURT OF APPEALS",
+  "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+  "Supreme Court to hear appeal on Trump US attorney picks - WHIO TV 7 and WHIO Radio",
+  "Supreme Court Agrees to Hear Appeal Over Sigal Chattah Leading Nevada U.S. Attorney's Office in Las Vegas",
+  "Supreme Court will rule on Trump's acting prosecutors in New York and Nevada"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/2026/dec/11/mark-kelly-pete-hegseth-punishment",
+  "https://www.congress.gov/crs-product/LSB11345",
+  "https://www.congress.gov/crs-product/LSB11380",
+  "https://www.supremecourt.gov/DocketPDF/26/26-348/431478/20261102115150497_26-348%20-%20Brief%20in%20Opposition.pdf",
+  "https://www.supremecourt.gov/DocketPDF/26/26-348/424291/20260915133157135_NYOAG%20Petition.pdf",
+  "https://www.supremecourt.gov/DocketPDF/26/26-304/431502/20261102125312677_261101a%20BIO%20for%20efiling.pdf",
+  "https://www.congress.gov/crs_external_products/LSB/HTML/LSB11380.html",
+  "https://www.congress.gov/crs_external_products/LSB/HTML/LSB11345.html",
+  "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290",
+  "https://abcnews.com/US/alina-habba-resigns-new-jersey-us-attorney-ending/story?id=128216127",
+  "https://www.nbcnews.com/politics/justice-department/ex-trump-lawyer-alina-habba-announces-stepping-us-attorney-nj-rcna248070",
+  "https://www.cbsnews.com/news/alina-habba-resigns-us-attorney-new-jersey/",
+  "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
+  "https://justice.gov/osg/media/1464466/dl?inline=",
+  "https://www.law.cornell.edu/uscode/text/28/546",
+  "https://lawreview.gmu.edu/print__issues/28-1-heilpern/",
+  "https://en.wikipedia.org/wiki/United_States_Attorney",
+  "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/17/25-6475.pdf",
+  "https://www.cnn.com/2025/12/01/politics/alina-habba-new-jersey-3rd-circuit",
+  "https://www.cbsnews.com/news/alina-habba-appeals-court-us-attorney-trump/",
+  "https://en.wikipedia.org/wiki/2006_dismissal_of_U.S._attorneys",
+  "https://en.wikipedia.org/wiki/Dismissal_of_U.S._attorneys_controversy_timeline",
+  "https://en.wikipedia.org/wiki/Controversial_invocations_of_the_Patriot_Act",
+  "https://oig.justice.gov/sites/default/files/archive/special/s0809a/chapter13.htm",
+  "https://www.feinstein.senate.gov/public/index.cfm/press-releases?ID=C73E7F7C-7E9C-9AF9-759E-46D7C2565C35",
+  "https://oig.justice.gov/sites/default/files/legacy/special/s0809a/final.pdf",
+  "https://govinfo.gov/content/pkg/CRECB-2007-pt6/html/CRECB-2007-pt6-Pg7646.htm",
+  "https://www.nbcnews.com/politics/justice-department/appeals-court-upholds-ruling-disqualified-alina-habba-serving-new-jers-rcna246751",
+  "https://news.bloomberglaw.com/us-law-week/alina-habba-blocked-as-new-jersey-us-attorney-by-appeals-court",
+  "https://corpgov.law.harvard.edu/2025/02/05/white-collar-and-regulatory-enforcement-what-mattered-in-2024-and-what-to-expect-in-2025/",
+  "https://journals.librarypublishing.arizona.edu/arizlrev/article/7239/galley/6676/download/",
+  "https://levin-center.org/wp-content/uploads/2026/03/2026-03-03-James-Response-Brief.pdf",
+  "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/167971.pdf",
+  "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+  "https://www.whio.com/news/politics/supreme-court-weigh/GYYPK2IBHMZJDL3QLPCLT4BYVA/",
+  "https://gsmglobalnews.com/article/d20261211-sub11929-nvchattah1.html",
+  "https://mlq.ai/news/supreme-court-will-rule-on-trumps-acting-prosecutors-in-new-york-and-nevada"
+ ]
+}

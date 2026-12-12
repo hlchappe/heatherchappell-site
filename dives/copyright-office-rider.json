@@ -1,0 +1,223 @@
+{
+ "slug": "copyright-office-rider",
+ "date": "2026-12-12",
+ "title": "Funding Rider Would Shift Copyright Office Control to the White House",
+ "words": 3160,
+ "from": "FUNDING BILL GIVES TRUMP CONTROL OVER U.S. COPYRIGHT OFFICE",
+ "bottomLine": "A Republican rider riding on a must-pass stopgap would convert the Copyright Office from a Library of Congress-supervised legislative body into a presidentially appointed post, coming one day after the Office's AI training report and weeks before a key court date. The enacted text, its effective date and any Perlmutter fallout remain unconfirmed, but the move reopens a fight over who sets U.S. copyright rules for AI training. The stakes for AI firms, creators and U.S. policy credibility are high, and the process objections are strong.",
+ "summary": [
+  {
+   "title": "Rider rides a must-pass vehicle",
+   "points": [
+    "H.R. 6028 text rides in H.R. 1520, the stopgap funding bill, after House passage 344-74 on Dec. 9, 2026.",
+    "Senate cloture passed 85-14 on Dec. 11; final passage reported 82-14, though no official roll call has been verified.",
+    "H.R. 6028 passed the House by voice vote June 8, 2026 and never received a Senate floor vote on its own.",
+    "Critics say the change bypassed hearings and regular order; the sponsor, Rep. Morgan Griffith (R-Va.), is its author."
+   ],
+   "plain": "Lawmakers attached a big change to a bill everyone needs to pass, like sneaking a new rule into a must-sign permission slip. Critics say that skips the normal debate."
+  },
+  {
+   "title": "Control of copyright rules shifts to presidency",
+   "points": [
+    "The provision removes Library of Congress supervision of the Copyright Office and makes the Register presidentially appointed with Senate consent.",
+    "A transition runs to Sept. 30, 2029, per the House report (H. Rpt. 119-689), as reported; the enrolled text is unverified.",
+    "Current law, 17 U.S.C. § 701, has the Librarian appoint the Register, a structure dating to the 1897 creation of the Office.",
+    "Griffith says the Office performs 'executive-like functions'; the D.C. Circuit majority held it is legislative-branch."
+   ],
+   "plain": "Right now, the Library of Congress picks who runs copyright. The change would let the President pick that person, like choosing a boss for a branch of the government that used to answer to Congress."
+  },
+  {
+   "title": "Perlmutter case and Supreme Court signal",
+   "points": [
+    "Trump removed Register Shira Perlmutter May 10, 2025, one day after the Office's pre-publication AI training report.",
+    "The D.C. Circuit ordered her restored 2-1 on Sept. 10, 2025 (Judge Walker dissenting).",
+    "On June 30, 2026 the Supreme Court denied the government's stay in Blanche v. Perlmutter, stating it was not a ruling on the merits.",
+    "Judge Kelly stayed the district case until Dec. 18, 2026; a joint status report is due within seven days if the bill becomes law."
+   ],
+   "plain": "A court told the government it could not yet remove the Copyright Office's head. Lawmakers may now have written a new rule that changes the answer, so the case could turn on this bill."
+  },
+  {
+   "title": "Stakes for AI firms and creators",
+   "points": [
+    "Reuters reports a September 2026 administration brief backing OpenAI against the New York Times, arguing LLM training on copyrighted texts is not infringement.",
+    "The Office's May 2025 AI report said some training 'may not always be legal'; its reports are non-binding but courts sometimes consult them.",
+    "Trump has called paying for AI training 'not doable' (per Reuters; date and transcript unconfirmed).",
+    "Commerce Secretary Lutnick told G20 officials AI use can be 'fair use' because it transforms the material."
+   ],
+   "plain": "AI companies learn from huge amounts of books, pictures and videos, often without paying the owners. Whoever runs the Copyright Office can influence how judges and the public see that practice."
+  },
+  {
+   "title": "Implications and realistic policy options",
+   "points": [
+    "Enactment would trigger Kelly's status report deadline roughly Dec. 25 if signed promptly, starting the next litigation phase.",
+    "Potential constitutional challenges turn on moving a legislative-branch office via appropriations rider; untested in court.",
+    "Democrats may win House control in January and could seek to strip the provision in a later vehicle; Techdirt hopes it is stripped.",
+    "No CBO estimate or White House statement exists; the Office says it is only 'aware of and monitoring' the bill."
+   ],
+   "plain": "Now the question is what happens next: a court fight, a new boss being chosen, or Congress undoing the change later. Each path has costs and winners."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "The Senate sent H.R. 1520 to the President with the Copyright Office provision, reportedly passed 82-14 on Dec. 11, 2026; signature is expected but not confirmed. The provision would put the Register under presidential appointment and remove Library of Congress supervision."
+  },
+  {
+   "label": "How we got here",
+   "text": "Since 1897 the Register has been appointed by the Librarian of Congress, a structure set when Congress rejected earlier presidential-appointment proposals. Reform bills, including the 2017 H.R. 1695 that passed the House 378-48, never became law."
+  },
+  {
+   "label": "The politics",
+   "text": "Republicans frame the change as restoring congressional control over the Library and GPO, while Democrats and creator groups call it a politicized move to favor AI firms. Reuters reports Democrats oppose it, though the Senate 'no' votes reflected multiple disputes including Iran."
+  },
+  {
+   "label": "The people",
+   "text": "Rep. Morgan Griffith wants clearer lines of authority; Shira Perlmutter wants to keep her post; the Trump administration wants control over the Office and backs AI firms in litigation; Re:Create and Democratic leaders want the rider removed."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The funding deadline is March 19, 2027, and Judge Kelly's stay runs to Dec. 18, 2026. Trump's signature and the status-report clock will determine when the removal fight resumes."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Public polling on AI training and creator compensation shows majorities favoring payment or permission, though the most recent surveys are dated or advocacy-linked. Thaler v. Perlmutter (cert denied March 2026) keeps the human-authorship rule in place."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Rider rides a must-pass vehicle",
+   "paragraphs": [
+    "The provision rides in H.R. 1520, the stopgap funding bill, and reaches the President through a House-Senate path that moved quickly in the final days. The House passed the package 344-74 on December 9, 2026. The Senate invoked cloture 85-14 on December 11 and reported final passage 82-14 the same day, though no official Senate roll call has been verified and the vote tallies come from secondary outlets. The copyright language is the text of H.R. 6028, the Legislative Branch Agencies Clarification Act, which passed the House by voice vote on June 8, 2026 and never received a Senate floor vote on its own. Its path into a must-pass bill is the central fact of this section.",
+    "Rep. Morgan Griffith (R-Va.), the bill's author, presents it as a clarification of lines of authority. He says it gives Congress more say over the Librarian of Congress and the Government Publishing Office, and he concedes the Copyright Office performs \"executive-like functions,\" arguing the Library is nonetheless an Article I body. Critics frame the same change as a political restructuring. The Re:Create Coalition's Brandon Butler says it would \"sever\" institutions without \"regular order,\" and Techdirt argues it would make an already influential office more political. Democrats in the House minority views of H. Rpt. 119-689 argued the Copyright Office should stay in the legislative branch. Griffith's framing and the critics' framing are not reconcilable on the facts alone, which is why the process question matters.",
+    "Process, not the policy merits, is the first thing to test. The rider reached the floor without standalone hearings, through a stripped-down stopgap that had to pass before a shutdown deadline. Senate Republicans' broader package had failed 45-50 on December 10, so the copyright language survived only because the narrower House vehicle was the one left standing. Whether a structural change to a legislative-branch office belongs in an appropriations measure is a question of congressional procedure that can be answered before anyone argues about AI policy.",
+    "The timing sharpens the concern. The administration removed Register Shira Perlmutter in May 2025, a day after the Copyright Office's AI training report, and the court fight over that removal is still open. Congress's public record on the change, including the sponsor's assurance that it has \"nothing to do with\" any current official, is thin against that backdrop."
+   ],
+   "why": "a must-pass vehicle means the rule that would govern who sets U.S. copyright policy for AI training could be enacted before any standalone floor debate has tested it."
+  },
+  {
+   "title": "Control of copyright rules shifts to presidency",
+   "paragraphs": [
+    "The provision would change three things about the Copyright Office: who appoints its head, who supervises it, and who can remove the head. Under current law, 17 U.S.C. § 701 has the Librarian of Congress appoint the Register of Copyrights, and the Office sits inside the Library. The bill as reported would strip Library supervision, make the Register a presidential appointee confirmed by the Senate, and allow a transition running to September 30, 2029, under the House committee report (H. Rpt. 119-689). The appointment mechanics are unconfirmed: I found no enrolled text, so whether the final statute matches the House version, or applies only to future vacancies, has not been verified.",
+    "The structure being changed is old. Librarian Ainsworth Rand Spofford pushed for a separate register in 1895, and an 1897 Senate appropriations amendment tied the appointment to the Librarian, creating the Office on February 19, 1897. Presidential appointment was floated then, including in a Treloar bill and in Spofford's apparent support for a presidentially appointed commissioner, but Congress did not adopt it. Reform efforts returned in 2015 with the CODE Act and in 2017, when the House passed H.R. 1695 by 378-48 but the Senate never voted on it.",
+    "The executive-versus-legislative question is the legal core. The administration and the sponsor both lean on function. Rep. Morgan Griffith (R-Va.) concedes the Office performs \"executive-like functions\" but argues the Library and GPO are Article I bodies, and that the bill mainly gives Congress more say over the Librarian. In Perlmutter v. Blanche, the D.C. Circuit majority (Pan, Childs) held the Register likely does not exercise substantial executive power because the Office is legislative-branch, while Judge Walker's dissent treated the Register's work as executive. The Supreme Court's June 30, 2026 denial of a stay said it was not a ruling on the merits, so that question is still open.",
+    "Timing sharpens the stakes. The statute would arrive weeks after Trump removed Register Shira Perlmutter on May 10, 2025, one day after the Office's AI training report. Whether the change reaches her removal or only future vacancies is the question that will decide whether it reshapes or ends the pending litigation."
+   ],
+   "why": "A presidentially appointed Register, if the text holds as reported, would move the office that advises courts on AI training and fair use from legislative supervision into the executive's reach, and the legal challenges to that move are untested."
+  },
+  {
+   "title": "Perlmutter case and Supreme Court signal",
+   "paragraphs": [
+    "The litigation began on May 10, 2025, when the White House ended Shira Perlmutter's tenure as Register of Copyrights, one day after the Copyright Office published the third part of its AI training report. A termination email sent by Trent Morse, a Deputy Assistant to the President, said her position was \"terminated effective immediately.\" Perlmutter sued on May 22, 2025, naming Morse and Sergio Gor. Judge Timothy Kelly (D.D.C.) denied preliminary relief on July 30, 2025, on irreparable-harm grounds only and without reaching the merits. On September 10, 2025, a D.C. Circuit panel ordered her restored by a 2-1 vote, with Judges Pan and Childs in the majority and Judge Walker dissenting, and rehearing en banc was denied October 1, 2025.",
+    "The Supreme Court's June 30, 2026 order in Blanche v. Perlmutter denied the government's stay application, but it was a short order and expressly \"not a ruling on the merits of the legal issues presented in the litigation.\" It did not decide whether the Register exercises executive power, whether the Librarian's acting-officer arrangement was lawful, or whether Perlmutter can be removed at all. Roll Call noted that it also left open whether the President can remove officials inside the Library of Congress, which formally sits in the legislative branch. The Court had decided Trump v. Slaughter and Trump v. Cook the day before, which the government will likely cite. Judge Kelly then stayed the district case until December 18, 2026, and ordered a joint status report within seven days if the bill becomes law.",
+    "The statute would not simply moot the case. Its appointment language reportedly applies to appointments made on or after enactment, which suggests it looks forward rather than validating Perlmutter's removal. If so, her claim that the 2025 firing was unlawful survives, and the government's position shifts to arguing that a new statutory structure supersedes the old one. Whether a later-enacted rule can reach back to cure a removal already under review is the unresolved retroactivity question, and no court has addressed it. Perlmutter's counsel, Democracy Forward, has framed the administration's effort as an extraordinary override of Congress, a framing that will carry weight only if the statute's effect on pending appointments is clear.",
+    "The historical backdrop matters. The Office was created in 1897 with the Register answering to the Librarian precisely because opponents argued a register would be an executive officer subject to the Appointments Clause, so the current dispute reopens an old question about the Office's constitutional character. Earlier attempts to make the Register presidentially appointed, including the 2015 CODE Act draft and the 2017 H.R. 1695 that passed the House 378-48, did not become law. Timing also cuts against the government: the firing followed the AI report within a day, and the bill now arrives weeks before a court date."
+   ],
+   "why": "the Supreme Court has left the Perlmutter question open, so whether a statute can settle who controls U.S. copyright policy, and on what terms, will be decided in the coming months in courts that have not yet ruled on the merits."
+  },
+  {
+   "title": "Stakes for AI firms and creators",
+   "paragraphs": [
+    "Whether the provision tilts AI copyright policy is an inference, not a documented fact. The statutory text as reported does not mention artificial intelligence, training data or fair use. What the record does show is a set of administration positions that point in one direction. Reuters reports a September 2026 Justice Department brief supporting OpenAI against the New York Times, arguing that training large language models on copyrighted texts does not violate copyright law. Commerce Secretary Howard Lutnick told G20 officials that AI use can be \"fair use\" because it transforms the material. Trump has called paying artists for AI training \"not doable,\" though the date and full transcript of that remark are unconfirmed. Reuters describes the change as paving the way for \"a more AI-friendly copyright policy.\" That is a press characterization. Rep. Morgan Griffith, the sponsor, says the bill concerns who controls the Library of Congress and the Office, and critics such as Re:Create and Techdirt argue it politicizes an office that already shapes copyright and tech policy. Neither side has produced direct evidence of intent in the record.",
+    "The timing invites suspicion. The Register, Shira Perlmutter, was removed on May 10, 2025, one day after the Office's pre-publication report on AI training, which said some training \"may not always be legal.\" The Office's reports are not binding on courts, but judges sometimes consult them, and Blake Reid of Colorado Law says a new Register could have \"a non-trivial\" influence. A presidentially appointed Register would be in a position to revise or shelve that guidance, which is the practical channel through which the provision could matter to AI firms. That channel depends on who is appointed, which has not been reported.",
+    "For creators, the stakes run the other way. Public opinion is consistently on their side. A YouGov poll from May 2024 found 44% of respondents said AI should not train on the open internet, against 20% who said it should. A co/efficient poll from May 2026 of 1,566 registered voters found 54.7% wanted no use of copyrighted material, or payment or permission first, and 12.6% backed free use; its sponsorship and question wording are undisclosed. The Thaler v. Perlmutter cert denial on March 2, 2026 left in place the rule that purely AI-generated works cannot be registered, which keeps human authorship at the center of the system.",
+    "The provision also raises a credibility question for U.S. policy. A copyright rule changed through a must-pass stopgap, without hearings or a CBO estimate, invites the charge that a structural change was made to reach a specific outcome. The Copyright Office has said only that it is \"aware of and monitoring\" the bill, and the White House has not responded to requests for comment."
+   ],
+   "why": "Whoever controls the Office's pen on AI training will shape how courts and licensing markets read the law, and this rider changes who holds that pen without any statutory word about AI."
+  },
+  {
+   "title": "Implications and realistic policy options",
+   "paragraphs": [
+    "Three scenarios are realistic over the next three to six months, and each turns on a different lever.",
+    "The first is signature and nomination. If Trump signs H.R. 1520 promptly, Judge Kelly's order requires a joint status report within seven days, which would fall around December 25 if enactment is quick. The administration would then have a statutory route to name a Register, and the Senate would have to decide whether to confirm. Policymakers watching this path should track the date of signature, any nominee, and whether the government argues the new appointment mechanics reach Perlmutter or only future vacancies. The sources conflict on that last point, so it should be read from the enrolled text, not from press summaries.",
+    "The second is stripping in a later conference or the next session. The provision survived only because the House's stopgap was the vehicle; Senate Republicans' broader package failed 45-50 on December 10. Democrats could gain leverage if they win the House in January, and Re:Create and Techdirt are already pressing for removal. The leverage points here are appropriations text for fiscal 2027 and any conference report. Watch for whether the copyright language appears in a successor legislative-branch bill, and whether Chairman Cole's bipartisan framing holds.",
+    "The third is constitutional litigation. Moving a legislative-branch office under presidential control through an appropriations rider has not been tested, and the D.C. Circuit majority's view that the Register is legislative sits uneasily with Rep. Griffith's concession that the office performs \"executive-like functions.\" Any challenge would also draw on the Appointments Clause questions the Court has been sorting out in Trump v. Slaughter. Monitor the status report, any filing that seeks to moot the appeal, and whether the D.C. Circuit briefing, scheduled to conclude October 30, 2026, is reshaped by the statute.",
+    "Politically, the rider has been defended as a clarification and attacked as a process shortcut; neither side has produced evidence of intent to favor AI firms in the statutory text, which does not mention AI. Culturally, creators and public opinion lean toward compensation, a view that Democrats and Re:Create amplify."
+   ],
+   "why": "whoever controls the Register shapes how courts receive the Office's views on AI training, so the appointment mechanics may matter more than any single copyright ruling."
+  }
+ ],
+ "watch": [
+  "Whether Trump signs H.R. 1520 and the enrolled text confirms the Copyright provision and its transition date.",
+  "The joint status report in Perlmutter v. Blanche due within seven days of enactment, and whether the Dec. 18, 2026 stay date holds.",
+  "Any presidential nomination for Register of Copyrights and Senate confirmation timing.",
+  "Whether Democrats or Republicans move to strip the provision in a later vehicle in 2027.",
+  "The D.C. Circuit's treatment of the appeal after briefing closes Oct. 30, 2026, and any constitutional challenge to the rider."
+ ],
+ "sources": [
+  "Live updates: Senate passes short-term funding bill to avert a shutdown, sending measure to the White House",
+  "Senate passes funding bill to avert shutdown, sending measure to Trump - ABC News",
+  "69–006 119TH CONGRESS REPT. 119–689 \" ! HOUSE OF REPRESENTATIVES 2d Session",
+  "Text - H.R.6028 - 119th Congress (2025-2026): Legislative Branch Agencies Clarification Act",
+  "Application of the Privacy Act to the Personnel Records of",
+  "United States Copyright Office",
+  "Register of Copyrights",
+  "Chapter 100 : 1 01/28/2021 C O M P E N D I U M : Chapter 100",
+  "u n i t e d s t a t e s c o p y r i g h t o f f i c e december 22, 2014",
+  "U.S. Copyright Office - Information Circular",
+  "The Register: The Historical and Unique Title for American Copyright Leadership",
+  "ANNUAL REPORT OF THE REGISTER OF COPYRIGHTS",
+  "United States Court of Appeals FOR THE DISTRICT OF COLUMBIA CIRCUIT",
+  "[ORAL ARGUMENT NOT SCHEDULED] No. 23-5233 IN THE UNITED STATES COURT OF APPEALS",
+  "Fired Copyright Chief Temporarily Regains Job During Appeal (3)",
+  "Legislative Branch",
+  "House Passes Legislative Branch Improvements Legislation",
+  "No. 25A In the Supreme Court of the United States ───────────",
+  "1 UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA STEPHEN THALER,",
+  "Trump and Congress Clash Over Who Has Final Say on the Library of Congress",
+  "Library of Congress official Trump tried to fire can keep her job for now, Supreme Court says",
+  "Text - S.2257 - 119th Congress (2025-2026): Legislative Branch Appropriations Act, 2026",
+  "U:\\2026REPT\\08REPT\\Bill\\LBFY2026.xml SEN. APPRO. II [COMMITTEE PRINT]",
+  "Legislative Branch: FY2026 Appropriations July 31, 2025",
+  "S. Rept. 119-38 - LEGISLATIVE BRANCH APPROPRIATIONS, 2026",
+  "Senate Report 119-38 - LEGISLATIVE BRANCH APPROPRIATIONS, 2026",
+  "1 LEGISLATIVE BRANCH APPROPRIATIONS ACT, 2026",
+  "BILL SUMMARY: Legislative Branch Fiscal Year 2026 Appropriations Bill",
+  "Senate passes stopgap bill to extend government funding, averting a shutdown",
+  "In Potential Boon for AI Firms, Funding Bill Would Give Trump Control Over US Copyright Office",
+  "Particle: Funding Bill Would Let President Appoint U.S. Copyright Office Director",
+  "House Tries To Hand The Copyright Office To The White House Via Must-Pass Funding Bill",
+  "Funding bill gives Trump copyright power - Moneywise",
+  "Supreme Court Leaves in Place Injunction Preserving Register of Copyrights Shira Perlmutter's Position - Munger Tolles & Olson LLP",
+  "Perlmutter Wins Injunction, Can Resume Register Role - IPWatchdog.com",
+  "Supreme Court says Library of Congress official can stay in job"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5",
+  "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-senate-government-shutdown-congress-nvidia-live-updates-rcna614013",
+  "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+  "https://www.govinfo.gov/content/pkg/CRPT-119hrpt689/pdf/CRPT-119hrpt689.pdf",
+  "https://www.congress.gov/bill/119th-congress/house-bill/6028/text",
+  "https://justice.gov/file/151356/dl?inline=",
+  "https://en.wikipedia.org/wiki/United_States_Copyright_Office",
+  "https://en.wikipedia.org/wiki/Register_of_Copyrights",
+  "https://copyright.gov/comp3/chap100/ch100-general-background.pdf",
+  "https://www.supremecourt.gov/opinions/URLs_Cited/OT2016/15-866/15-866-1.pdf",
+  "https://chnm.gmu.edu/digitalhistory/links/cached/chapter7/link7.6.USCOhistory.html",
+  "https://blogs.loc.gov/copyright/2021/04/the-register/",
+  "https://copyright.gov/reports/annual/archive/ar-1980.pdf",
+  "https://media.cadc.uscourts.gov/orders/docs/2025/09/25-5285LDSN2.pdf",
+  "https://www.copyright.gov/ai/docs/us-brief-for-appellees.pdf",
+  "https://news.bloomberglaw.com/human-resources-news/fired-copyright-chief-temporarily-regains-her-job-during-appeal",
+  "https://democrats-appropriations.house.gov/sites/evo-subsites/democrats-appropriations.house.gov/files/Legislative%20Branch_0.pdf",
+  "https://democrats-cha.house.gov/media/press-releases/house-passes-legislative-branch-improvements-legislation",
+  "https://www.supremecourt.gov/DocketPDF/25/25A478/380703/20251027131900252_25A%20Blanche%20v.%20Perlmutter%20Application%20and%20appendix.pdf",
+  "https://www.copyright.gov/ai/docs/district-court-decision-affirming-refusal-of-registration.pdf",
+  "https://www.aei.org/commentary/trump-and-congress-clash-over-who-has-final-say-on-the-library-of-congress/",
+  "https://www.cnn.com/2026/06/30/politics/supreme-court-allows-library-of-congress-official-trump-tried-to-fire-to-keep-her-job",
+  "https://www.congress.gov/bill/119th-congress/senate-bill/2257/text",
+  "https://www.appropriations.senate.gov/imo/media/doc/fy26_leg_branch_bill_text.pdf",
+  "https://www.congress.gov/crs_external_products/R/PDF/R48612/R48612.1.pdf",
+  "https://www.congress.gov/committee-report/119th-congress/senate-report/38",
+  "https://www.govinfo.gov/content/pkg/CRPT-119srpt38/html/CRPT-119srpt38.htm",
+  "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/final-fy26-leg-branch-minibus-summary.pdf?_gl=1*1ratclr*_ga*NzUwNTI1ODgyLjE3Njc4MTEyMzA.",
+  "https://www.appropriations.senate.gov/imo/media/doc/fy26_leg_branch_senate_bill_summary.pdf",
+  "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+  "https://www.usnews.com/news/politics/articles/2026-12-11/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office",
+  "https://particle.news/story/funding-bill-would-let-president-appoint-us-copyright-office-director",
+  "https://www.techdirt.com/2026/12/09/house-tries-to-hand-the-copyright-office-to-the-white-house-via-must-pass-funding-bill/",
+  "https://moneywise.com/news/top-stories/trump-ai-copyright-office-funding-bill",
+  "https://www.mto.com/achievement/supreme-court-leaves-in-place-injunction-preserving-register-of-copyrights-shira-perlmutters-position/",
+  "https://ipwatchdog.com/2025/09/10/dc-circuit-perlmutter-resume-register-role-pending-lawsuit-trump/",
+  "https://rollcall.com/2026/06/30/supreme-court-says-library-of-congress-official-can-stay-in-job/"
+ ]
+}
