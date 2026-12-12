@@ -184,6 +184,38 @@
  },
  "deepDives": [
   {
+   "slug": "violent-crime-compact",
+   "date": "2026-12-11",
+   "title": "National Compact to Defeat Violent Crime: Ambition Outruns Legal Authority",
+   "words": 3096,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1QwbsCkI1SdtziBc0y5A6lnYedwDQ8q7A/view",
+   "bottomLine": "The December 10, 2026 executive order turns federal crime policy into a conditional-incentive bargain with states rather than a binding national mandate. Its real force depends on state buy-in, congressional money, and courts that have already limited harsh juvenile sentencing, none of which is yet secured. The policy matters to U.S. interests because it reshapes state sentencing and federal deployment norms while resting on contested crime attribution and an unresolved funding basis.",
+   "short": "Trump's crime compact",
+   "blurb": "New order offers states incentives, not mandates, to get tougher.",
+   "points": [
+    "Grants depend on Congress paying for them",
+    "Juvenile terms clash with Supreme Court limits",
+    "FBI: violent crime fell 9.3% in 2025"
+   ]
+  },
+  {
+   "slug": "china-zhuhai-showcase",
+   "date": "2026-12-11",
+   "title": "China's Zhuhai Showcase: Hardware Hype or Real Threat?",
+   "words": 3010,
+   "topic": "World",
+   "url": "https://drive.google.com/file/d/1K1X1xkcBpVsOlPg2veorgIabuJsvGQzf/view",
+   "bottomLine": "The Zhuhai showcase and the US Pacific Command warning signal that China's military technology is narrowing the gap with the United States, but the public evidence is mostly displayed prototypes and state claims rather than fielded, tested capability. The core judgment is that US planners should take PLA modernization seriously while refusing to treat parade hardware as proof of combat effectiveness, since past overestimates of Soviet missiles show how costly that error can be. The stakes for deterrence and defense planning in the Indo-Pacific are high either way.",
+   "short": "China's Zhuhai showcase",
+   "blurb": "Swarm drones and robots on display, but unproven in the field.",
+   "points": [
+    "Drone output claims are state media only",
+    "SIPRI: $336bn China vs $954bn US in 2025",
+    "Missile gap shows the cost of overestimating"
+   ]
+  },
+  {
    "slug": "epstein-files-gaps",
    "date": "2026-12-10",
    "title": "Epstein Files Gaps: Compliance Claims Under Strain as Law Awaits Action",
