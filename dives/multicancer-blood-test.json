@@ -1,0 +1,222 @@
+{
+ "slug": "multicancer-blood-test",
+ "date": "2026-12-15",
+ "title": "FDA clears multicancer blood test; coverage, not approval, is the real fight",
+ "words": 3283,
+ "from": "FDA APPROVES FIRST MULTICANCER BLOOD TEST FOR ADULTS 50 AND OLDER",
+ "bottomLine": "The FDA's December 15, 2026 approval of GRAIL's Galleri test gives a multicancer blood screen a lawful path to market, but it is not evidence that the test saves lives. Whether Americans can afford it now turns on insurers, CMS and a 2028 Medicare statute that depends on evidence still missing. U.S. policymakers face a decision about how to pay for a tool whose benefit is unproven, while the regulatory fight over who oversees such tests remains unsettled.",
+ "summary": [
+  {
+   "title": "Approval rests on detection, not proven survival benefit",
+   "points": [
+    "FDA approved Galleri via premarket approval for adults 50+ not already being evaluated for suspected cancer; panel votes were 10-0 safety, 6-4 effectiveness, 7-2 benefit-risk.",
+    "FDA-cited performance: 35% of cancers detected over 12 months; 99.85% of cancer-free participants correctly negative.",
+    "No randomized trial has shown reduced cancer mortality; the panel explicitly noted no proof of mortality benefit.",
+    "FDA omitted the word 'early' from the label, despite GRAIL's request."
+   ],
+   "plain": "The test is approved because it finds some cancers and rarely gives false alarms. Nobody has yet shown it helps people live longer, and the government's own label avoids calling it an early-detection test."
+  },
+  {
+   "title": "NHS-Galleri missed its primary endpoint",
+   "points": [
+    "NHS-Galleri (140,000+ UK adults) did not reduce stage III/IV cancers: incidence rate ratio 1.03, P=.63.",
+    "Stage IV reduction (IRR 0.86, about 14%) was a secondary endpoint; GRAIL leads with it.",
+    "Investigators disagree on framing; Charles Swanton called the press framing a misconception that a trend is not a robust result.",
+    "Critics including Burstein and Siu question detection without mortality data."
+   ],
+   "plain": "The biggest study in the UK did not hit its main goal. The company highlights a smaller side result, and experts argue about whether that side result means much."
+  },
+  {
+   "title": "Coverage hinges on a 2028 Medicare pathway still unsettled",
+   "points": [
+    "Nancy Gardner Sewell Medicare MCED Screening Coverage Act was signed February 3, 2026 as part of the FY2026 appropriations law.",
+    "Statute allows Medicare coverage from 2028 (some outlets say 2029) if CMS finds coverage appropriate; age cap 68 in 2028, one test per 11 months.",
+    "No insurer, CMS or USPSTF coverage decision found; Galleri has no USPSTF recommendation, so ACA no-cost-sharing mandates do not apply.",
+    "Self-pay price cut from $949 to $799; most commercial insurance does not cover it."
+   ],
+   "plain": "Approval does not mean insurance pays. Medicare has a law that could pay for it later, but the start date is unclear and the decision is left to government officials who have not yet acted."
+  },
+  {
+   "title": "Regulatory authority over lab tests remains contested",
+   "points": [
+    "Galleri launched in 2021 as a lab-developed test, outside FDA premarket review.",
+    "FDA's 2024 LDT rule was vacated March 31, 2025 (ACLA v. FDA, E.D. Tex.); FDA reverted the rule September 19, 2025 without appeal.",
+    "GRAIL's 10-K says the scope of FDA authority over LDTs remains unclear; H.R. 8890 (May 2026) status unverified.",
+    "Shield (Guardant), approved July 2024, is the closest precedent; Medicare covered it under NCD 210.3."
+   ],
+   "plain": "For years, companies sold these blood tests without FDA review. A court stopped the FDA from forcing the issue, so this approval is the first formal review, and the rules could still change."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "points": [
+    "Base case over 3-6 months: private payers mostly wait; coverage limited to out-of-pocket and some employer plans pending outcome data and CMS action ahead of 2028.",
+    "Upside: detailed NHS-Galleri and PATHFINDER 2 data reframe stage shift as meaningful; professional societies issue guidance.",
+    "Downside: NHS rollout declined, REACH or other data show harm from follow-up workups, or a safety signal drives congressional scrutiny.",
+    "Options: order a CMS evidence review and set mortality-linked coverage conditions; require post-approval outcome data (about 35,000 patients, unverified); clarify FDA authority."
+   ],
+   "plain": "The government can wait for proof of benefit, pay now and risk wasting money, or set rules that tie payment to results. Each choice has costs for patients, taxpayers and the companies selling the test."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "FDA approved Galleri on December 15, 2026 for adults 50+ without suspected cancer; GRAIL shares fell roughly 9% that day and the company cut 2026 growth guidance. Coverage decisions by insurers and CMS have not been announced."
+  },
+  {
+   "label": "How we got here",
+   "text": "Galleri launched as a lab-developed test in 2021 under enforcement discretion. A 2024 FDA rule extending device oversight to such tests was vacated in 2025, and the FDA rescinded it, leaving the approval path shaped by litigation and a Breakthrough designation granted in 2018."
+  },
+  {
+   "label": "The politics",
+   "text": "Congress enacted Medicare MCED coverage in February 2026 with bipartisan support (House 341-88), but CMS retains discretion over coverage and the start date is reported inconsistently. The administration's and CMS's own positions were not located."
+  },
+  {
+   "label": "The people",
+   "text": "GRAIL CEO Josh Ofman, who earlier warned broad rollout 'would risk harm,' now welcomes approval; FDA CDRH director Michelle Tarver promotes it as a landmark; critics such as Lillian Siu and Harold Burstein question the evidence, while Sens. Crapo and Rep. Arrington and Terri Sewell drove the Medicare law."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The approval precedes any federal Medicare payment, which the statute ties to 2028. The next 3-6 months will show whether private insurers act, whether CMS opens a coverage process, and whether the UK NHS decides on rollout."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Public enthusiasm for multicancer screening coexists with worry about false reassurance, overdiagnosis, cost and anxiety over positive results. Advocacy groups frame the test as an access and equity issue, while trade press stresses uncertainty and the dropped word 'early.'"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Approval rests on detection, not proven survival benefit",
+   "paragraphs": [
+    "The FDA's December 15 approval of GRAIL's Galleri certifies a detection tool. It does not certify a life-saving one. The agency approved the test through premarket approval for adults 50 and older not already being evaluated for suspected cancer. The FDA's own figures are that Galleri detected 35% of cancers over a 12-month period and returned a correct negative result in 99.85% of participants without cancer. Those numbers describe how well the test finds cancer. They say nothing about whether finding it earlier, or at all, changes how long people live.",
+    "The advisory panel's votes on September 23 show the same split. Members voted 10-0 that the test is safe and 6-4 that it is effective. On benefit versus risk the vote was 7-2 with one abstention. Panelists were explicit that there is no proof the test reduces mortality. Several conditioned their yes votes on dropping the word \"early\" from the name. The FDA did so: its label does not use \"early,\" and instead describes detection \"at a stage of disease when curative treatment may be possible.\" GRAIL had sought the stronger wording. The label therefore reads as a narrower claim than the company's marketing.",
+    "The missing mortality data is the central gap. No randomized trial has shown fewer cancer deaths from Galleri screening. The NHS-Galleri trial, which enrolled more than 140,000 UK adults, missed its primary endpoint of reducing stage III and IV cancers. Its stage IV reduction was a secondary finding. Critics including oncologist Harold Burstein, who called the trial \"more market than medical,\" and AACR's Lillian Siu, who warned of \"risk of false assurance,\" argue that detection without survival data does not justify routine use. GRAIL's CEO Josh Ofman, who told the panel that broad rollout \"would risk harm and waste resources,\" now calls the approval a safe and effective option. Supporters such as Brian Druker and Piper Sandler call it a milestone. Both camps are arguing about the meaning of a detection result, not about a survival result.",
+    "Timing and public mood make the distinction harder to hold. The approval arrives after a 2024 rule that would have brought such tests under FDA oversight was vacated, and it precedes a 2028 Medicare pathway that depends on evidence still being gathered. Public enthusiasm for multicancer screening is high in surveys, but awareness is low, and polling after approval has not been done. Headlines describing a test that \"screens for dozens of cancers\" are easy to read as a promise of protection."
+   ],
+   "why": "an approval that rests on detection performance, not mortality, obliges the government to keep the distinction clear in labeling, coverage decisions and public communication."
+  },
+  {
+   "title": "NHS-Galleri missed its primary endpoint",
+   "paragraphs": [
+    "The NHS-Galleri trial, which enrolled more than 140,000 adults in the United Kingdom, did not meet its primary endpoint. The trial asked whether annual blood screening with GRAIL's Galleri test would reduce the combined number of stage III and IV cancers. It did not. The incidence rate ratio was 1.03 (95% CI 0.92–1.14; P=.63), meaning no statistically significant difference between screened and control groups. The trial was published in the New England Journal of Medicine and reported at ASCO 2026, where Charles Swanton of University College London, the chief investigator, reported a 19% increase in stage III/IV detection in the intervention arm during the first year, with decreases in later rounds.",
+    "The dispute is over which result is the headline. GRAIL's announcement leads with a 14% reduction in stage IV cancers (IRR 0.86), which was a prespecified secondary endpoint. Swanton has said the press framing reflects \"the familiar misconception that a favourable trend is almost as persuasive as a statistically robust result.\" Medscape reports that GRAIL's own announcement cited a fourfold rise in detection and that critics read that rise as a possible sign of overdiagnosis. Queen Mary University London's Peter Sasieni, a co-investigator who is favorable on safety, has said the stage IV finding is secondary and that its value is unclear. Neither side can settle the matter with the current data. Full mortality data are not yet available.",
+    "The primary-versus-secondary question matters because the trial was designed around a stage-shift claim. If the primary endpoint had been met, it would have been the strongest evidence that the test changes which patients present with late-stage disease. Missing it leaves stage IV as an exploratory signal that regulators, insurers and clinicians can weigh but not rely on as proof. Critics including oncologist Harold Burstein, who called the trial \"more market than medical,\" and AACR's Lillian Siu, who warned of false assurance for people whose screen is negative, argue that detection rates alone cannot justify routine use. Supporters answer that repeat screening may catch advanced cancers earlier. The U.S. approval, which omits the word \"early\" from its label, reflects that caution.",
+    "For coverage, the stakes are concrete. Private payers and any future Medicare determination will look to the primary endpoint first, and an unmet primary result gives them grounds to wait. For clinicians, the trial offers no basis for telling a patient that screening will lower their risk of dying from cancer, and no randomized study has shown that it does."
+   ],
+   "why": "a trial designed to show a stage shift did not show one, so any decision to pay for Galleri now rests on a secondary signal that its own investigators have not endorsed as proof."
+  },
+  {
+   "title": "Coverage hinges on a 2028 Medicare pathway still unsettled",
+   "paragraphs": [
+    "The statute that would pay for Galleri is the Nancy Gardner Sewell Medicare MCED Screening Coverage Act, signed February 3, 2026 as part of the FY2026 appropriations law. It does not order Medicare to cover multicancer early detection tests. It allows coverage and payment for FDA-approved MCED tests beginning in 2028, but only if the Centers for Medicare & Medicaid Services determines that coverage is appropriate. The House-reported text set an age ceiling of 68 in 2028, rising one year annually, and a limit of one test every 11 months. Whether those limits survived enactment has not been confirmed.",
+    "Reporting conflicts on the start date. Congress.gov and several local outlets say 2028; Yahoo Finance, TLDR and Becker's say 2029. The enacted text should settle it, and until someone checks it, officials should not repeat either date as settled. The House passed the bill 341-88 on January 22, 2026, after a failed Senate cloture vote on January 29, and the Senate acted on January 30. Sponsors include Reps. Arrington (R-TX) and Sewell (D-AL) and Sens. Crapo (R-ID) and Bennet (D-CO). Sponsors say the law complements rather than replaces existing screening and leaves cost sharing unchanged. That is a sponsor characterization, and the cost-sharing mechanics have not been confirmed.",
+    "Nothing has yet been done on the coverage side. No CMS coverage process, national coverage determination, or timeline has been found. No insurer has announced a coverage decision, and the U.S. Preventive Services Task Force has issued no recommendation for Galleri. That gap matters because ACA no-cost-sharing rules attach only to USPSTF A or B grades, so even commercial plans face no mandate to waive cost sharing. The USPSTF's own history with PSA screening shows how slow and contested such grades can be: the Task Force moved through several revisions over more than a decade before settling on an individual-decision grade for ages 55 to 69.",
+    "The closest precedent points toward payers waiting. Guardant's Shield received FDA approval in July 2024, and Medicare covered it under NCD 210.3 at once every three years, while commercial coverage stayed uneven because Shield lacked a USPSTF grade. Galleri has no Medicare coverage determination of its own and no equivalent NCD, so the Shield path does not map cleanly. Expect private payers to follow the evidence rather than the approval, and expect CMS to need mortality-linked or outcome-linked data before committing federal money. Given that the test carries a $799 self-pay price and most commercial plans do not cover it, the practical near-term access question is whether anyone pays, not whether the label allows its use."
+   ],
+   "why": "Americans will not get affordable access on the strength of an FDA approval alone, so policymakers should treat the 2028 Medicare pathway as a deadline to fill with evidence, not as assured coverage."
+  },
+  {
+   "title": "Regulatory authority over lab tests remains contested",
+   "paragraphs": [
+    "Galleri reached patients in 2021 without FDA review because it was sold as a laboratory developed test, a category the agency had long exercised enforcement discretion over. That gap closed on paper in May 2024, when FDA's final rule amended the definition of in vitro diagnostics to cover tests made by laboratories. More than 6,500 comments were filed, many disputing the agency's authority. The rule did not survive. On March 31, 2025, Judge Sean D. Jordan of the Eastern District of Texas vacated it in ACLA v. FDA and AMP v. FDA, holding that LDTs are professional medical services rather than devices. The court relied on Loper Bright, the 2024 decision that overruled Chevron, and noted that Congress had left explicit LDT authority out of the 2022 user-fee reauthorization and had let the VALID Act fail.",
+    "FDA did not appeal, and on September 19, 2025 it reverted the regulation text. The practical result is that the agency's jurisdiction over LDTs rests on a contested reading of the statute, not on a rule. That is why Galleri's premarket approval, filed January 29, 2026 after a 2018 Breakthrough designation, is best understood as a voluntary move by the sponsor into the device framework rather than proof the framework clearly applies. GRAIL's own 10-K says the scope of FDA's authority over LDTs remains unclear. Other multicancer tests were already sold through the LDT route, so the approval does not close the question for competitors.",
+    "Legislation is the most direct route to certainty, and the bill most often cited is H.R. 8890, introduced May 19, 2026, which would make CLIA-based oversight permanent by statute. Its status is unverified, and it is not clear it would alter FDA's authority over multicancer tests specifically. Appeals are less likely to help the agency: it let the 2025 ruling stand, and a fresh challenge to the approval itself would have to contend with the court's reasoning. Commentators at Faegre Drinker argue that the same logic could be turned against FDA's jurisdiction over other regulated devices, which means the uncertainty runs beyond this product.",
+    "The closest precedent is Guardant's Shield, approved in July 2024 for colorectal screening. Medicare covered it under NCD 210.3, but without a USPSTF A or B grade, ACA no-cost-sharing mandates did not attach, so coverage stayed uneven. Shield's path shows that a clear FDA pathway does not settle who pays, and that payers look to guideline bodies as much as to the regulator. Congress has now set a 2028 Medicare pathway for FDA-approved multicancer tests, but that pathway assumes FDA's authority is firm."
+   ],
+   "why": "Until Congress or the courts settle who regulates these tests, a product's legal footing can shift with the next ruling, leaving patients, insurers and CMS to rely on an approval whose authority may not survive challenge."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "paragraphs": [
+    "The approval puts a risk on patients that the label cannot fully control. FDA-cited figures show Galleri detecting about 35% of cancers over 12 months, and a negative result is not a clearance. Siu, of the AACR, has warned of false assurance for people whose blood test comes back clean. Advocates argue that people who test positive will get workups and earlier treatment; Burstein's \"more market than medical\" line captures the counterpoint that follow-up procedures carry their own harms and costs, and no trial has yet shown fewer cancer deaths. The most serious patient risk in the next three to six months is a negative result that reassures someone who should keep up standard screening.",
+    "Medicare exposure is deferred but real. The Nancy Gardner Sewell Act lets CMS cover FDA-approved multicancer tests from 2028, subject to a coverage determination CMS is not required to make. Reporting disagrees on whether the start is 2028 or 2029, and Congress will need to verify the enacted text. Commercial insurers have made no decision that we could find. In the base case, coverage stays thin and out-of-pocket until CMS acts, which keeps Medicare's fiscal exposure modest for now but concentrates pressure on the coverage decision when it comes. An upside case, in which NHS-Galleri and PATHFINDER 2 data reframe stage shift as meaningful, would strengthen the case for payment. A downside case, in which the NHS declines rollout or follow-up data show harm, would make early Medicare coverage hard to justify.",
+    "FDA credibility is the least visible and most fragile stake. The agency approved the test over a split panel, with a 6-4 effectiveness vote and a conflict-of-interest waiver for one panelist, and it dropped \"early\" from the label that GRAIL sought. That is defensible, but it invites the charge that a regulator softened its own findings under commercial pressure. Given that the 2024 LDT rule was vacated and FDA's authority over lab-developed tests remains disputed, a weak evidentiary record here would hand critics a second argument. The Shield precedent, which Medicare covered under NCD 210.3 while the USPSTF had not graded it, shows that coverage can outrun evidence, and FDA will be judged on whether its approval is read as a clinical endorsement.",
+    "Policymakers should attach three conditions. First, any Medicare coverage determination should be tied to mortality or stage-shift outcome data collected under a defined post-approval study, not to detection rates alone. Second, CMS should require the label's limits (supplemental use, no replacement of guideline screening) to appear in coverage criteria and provider materials, and should press for clear \"early\" language decisions to be justified publicly. Third, Congress should clarify FDA's authority over lab-developed tests so that the approval does not rest on a contested legal footing. Congress and CMS also need to resolve the 2028 versus 2029 start date before relying on it."
+   ],
+   "why": "Americans may soon pay for a screening test that the evidence does not yet show saves lives, and the government's coverage and labeling choices will decide whether that gap is closed or quietly absorbed."
+  }
+ ],
+ "watch": [
+  "CMS announcement of any MCED coverage process or NCD opening, following the 2028 statutory start (date unconfirmed).",
+  "First commercial insurer coverage decisions for Galleri in the next 3-6 months.",
+  "NHS decision on any national rollout of Galleri, and publication of full NHS-Galleri mortality data.",
+  "Expiration of promotional Galleri pricing on December 31, 2026, and whether volume holds at $799.",
+  "Any appeal, congressional challenge or H.R. 8890 movement affecting FDA authority over lab-developed tests."
+ ],
+ "sources": [
+  "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+  "FDA approves blood test for detecting multiple types of cancer - ABC News",
+  "System and method to manage compliance of regulated products",
+  "13C-Spirulina Nitrogen Content GEBT Study",
+  "GRAIL Galleri Multi-cancer Early Detection Test",
+  "The Galleri® Community Research Program",
+  "Case Report: Multi-cancer early detection utilizing blood-based genomics: Single-institution case series of novel cancer screening",
+  "Laboratory Developed Tests",
+  "District Court Rules FDA Lacks Authority to Regulate Laboratory Developed Tests",
+  "Federal Register :: Regulation Identification Number 0910-AJ05 Medical Devices; Laboratory Developed Tests; Implementation of Vacatur",
+  "FDA Regulation of Laboratory-Developed Tests (LDTs)",
+  "Screening for Prostate Cancer: US Preventive Services Task Force Recommendation Statement - PubMed",
+  "Prostate Cancer Screening",
+  "Use of the Prostate-Specific Antigen Test Among Men Aged 75 Years or Older in the United States: 2006 Behavioral Risk Factor Surveillance System",
+  "Insurance Coverage Policies for Pharmacogenomic and Multi-Gene Testing for Cancer",
+  "H.R.842 - 119th Congress (2025-2026): Nancy Gardner Sewell Medicare Multi-Cancer Early Detection Screening Coverage Act",
+  "S.2085 - 118th Congress (2023-2024): Medicare Multi-Cancer Early Detection Screening Coverage Act",
+  "Rep. Sewell Celebrates House Passage of the Nancy Gardner Sewell Medicare Multi-Cancer Early Detection Screening Coverage Act - Press Releases - U.S. Congresswoman Terri Sewell",
+  "Text - H.R.1946 - 117th Congress (2021-2022): Medicare Multi-Cancer Early Detection Screening Coverage Act of 2021",
+  "H.R.1946 - 117th Congress (2021-2022): Medicare Multi-Cancer Early Detection Screening Coverage Act of 2021",
+  "Titles - H.R.2407 - 118th Congress (2023-2024): Nancy Gardner Sewell Medicare Multi-Cancer Early Detection Screening Coverage Act",
+  "KEL21703 4ML S.L.C. 117TH CONGRESS 1ST SESSION S. ll",
+  "H.R. 8845 (IH) - Medicare Multi-Cancer Early Detection Screening Coverage Act of 2020 - BILLS-116hr8845ih",
+  "Cell-Free DNA–Based Multi-Cancer Early Detection Test in an Asymptomatic Screening Population (NHS-Galleri): Design of a Pragmatic, Prospective Randomised Controlled Trial",
+  "The FDA just approved a blood test that can look for cancer. Should you get one?",
+  "Galleri - P260005",
+  "Text - H.R.2407 - 118th Congress (2023-2024): Nancy Gardner Sewell Medicare Multi-Cancer Early Detection Screening Coverage Act",
+  "S.339 - 119th Congress (2025-2026): Nancy Gardner Sewell Medicare Multi-Cancer Early Detection Screening Coverage Act",
+  "I 117TH CONGRESS 1ST SESSION H. R. 1946",
+  "All Info - H.R.1946 - 117th Congress (2021-2022): Medicare Multi-Cancer Early Detection Screening Coverage Act of 2021",
+  "Text - S.1873 - 117th Congress (2021-2022): Medicare Multi-Cancer Early Detection Screening Coverage Act of 2021",
+  "Govinfo",
+  "All Info - S.1873 - 117th Congress (2021-2022): Medicare Multi-Cancer Early Detection Screening Coverage Act of 2021",
+  "Public Perspectives on Multi-Cancer Early Detection: A Qualitative Study - PMC",
+  "The Promise of Multicancer Early Detection. Comment on Pons-Belda et al. Can Circulating Tumor DNA Support a Successful Screening Test for Early Cancer Detection? The Grail Paradigm. Diagnostics 2021, 11, 2171",
+  "Perspectives of primary care providers regarding multicancer early detection panels"
+ ],
+ "links": [
+  "https://www.pbs.org/newshour/health/what-to-know-about-the-fda-approved-blood-test-that-checks-for-dozens-of-cancers",
+  "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+  "https://abcnews.com/GMA/Wellness/fda-approves-blood-test-detecting-multiple-types-cancer/story?id=138946842",
+  "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11216767",
+  "https://cdn.clinicaltrials.gov/large-docs/06/NCT04635306/Prot_SAP_000.pdf",
+  "https://www.fda.gov/media/194910/download",
+  "https://clinicaltrials.gov/study/NCT06603259",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12399368/",
+  "https://www.fda.gov/medical-devices/in-vitro-diagnostics/laboratory-developed-tests",
+  "https://www.congress.gov/crs-product/LSB11312",
+  "https://www.federalregister.gov/documents/2025/09/19/2025-18239/regulation-identification-number-0910-aj05-medical-devices-laboratory-developed-tests-implementation",
+  "https://www.congress.gov/crs-product/IF11389",
+  "https://pubmed.ncbi.nlm.nih.gov/29801017/",
+  "https://progressreport.cancer.gov/detection/prostate_cancer",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901582/",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6023380/",
+  "https://www.congress.gov/bill/119th-congress/house-bill/842",
+  "https://www.congress.gov/bill/118th-congress/senate-bill/2085",
+  "https://sewell.house.gov/2026/1/rep-sewell-celebrates-house-passage-of-the-nancy-gardner-sewell-medicare-multi-cancer-early-detection-screening-coverage-act",
+  "https://www.congress.gov/bill/117th-congress/house-bill/1946/text",
+  "https://www.congress.gov/bill/117th-congress/house-bill/1946",
+  "https://www.congress.gov/bill/118th-congress/house-bill/2407/titles",
+  "https://www.bennet.senate.gov/wp-content/uploads/2024/08/cache-files-5-3-53d4148e-f419-462b-b367-44e2604760d6-75827bf150895359901332773ec1d70b-multi-cancer-screening-act.pdf",
+  "https://www.govinfo.gov/app/details/BILLS-116hr8845ih",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9564213/",
+  "https://www.nbcnews.com/health/cancer/fda-approves-cancer-blood-test-rcna614764",
+  "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005",
+  "https://www.congress.gov/bill/118th-congress/house-bill/2407/text",
+  "https://www.congress.gov/bill/119th-congress/senate-bill/339",
+  "https://www.govinfo.gov/content/pkg/BILLS-117hr1946ih/pdf/BILLS-117hr1946ih.pdf",
+  "https://www.congress.gov/bill/117th-congress/house-bill/1946/all-info?r=1&s=1HR",
+  "https://www.congress.gov/bill/117th-congress/senate-bill/1873/text?r=42&s=1",
+  "https://www.govinfo.gov/content/pkg/BILLS-117s1873is/html/BILLS-117s1873is.htm",
+  "https://www.congress.gov/bill/117th-congress/senate-bill/1873/all-info",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11489936/",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9141107/",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11323832/"
+ ]
+}
