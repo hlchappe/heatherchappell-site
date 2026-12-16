@@ -1,0 +1,242 @@
+{
+ "slug": "imran-ahmed-visa-sanctions",
+ "date": "2026-12-15",
+ "title": "Visa Sanctions on Imran Ahmed: Free Speech, Foreign Policy, and Legal Limits",
+ "words": 3330,
+ "from": "IN DECEMBER 2025, THE US STATE DEPARTMENT IMPOSED A VISA SANCTION ON AHMED FOR LEADING WHAT US SECRETARY OF STATE MAR…",
+ "bottomLine": "The Ahmed case is less about one British activist than about whether Washington can use immigration powers to punish foreign critics of American platforms and EU-style content rules. Courts have so far treated the core question as jurisdictional rather than merits-based, leaving the policy's legality unresolved. Its outcome will shape U.S. leverage over European digital regulation and the constitutional limits on ideological exclusion.",
+ "summary": [
+  {
+   "title": "The legal authority is broad but contested",
+   "points": [
+    "Rubio's December 23, 2025 action rests on INA §212(a)(3)(C) and the deportability ground at INA §237(a)(4)(C), both tied to 'serious adverse foreign policy consequences.'",
+    "Ahmed is a U.S. lawful permanent resident, so removal would require proceedings rather than simple visa denial.",
+    "Kleindienst v. Mandel (1972) gives the government strong deference on exclusion, but plaintiffs argue that deference does not cover punishment for the subject matter of protected speech.",
+    "The determination cites no public evidence, which plaintiffs say makes it 'shifting, contradictory, and unsupported.'"
+   ],
+   "plain": "The government says a law lets it keep certain foreigners out when they cause foreign-policy trouble. Ahmed's side says the law was never meant to punish people for what they say. Courts have not yet decided which reading is right."
+  },
+  {
+   "title": "Courts have avoided the merits so far",
+   "points": [
+    "Judge Vernon Broderick issued a TRO on December 25, 2025, barring arrest or detention of Ahmed.",
+    "On September 8, 2026, Judge Loretta Preska dismissed Ahmed v. Rubio for lack of jurisdiction under 8 U.S.C. §1252, while writing that Ahmed 'very well may have valid causes of action.'",
+    "On July 14, 2026, Chief Judge James Boasberg (D.D.C.) found the policy likely burdens noncitizen researchers' speech in CITR v. Rubio, a stay under APA §705.",
+    "Ahmed filed a Second Circuit appeal (No. 26-2509) on September 9, 2026; Preska extended protection pending a stay ruling."
+   ],
+   "plain": "So far, judges have mostly said 'this is the wrong court or too early' rather than 'this is legal' or 'this is illegal.' The big question is still waiting for a ruling that looks at the merits."
+  },
+  {
+   "title": "Platform regulation is the real flashpoint",
+   "points": [
+    "The EU fined X roughly $140 million under the Digital Services Act on December 5, 2025, the trigger Rubio cited as 'an attack on all American tech platforms.'",
+    "Rubio's determination cited Ahmed's lobbying of Google over ads on the Federalist and ZeroHedge, the 'Disinformation Dozen' report, and support for the UK Online Safety Act and EU DSA.",
+    "Macron called the measures 'intimidation and coercion aimed at undermining European digital sovereignty'; Germany's Wadephul called them 'not acceptable.'",
+    "The European Commission says the DSA 'has absolutely no extraterritorial reach' and asked Washington for clarification."
+   ],
+   "plain": "Europe has passed rules telling big online companies to take down harmful content. The U.S. says those rules are a form of censorship that hurts American companies. This fight is about who gets to set those rules."
+  },
+  {
+   "title": "Disputed facts undercut the official case",
+   "points": [
+    "Rogers said CCDH 'leaked documents' listing 'kill Musk's Twitter' as a priority; no primary copy has been made public in the reporting reviewed.",
+    "CCDH says it receives no U.S. government funds, and Ahmed calls the sanction 'a punishment for my advocacy and for the research that CCDH does.'",
+    "Ahmed's complaint says Rubio's rationale rests on 'shifting, contradictory, and unsupported rationales,' while the State Department has defended it through public statements rather than court filings.",
+    "Reporting that DHS has issued a Notice to Appear or started removal is inconsistent across sources and remains unverified."
+   ],
+   "plain": "Both sides make strong claims, and right now the government has shown fewer receipts in public. Until the documents are shown or the court looks at them, it is hard to know how strong the case really is."
+  },
+  {
+   "title": "U.S. interests and the realistic options ahead",
+   "points": [
+    "Rubio said the State Department 'stands ready and willing to expand today's list' if other actors do not reverse course; the EU said it would respond 'swiftly and decisively' if needed.",
+    "Restrictive use of 'serious adverse foreign policy consequences' risks chilling foreign researchers and allied NGOs the U.S. also relies on for information.",
+    "Options include: defend the policy narrowly to officials who use state power against platforms (the Brazil case); pursue direct diplomacy on DSA enforcement; or let litigation define the limits without new designations.",
+    "Continued expansion without evidence would strain transatlantic relations and weaken the credibility of U.S. free-speech advocacy abroad."
+   ],
+   "plain": "Using a visa punishment against a critic can make the U.S. look strong to some people and hypocritical to others, especially allies. The U.S. has to choose between a tool that is easy to use and one that will hold up."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "Ahmed remains a U.S. permanent resident with protection from detention pending a Second Circuit stay decision, after Judge Preska dismissed his suit on jurisdictional grounds in September 2026. Five Europeans were named in December 2025, and the policy has been partly stayed by Judge Boasberg in a parallel case."
+  },
+  {
+   "label": "How we got here",
+   "text": "The policy traces to a May 28, 2025 announcement targeting foreign officials 'responsible for censorship of protected expression in the United States,' building on earlier GOP pressure over Brazil's Justice Alexandre de Moraes. Kleindienst v. Mandel (1972) remains the central precedent on ideological exclusion."
+  },
+  {
+   "label": "The politics",
+   "text": "The administration frames the sanctions as defense of American speech and platforms against foreign regulation; critics, including some Democrats, call it viewpoint discrimination that targets advocacy groups. Congressional Republicans have largely praised the move, and I found no comparable Democratic-led congressional action."
+  },
+  {
+   "label": "The people",
+   "text": "Rubio wants to deter foreign regulation of U.S. platforms and expand the visa tool; Under Secretary Sarah Rogers is its public face. Ahmed and CCDH want the sanction vacated and their research protected. European officials want the policy withdrawn and their regulatory sovereignty respected. Judges Preska, Boasberg, and the Second Circuit will set how far the tool can go."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The Second Circuit's ruling on the stay motion and any en banc Mahdawi decision will determine whether Ahmed faces removal proceedings in the coming months. The EU's next DSA enforcement steps and any new designations under Rubio's threat could shift the diplomatic temperature quickly."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "The case is framed in the U.S. as a defense of free speech against foreign censorship, and in Europe as a defense of digital regulation against American coercion. Partisan outlets on both sides treat it as a test case, so claims need to be checked against court records."
+  }
+ ],
+ "sections": [
+  {
+   "title": "The legal authority is broad but contested",
+   "paragraphs": [
+    "The legal authority behind the Ahmed determination rests on two statutory hooks. The first is INA §212(a)(3)(C), which lets the Secretary of State bar entry when he determines a noncitizen's presence would have \"potentially serious adverse foreign policy consequences.\" The second is the deportability ground at INA §237(a)(4)(C), the parallel removal provision. Secretary Rubio's December 23, 2025 action relied on both, and the government's memo ties the deportability finding to the foreign-policy objectives first announced in May 2025. Ahmed is a U.S. lawful permanent resident, so the government cannot simply deny a visa; removal would require proceedings, which is why the question of whether formal proceedings have begun matters.",
+    "The government's main precedent is Kleindienst v. Mandel (1972), in which the Supreme Court upheld the exclusion of Belgian Marxist scholar Ernest Mandel and held that the power to exclude aliens is inherent in sovereignty. Justices Marshall and Brennan dissented, arguing that restrictions on First Amendment rights require a compelling interest and narrow tailoring. Mandel is strong for the government on deference, but its limits are real. Plaintiffs argue the exclusion there rested on a statutory waiver and turned on the subject matter of Mandel's beliefs, which is closer to what they say Ahmed faces. The Supreme Court has not addressed a case where a permanent resident was targeted for lobbying and advocacy inside the United States.",
+    "The absence of public evidence is central to the challenge. The statute speaks of \"serious adverse foreign policy consequences,\" but the Ahmed complaint says the administrative record \"provides no evidence or supporting documents, nor does it describe these so-called 'consequences.'\" The complaint calls the rationale \"shifting, contradictory, and unsupported.\" The government has answered mainly through public statements rather than a detailed factual record, and an Article III court reviewing a deportability determination will find it hard to defer to a conclusion it cannot test.",
+    "The legal question is therefore open, and the government's position is strongest where the target uses state power against American platforms, as with the Brazilian justice case, and weakest where the target is a private advocate whose conduct is lobbying and research."
+   ],
+   "why": "how courts resolve the gap between exclusion deference and protection for domestic-resident critics will decide whether these statutes can be used against foreign advocates at all."
+  },
+  {
+   "title": "Courts have avoided the merits so far",
+   "paragraphs": [
+    "The courts have not reached whether the Ahmed determination is lawful. Three rulings have shaped the case, and they point in different directions.",
+    "The first was a holding for the government on procedure. Judge Vernon Broderick issued a temporary restraining order on December 25, 2025, barring arrest or detention of Ahmed while the suit was pending in the Southern District of New York. That order kept Ahmed, a British citizen and U.S. lawful permanent resident, in place without ruling on the merits. On September 8, 2026, Judge Loretta Preska dismissed Ahmed v. Rubio for lack of jurisdiction, citing 8 U.S.C. §1252(g) and related channeling provisions and relying on the Second Circuit's decision in Mahdawi v. Trump. Her opinion was not a finding that the determination was sound. She wrote that Ahmed \"very well may have valid causes of action\" but that his claims were premature. She left the TRO in place for a short period, and later extended it pending a ruling on a stay.",
+    "The second ruling came from a different court and reached further. On July 14, 2026, Chief Judge James Boasberg of the District of Columbia, in Coalition for Independent Technology Research v. Rubio, stayed the policy under APA §705. He found it likely burdens the speech of noncitizen researchers in violation of the First Amendment. He also stated that the court \"does not review the lawfulness of any individual visa denial or deportability determination,\" which left Ahmed's individual case outside that order. The government has argued the policy reaches only those working for foreign governments. The coalition disputes that. The stay is interim, and I found no reporting on whether it has been appealed.",
+    "The Second Circuit is the venue that matters most for Ahmed. Ahmed filed a notice of appeal on September 9, 2026 (No. 26-2509) along with an emergency stay motion. Reporting says the Second Circuit has granted rehearing en banc in Mahdawi, which would reopen the jurisdictional question Preska relied on. If the en banc court narrows the channeling bar, Ahmed's claims could reach the merits. If it holds, the dismissal stands. Ahmed's counsel, Roberta Kaplan, is seeking vacatur of the policy rather than an order blocking removal, a framing that may matter under §1252.",
+    "Whether Ahmed remains protected after September 2026 is unconfirmed. I could not verify a ruling on the stay motion, whether the Mahdawi en banc decision has issued, or whether DHS has begun removal proceedings. Those three facts, not the merits, will decide the near term."
+   ],
+   "why": "the courts have so far left the central question of whether Washington can punish a foreign critic for protected advocacy untested, so the next appellate ruling on jurisdiction may decide the policy's reach before any court weighs its substance."
+  },
+  {
+   "title": "Platform regulation is the real flashpoint",
+   "paragraphs": [
+    "The Digital Services Act is the EU's main tool for policing large online platforms. It took effect for the largest services in 2023 and requires them to assess systemic risks, moderate illegal content, and open their operations to regulators and vetted researchers. The UK's Online Safety Act follows a similar logic, placing duties of care on platforms and enforcement with the communications regulator. Both laws are contested at home, but both are lawful democratic instruments, and the European Commission insists the DSA \"has absolutely no extraterritorial reach and in no way concerns the United States.\"",
+    "The Trump administration reads the same rules differently. In its view, European regulators are using fines and content mandates to force American companies to suppress speech that Americans are entitled to hear. The December 5, 2025 fine of roughly $140 million on X was the trigger Rubio cited, calling it \"an attack on all American tech platforms.\" Sen. Eric Schmitt wrote to Under Secretary Sarah Rogers on December 18, 2025 urging sanctions and visa restrictions, and the State Department has since pledged to counter \"censorship\" \"through all appropriate means including visa and financial sanctions.\" The dispute is therefore about jurisdiction and sovereignty as much as speech: who decides what a platform serving Americans must remove, and whether a foreign government's rules can reach U.S. companies through their terms of service.",
+    "The visa tool is poorly matched to that dispute. It targets people, not regulations, and in this case it reaches a British national who is a U.S. permanent resident and a private researcher at a nonprofit. Rubio's determination cited Ahmed's lobbying of Google over ads on the Federalist and ZeroHedge, the \"Disinformation Dozen\" report, and his support for the UK and EU regimes. Those are advocacy and policy positions, and the government has not made public the evidence behind them. Using immigration powers against advocates in allied democracies projects a U.S. view into their internal regulatory debates, and it does so without any formal trade or diplomatic channel.",
+    "The diplomatic cost has been immediate. Macron called the measures \"intimidation and coercion aimed at undermining European digital sovereignty,\" and Germany's Wadephul said they were \"not acceptable.\" The Commission said it asked Washington for clarification and would \"respond swiftly and decisively\" if needed. Rubio has said the list could expand \"if other foreign actors do not reverse course,\" which turns each new designation into an ongoing bargaining signal rather than a one-time act."
+   ],
+   "why": "if visa sanctions become the default way to contest allied platform rules, Washington will be seen as using immigration law to settle a regulatory argument it has not won through legislation, trade talks, or courts."
+  },
+  {
+   "title": "Disputed facts undercut the official case",
+   "paragraphs": [
+    "Separating verified facts from characterization is the first task. The verifiable core is narrow: Rubio's December 23, 2025 determination exists and is quoted in court papers, and it cites Ahmed's lobbying of Google over advertising on the Federalist and ZeroHedge, the \"Disinformation Dozen\" report, and support for the UK Online Safety Act and EU Digital Services Act. Those are specific, checkable acts. What the government has not supplied is the evidence behind them. Judge Loretta Preska, dismissing on jurisdictional grounds on September 8, 2026, noted that the determination \"provides no evidence or supporting documents, nor does it describe these so-called 'consequences.'\" That observation came from a court that declined to reach the merits, so it carries weight on the record's thinness rather than on the allegations' truth.",
+    "The most consequential unsubstantiated claim is Under Secretary Sarah Rogers's assertion that CCDH \"leaked documents\" listing \"kill Musk's Twitter\" as a priority. No primary copy of those documents has been made public in the reporting reviewed, and the claim has not been tested in a court record. Until the State Department produces the documents or describes their provenance, the claim should be treated as an allegation. The same applies to Rogers's description of Ahmed as a \"key collaborator\" with the Biden administration's effort to \"weaponize the government,\" a characterization that is political rather than evidentiary.",
+    "The opposing account is also thinner than its advocates suggest. CCDH says it receives no U.S. government funds, citing reporting attributed to The Washington Post, and Ahmed calls the sanction \"a punishment for my advocacy and for the research that CCDH does.\" Both are plausible descriptions of a lawful advocacy group, but they are assertions about motive, and much of the coverage supporting Ahmed is advocacy or partisan commentary, including Substack and Byline Times pieces and outlets that frame the court wins as vindication. Equally, pro-administration outlets such as Breitbart and PJ Media treat the policy as a crackdown on \"censorship NGOs\" without addressing the evidentiary gap. Reporting that DHS has issued a Notice to Appear or begun formal removal is inconsistent across sources and remains unverified.",
+    "What would change the assessment is documentary, not rhetorical. The government would need to produce the \"kill Musk's Twitter\" materials with a verifiable chain of custody, show what the \"serious adverse foreign policy consequences\" were in concrete terms, and link Ahmed's specific conduct to them. On the other side, CCDH would need to answer each allegation in court, which the reporting does not show it has yet done in full. The Boasberg and Preska opinions, and the Second Circuit docket in No. 26-2509, should be pulled from CourtListener before any of these characterizations is relied upon."
+   ],
+   "why": "a deportation-based sanction resting on undisclosed evidence is harder to defend than the policy's stated objective, and every unverified allegation that stays unsubstantiated weakens the government's position with courts and with allied governments."
+  },
+  {
+   "title": "U.S. interests and the realistic options ahead",
+   "paragraphs": [
+    "The administration has three realistic paths, and each carries a different cost. The first is to keep the policy narrow and defensible: apply it to foreign officials who use state power against American platforms, as in the Brazil case that drew the least criticism. Rubio's own rationale points this way. The Boasberg opinion of July 14, 2026 suggested the core of the policy would rest on a serious interest if applied to officials who force platforms to suppress protected expression in the United States. Narrow use keeps the legal theory intact and the diplomatic cost low, though it does little to satisfy supporters who want the list of targets to grow.",
+    "The second path is to push the EU and UK on enforcement directly. The Commission has said the Digital Services Act has no extraterritorial reach and that its rules are applied without discrimination, and it has asked Washington for clarification. Direct talks on how the DSA treats American firms, including the December 5, 2025 penalty on X, would address the grievance without placing foreign critics in the immigration system. The cost is time and the loss of a visible enforcement signal. The benefit is that the dispute moves into a forum where the U.S. can win concessions on platform rules rather than only on individuals.",
+    "The third path is to let the litigation define the limits and add no new designations until the Second Circuit rules on No. 26-2509 and the en banc Mahdawi question is settled. Preska's jurisdictional dismissal left the merits unresolved, and Boasberg's stay has not been tested on appeal. Expanding the list before appellate clarity increases legal risk, because a court that later finds the determinations lacked evidence would undercut the whole policy. It also increases diplomatic risk: Macron and Wadephul have already objected, and each new name gives European governments a reason to escalate. Chilling effects matter here too. Researchers and allied NGOs supply information the U.S. government relies on, and a broad reading of \"serious adverse foreign policy consequences\" invites them to self-censor.",
+    "Whichever path is chosen, the evidentiary standard matters most. The government has not publicly produced the documents behind its central claims, including the \"kill Musk's Twitter\" material, and courts have noticed the gap. Any future determination should come with a record that can be shown to a court and, if needed, to allies. Early engagement with London and Brussels, before the next designation rather than after, would reduce the sense that the policy is aimed at European regulators themselves."
+   ],
+   "why": "the choice between a narrow, evidence-backed policy and an expanding list will decide whether the visa tool strengthens U.S. leverage over platform rules or weakens both that leverage and America's own credibility on free expression abroad."
+  }
+ ],
+ "watch": [
+  "Second Circuit ruling on Ahmed's stay motion (No. 26-2509), status as of late 2026 unconfirmed",
+  "Any en banc decision in Mahdawi v. Trump and its effect on §1252 jurisdiction",
+  "Whether DHS issues a Notice to Appear or starts removal proceedings against Ahmed",
+  "Government appeal or stay status of Boasberg's July 14, 2026 ruling in CITR v. Rubio",
+  "Any new designations of foreign nationals or EU countermeasures tied to DSA enforcement"
+ ],
+ "followups": [
+  {
+   "q": "The Trump administration reads the same rules differently. In its view, European regulators are using fines and content mandates to force American companies to suppress speech that Americans are entitled to hear. The December 5, 2025 fine of roughly $140 million on X was the trigger Rubio cited, calling it \"an attack on all American tech platforms.\" Sen. Eric Schmitt wrote to Under Secretary Sarah Rogers on December 18, 2025 urging sanctions and visa restrictions, and the State Department has since pledged to counter \"censorship\" \"through all appropriate means including visa and financial sanc…",
+   "paragraphs": [
+    "The administration's position rests on a view that EU fines and content mandates pressure U.S. platforms to suppress speech Americans are entitled to hear, but courts have not yet tested that premise on the merits, and the key facts remain contested.",
+    "The legal basis. Rubio's December 2025 action relies on INA §212(a)(3)(C) for exclusion and INA §237(a)(4)(C) for deportability, both tied to \"serious adverse foreign policy consequences.\" Because Ahmed is a U.S. lawful permanent resident, removal would require formal proceedings, not simple visa denial. Under Kleindienst v. Mandel (1972), courts give the executive strong deference on exclusion, but plaintiffs argue that deference does not extend to punishing the subject matter of protected speech.",
+    "Procedural posture. Courts have so far avoided the merits:",
+    "Judge Vernon Broderick issued a TRO on December 25, 2025 barring Ahmed's arrest or detention.",
+    "On September 8, 2026, Judge Loretta Preska dismissed Ahmed v. Rubio for lack of jurisdiction under 8 U.S.C. §1252, while writing that Ahmed \"very well may have valid causes of action.\"",
+    "On July 14, 2026, Chief Judge James Boasberg (D.D.C.) found in CITR v. Rubio that the policy likely burdens noncitizen researchers' speech, granting a stay under APA §705.",
+    "Ahmed appealed to the Second Circuit (No. 26-2509) on September 9, 2026.",
+    "The platform dispute. The EU fined X roughly $140 million under the Digital Services Act on December 5, 2025, which Rubio called \"an attack on all American tech platforms.\" Rubio's determination also cited Ahmed's lobbying of Google over ads on the Federalist and ZeroHedge and his support for the UK Online Safety Act and the DSA. European officials pushed back: Macron described the measures as \"intimidation and coercion,\" and the European Commission says the DSA \"has absolutely no extraterritorial reach.\"",
+    "Disputed facts. Several points remain unresolved:",
+    "Under Secretary Sarah Rogers alleged that CCDH \"leaked documents\" listing \"kill Musk's Twitter\" as a priority, but no primary copy has been made public in reporting I reviewed.",
+    "CCDH says it receives no U.S. government funds. Ahmed's complaint says the rationale rests on \"shifting, contradictory, and unsupported rationales,\" and the State Department has defended the action mainly through public statements rather than court filings.",
+    "Reports that DHS issued a Notice to Appear or began removal are inconsistent and unverified.",
+    "Implications for U.S. interests. Rubio said the State Department \"stands ready and willing to expand today's list,\" and the EU has promised to respond \"swiftly and decisively\" if needed. Expansion without public evidence risks chilling the foreign researchers and allied NGOs that Washington also relies on, and it could weaken U.S. free-speech advocacy abroad. The options are narrower enforcement against officials who use state power against platforms, direct diplomacy on DSA enforcement, or letting litigation define the limits without new designations."
+   ]
+  }
+ ],
+ "sources": [
+  "Europe pushes back at Trump's 'authoritarian' sanctions on anti-disinformation figures",
+  "Center for Countering Digital Hate",
+  "State Department imposes sanctions on former EU official, disinformation group leaders for ‘censorship’",
+  "U.S. bars five Europeans it says pressured tech firms to censor American viewpoints online",
+  "Tech researchers sue Trump administration over visa bans : NPR",
+  "Imran Ahmed and the Center for Countering Digital Hate",
+  "Trump admin bars 5 Europeans its says pressed tech platforms to \"censor\" U.S. views",
+  "Kleindienst v. Mandel",
+  "KLEINDIENST v. MANDEL Syllabus KLEINDIENST, ATTORNEY GENERAL, ET AL.",
+  "Global Freedom of Expression",
+  "Georgia Law Review Georgia Law Review Volume 56 Number 4 Article 7 2022",
+  "The organization of ideological discourse in times of unexpected crisis: Explaining how COVID-19 is exploited by populist leaders",
+  "US to penalise foreign officials who ‘censor’ US companies, citizens",
+  "The Trump Administration Targets Europe’s Content Moderation Laws",
+  "Europe rebukes U.S. State Department for banning individuals over tech monitoring - The Washington Post",
+  "US bars five Europeans over alleged efforts to ‘censor American viewpoints’",
+  "U.S. bars Europeans it says pressured tech firms to censor American viewpoints online",
+  "Judge Blocks Trump Admin From Deporting ‘Anti-Disinformation’ Activist Under Visa Ban",
+  "Tech campaigner decries US 'punishment' after visa sanctions",
+  "Judge Blocks Trump Admin From Deporting Activist Under Visa Ban",
+  "CCDH CEO Faces U.S. Deportation Threat for Research on Social Media Harms — Center for Countering Digital Hate",
+  "UK tech campaigner sues Trump administration over US sanctions",
+  "TRT World - 'I won't be bullied away from my life's work': UK tech campaigner sues Trump admin over US entry ban",
+  "US judge dismisses suit by British anti-disinformation activist against deporting him - Yahoo News UK",
+  "Federal Judge Blocks Arrest of U.K. Anti-Disinformation Campaigner Under U.S. Visa Ban",
+  "Judge halts Trump administration's deportation of UK's Imran Ahmed",
+  "Imran Ahmed Lawsuit Dismissed on Jurisdiction Grounds",
+  "US imposes visa bans on five individuals accused of censoring ‘American viewpoints’ - TRT World",
+  "Rubio imposes visa restrictions on European officials who attempted to censor American free speech",
+  "Rubio announces visa bans for Western European censorship ‘idealogues’ — RT World News",
+  "Judge Boasberg Blows Up Rubio's Censorship-Visa Regime",
+  "Judge Halts US Visa Restrictions on Disinformation Gurus Accused of Censorship",
+  "Saving Our Speech: Rubio's Visa Ban on Five Censor-Happy European Activists",
+  "The Courthouse Closes on Imran Ahmed - Sayer Ji's Substack",
+  "The Court That Could Not Look - by Ashley Renee - @ashtalks",
+  "Online hate researcher keeps hammering X"
+ ],
+ "links": [
+  "https://www.nbcnews.com/world/europe/europeans-push-back-trumps-authoritarian-sanctions-anti-disinformation-rcna250791",
+  "https://en.wikipedia.org/wiki/Center_for_Countering_Digital_Hate",
+  "https://www.cnn.com/2025/12/23/politics/sanctions-censorship-state-rubio",
+  "https://www.pbs.org/newshour/politics/u-s-bars-five-europeans-it-says-pressured-tech-firms-to-censor-american-viewpoints-online",
+  "https://www.npr.org/2026/03/09/nx-s1-5741213/trump-censorship-visas-deportation-lawsuit",
+  "https://firstamendment.mtsu.edu/article/imran-ahmed-and-the-center-for-countering-digital-hate/",
+  "https://www.axios.com/2025/12/24/trump-immigration-us-state-department-visa-ban-european-tech",
+  "https://www.law.cornell.edu/wex/kleindienst_v._mandel",
+  "https://tile.loc.gov/storage-services/service/ll/usrep/usrep408/usrep408753/usrep408753.pdf",
+  "https://globalfreedomofexpression.columbia.edu/cases/kleindienst-v-mandel/",
+  "https://digitalcommons.law.uga.edu/cgi/viewcontent.cgi?article=1219&context=glr",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7222101/",
+  "https://www.aljazeera.com/news/2025/5/28/us-to-penalise-foreign-officials-who-censor-us-companies-citizens",
+  "https://www.lawfaremedia.org/article/the-trump-administration-targets-europe-s-content-moderation-laws",
+  "https://www.washingtonpost.com/world/2025/12/24/europe-us-tech-ban-state-department/",
+  "https://www.aljazeera.com/news/2025/12/24/us-bars-five-europeans-over-efforts-to-censor-american-viewpoints",
+  "https://www.npr.org/2025/12/24/g-s1-103606/u-s-bars-five-europeans-american-viewpoints-online",
+  "https://patriot.tv/judge-blocks-trump-admin-from-deporting-anti-disinformation-activist-under-visa-ban/",
+  "https://www.france24.com/en/live-news/20260102-tech-campaigner-decries-us-punishment-after-visa-sanctions",
+  "https://www.theepochtimes.com/us/judge-blocks-trump-admin-from-deporting-activist-under-visa-ban-5962975",
+  "https://counterhate.com/blog/ccdh-ceo-faces-us-deportation-threat-for-research-on-social-media/",
+  "https://anews.com.tr/world/2025/12/25/uk-tech-campaigner-sues-trump-administration-over-us-sanctions",
+  "https://www.trtworld.com/article/f4912c55236b",
+  "https://uk.news.yahoo.com/us-judge-dismisses-suit-british-022227308.html",
+  "https://www.visahq.com/news/2025-12-26/us/federal-judge-blocks-arrest-of-uk-anti-disinformation-campaigner-under-us-visa-ban/",
+  "https://thehill.com/homenews/administration/5663643-judge-blocks-trump-deportation-imram-ahmed/",
+  "https://www.visaverge.com/ukimmigration/us-judge-dismisses-deportation-suit-filed-by-activist-imran-ahmed-on-first-amendment-grounds/",
+  "https://www.trtworld.com/article/273a9cf05226",
+  "https://justthenews.com/government/diplomacy/rubio-issues-sanctions-european-officials-who-attempted-censor-american-free",
+  "https://www.rt.com/news/629948-rubio-announces-visa-bans-for-european-censorship-idealogues/",
+  "https://thechrissampson.substack.com/p/judge-boasberg-blows-up-rubios-censorship",
+  "https://www.theepochtimes.com/us/judge-halts-us-visa-crackdown-on-global-disinformation-experts-6062018",
+  "https://pjmedia.com/jennifer-rust/2025/12/24/saving-our-speech-rubios-visa-ban-on-five-censor-happy-european-activists-n4947488",
+  "https://read.sayerji.com/p/the-courthouse-closes-on-imran-ahmed",
+  "https://ashtalks.substack.com/p/the-court-that-could-not-look",
+  "https://brieflyglobal.com/policy/online-hate-researcher-x-deportation-threat"
+ ]
+}

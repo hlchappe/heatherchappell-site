@@ -184,6 +184,42 @@
  },
  "deepDives": [
   {
+   "slug": "synchron-implant-pause",
+   "date": "2026-12-15",
+   "title": "Synchron's Pause Exposes Brain-Implant Hardware Risk and US-China Race",
+   "words": 3193,
+   "topic": "Markets",
+   "url": "https://drive.google.com/file/d/1sEoYwowQxjX7_2FxpP-vFSjctjBbt3gm/view",
+   "bottomLine": "The Synchron enrollment pause is best read as a hardware-maturity setback for an endovascular brain-computer interface that has not yet won FDA marketing authorization, not as a safety crisis. Its real significance for U.S. interests lies in delay: it widens the window for Neuralink, Chinese developers, and state-backed rivals, while the company's own account of the fault remains unverified. Washington's options are limited to oversight clarity, pivotal-trial pathway decisions, and the neural-data governance debate.",
+   "short": "Synchron pauses brain implant",
+   "blurb": "A cable fault stalls a BCI leader as Neuralink and China move ahead.",
+   "points": [
+    "Second-gen Stentrode trial enrollment paused",
+    "No restart date or affected-patient count given",
+    "Neuralink won FDA nod for a pivotal study"
+   ]
+  },
+  {
+   "slug": "imran-ahmed-visa-sanctions",
+   "date": "2026-12-15",
+   "title": "Visa Sanctions on Imran Ahmed: Free Speech, Foreign Policy, and Legal Limits",
+   "words": 3330,
+   "topic": "Government",
+   "url": "https://drive.google.com/file/d/1dsQ2-C9PmmTNEAtpnCxynyLY0SbfB0MJ/view",
+   "bottomLine": "The Ahmed case is less about one British activist than about whether Washington can use immigration powers to punish foreign critics of American platforms and EU-style content rules. Courts have so far treated the core question as jurisdictional rather than merits-based, leaving the policy's legality unresolved. Its outcome will shape U.S. leverage over European digital regulation and the constitutional limits on ideological exclusion.",
+   "short": "Visa sanction on Imran Ahmed",
+   "blurb": "Can Washington use visas to punish foreign critics of U.S. platforms?",
+   "points": [
+    "Courts have ruled on jurisdiction, not merits",
+    "Second Circuit appeal (No. 26-2509) is pending",
+    "Key 'leaked documents' claim never made public"
+   ],
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ]
+  },
+  {
    "slug": "multicancer-blood-test",
    "date": "2026-12-15",
    "title": "FDA clears multicancer blood test; coverage, not approval, is the real fight",

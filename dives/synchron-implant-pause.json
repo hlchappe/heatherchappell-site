@@ -1,0 +1,239 @@
+{
+ "slug": "synchron-implant-pause",
+ "date": "2026-12-15",
+ "title": "Synchron's Pause Exposes Brain-Implant Hardware Risk and US-China Race",
+ "words": 3193,
+ "from": "SYNCHRON PAUSES TRIALS OF ITS BRAIN IMPLANT DUE TO PERFORMANCE ISSUES AFTER ITS LATEST DEVICE STRUGGLED TO PERFORM, B…",
+ "bottomLine": "The Synchron enrollment pause is best read as a hardware-maturity setback for an endovascular brain-computer interface that has not yet won FDA marketing authorization, not as a safety crisis. Its real significance for U.S. interests lies in delay: it widens the window for Neuralink, Chinese developers, and state-backed rivals, while the company's own account of the fault remains unverified. Washington's options are limited to oversight clarity, pivotal-trial pathway decisions, and the neural-data governance debate.",
+ "summary": [
+  {
+   "title": "Synchron's pause is a hardware setback, not a declared safety event",
+   "points": [
+    "WIRED first reported the enrollment pause on Nov. 12, 2026, after the second-generation Stentrode underperformed in initial participants.",
+    "Synchron attributes the fault to the lead, the cable carrying signals to the implanted electronics, and says no safety issues have been identified.",
+    "Synchron says the pause was a company decision, not FDA-directed; no FDA statement has been located.",
+    "The safety framing rests on the company's own account; no independent reviewer has confirmed it."
+   ],
+   "plain": "Think of a phone whose charging cable breaks. The phone itself may be fine, but nobody can use it until the cable is fixed. Synchron says its cable is the problem and the brain-implant part is not. The company has not yet proven that, and outside experts have not checked it."
+  },
+  {
+   "title": "Trial scope and the full extent of the problem remain unclear",
+   "points": [
+    "Two of five U.S. trial sites WIRED reached confirmed enrollment is on hold.",
+    "Reports of an Australia and Canada pause are not confirmed site-by-site by those sites or regulators.",
+    "Synchron has not disclosed how many participants received the second-generation device or how many were affected.",
+    "Synchron has given no restart date and says enrollment resumes only after hardware upgrades are complete."
+   ],
+   "plain": "It is like a school saying some classes are paused but not saying how many students are affected or when classes restart. The public and regulators are missing the basic numbers."
+  },
+  {
+   "title": "Regulatory path may be lengthened by the hardware redesign",
+   "points": [
+    "Synchron says it is upgrading the whole Stentrode system, which may go beyond the lead and touch the investigational approval.",
+    "FDA's 2021 approval was an investigational device exemption, not marketing authorization; no implanted BCI has confirmed FDA marketing clearance for routine use.",
+    "FDA Commissioner Makary and deputy Prasad's Feb. 2026 NEJM perspective favors one pivotal trial plus confirmatory evidence, a path a delayed trial slows.",
+    "Whether the redesign needs new FDA review or an IDE amendment has not been addressed by the company."
+   ],
+   "plain": "If you change the engine in a car you are testing, the test may need to start over. The company changed its hardware, and that may mean the government has to look at it again before testing continues."
+  },
+  {
+   "title": "Rivals gain ground while Synchron is paused",
+   "points": [
+    "On Nov. 25, 2026, Neuralink announced FDA approval for its LINK Pivotal Study, which will enroll 20 participants.",
+    "Paradromics performed its first long-term Connexus implant at University of Michigan Health in June 2026.",
+    "China's NMPA reportedly approved Neuracle's NEO on March 13, 2026, described as the first invasive BCI medical device to reach the market (verify against NMPA records).",
+    "Synchron's Series D ($200M, Nov. 2025) valued the company near $1B; the reported 2026 Series E is single-sourced and unconfirmed."
+   ],
+   "plain": "In a race, if one runner stops to fix a shoe, the others move ahead. Synchron has stopped, and Neuralink and Chinese companies are moving forward."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "points": [
+    "The MIND Act (S.2925, Sept. 2025, Schumer, Cantwell, Markey) directs an FTC study of neural data and remains in Senate Commerce with no markup found.",
+    "China has named BCI a future industry in its 2026 Government Work Report; U.S. policy has no comparable executive-branch position located.",
+    "Pew found 56% of U.S. adults call brain chip implants a bad idea for society, shaping political appetite for regulation.",
+    "Realistic options: FDA clarity on whether the redesign needs new review, pressure for transparent safety and participant reporting, and advancing MIND Act-style neural-data governance without slowing legitimate pivotal trials."
+   ],
+   "plain": "The government has to choose between going too slow and letting other countries win, or going too fast and risking patient harm. Clear rules and honest reporting help both goals."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "Synchron paused enrollment in its second-generation Stentrode trials after the device underperformed, with the company blaming a lead cable and pledging a whole-system hardware upgrade. No restart date, no affected-patient count, and no FDA statement have been published."
+  },
+  {
+   "label": "How we got here",
+   "text": "Synchron's Stentrode received FDA investigational device exemption in July 2021 after Breakthrough designation in 2020, and its COMMAND study reported six patients meeting the 12-month endpoint. No implanted BCI has confirmed FDA marketing authorization for routine clinical use."
+  },
+  {
+   "label": "The politics",
+   "text": "FDA's one-pivotal-trial posture and the MIND Act's neural-data debate form the U.S. frame, while China's state-backed BCI push frames the competitive stakes. No Republican sponsor or White House position on neural data has been identified."
+  },
+  {
+   "label": "The people",
+   "text": "Synchron CEO Tom Oxley wants to keep the pivotal program alive and insists the device is not implicated in safety; WIRED's anonymous trial-site sources suggest the device is not working as intended. Senators Schumer, Cantwell and Markey want neural-data governance; FDA leadership under Makary and Prasad sets the regulatory pace."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The pause lands just weeks before Neuralink's pivotal approval and during Synchron's restructuring toward San Diego, raising the stakes of any delay. Watch for FDA contact, a restart announcement, and the MIND Act's committee status."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Public skepticism is substantial: Pew found 56% call brain implants a bad idea for society, while acceptance rises if devices avoid surgery, which favors Synchron's catheter-based approach. Media framing has mostly followed the company's 'performance issue' language."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Synchron's pause is a hardware setback, not a declared safety event",
+   "paragraphs": [
+    "Synchron's second-generation Stentrode trials were paused on Nov. 12, 2026, after the device underperformed in early participants, WIRED's Emily Mullin reported. The company says the fault lies in the lead, the cable that carries signals from the Stentrode to the implanted electronics. Synchron says it is upgrading the whole system, not only that cable, and will resume enrollment once the hardware work is finished. It has not given a restart date. It describes the pause as a company decision, not an FDA-directed action, and says it has identified no device-related safety issues. CEO Tom Oxley said the company still has \"strong confidence that it has the potential to be a first-line therapy.\"",
+    "Sources who spoke anonymously to WIRED told a different story. They said trial sites paused because the device was not working as intended, a more serious description than a \"performance issue\" with a cable. Two of the five U.S. sites WIRED reached confirmed enrollment is on hold.",
+    "No independent reviewer has confirmed either account, and the company's lead-only explanation sits uneasily with the claim that the device as a whole is failing. Oxley's remark at a New York panel the week before the story, that \"We had one particular component that we were caught up on,\" fits the company's version but does not resolve the conflict.",
+    "Basic facts are missing. Synchron has not said how many participants received the second-generation device, how often the lead failed, or whether earlier first-generation patients in the COMMAND or SWITCH studies need changes. Patients already implanted are supported for life, the company says, but whether that commitment is contractual is not stated. Reporting on the multinational scope is also contested: some outlets describe pauses in Australia and Canada, but no site or regulator there has confirmed it.",
+    "Timing makes the gap more consequential. The pause came shortly after a fall 2025 round that valued the company near $1 billion, and during restructuring that WIRED reports includes New York job cuts and a San Diego build-out. Outside coverage has been thin, and the company's voice has been the main source of framing. Neither a restart date nor a failure rate is public, so the company's account and the anonymous sources' account cannot yet be tested against each other."
+   ],
+   "why": "until Synchron discloses the failure mode and affected-patient count, the distance between its \"lead-only\" framing and the sourced claim that the device was not working as intended is the central uncertainty in judging how long the pause will last."
+  },
+  {
+   "title": "Trial scope and the full extent of the problem remain unclear",
+   "paragraphs": [
+    "Synchron says the pause was a company decision, not an FDA-directed action. That answers who started the pause. It does not answer whether the regulator now has to review what comes next. The company's own account is that it is upgrading the whole Stentrode system, not only the lead, and that the new hardware will be designed and manufactured in San Diego. A changed device in an investigational study can raise questions about whether the existing investigational device exemption, granted in July 2021 according to Synchron's release, covers the redesign or needs an amendment. No FDA statement on the pause has been located, and Synchron has not addressed whether new agency review is needed before enrollment resumes.",
+    "The timing matters. FDA Commissioner Marty Makary and deputy Vinay Prasad wrote in a February 2026 New England Journal of Medicine perspective that one adequate, well-controlled pivotal study plus confirmatory evidence can support marketing authorization, ending the old \"two trial\" default. That is secondary reporting, and the primary text has not been checked, but if it reflects agency thinking, Synchron's pivotal study is now the single path to approval. A delay in restarting enrollment, or a protocol change to the pivotal design, pushes back the only trial that counts. Any pivotal start that was projected for 2026 is now unlikely to hold, though no revised date has been published.",
+    "Regulatory history gives little comfort on the marketing side. Synchron's Breakthrough designation (August 2020) and IDE (July 2021) are company-announced milestones, and no implanted brain-computer interface has marketing authorization in the United States according to the sources reviewed. Neuralink's FDA approval for its 20-participant LINK pivotal study, announced Nov. 25, 2026, covers that trial only, not commercial sale. The regulatory race is therefore still at the trial stage for everyone, but the field is moving while Synchron waits.",
+    "The company's \"not safety-related\" framing is also not the same as regulatory closure. A performance fault in a lead can be safe in the narrow sense and still require the regulator to know how many participants were affected, whether earlier-generation patients are involved, and what follow-up the redesign demands. Those facts have not been disclosed, and anonymous trial-site sources have said the device was not working as intended, a claim the company has not confirmed on the record. Until FDA's position is known, the pause should be read as an open regulatory question, not a closed internal matter."
+   ],
+   "why": "if the redesign needs fresh FDA review, Synchron's lead in endovascular neurotechnology will depend on a regulatory calendar that the company does not control and has not made public."
+  },
+  {
+   "title": "Regulatory path may be lengthened by the hardware redesign",
+   "paragraphs": [
+    "Neuralink is the rival that gained most from Synchron's pause. On Nov. 25, 2026, the company announced FDA approval for its LINK Pivotal Study, which will enroll 20 participants, each followed for three months. Neuralink's own release says the clearance covers the trial only, not marketing, so it does not yet put a product on the market. Still, it is the first pivotal trial for an implantable BCI in the United States, according to Neuralink, and it moves the company ahead of Synchron on the path Synchron had expected to lead.",
+    "Paradromics is further behind on regulatory steps but has reached a clinical milestone. It performed its first long-term Connexus implant at University of Michigan Health in June 2026. Kaon Brain Technology exited stealth with $265 million and is pursuing a non-penetrating, speech-decoding approach that avoids the implant risks Synchron's endovascular design was meant to sidestep. These are confirmed events; how much they affect Synchron's position is inference. Synchron's own design choice, a catheter route instead of open surgery, was pitched as its advantage, and rivals now compete on different tradeoffs.",
+    "Reporting from voicevox.ai, a lower-tier aggregator, says the pause has delayed Synchron's pivotal plans. That causal link is the outlet's inference. Synchron has not made it, and no date for a revised pivotal start has been published. The claim is plausible, since a hardware redesign can reset trial timing, but it should be treated as a working assumption rather than a fact.",
+    "First-mover advantage in medical devices is less about being first to implant than about being first to finish a pivotal trial and win approval. A pause during the enrollment stage gives a competitor time to reach that finish line first, and early pivotal data tends to set the reference points that regulators, payers and investors use. Synchron's early lead rested on being the cautious option beside Neuralink, a framing that Startup Fortune and investor commentary used after Neuralink's 2024 thread-retraction setback. That positioning becomes harder to hold while Synchron is pausing and rivals are announcing trials."
+   ],
+   "why": "a delayed leader hands the first commercial implanted-BCI position to whichever rival finishes a pivotal study first, and that outcome will shape the U.S. standing in a field China is already promoting as a state priority."
+  },
+  {
+   "title": "Rivals gain ground while Synchron is paused",
+   "paragraphs": [
+    "China's state push is turning a commercial race into a strategic one, and Synchron's pause gives Beijing-backed developers room they did not have a month ago. Chinese regulators approved Neuracle's NEO on March 13, 2026, which one secondary source describes as the first invasive brain-computer interface medical device to reach the market. That claim comes from a secondary source and should be checked against National Medical Products Administration records before anyone repeats it as fact.",
+    "The state role is also visible in policy. The March 2026 Government Work Report named brain-computer interfaces as a future industry for the first time, and the Ministry of Industry and Information Technology repeated that on August 26, 2026. Since May 1, a separate National Health Commission track covers early-stage BCI research. On September 28, the Chinese Academy of Sciences placed BCI on its 2026–2030 priority list, but no budget, program names or milestones have been made public. Those are signals of intent, not outcomes, and the outlets carrying them are state-aligned.",
+    "U.S. policy is lagging by comparison. The main federal vehicle is the MIND Act (S.2925), introduced in September 2025 by Senators Schumer, Cantwell and Markey, all Democrats. It would direct the Federal Trade Commission to study neural data governance and report within a year, with $10 million authorized. It imposes no duties on companies. It remains in the Senate Commerce Committee, and I found no markup or floor action, nor any Republican co-sponsor or White House position. Critics say its definition of neural data, which reaches into the peripheral nervous system, is too broad and could chill startups. A study-stage bill is a weak answer to a state program that is already moving product into the market.",
+    "The politics also cut both ways. Democrats frame neural-data rules around manipulation and access by foreign adversaries, which is the national-security logic that makes China the implicit comparison. Republicans have not yet taken a position in the sources I found, so there is no bipartisan frame to build on.",
+    "The timing matters. A delayed Synchron pivotal trial is the kind of gap a competitor can exploit, but no Chinese developer has been reported to gain U.S. market access, and Chinese approval does not transfer to American regulators. Public attitudes are also uncertain. Pew found 56 percent of U.S. adults called brain chip implants a bad idea for society, though that polling predates this story and does not test Chinese products. The verified record is a single Chinese approval, a set of policy statements and a stalled U.S. bill."
+   ],
+   "why": "a strategic race is decided by who reaches regulated use first and who writes the rules, and on current evidence China is moving faster on both while Washington has yet to define its own position."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic policy options",
+   "paragraphs": [
+    "The U.S. has few direct levers over Synchron's engineering schedule, and the company has said the pause was its own decision. That makes the options below narrow. Each depends on timing that Washington does not control, so the realistic goal is to shape the process around the company's fixes rather than to drive the outcome.",
+    "The most useful near-term step is FDA clarity on whether the redesigned system needs new review before enrollment resumes. The company has not addressed this. Synchron holds an investigational device exemption granted in July 2021 and Breakthrough designation from August 2020, per its own releases. Whether a whole-system hardware upgrade requires a new IDE or only a protocol amendment is the question that decides how long the pause lasts. FDA has not publicly commented, and no agency statement has surfaced. Congress can press for a public answer through oversight letters, though none has been located so far. The agency's February 2026 NEJM perspective, which favors one adequate pivotal trial plus confirmatory evidence, also means that delay in the pivotal study costs more than it used to, so regulators have reason to clarify quickly.",
+    "On neural data, the MIND Act (S.2925) is the live vehicle, and it has sat in Senate Commerce since its September 2025 introduction. It would direct an FTC study and does not itself impose duties on companies, which is why critics say its definition of neural data is contested and why startups worry that broad rules could slow development. A workable bill would protect against misuse and foreign access without imposing obligations that a pivotal-stage device company cannot meet. Public opinion gives the issue weight: Pew found 56 percent of U.S. adults called brain chip implants a bad idea for society, while acceptance rose when devices could be turned off or placed without surgery. That is a reason for careful privacy rules, and also a reason for the industry to explain its catheter-based approach.",
+    "Monitoring matters as much as legislating. China's NMPA approved Neuracle's NEO on March 13, 2026, a claim from a secondary source that should be checked against NMPA records before it is repeated. Beijing has named brain-computer interfaces a future industry and placed them on its 2026–2030 priority list, though no budgets or milestones are public. Synchron's pause gives Chinese developers room, and state-aligned reporting should be treated as a policy signal rather than a verified result. Australian and Canadian regulators also matter, because both countries host trial sites in the wider program. Neither has been confirmed to have acted, and the scope of the pause in those countries is itself unverified.",
+    "Be realistic about what drives the outcome. Most of what happens next depends on the company's engineering schedule, its financing, and the restructuring that moved work from New York to a San Diego build-out. Washington can reduce uncertainty and avoid adding obstacles, but it cannot set the restart date."
+   ],
+   "why": "The cheapest U.S. advantage is a fast, public regulatory answer on the redesign, because every week of ambiguity hands the lead to rivals and to state-backed competitors abroad."
+  }
+ ],
+ "watch": [
+  "Any FDA statement or information request on the Stentrode pause and whether new IDE review is required (no date set).",
+  "Synchron's announcement of an enrollment restart date or revised pivotal timeline, currently none given.",
+  "Confirmation or denial of Australian and Canadian pauses by those sites or regulators.",
+  "Neuralink's LINK Pivotal Study enrollment progress following Nov. 25, 2026 FDA approval.",
+  "Committee markup or Republican co-sponsorship of the MIND Act (S.2925) in Senate Commerce."
+ ],
+ "followups": [
+  {
+   "q": "First-mover advantage in medical devices is less about being first to implant than about being first to finish a pivotal trial and win approval.",
+   "paragraphs": [
+    "The official's premise holds: in regulated medical devices, the winner is usually the first to complete a pivotal trial and secure marketing authorization, not the first to implant a patient, and Synchron's pause makes that distinction concrete for U.S. policymakers.",
+    "Several points in the briefing bear this out, with caveats on what remains unverified.",
+    "Implant timing is a weak lead indicator. Synchron's first-in-human work and its 2021 investigational device exemption did not give it marketing authorization. As the briefing notes, no implanted BCI has yet confirmed FDA marketing clearance for routine use, so early implant counts do not yet translate into a regulatory lead.",
+    "The pause is a schedule risk, not yet a proven safety event. WIRED first reported the enrollment pause on Nov. 12, 2026, and Synchron attributes the fault to the lead and cable, saying no safety issues have been identified. That framing rests on the company's own account; no independent reviewer has confirmed it, and Synchron has not disclosed how many participants were affected or given a restart date.",
+    "Regulatory path matters more than the hardware fix itself. Whether the redesign requires new FDA review or only an IDE amendment has not been addressed by the company. FDA leadership's Feb. 2026 NEJM perspective favors one pivotal trial plus confirmatory evidence, which means any delay in Synchron's pivotal enrollment directly lengthens its path to approval.",
+    "Rivals are moving on the pivotal track. Neuralink announced FDA approval for its LINK Pivotal Study on Nov. 25, 2026, with 20 participants planned. Paradromics completed its first long-term Connexus implant at University of Michigan Health in June 2026. In China, Neuracle's NEO was reportedly approved by the NMPA on March 13, 2026; that report should be checked against NMPA records before it is cited.",
+    "Valuation reflects expectations, not approval. Synchron's Series D ($200M, Nov. 2025) implied a valuation near $1B. A reported 2026 Series E is single-sourced and unconfirmed.",
+    "Policy implication: The realistic U.S. levers are FDA clarity on whether the redesign needs new review, transparent safety and participant reporting, and neural-data governance (the MIND Act, S.2925, remains in Senate Commerce with no markup found) pursued without slowing legitimate pivotal trials."
+   ]
+  }
+ ],
+ "sources": [
+  "Synchronous control device",
+  "Synchronous vs Asynchronous Remotely Delivered Lifestyle Interventions",
+  "SynchroMed II Post-Approval Study",
+  "Improved electrode stimulation stability of Utah arrays*",
+  "An Early Feasibility Study of a Robotically Implanted Brain-Computer Interface for Neural Control of External Devices in Spinal Cord Injury, Amyotrophic Lateral Sclerosis, and Chronic Ischemic Stroke",
+  "VOICE: An Early Feasibility Study of a Precise Robotically Implanted Brain-Computer Interface for Communication Restoration",
+  "GB-PRIME: An Early Feasibility Study of a Precise Robotically Implanted Brain-Computer Interface for the Control of External Devices",
+  "Connect-One: Early Feasibility Study of Connexus® Brain-Computer Interface (BCI)",
+  "Total Quality Management (TQM) for Brain-Computer Interface (BCI)",
+  "Feasibility of the BrainGate2 Neural Interface System in Persons With Tetraplegia (BG-Tablet-01)",
+  "Implantable Brain-Computer Interface for Upper-Limb Recovery After Stroke",
+  "Brain-computer interface with high-speed eye tracking features",
+  "When Thought Becomes Data: The MIND Act and the Coming Debate Over Neurotechnology",
+  "Sens. Cantwell, Schumer, Markey Introduce Legislation to Shield Americans’ Brain Data From Exploitation - U.S. Senate Committee on Commerce, Science, & Transportation",
+  "Congress",
+  "Govinfo",
+  "As Neurotechnology Outpaces Existing Protections, Leader Schumer And Senators Cantwell And Markey Introduce Legislation To Shield Americans’ Brain Data From Exploitation",
+  "Congressional Record, Volume 171 Issue 159 (Monday, September 29, 2025)",
+  "Thomas Oxley (neurologist)",
+  "Elon Musk Neuralink Competitor Announces FDA Trial for Brain Device - Bloomberg",
+  "Cortigent, Inc. - Form S-1/A - FY2026",
+  "A Review of Brain-Computer Interface Games and an Opinion Survey from Researchers, Developers and Users",
+  "Several inaccurate or erroneous conceptions and misleading propaganda about brain-computer interfaces",
+  "Public attitudes towards neurotechnology: Findings from two experiments concerning Brain Stimulation Devices (BSDs) and Brain-Computer Interfaces (BCIs)",
+  "System and method of improving sleep",
+  "SYNCHRONOSS TECHNOLOGIES INC - Form 10-Q - FY2017",
+  "SYNCHRONOSS TECHNOLOGIES INC - Form 10-Q - FY2017 (Quarterly Earnings Tables - quarter ended Mar 2017)",
+  "CLEARONE INC - Form S-1/A - FY2026",
+  "CLEARONE INC - Form S-1 - FY2026",
+  "Emily Mullin on X: \"NEW: Brain implant company Synchron has paused clinical trials of its device after it failed to perform as expected. The company says the issue is with the lead, the cable that carries signals from the Stentrode to the implanted electronics. https://t.co/hUNnEDHoVv\" / X",
+  "Synchron pauses enrollment in brain implant trials over performance issue",
+  "Synchron Pauses Trials of Its Brain Implant Due to Performance Issues",
+  "Synchron pauses enrollment in its brain implant trials over a faulty cable - Startup Fortune",
+  "Brain Implant Maker Synchron Pauses Trials of Its Wireless Stentrode, Saying the Pause Is Not Related to Safety",
+  "Kaon exits stealth with USD 265M to turn UCSF speech-decoding research into a device",
+  "Synchron halts second-generation brain implant trial over performance problems - GoKawiil"
+ ],
+ "links": [
+  "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7301297",
+  "https://cdn.clinicaltrials.gov/large-docs/25/NCT06393725/Prot_SAP_000.pdf",
+  "https://clinicaltrials.gov/study/NCT00773019",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12743391/",
+  "https://clinicaltrials.gov/study/NCT07929792",
+  "https://clinicaltrials.gov/study/NCT07224256",
+  "https://clinicaltrials.gov/study/NCT07127172",
+  "https://clinicaltrials.gov/study/NCT07357428",
+  "https://downloads.regulations.gov/FDA-2024-N-2976-0004/attachment_1.pdf",
+  "https://clinicaltrials.gov/study/NCT06511934",
+  "https://clinicaltrials.gov/study/NCT07477613",
+  "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12455625",
+  "https://www.csis.org/analysis/when-thought-becomes-data-mind-act-and-coming-debate-over-neurotechnology",
+  "https://www.commerce.senate.gov/2025/9/sens-cantwell-schumer-markey-introduce-legislation-to-shield-americans-brain-data-from-exploitation",
+  "https://www.congress.gov/119/crec/2025/09/29/171/159/modified/CREC-2025-09-29-pt1-PgS6834-2.htm",
+  "https://www.govinfo.gov/bulkdata/BILLS/119/1/s/BILLS-119s2925is.xml",
+  "https://www.democrats.senate.gov/newsroom/press-releases/as-neurotechnology-outpaces-existing-protections-leader-schumer-and-senators-cantwell-and-markey-introduce-legislation-to-shield-americans-brain-data-from-exploitation",
+  "https://www.govinfo.gov/content/pkg/CREC-2025-09-29/html/CREC-2025-09-29-pt1-PgS6834.htm",
+  "https://en.wikipedia.org/wiki/Thomas_Oxley_(neurologist)",
+  "https://www.bloomberg.com/news/articles/2021-07-28/elon-musk-neuralink-competitor-announces-fda-trial-for-brain-device",
+  "https://www.sec.gov/Archives/edgar/data/1958489/000175392626000480/g085456_s1a.htm",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4178978/",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11004276/",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9645609/",
+  "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11452839",
+  "https://www.sec.gov/Archives/edgar/data/0001131554/000113155418000044/sncr-09301710xqjkcd.htm",
+  "https://www.sec.gov/Archives/edgar/data/0001131554/000113155418000043/Financial_Report.xlsx",
+  "https://www.sec.gov/Archives/edgar/data/0000840715/000175392626002234/MainDocument.htm",
+  "https://www.sec.gov/Archives/edgar/data/0000840715/000175392626001386/MainDocument.htm",
+  "https://x.com/emilylmullin/status/2120909309177421900",
+  "https://www.beckershospitalreview.com/healthcare-information-technology/synchron-pauses-enrollment-in-brain-implant-trials-over-performance-issue/",
+  "https://bioethics.com/archives/104717",
+  "https://startupfortune.com/synchron-pauses-enrollment-in-its-brain-implant-trials-over-a-faulty-cable/",
+  "https://www.inkl.com/news/brain-implant-maker-synchron-pauses-trials-of-its-wireless-stentrode-saying-the-pause-is-not-related-to-safety",
+  "https://allsci.com/news/corporate-strategy/kaon-brain-technology-exits-stealth-with-usd-265m",
+  "https://gokawiil.com/article/366773"
+ ]
+}
