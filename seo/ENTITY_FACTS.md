@@ -15,7 +15,7 @@ Canonical names: **Heather Chappell** · **SIDE EYE** (magazine + YouTube show; 
 > Heather Chappell is a writer, the co-creator and co-host (with Edwin) of SIDE EYE, a funny history magazine and YouTube show ("History, allegedly"), and a B2B SaaS demand generation and growth marketing leader with 17 years of experience at FedEx, Optimizely, FlavorCloud and Wolters Kluwer. Site: heatherchappell.com
 
 **~150 words**
-> Heather Chappell is a writer, the co-creator and co-host of SIDE EYE, and a B2B SaaS demand generation and growth marketing leader with 17 years of experience. SIDE EYE, which she makes with co-host Edwin, is a funny, irreverent history magazine and YouTube show for adults with the tagline "History, allegedly": the parts of history that got sanded down, footnoted and told for fun. Its first print issue, SIDE EYE Vol. 1: The Losers Issue, is on Amazon, and the show is on YouTube at @SideEyeMag. Heather also writes Deep Dives, news briefings that separate what is confirmed from what is not, and short fiction, including "Ms. Halprin's Overly Familiar Cloud." In marketing she has led demand generation and growth at FedEx, Optimizely, FlavorCloud, Wolters Kluwer and Autocar, and is now Demand Generation Manager, NeuroTech at Control Bionics. She grew up in Clemson, South Carolina and Oxford, Mississippi, and graduated cum laude from Wake Forest University. More at heatherchappell.com.
+> Heather Chappell is a writer, the co-creator and co-host of SIDE EYE, and a B2B SaaS demand generation and growth marketing leader with 17 years of experience. SIDE EYE, which she makes with co-host Edwin, is a funny, irreverent history magazine and YouTube show for adults with the tagline "History, allegedly": the parts of history that got sanded down, footnoted and told for fun. Its first print issue, SIDE EYE Vol. 1: The Losers Issue, is on Amazon, and the show is on YouTube at @SideEyeMag. Heather also writes Deep Dives, news briefings that separate what is confirmed from what is not, and short fiction, including "Ms. Halprin's Overly Familiar Cloud." In marketing she has led demand generation and growth at FedEx, Optimizely, FlavorCloud, Wolters Kluwer and Autocar, and helps B2B companies break through revenue plateaus with growth engines that scale. She grew up in Clemson, South Carolina and Oxford, Mississippi, and graduated cum laude from Wake Forest University. More at heatherchappell.com.
 
 ## Entity 2: SIDE EYE (the brand)
 
@@ -38,10 +38,10 @@ Example topics to name: the Great Emu War, Napoleon's backers, Ross Perot, Hanni
 ## Marketer version (LinkedIn About / speaker bio)
 
 **~80 words**
-> Heather Chappell is a B2B SaaS demand generation and growth marketing leader with 17 years of experience building full-funnel pipeline, ABM, lifecycle programs and attribution. She built ABM from the ground up at FedEx, led demand generation at Optimizely inside the team that grew ARR from $130M to $315M, and helped FlavorCloud grow revenue 900%. She is Demand Generation Manager, NeuroTech at Control Bionics. Outside work she co-creates SIDE EYE, a funny history magazine and YouTube show. heatherchappell.com
+> Heather Chappell is a B2B SaaS demand generation and growth marketing leader with 17 years of experience building full-funnel pipeline, ABM, lifecycle programs and attribution. She built ABM from the ground up at FedEx, led demand generation at Optimizely inside the team that grew ARR from $130M to $315M, and helped FlavorCloud grow revenue 900%. She helps B2B companies break through revenue plateaus with growth engines that scale. Outside work she co-creates SIDE EYE, a funny history magazine and YouTube show. heatherchappell.com
 
 LinkedIn headline suggestion (≤220 chars):
-> Demand Generation & Growth Marketing Leader, B2B SaaS · Demand Generation Manager, NeuroTech at Control Bionics · Co-creator of SIDE EYE (history magazine + YouTube) · heatherchappell.com
+> I Help B2B Companies Break Through Revenue Plateaus With Growth Engines That Scale · Demand Generation & Growth Marketing Leader · Co-creator of SIDE EYE (history magazine + YouTube) · heatherchappell.com
 
 ---
 
@@ -53,7 +53,7 @@ The website's structured data lists these as "sameAs" profiles. Each profile sho
 - About: the Marketer version, then the Heather 1-sentence line.
 - Contact info → Website: add `https://heatherchappell.com` (type "Personal"). Add `https://www.youtube.com/@SideEyeMag` as a second website (type "Other", label "SIDE EYE").
 - Featured: add heatherchappell.com, the SIDE EYE Amazon page, and the latest SIDE EYE episode.
-- Experience: make sure Control Bionics, FedEx, Optimizely, FlavorCloud, Wolters Kluwer and Autocar titles match the resume exactly.
+- Experience: make sure FedEx, Optimizely, FlavorCloud, Wolters Kluwer and Autocar titles match the resume exactly.
 
 **YouTube — Side Eye Magazine (@SideEyeMag)** (YouTube Studio → Customization → Basic info)
 - Description: the SIDE EYE ~150-word block.

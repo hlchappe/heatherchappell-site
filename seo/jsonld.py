@@ -29,7 +29,6 @@ SIDEEYE = BASE + "/#sideeye"            # Organization (the brand) founded by He
 MAGAZINE = BASE + "/#sideeye-magazine"  # Periodical
 SHOW = BASE + "/#sideeye-show"          # CreativeWorkSeries (YouTube show)
 EDWIN = BASE + "/#edwin"
-CONTROL_BIONICS = BASE + "/#control-bionics"
 WAKE_FOREST = BASE + "/#wake-forest"
 STORY = BASE + "/#story"
 
@@ -155,11 +154,10 @@ def person(ctx, full=True):
         "image": {"@type": "ImageObject", "@id": BASE + "/#headshot", "url": _abs(head),
                   "caption": "Heather Chappell"},
         "description": ("Writer, co-creator and co-host of SIDE EYE (a history magazine and "
-                        "YouTube show), and B2B SaaS demand generation and growth marketing "
-                        "leader with 17 years of experience."),
-        "jobTitle": cur.get("title") or "Demand Generation Manager, NeuroTech",
-        "worksFor": {"@type": "Organization", "@id": CONTROL_BIONICS,
-                     "name": cur.get("org") or "Control Bionics"},
+                        "YouTube show), and B2B demand generation and growth marketing leader "
+                        "who helps companies break through revenue plateaus with growth "
+                        "engines that scale, with 17 years of experience."),
+        "jobTitle": "Demand Generation & Growth Marketing Leader",
         "alumniOf": {"@type": "CollegeOrUniversity", "@id": WAKE_FOREST,
                      "name": "Wake Forest University",
                      "sameAs": "https://en.wikipedia.org/wiki/Wake_Forest_University"},

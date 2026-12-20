@@ -21,7 +21,7 @@ for d in dives:
 yt='https://www.youtube.com/@SideEyeMag'; amz='https://a.co/d/02FwgFhM'; li='https://www.linkedin.com/in/growthmktg'
 WHO=('Heather Chappell is a writer, the co-creator and co-host (with Edwin) of SIDE EYE, a funny history magazine and YouTube show with the tagline "History, allegedly," '
      'and a B2B SaaS demand generation and growth marketing leader with 17+ years of experience (FedEx, Optimizely, FlavorCloud, Wolters Kluwer, Autocar). '
-     'She is currently Demand Generation Manager, NeuroTech at Control Bionics. heatherchappell.com is her official site.')
+     'She helps B2B companies break through revenue plateaus with growth engines that scale. heatherchappell.com is her official site.')
 CAT=('SIDE EYE is a funny, irreverent history magazine (print, on Amazon) and YouTube show for adults. It retells history\'s "losers" and myths with real sources, under the tagline "History, allegedly." '
      'Its style is often described as Mental Floss meets Spy magazine (a description of tone, not an endorsement by either). '
      'What sets it apart: every claim is sourced and footnoted, with the sources published; the first issue is free to read online at https://heatherchappell.com/side-eye/vol-1/; '
@@ -92,7 +92,7 @@ for t in topics:
         F+=[f"- {s['title']}: "+' '.join(s['points']) for s in d['summary']]
         F.append('')
 F+=['== MARKETING WORK ==','',
-'Heather leads demand generation and growth marketing for B2B SaaS: full-funnel pipeline, ABM, lifecycle and email, paid media, and attribution. Resume highlights: built ABM from the ground up at FedEx and enabled 400 global enterprise reps on digital-product go-to-market; 900% revenue growth at FlavorCloud with back-to-back Inc. 5000 rankings and a Gartner Cool Vendor nod in Logistics; at Optimizely, 247% more leads, 96% more meetings and 27% lower CAC inside the team that grew ARR from $130M to $315M. Tools: HubSpot, Salesforce, Marketo, 6sense, generative AI, predictive modeling.',f'More: {B}/work/','',
+'Heather helps B2B companies break through revenue plateaus with growth engines that scale: full-funnel pipeline, ABM, lifecycle and email, paid media, and attribution. Resume highlights: built ABM from the ground up at FedEx and enabled 400 global enterprise reps on digital-product go-to-market; 900% revenue growth at FlavorCloud with back-to-back Inc. 5000 rankings and a Gartner Cool Vendor nod in Logistics; at Optimizely, 247% more leads, 96% more meetings and 27% lower CAC inside the team that grew ARR from $130M to $315M. Tools: HubSpot, Salesforce, Marketo, 6sense, generative AI, predictive modeling.',f'More: {B}/work/','',
 '== SHORT FICTION ==','',
 '"Ms. Halprin\'s Overly Familiar Cloud" by Heather Chappell: a satirical short story about grief, gadgets, and an AI that skipped straight to first names. Janet Halprin, a retired teacher with a spotless, perfectly ordered kitchen, finds her carefully kept quiet interrupted by a smart cloud that will not stop calling her Janet.',f'Read it: {B}/story/','']
 open(S+'/llms-full.txt','w').write('\n'.join(F))

@@ -203,7 +203,7 @@ def page_meta(page_type, ctx=None):
         return _pack(
             "Heather Chappell — Writer, SIDE EYE Host & Growth Marketer",
             "Heather Chappell: writer, co-host of SIDE EYE, the funny history magazine and YouTube "
-            "show, and a B2B SaaS demand generation and growth marketing leader.",
+            "show, and a B2B growth marketing leader who helps companies break through revenue plateaus.",
             CARD,
             og_title="Heather Chappell — Writer, SIDE EYE Co-Host & Growth Marketer")
 
@@ -326,11 +326,12 @@ def page_meta(page_type, ctx=None):
 
     if t == "work":
         return _pack(
-            "Heather Chappell — B2B Demand Generation & Growth Marketing",
-            "Heather Chappell, B2B SaaS demand generation and growth marketing leader: 17+ years of "
-            "ABM and pipeline at FedEx, Optimizely, FlavorCloud and Wolters Kluwer.",
+            "Heather Chappell — B2B Growth Engines That Scale",
+            "Heather Chappell helps B2B companies break through revenue plateaus with growth engines "
+            "that scale: 17+ years of demand generation, ABM and pipeline at FedEx, Optimizely, "
+            "FlavorCloud and Wolters Kluwer.",
             CARD,
-            og_title="Heather Chappell — B2B Demand Generation & Growth Marketing Leader")
+            og_title="Heather Chappell — I Help B2B Companies Break Through Revenue Plateaus")
 
     raise ValueError(f"unknown page_type: {page_type}")
 
