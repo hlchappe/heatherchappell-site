@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+/* Inside a frame, the frame's own bar already clears the top of the screen, so the toy drops its top safe-area inset. */
+try { if (window.frameElement) document.documentElement.classList.add('framed'); } catch (e) {}
+</script>
+<title>The Glued Country</title>
+<style>
+  /* TOY · Round 4 · v3 · The Glued Country */
+  :root { --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); --sal:env(safe-area-inset-left,0px); --sar:env(safe-area-inset-right,0px); }
+  :root.framed { --sat:0px; }
+  :root { --bg:#ebe6d6; --ink:#2d2b25; --dim:#655f52; --line:#c9c2ad; --btn:#e4dece; --red:#b5523b; --gold:#b98a2e; }
+  html, body { margin:0; height:100vh; height:100dvh; background:var(--bg); color:var(--ink); font:15px/1.35 Georgia, 'Times New Roman', serif; overflow:hidden; -webkit-user-select:none; user-select:none; -webkit-tap-highlight-color:transparent; }
+  .wrap { height:100vh; height:100dvh; box-sizing:border-box; padding-left:var(--sal); padding-right:var(--sar); display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto minmax(0,1fr) auto; grid-template-areas:"top" "goal" "stage" "bar"; }
+  .top { grid-area:top; padding:calc(6px + var(--sat)) 8px 0 12px; display:flex; justify-content:space-between; align-items:center; gap:8px; color:var(--dim); font:11px/1.3 system-ui, sans-serif; letter-spacing:.08em; }
+  .top b { color:var(--ink); font-weight:600; }
+  .top .ver { font-size:10px; }
+  .top .tr { display:flex; gap:6px; flex:none; }
+  .goal { grid-area:goal; padding:4px 14px 0; font-size:14px; line-height:1.4; color:var(--ink); text-align:center; }
+  .goal .lv { font:11px/1.3 system-ui, sans-serif; letter-spacing:.06em; color:var(--dim); display:block; }
+  /* The canvas never sits straight in the 1fr row: it fills a positioned box and is sized from that box. */
+  .stage { grid-area:stage; position:relative; min-height:0; min-width:0; overflow:hidden; }
+  .stage canvas { position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:none; outline:none; }
+  .stage canvas:focus-visible { outline:2px solid var(--ink); outline-offset:-3px; }
+  .bar { grid-area:bar; display:flex; flex-direction:column; align-items:center; gap:5px; padding:2px 12px calc(10px + var(--sab)); }
+  .status { font-style:italic; font-size:16px; line-height:1.3; min-height:2.6em; display:flex; align-items:center; justify-content:center; text-align:center; max-width:34em; }
+  .hud { display:flex; gap:12px; align-items:center; justify-content:center; flex-wrap:wrap; font:12.5px/1.3 system-ui, sans-serif; color:var(--ink); }
+  .beak { display:inline-flex; align-items:center; gap:4px; }
+  .beak svg { width:22px; height:22px; transition:transform .35s; }
+  .beak.left svg { transform:scaleX(-1); }
+  .beak.none svg { opacity:.25; }
+  .beak.left #beaktxt { color:#9a3d29; }
+  .shape { color:var(--dim); }
+  .sub { font:12.5px/1.35 system-ui, sans-serif; color:var(--dim); min-height:17px; text-align:center; letter-spacing:.02em; }
+  .ways { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+  .ways[hidden] { display:none; }
+  #acts { min-height:44px; }
+  button { background:var(--btn); color:var(--ink); border:1px solid var(--line); border-radius:999px; font:inherit; cursor:pointer; touch-action:manipulation; }
+  button:focus-visible { outline:2px solid var(--ink); outline-offset:2px; }
+  button[hidden] { display:none; }
+  button:disabled { opacity:.4; cursor:default; }
+  .ways button { min-height:44px; padding:8px 14px; font-size:14.5px; }
+  .ways button.quiet { color:var(--dim); }
+  .ways button.twist { border-style:dashed; }
+  .small { min-height:40px; min-width:44px; padding:5px 11px; font:12px/1 system-ui, sans-serif; color:var(--dim); }
+  .small[aria-expanded="true"] { border-color:var(--ink); color:var(--ink); }
+  @media (max-width:400px) { .ways button { padding:8px 11px; font-size:14px; } }
+  @media (orientation:landscape) and (max-height:520px) {
+    .wrap { grid-template-columns:minmax(0,1fr) 270px; grid-template-rows:auto auto minmax(0,1fr); grid-template-areas:"top top" "stage goal" "stage bar"; }
+    .goal { font-size:13px; padding:4px 10px 0 0; }
+    .bar { justify-content:center; padding:2px 10px calc(8px + var(--sab)) 0; }
+    .status { font-size:14.5px; }
+    .ways button { min-height:40px; padding:6px 11px; font-size:14px; }
+  }
+  .help { position:fixed; top:calc(50px + var(--sat)); right:8px; left:auto; background:#f2eee2; border:1px solid var(--line); border-radius:10px; padding:12px 14px; width:310px; max-width:calc(100% - 16px); z-index:2; max-height:calc(100% - 70px - var(--sat) - var(--sab)); overflow:auto; box-sizing:border-box; font:13px/1.45 system-ui, sans-serif; color:var(--ink); box-shadow:0 4px 18px rgba(45,43,37,.12); }
+  .help[hidden] { display:none; }
+  .help p { margin:0 0 8px; }
+  .help .dim { color:var(--dim); }
+  .help button { min-height:44px; padding:8px 18px; font:14px/1 system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>TOY · Round 4 · <b>The Glued Country</b></span><span class="tr"><button class="small" id="hb" aria-expanded="false" aria-controls="help" aria-label="How to play">?</button><button class="small" id="restart">Restart</button></span></div>
+  <div class="goal" id="goal"><span class="lv" id="lv"></span><span id="goaltext"></span></div>
+  <div class="stage" id="stage"><canvas id="c" tabindex="0" aria-label="A small square country of fields seen from above, with your bird in the middle. Walk one field at a time with the arrow keys, a swipe, or a tap beside the bird."></canvas></div>
+  <div class="bar">
+    <div class="status" id="status" aria-live="polite"></div>
+    <div class="hud">
+      <span class="beak none" id="beak"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 16 Q5.5 5 11 4.6 Q16.5 5 17 16 Z" fill="#c8a64a" stroke="#2d2b25" stroke-width="1.3"/><circle cx="11" cy="17.2" r="1.5" fill="#c8a64a" stroke="#2d2b25" stroke-width="1"/><ellipse cx="19" cy="9" rx="2.2" ry="2.8" fill="#b5523b" stroke="#2d2b25" stroke-width=".9"/><ellipse cx="17.2" cy="7.4" rx=".9" ry="1.4" fill="#b5523b" stroke="#2d2b25" stroke-width=".7" transform="rotate(-28 17.2 7.4)"/></svg><span id="beaktxt">Beak: empty</span></span>
+      <span class="shape" id="shape"></span>
+    </div>
+    <div class="sub" id="sub"></div>
+    <div class="ways" id="acts"><button id="ring">Ring</button><button id="pick">Pick up</button><button class="twist" id="twx" hidden>Twist this doorway</button><button class="twist" id="twy" hidden>Twist this doorway</button></div>
+    <div class="ways" id="donebar" hidden><button id="see">See the true map</button></div>
+    <div class="ways" id="after" hidden><button id="next">Next country</button><button class="quiet" id="again">Walk this one again</button></div>
+  </div>
+</div>
+<div class="help" id="help" hidden role="dialog" aria-label="How to play">
+  <p><b>How to play</b></p>
+  <p>You are a little bird in a small glued country. Walk one field at a time: arrow keys or W A S D, or swipe, or tap beside the bird.</p>
+  <p>The edges are glued: walk off one side and you come back in on another. Each edge is a row of doorways. A dotted doorway is straight. A doorway with little crosses is twisted: whatever goes through it comes out mirrored.</p>
+  <p>Every bell has a red mitten on one side: it is right-handed or left-handed. Stands have a mitten too. A bell only sits on a stand of its own hand. Carry a bell through a twisted doorway and it comes out the other hand. Your bird has no hand, so it stays the same.</p>
+  <p>Peck a bell on its stand to ring it. Any bell on a stand within two fields hears it and rings too, whatever its hand, and so on down the line. Sound flies over water and through doorways. Ring the old bells to finish a country.</p>
+  <p>In some countries you can twist or untwist a doorway (and its twin, the same distance from the other end of that edge) by standing at it. Turns are few.</p>
+  <p class="dim">Keys: Space ring · E pick up or set down · 1 and 2 twist · N start this country again</p>
+  <button id="gotit">Got it</button>
+</div>
+<script>
+// ==CORE START== (pure logic, no page; the self-check runs this part in node)
+const N = 7, R = 3, REACH = 2; // a 7 x 7 country, seen 3 fields out each way; a ringing bell is heard 2 fields away
+const NAMES = { square: 'flat square', cylinder: 'cylinder', mobius: 'Möbius band', torus: 'torus', klein: 'Klein bottle', projective: 'projective plane', patchwork: 'patchwork' };
+const ARTICLE = { square: 'a', cylinder: 'a', mobius: 'a', torus: 'a', klein: 'a', projective: 'the', patchwork: 'a' };
+const LINES = {
+  cylinder: 'One pair of edges glued straight; the other pair are fences.',
+  mobius: 'One pair of edges glued with a twist; the other pair are fences.',
+  torus: 'Both pairs of edges glued straight.',
+  klein: 'One pair glued straight, the other with a twist.',
+  projective: 'Both pairs of edges glued with a twist.',
+  square: 'Nothing glued.',
+  patchwork: 'Some doorways glued straight and some with a twist, so it has no one plain name.'
+};
+// g = { gx, gy }: gx is the left and right edges, gy the top and bottom edges. Each is null (a fence: the country ends there)
+// or a list of 4 doorway twins. Twin k is the gaps in rows (or columns) k and 6-k; twin 3 is the middle gap on its own.
+// 'plain' = glued straight across, 'flip' = glued with a twist (row k comes out at row 6-k, mirrored).
+function twinOf(i) { return Math.min(i, N - 1 - i); }
+function edgeKind(e) { if (!e) return null; if (e.every(v => v === 'plain')) return 'plain'; if (e.every(v => v === 'flip')) return 'flip'; return 'mixed'; }
+function shapeOf(g) {
+  const a = edgeKind(g.gx), b = edgeKind(g.gy);
+  if (a === 'mixed' || b === 'mixed') return 'patchwork';
+  if (!a && !b) return 'square';
+  if (!a || !b) return (a || b) === 'plain' ? 'cylinder' : 'mobius';
+  if (a === 'plain' && b === 'plain') return 'torus';
+  if (a === 'flip' && b === 'flip') return 'projective';
+  return 'klein';
+}
+function seam(kind) { return kind ? [kind, kind, kind, kind] : null; }
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+// p = {x, y, fx, fy}: a field, and how a frame sits on the land there (land direction = (fx*frame x, fy*frame y)).
+// One step in a land direction. Returns the new state (with which seam was crossed and whether it was twisted), or null at a fence.
+function stepWorld(g, p, dx, dy) {
+  let x = p.x + dx, y = p.y + dy, fx = p.fx, fy = p.fy, axis = '', flip = false;
+  if (x < 0 || x >= N) { if (!g.gx) return null; x = (x + N) % N; axis = 'x'; if (g.gx[twinOf(y)] === 'flip') { y = N - 1 - y; fy = -fy; flip = true; } }
+  if (y < 0 || y >= N) { if (!g.gy) return null; y = (y + N) % N; axis = 'y'; if (g.gy[twinOf(x)] === 'flip') { x = N - 1 - x; fx = -fx; flip = true; } }
+  return { x, y, fx, fy, axis, flip };
+}
+function stepLocal(g, p, ldx, ldy) { return stepWorld(g, p, p.fx * ldx, p.fy * ldy); }
+// What you see around field (x, y), drawn the land's own way round where you stand.
+// Filled outward from you, nearest first; each field is drawn at most once. Where corners pinch (the projective plane,
+// and some patchworks), a field already shown nearer becomes a 'fold' of blank paper instead of a second copy (the v1 corner fix).
+function viewOf(g, x, y) {
+  const S = 2 * R + 1, cells = new Array(S * S).fill(null), order = [];
+  const idx = (i, j) => (j + R) * S + (i + R);
+  cells[idx(0, 0)] = { kind: 'field', q: { x, y, fx: 1, fy: 1 }, d: 0 };
+  order.push(idx(0, 0));
+  const queue = [[0, 0]], DIRS = [[1, 0], [-1, 0], [0, 1], [0, -1]];
+  while (queue.length) {
+    const [i, j] = queue.shift(), c = cells[idx(i, j)];
+    for (const [di, dj] of DIRS) {
+      const ni = i + di, nj = j + dj;
+      if (Math.abs(ni) > R || Math.abs(nj) > R) continue;
+      const k = idx(ni, nj);
+      if (cells[k] && cells[k].kind === 'field') continue;
+      const q = stepLocal(g, c.q, di, dj);
+      if (!q) { if (!cells[k]) cells[k] = { kind: 'void' }; continue; }
+      cells[k] = { kind: 'field', q: { x: q.x, y: q.y, fx: q.fx, fy: q.fy }, d: c.d + 1 };
+      queue.push([ni, nj]); order.push(k);
+    }
+  }
+  for (let k = 0; k < cells.length; k++) if (!cells[k]) cells[k] = { kind: 'void' };
+  const shown = new Set();
+  for (const k of order) { const c = cells[k]; const f = c.q.y * N + c.q.x; if (shown.has(f)) c.kind = 'fold'; else shown.add(f); }
+  return { S, cells, idx };
+}
+// Every field a ringing bell at (x, y) is heard on: up to REACH steps away through the glued country.
+// Sound flies over water, and through seams (twisted or not), but not past a fence.
+function hearing(g, x, y) {
+  const dist = new Map([[y * N + x, 0]]), queue = [[x, y]];
+  while (queue.length) {
+    const [a, b] = queue.shift(), d = dist.get(b * N + a);
+    if (d === REACH) continue;
+    for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+      const q = stepWorld(g, { x: a, y: b, fx: 1, fy: 1 }, dx, dy);
+      if (!q) continue;
+      const f = q.y * N + q.x;
+      if (!dist.has(f)) { dist.set(f, d + 1); queue.push([q.x, q.y]); }
+    }
+  }
+  return dist; // field -> steps away (0 = the bell's own field)
+}
+
+// The hand-made countries. Map: . grass, T tree, o stone, s signpost, ~ water (can't be walked, but sound flies over it), @ start,
+// L / R an empty left- / right-handed stand, l / r a stand with a bell of that hand already hanging on it,
+// q / p a bell lying in the grass (q left-handed, p right-handed: mirror letters), O an old bell (it never moves; ring it from afar).
+// gx / gy: each a seam ('plain', 'flip', null for a fence) or a list of 4 doorway twins. turns: how many doorway twists you get.
+const LEVELS = [
+  { name: 'Carry it through', turns: 0, gx: 'flip', gy: null, hide: true, par: 7,
+    goal: 'Ring the old bell on the island. Your bird has no hand, but every bell does, and a bell only sits on a stand of its own hand.',
+    map: ['.T...o.',
+          '...L...',
+          '..~~~.T',
+          's.~O~..',
+          '..~~~..',
+          'T....s.',
+          '..o.@r.'] },
+  { name: 'Bell to bell', turns: 0, gx: ['plain', 'flip', 'plain', 'plain'], gy: null, par: 4,
+    goal: 'No stand is near enough to the old bell. But a bell that hears a ring rings too, whatever its hand.',
+    map: ['..T..s.',
+          's....L.',
+          '~~~~~~~',
+          'O~~~~r~',
+          '~~~~~~~',
+          'p.T..R.',
+          '.@..o.T'] },
+  { name: 'One turn', turns: 1, gx: 'plain', gy: null, par: 6,
+    goal: 'Stand at an edge to twist that doorway and its twin. You get one turn here, so spend it well.',
+    map: ['~~~~~~~',
+          'O~r~~~~',
+          '~~~~~~~',
+          '..L.s..',
+          '.T..o.T',
+          '...@..R',
+          '.p..T..'] },
+  { name: 'Two old bells', turns: 2, gx: 'plain', gy: 'plain', par: 12,
+    goal: 'Two old bells, and both must ring. Two turns.',
+    map: ['..T.o..',
+          'O~~~~~.',
+          '~~~~~~.',
+          '.s..p..',
+          '~~~~~~.',
+          'O~~~~~L',
+          '..T..@.'] },
+  { name: 'Four banks', turns: 2, gx: ['flip', 'flip', 'flip', 'plain'], gy: 'plain', together: true, par: 10,
+    goal: 'Four banks. Here both old bells must ring from one single peck. Two turns, if you want them.',
+    map: ['.p.~...',
+          '.@.~...',
+          's.T~...',
+          'O~~O~~~',
+          'q..~L.R',
+          '.T.~.T.',
+          '..o~..s'] }
+];
+function makeLevel(k) {
+  const def = LEVELS[k], rnd = mulberry32(2027 + k * 7919), tiles = [], stands = [], bells = [], letters = ['F', 'G', 'J', 'P'];
+  let start = { x: 3, y: 3 }, signs = 0, id = 0;
+  const asSeam = s => s === null || s === undefined ? null : Array.isArray(s) ? s.slice() : seam(s);
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+    const ch = def.map[y][x];
+    const kind = ch === 'T' ? 'tree' : ch === 'o' ? 'stone' : ch === 's' ? 'sign' : ch === '~' ? 'water' : 'grass';
+    if (ch === '@') start = { x, y };
+    if ('LRlr'.includes(ch)) stands.push({ x, y, h: ch.toLowerCase() === 'l' ? -1 : 1 });
+    if (ch === 'l' || ch === 'r') bells.push({ id: id++, x, y, h: ch === 'l' ? -1 : 1, mode: 'hung' });
+    if (ch === 'q' || ch === 'p') bells.push({ id: id++, x, y, h: ch === 'q' ? -1 : 1, mode: 'lie' });
+    if (ch === 'O') bells.push({ id: id++, x, y, h: 0, mode: 'old' });
+    tiles.push({ kind, tone: rnd(), seed: (rnd() * 1e9) | 0, lean: rnd() < 0.5 ? -1 : 1, letter: kind === 'sign' ? letters[signs++ % 4] : '' });
+  }
+  return { k, name: def.name, goal: def.goal, hide: !!def.hide, par: def.par, together: !!def.together, g: { gx: asSeam(def.gx), gy: asSeam(def.gy) }, turns: def.turns || 0, tiles, stands, bells, start };
+}
+// A playing state: where the bird is, what it carries, the bells, the seams and the turns left.
+function newState(L) {
+  return { x: L.start.x, y: L.start.y, carry: null, g: { gx: L.g.gx && L.g.gx.slice(), gy: L.g.gy && L.g.gy.slice() }, turns: L.turns,
+    bells: L.bells.map(b => Object.assign({}, b)), rung: new Set(), steps: 0, twists: 0 };
+}
+function bellOn(st, x, y) { return st.bells.find(b => b.x === x && b.y === y && b.mode !== 'carried'); }
+function standOn(L, x, y) { return L.stands.find(s => s.x === x && s.y === y); }
+function oldBells(st) { return st.bells.filter(b => b.mode === 'old'); }
+function won(st) { return oldBells(st).every(b => st.rung.has(b.id)); }
+// A bell sits only on a stand of its own hand (bells lying in the grass at the start stay muffled until hung).
+// Walk one field. Returns { ok, why, n } and changes st. A bell in your beak is mirrored by a twisted doorway; you are not.
+function act_move(L, st, dx, dy) {
+  const n = stepWorld(st.g, { x: st.x, y: st.y, fx: 1, fy: 1 }, dx, dy);
+  if (!n) return { ok: false, why: 'fence' };
+  if (L.tiles[n.y * N + n.x].kind === 'water') return { ok: false, why: 'water' };
+  const o = bellOn(st, n.x, n.y);
+  if (o && o.mode === 'old') return { ok: false, why: 'old' };
+  st.x = n.x; st.y = n.y; st.steps++;
+  if (n.flip && st.carry) st.carry.h = -st.carry.h;
+  return { ok: true, n };
+}
+function act_pick(L, st) {
+  if (st.carry) return { ok: false, why: 'full' };
+  const b = bellOn(st, st.x, st.y);
+  if (!b) return { ok: false, why: 'none' };
+  if (b.mode === 'old') return { ok: false, why: 'old' };
+  b.mode = 'carried'; b.x = -1; b.y = -1; st.carry = b;
+  return { ok: true, b };
+}
+function act_drop(L, st) {
+  if (!st.carry) return { ok: false, why: 'empty' };
+  if (bellOn(st, st.x, st.y)) return { ok: false, why: 'taken' };
+  const s = standOn(L, st.x, st.y), b = st.carry;
+  if (!s) return { ok: false, why: 'nostand' };
+  if (s.h !== b.h) return { ok: false, why: 'hand', s };
+  b.x = st.x; b.y = st.y; b.mode = 'hung'; st.carry = null;
+  return { ok: true, b };
+}
+// Peck the bell you stand on. A hanging bell rings, and every hanging bell that hears it rings too, and so on:
+// the chain ignores which hand a bell is. A bell lying in the grass is muffled: it neither rings nor passes a ring on.
+function chainFrom(st, first) {
+  const order = [{ b: first, from: null, depth: 0 }], seen = new Set([first.id]);
+  for (let i = 0; i < order.length; i++) {
+    const h = hearing(st.g, order[i].b.x, order[i].b.y);
+    for (const b of st.bells) {
+      if (seen.has(b.id) || (b.mode !== 'hung' && b.mode !== 'old')) continue;
+      if (h.has(b.y * N + b.x)) { seen.add(b.id); order.push({ b, from: order[i].b, depth: order[i].depth + 1 }); }
+    }
+  }
+  return order;
+}
+function act_ring(L, st) {
+  const b = bellOn(st, st.x, st.y);
+  if (!b) return { ok: false, why: st.carry ? 'beak' : 'none' };
+  if (b.mode === 'lie') return { ok: false, why: 'muffled' };
+  const order = chainFrom(st, b);
+  let fresh = 0;
+  if (L.together) st.rung = new Set(); // here the old bells only count when one peck rings them all
+  for (const o of order) if (o.b.mode === 'old' && !st.rung.has(o.b.id)) { st.rung.add(o.b.id); fresh++; }
+  return { ok: true, order, fresh };
+}
+// Twist or untwist the doorway you stand at (and its twin on the far side of the middle). Each costs one turn.
+function canTwist(st, axis) {
+  if (axis === 'x') return !!st.g.gx && (st.x === 0 || st.x === N - 1);
+  return !!st.g.gy && (st.y === 0 || st.y === N - 1);
+}
+function act_twist(L, st, axis) {
+  if (!canTwist(st, axis)) return { ok: false, why: 'place' };
+  if (st.turns <= 0) return { ok: false, why: 'turns' };
+  const e = axis === 'x' ? st.g.gx : st.g.gy, t = twinOf(axis === 'x' ? st.y : st.x);
+  e[t] = e[t] === 'flip' ? 'plain' : 'flip';
+  st.turns--; st.twists++;
+  return { ok: true, twin: t, now: e[t] };
+}
+// ==CORE END==
+
+// ---------- page ----------
+const $ = id => document.getElementById(id);
+const stage = $('stage'), cv = $('c'), ctx = cv.getContext('2d');
+const statusEl = $('status'), subEl = $('sub');
+const store = (() => { let mem = {}; return {
+  get(k) { try { const v = window.localStorage.getItem(k); return v === null ? mem[k] : v; } catch (e) { return mem[k]; } },
+  set(k, v) { mem[k] = String(v); try { window.localStorage.setItem(k, String(v)); } catch (e) {} } }; })();
+const now = () => (window.performance && performance.now) ? performance.now() : Date.now();
+let W = 0, H = 0, DPR = 1, cell = 80, layoutDirty = true;
+let lvl, st, path, revealed, done, anim = null, bump = null, flash = null, waves = [], swing = new Map(), shapesWalked, totalSteps = 0, face = 1, lastChain = null;
+let view = null;
+
+function shapeNow() { return shapeOf(st.g); }
+function startLevel(k) {
+  lvl = makeLevel(k); st = newState(lvl);
+  path = []; revealed = false; done = false; anim = null; bump = null; flash = null; waves = []; swing = new Map(); face = 1; lastChain = null;
+  shapesWalked = [shapeNow()];
+  $('lv').textContent = 'Country ' + (k + 1) + ' of ' + LEVELS.length + ' · ' + lvl.name;
+  $('goaltext').textContent = lvl.goal;
+  $('donebar').hidden = true; $('after').hidden = true; $('acts').hidden = false;
+  refreshView();
+  ui('');
+}
+function refreshView() { view = viewOf(st.g, st.x, st.y); }
+function tileAt(x, y) { return lvl.tiles[y * N + x]; }
+function handWord(h) { return h > 0 ? 'right' : 'left'; }
+function olds() { return oldBells(st); }
+
+// What is on your field, in words.
+function hereText() {
+  const b = bellOn(st, st.x, st.y), s = standOn(lvl, st.x, st.y);
+  if (b && b.mode === 'hung') return 'A ' + handWord(b.h) + '-handed bell hangs here. Peck it to ring it.';
+  if (b && b.mode === 'lie') return 'A ' + handWord(b.h) + '-handed bell lies here in the grass, muffled.';
+  if (s) {
+    if (st.carry) return 'An empty ' + handWord(s.h) + '-handed stand.' + (st.carry.h === s.h ? ' Your bell would sit here.' : ' Your bell is ' + handWord(st.carry.h) + '-handed.');
+    return 'An empty ' + handWord(s.h) + '-handed stand.';
+  }
+  return '';
+}
+function oldWord() {
+  const o = olds(), n = o.filter(b => st.rung.has(b.id)).length;
+  return o.length === 1 ? (n ? 'old bell rung' : 'old bell quiet') : 'old bells rung ' + n + ' of ' + o.length;
+}
+function ui(msg) {
+  let s = msg;
+  if (!s) {
+    if (revealed) s = shapeNow() === 'patchwork' ? 'You finished on a patchwork of doorways.' : 'You finished on ' + ARTICLE[shapeNow()] + ' ' + NAMES[shapeNow()] + '.';
+    else if (done) s = 'The old bell' + (olds().length > 1 ? 's have' : ' has') + ' rung.';
+    else s = hereText();
+  }
+  statusEl.textContent = s;
+  const bk = $('beak');
+  bk.classList.toggle('left', !!st.carry && st.carry.h < 0);
+  bk.classList.toggle('none', !st.carry);
+  $('beaktxt').textContent = st.carry ? 'Carrying a ' + handWord(st.carry.h) + '-handed bell' : 'Beak: empty';
+  $('shape').textContent = 'Shape: ' + (lvl.hide && !revealed ? 'not known yet' : NAMES[shapeNow()]);
+  subEl.textContent = revealed ? 'Thin line: empty beak · dark: carrying a right-handed bell · red: a left-handed one'
+    : 'steps ' + st.steps + (lvl.turns ? ' · turns left ' + st.turns : '') + ' · ' + oldWord();
+  buttons();
+}
+function buttons() {
+  const live = !done && !revealed;
+  $('acts').hidden = !live;
+  const b = bellOn(st, st.x, st.y), s = standOn(lvl, st.x, st.y);
+  $('ring').disabled = !(b && b.mode === 'hung');
+  const pk = $('pick');
+  pk.textContent = st.carry ? 'Set down' : 'Pick up';
+  pk.disabled = st.carry ? !(s && !b) : !(b && b.mode !== 'old');
+  for (const ax of ['x', 'y']) {
+    const el = $(ax === 'x' ? 'twx' : 'twy'), can = live && lvl.turns > 0 && canTwist(st, ax);
+    el.hidden = !can;
+    if (!can) continue;
+    const e = ax === 'x' ? st.g.gx : st.g.gy, t = twinOf(ax === 'x' ? st.y : st.x), both = canTwist(st, 'x') && canTwist(st, 'y');
+    el.textContent = (e[t] === 'flip' ? 'Untwist' : 'Twist') + (both ? (ax === 'x' ? ' side doorway' : ' end doorway') : ' this doorway');
+    el.setAttribute('aria-pressed', String(e[t] === 'flip'));
+    el.disabled = st.turns <= 0;
+  }
+}
+
+function move(dx, dy) {
+  if (done || revealed) return;
+  const from = { x: st.x, y: st.y }, c0 = st.carry ? st.carry.h : 0;
+  const r = act_move(lvl, st, dx, dy);
+  if (!r.ok) {
+    bump = { dx, dy, t0: now() }; thud();
+    ui(r.why === 'fence' ? 'A fence: the country ends here.' : r.why === 'water' ? 'Water. You can\'t walk across, though sound can fly over it.' : 'The old bell stands on a tall stone. Ring it from afar.');
+    return;
+  }
+  if (dx) face = dx;
+  totalSteps++;
+  path.push({ from, to: { x: st.x, y: st.y }, dx, dy, crossed: !!r.n.axis, c0, c1: st.carry ? st.carry.h : 0 });
+  anim = { dx, dy, fx: r.n.fx, fy: r.n.fy, t0: now(), flip: r.n.flip };
+  refreshView();
+  if (r.n.flip && st.carry) { ui('Through a twisted doorway: the bell in your beak came out mirrored. It is ' + handWord(st.carry.h) + '-handed now.'); return; }
+  if (r.n.flip) { ui('Through a twisted doorway. A bird looks the same either way round.'); return; }
+  ui();
+}
+function pickOrDrop() {
+  if (done || revealed) return;
+  if (st.carry) {
+    const r = act_drop(lvl, st);
+    if (!r.ok) { thud(); ui(r.why === 'nostand' ? 'A bell only stays up on a stand.' : r.why === 'taken' ? 'A bell already hangs here.' : 'This stand is ' + handWord(r.s.h) + '-handed and your bell is ' + handWord(st.carry.h) + '-handed. It won\'t sit.'); return; }
+    click(); ui('You hung the ' + handWord(r.b.h) + '-handed bell on its stand.');
+  } else {
+    const r = act_pick(lvl, st);
+    if (!r.ok) { thud(); ui('Nothing here to pick up.'); return; }
+    click(); ui('You picked up a ' + handWord(r.b.h) + '-handed bell.');
+  }
+}
+function ring() {
+  if (done || revealed) return;
+  const r = act_ring(lvl, st);
+  if (!r.ok) { thud(); ui(r.why === 'muffled' ? 'This bell lies in the grass, muffled. Hang it on a stand first.' : 'There is no bell here to peck.'); return; }
+  const t0 = now();
+  lastChain = r.order.map(o => ({ id: o.b.id, x: o.b.x, y: o.b.y, depth: o.depth }));
+  r.order.forEach(o => {
+    const from = o.from ? { x: o.from.x, y: o.from.y } : null;
+    waves.push({ x: o.b.x, y: o.b.y, from, t: t0 + o.depth * 380, old: o.b.mode === 'old' });
+    swing.set(o.b.id, t0 + o.depth * 380);
+    chime(o.b.mode === 'old' ? 0 : o.b.h, o.depth * 0.38);
+  });
+  const reachedOld = r.order.filter(o => o.b.mode === 'old').length, n = r.order.length;
+  let msg = n === 1 ? 'The bell rang, but no other bell was near enough to hear it.'
+    : 'Your peck rang ' + n + ' bells, one after another.';
+  if (won(st)) {
+    done = true; $('donebar').hidden = false;
+    msg = (olds().length > 1 ? 'The old bells rang!' : 'The old bell rang!') + (n > 2 ? ' ' + n + ' bells in one chain.' : '');
+    setTimeout(() => { try { $('see').focus({ preventScroll: true }); } catch (e) {} }, 0);
+  } else if (lvl.together && reachedOld) msg += ' It reached ' + reachedOld + ' of the ' + olds().length + ' old bells. Here they only count when one peck rings them all.';
+  else if (reachedOld) msg += ' An old bell rang. ' + (olds().length - st.rung.size) + ' still quiet.';
+  ui(msg);
+}
+function twist(axis) {
+  if (revealed || done || !lvl.turns) return;
+  const r = act_twist(lvl, st, axis);
+  if (!r.ok) { thud(); ui(r.why === 'turns' ? 'No turns left in this country.' : 'Stand at a glued edge to twist its doorway.'); return; }
+  const sh = shapeNow();
+  if (shapesWalked[shapesWalked.length - 1] !== sh) shapesWalked.push(sh);
+  flash = { axis, twin: r.twin, t0: now() };
+  refreshView(); swoosh();
+  ui('You ' + (r.now === 'flip' ? 'twisted' : 'untwisted') + ' this doorway' + (r.twin === 3 ? '' : ' and its twin') + '. ' + (st.turns ? 'Turns left: ' + st.turns + '.' : 'That was your last turn.'));
+}
+
+function reveal() {
+  revealed = true;
+  $('donebar').hidden = true; $('after').hidden = false;
+  const last = lvl.k === LEVELS.length - 1;
+  $('next').textContent = last ? 'Start again from the first country' : 'Next country';
+  const trail = shapesWalked.map(s => NAMES[s]).join(' → ');
+  $('lv').textContent = 'Country ' + (lvl.k + 1) + ' of ' + LEVELS.length + ' · ' + lvl.name + ' · done';
+  const tw = st.twists === 1 ? '1 turn' : st.twists + ' turns';
+  $('goaltext').textContent = (shapesWalked.length > 1 ? 'Shapes you walked on: ' + trail + '. ' : '') + LINES[shapeNow()] +
+    ' You took ' + st.steps + ' steps' + (lvl.turns ? ' and used ' + tw : '') + '. The shortest walk I found: ' + lvl.par + ' steps.' +
+    (last ? ' That was the last country (' + totalSteps + ' steps in all).' : '');
+  ui();
+  try { $('next').focus({ preventScroll: true }); } catch (e) {}
+}
+
+// quiet sounds, made on the spot; only ever after a tap or key, and silent if the page has no sound
+let actx = null;
+function tone(f, peak, len, type, delay) {
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    actx = actx || new AC();
+    if (actx.state === 'suspended' && actx.resume) actx.resume();
+    const t = actx.currentTime + (delay || 0), o = actx.createOscillator(), g = actx.createGain();
+    o.type = type || 'sine'; o.frequency.value = f;
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(peak, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+    o.connect(g); g.connect(actx.destination); o.start(t); o.stop(t + len + 0.05);
+  } catch (e) {}
+}
+function chime(h, delay) { const f = h > 0 ? 659.25 : h < 0 ? 523.25 : 196; tone(f, h ? 0.08 : 0.12, h ? 1.8 : 3.2, 'sine', delay); tone(f * 2.76, 0.025, 0.7, 'sine', delay); }
+function thud() { tone(130, 0.06, 0.25, 'triangle'); }
+function click() { tone(880, 0.03, 0.08, 'triangle'); }
+function swoosh() { tone(220, 0.04, 0.35, 'triangle'); tone(330, 0.03, 0.3, 'triangle', 0.08); }
+
+// ---------- drawing ----------
+function layout() {
+  const r = stage.getBoundingClientRect(); // sized from the box around the canvas, never from the canvas itself
+  W = Math.max(1, r.width); H = Math.max(1, r.height); DPR = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+  cell = Math.max(24, Math.min(120, W / 5.4, H / 5.4));
+  layoutDirty = false;
+}
+const GREENS = ['#a9b88f', '#9fb185', '#b3bf98', '#98aa80', '#a4b08a'];
+const SEAMCOL = { x: '#8a6a24', y: '#3d5a75' }; // left–right doorways in ochre, top–bottom in slate, here and on the map
+function drawTile(t, s, alpha) {
+  const h = s / 2;
+  ctx.globalAlpha = alpha;
+  if (t.kind === 'water') {
+    ctx.fillStyle = '#9db3ad'; ctx.fillRect(-h, -h, s, s);
+    ctx.strokeStyle = 'rgba(255,255,255,0.55)'; ctx.lineWidth = Math.max(1, s * 0.02); ctx.lineCap = 'round';
+    for (const yy of [-0.2, 0.15]) { ctx.beginPath(); ctx.moveTo(-s * 0.32, s * yy); ctx.quadraticCurveTo(-s * 0.16, s * (yy - 0.08), 0, s * yy); ctx.quadraticCurveTo(s * 0.16, s * (yy + 0.08), s * 0.32, s * yy); ctx.stroke(); }
+    ctx.globalAlpha = 1; return;
+  }
+  ctx.fillStyle = GREENS[(t.tone * GREENS.length) | 0];
+  ctx.fillRect(-h, -h, s, s);
+  ctx.fillStyle = 'rgba(60,70,40,0.10)'; ctx.fillRect(-h, -h, s * 0.12, s); // the land's grain, so a mirrored field looks mirrored
+  const r = mulberry32(t.seed);
+  ctx.strokeStyle = 'rgba(55,70,40,0.55)'; ctx.lineWidth = Math.max(1, s * 0.012); ctx.lineCap = 'round';
+  for (let k = 0; k < 6; k++) {
+    const x = (r() - 0.5) * s * 0.8, y = (r() - 0.5) * s * 0.8, l = s * 0.06;
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + l * 0.6, y - l); ctx.moveTo(x + l * 0.3, y); ctx.lineTo(x + l * 0.9, y - l * 0.7); ctx.stroke();
+  }
+  ctx.strokeStyle = '#2d2b25'; ctx.fillStyle = '#2d2b25'; ctx.lineWidth = Math.max(1, s * 0.02);
+  if (t.kind === 'tree') {
+    const L = t.lean;
+    ctx.fillStyle = 'rgba(45,43,37,0.12)'; ctx.beginPath(); ctx.ellipse(L * s * 0.12, s * 0.22, s * 0.22, s * 0.07, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(0, s * 0.25); ctx.quadraticCurveTo(L * s * 0.02, 0, L * s * 0.12, -s * 0.08); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(L * s * 0.05, s * 0.05); ctx.lineTo(L * s * 0.2, -s * 0.02); ctx.stroke();
+    ctx.fillStyle = '#6f8a5a'; ctx.beginPath(); ctx.arc(L * s * 0.14, -s * 0.16, s * 0.17, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#5d774a'; ctx.beginPath(); ctx.arc(L * s * 0.22, -s * 0.12, s * 0.08, 0, Math.PI * 2); ctx.fill();
+  } else if (t.kind === 'stone') {
+    ctx.fillStyle = '#b7b1a2';
+    ctx.beginPath(); ctx.moveTo(-s * 0.2, s * 0.15); ctx.lineTo(-s * 0.16, -s * 0.08); ctx.lineTo(-s * 0.02, -s * 0.18); ctx.lineTo(s * 0.06, -s * 0.06); ctx.lineTo(s * 0.18, -s * 0.1); ctx.lineTo(s * 0.22, s * 0.15); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-s * 0.1, 0); ctx.lineTo(-s * 0.02, s * 0.08); ctx.stroke();
+  } else if (t.kind === 'sign') {
+    ctx.beginPath(); ctx.moveTo(0, s * 0.28); ctx.lineTo(0, -s * 0.05); ctx.stroke();
+    ctx.fillStyle = '#e7dfc8';
+    ctx.beginPath(); ctx.moveTo(-s * 0.22, -s * 0.24); ctx.lineTo(s * 0.14, -s * 0.24); ctx.lineTo(s * 0.26, -s * 0.15); ctx.lineTo(s * 0.14, -s * 0.06); ctx.lineTo(-s * 0.22, -s * 0.06); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#2d2b25'; ctx.font = 'bold ' + Math.round(s * 0.15) + 'px Georgia, serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(t.letter, -s * 0.03, -s * 0.145);
+  }
+  ctx.globalAlpha = 1;
+}
+// A red mitten: the "hand" mark shared by the bells and their stands.
+function mitten(cx, cy, r) {
+  ctx.fillStyle = '#b5523b'; ctx.strokeStyle = '#2d2b25'; ctx.lineWidth = Math.max(1, r * 0.22);
+  ctx.beginPath(); ctx.ellipse(cx - r * 0.72, cy - r * 0.45, r * 0.3, r * 0.5, -0.5, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(cx, cy, r * 0.78, r, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+}
+// A handed bell: its red mitten sticks out on its right side (h = 1) or its left side (h = -1).
+function drawBell(s, dim, h, tilt) {
+  ctx.save(); if (tilt) ctx.rotate(tilt); ctx.scale(h, 1);
+  ctx.globalAlpha = dim ? 0.6 : 1;
+  ctx.strokeStyle = '#2d2b25'; ctx.lineWidth = Math.max(1, s * 0.02);
+  ctx.fillStyle = dim ? '#c2b383' : '#c8a64a';
+  ctx.beginPath(); ctx.moveTo(-s * 0.14, s * 0.1); ctx.quadraticCurveTo(-s * 0.12, -s * 0.16, 0, -s * 0.17); ctx.quadraticCurveTo(s * 0.12, -s * 0.16, s * 0.14, s * 0.1); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.arc(0, s * 0.13, s * 0.035, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  mitten(s * 0.23, -s * 0.1, s * 0.065);
+  ctx.restore();
+}
+// A stand: two posts and a bar, with a mitten painted on one post. A bell sits here only if its mitten is on the same side.
+function drawStand(s, h) {
+  ctx.save(); ctx.scale(h, 1);
+  ctx.fillStyle = 'rgba(45,43,37,0.15)'; ctx.beginPath(); ctx.ellipse(0, s * 0.3, s * 0.32, s * 0.06, 0, 0, Math.PI * 2); ctx.fill();
+  ctx.strokeStyle = '#6b4f33'; ctx.lineCap = 'round'; ctx.lineWidth = Math.max(2, s * 0.045);
+  ctx.beginPath(); ctx.moveTo(-s * 0.28, s * 0.3); ctx.lineTo(-s * 0.28, -s * 0.3); ctx.moveTo(s * 0.28, s * 0.3); ctx.lineTo(s * 0.28, -s * 0.3); ctx.moveTo(-s * 0.34, -s * 0.3); ctx.lineTo(s * 0.34, -s * 0.3); ctx.stroke();
+  ctx.lineWidth = Math.max(1, s * 0.02); ctx.beginPath(); ctx.moveTo(0, -s * 0.3); ctx.lineTo(0, -s * 0.24); ctx.stroke();
+  mitten(s * 0.36, s * 0.1, s * 0.07);
+  ctx.restore();
+}
+function drawOldBell(s, rung) {
+  ctx.fillStyle = 'rgba(45,43,37,0.15)'; ctx.beginPath(); ctx.ellipse(0, s * 0.33, s * 0.36, s * 0.07, 0, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#a49f92'; ctx.strokeStyle = '#2d2b25'; ctx.lineWidth = Math.max(1, s * 0.02);
+  ctx.beginPath(); ctx.rect(-s * 0.3, s * 0.12, s * 0.6, s * 0.2); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = rung ? '#d8b04a' : '#8d6e35';
+  ctx.beginPath(); ctx.moveTo(-s * 0.26, s * 0.12); ctx.quadraticCurveTo(-s * 0.22, -s * 0.32, 0, -s * 0.33); ctx.quadraticCurveTo(s * 0.22, -s * 0.32, s * 0.26, s * 0.12); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(-s * 0.2, -s * 0.05); ctx.lineTo(s * 0.2, -s * 0.05); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(0, -s * 0.33); ctx.lineTo(0, -s * 0.46); ctx.stroke();
+  ctx.fillStyle = '#b5523b'; ctx.beginPath(); ctx.moveTo(0, -s * 0.46); ctx.lineTo(s * 0.13, -s * 0.42); ctx.lineTo(0, -s * 0.38); ctx.closePath(); ctx.fill();
+  if (rung) { ctx.strokeStyle = 'rgba(185,138,46,0.8)'; ctx.lineWidth = Math.max(1.5, s * 0.03); ctx.beginPath(); ctx.arc(0, 0, s * 0.44, 0, Math.PI * 2); ctx.stroke(); }
+}
+function drawVoid(s) {
+  const h = s / 2;
+  ctx.fillStyle = '#e2dccb'; ctx.fillRect(-h, -h, s, s);
+  ctx.strokeStyle = 'rgba(45,43,37,0.22)'; ctx.lineWidth = 1;
+  ctx.beginPath(); for (let k = -h; k < h; k += s / 8) { ctx.moveTo(k, -h); ctx.lineTo(k + s / 2, -h + s / 2); } ctx.stroke();
+}
+// Where a corner pinches, the field there is already shown nearer you, so it is drawn as folded paper, never twice.
+function drawFold(s) {
+  const h = s / 2;
+  ctx.fillStyle = '#e6e0cf'; ctx.fillRect(-h, -h, s, s);
+  ctx.strokeStyle = 'rgba(45,43,37,0.16)'; ctx.lineWidth = Math.max(1, s * 0.015);
+  ctx.beginPath(); ctx.moveTo(-h, -h * 0.3); ctx.quadraticCurveTo(0, -h * 0.55, h, -h * 0.2); ctx.moveTo(-h, h * 0.45); ctx.quadraticCurveTo(0, h * 0.2, h, h * 0.5); ctx.stroke();
+}
+// The bird, after the little birds of Plumage: a plain body, a coral wash, a small crest. It has no hand.
+function birdColor(c, a) { const hue = (35 - 57 * c + 360) % 360, sat = 14 + 66 * c, li = 63 - 5 * c; return 'hsla(' + hue.toFixed(1) + ',' + sat.toFixed(1) + '%,' + li.toFixed(1) + '%,' + a + ')'; }
+function drawBird(s, fc, t, carryH, carryScale) {
+  const v = [0.4, 0.62, 0.5], bob = Math.sin(t / 700) * s * 0.04;
+  const cx = 0, cy = -s * 0.32 + bob;
+  ctx.fillStyle = 'rgba(120,105,80,.18)'; ctx.beginPath(); ctx.ellipse(0, s * 0.18, s * 0.5, s * 0.11, 0, 0, Math.PI * 2); ctx.fill();
+  // legs
+  ctx.strokeStyle = '#7a5a3a'; ctx.lineWidth = Math.max(1, s * 0.04); ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(cx - s * 0.08, cy + s * 0.26); ctx.lineTo(cx - s * 0.1, s * 0.17); ctx.moveTo(cx + s * 0.08, cy + s * 0.26); ctx.lineTo(cx + s * 0.09, s * 0.17); ctx.stroke();
+  // tail
+  const L = s * (0.25 + v[0] * 1.9) * 0.6, sway = Math.sin(t / 900) * 0.12;
+  ctx.strokeStyle = birdColor(v[1], 0.92); ctx.lineWidth = Math.max(1, s * 0.09);
+  for (const k of [-0.18, 0, 0.18]) {
+    ctx.beginPath(); ctx.moveTo(cx - fc * s * 0.35, cy + s * 0.05);
+    const ex = cx - fc * (s * 0.35 + L * Math.cos(0.35 + k + sway)), ey = cy + s * 0.05 + L * Math.sin(0.35 + k + sway);
+    ctx.quadraticCurveTo(cx - fc * (s * 0.35 + L * 0.5), cy - s * 0.12 + k * L * 0.2, ex, ey); ctx.stroke();
+  }
+  // body and breast
+  ctx.fillStyle = '#d9c7ac'; ctx.strokeStyle = 'rgba(45,43,37,0.55)'; ctx.lineWidth = Math.max(1, s * 0.02);
+  ctx.beginPath(); ctx.ellipse(cx, cy, s * 0.42, s * 0.3, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#efe3cf'; ctx.beginPath(); ctx.ellipse(cx + fc * s * 0.05, cy + s * 0.08, s * 0.26, s * 0.17, 0, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = birdColor(v[1], (0.1 + 0.6 * v[1]).toFixed(2)); ctx.fill();
+  // crest
+  const hx = cx + fc * s * 0.32, hyy = cy - s * 0.28, cs = 0.12 + 0.62 * v[2];
+  ctx.fillStyle = birdColor(v[1], 1);
+  for (let p = 0; p < 2; p++) {
+    const lean = (p - 0.5) * 0.13;
+    ctx.beginPath(); ctx.moveTo(hx - fc * s * 0.06, hyy - s * 0.11); ctx.lineTo(hx - fc * s * (0.16 + lean + 0.2 * v[2]), hyy - s * (0.2 + cs) + Math.abs(lean) * s); ctx.lineTo(hx + fc * s * 0.08, hyy - s * 0.15); ctx.fill();
+  }
+  ctx.fillStyle = '#d9c7ac'; ctx.beginPath(); ctx.arc(hx, hyy, s * 0.19, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#4a4238'; ctx.beginPath(); ctx.arc(hx + fc * s * 0.07, hyy - s * 0.03, Math.max(1, s * 0.035), 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#e2b36e'; ctx.beginPath(); ctx.moveTo(hx + fc * s * 0.17, hyy - s * 0.03); ctx.lineTo(hx + fc * s * 0.3, hyy + s * 0.02); ctx.lineTo(hx + fc * s * 0.16, hyy + s * 0.05); ctx.fill();
+  // a bell in the beak, by its loop; it turns over with the land when you come through a twisted doorway
+  if (carryH) {
+    ctx.save(); ctx.translate(hx + fc * s * 0.3, hyy + s * 0.22); ctx.scale(carryScale, 1);
+    ctx.strokeStyle = '#2d2b25'; ctx.lineWidth = Math.max(1, s * 0.025); ctx.beginPath(); ctx.moveTo(0, -s * 0.2); ctx.lineTo(0, -s * 0.11); ctx.stroke();
+    drawBell(s * 0.62, false, carryH, 0);
+    ctx.restore();
+  }
+}
+// A doorway between two fields: dotted when straight, with little crosses when twisted; colour says which pair of edges.
+function seamLine(x1, y1, x2, y2, axis, twisted, strong) {
+  ctx.save();
+  ctx.strokeStyle = SEAMCOL[axis]; ctx.globalAlpha = strong ? 1 : 0.8; ctx.lineWidth = Math.max(1.5, cell * (strong ? 0.05 : 0.025));
+  ctx.setLineDash([cell * 0.05, cell * 0.07]); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]);
+  if (twisted) {
+    const m = cell * 0.07;
+    for (const f of [0.2, 0.5, 0.8]) { const x = x1 + (x2 - x1) * f, y = y1 + (y2 - y1) * f; ctx.beginPath(); ctx.moveTo(x - m, y - m); ctx.lineTo(x + m, y + m); ctx.moveTo(x + m, y - m); ctx.lineTo(x - m, y + m); ctx.stroke(); }
+  }
+  ctx.restore();
+}
+const same = (a, b) => a && b && a.x === b.x && a.y === b.y && a.fx === b.fx && a.fy === b.fy;
+const ease = t => 1 - Math.pow(1 - t, 3);
+function slotsOf(x, y) { const out = [], { cells } = view; for (let j = -R; j <= R; j++) for (let i = -R; i <= R; i++) { const c = cells[view.idx(i, j)]; if (c && c.kind === 'field' && c.q.x === x && c.q.y === y) out.push([i, j]); } return out; }
+function drawWalk(t) {
+  let ox = 0, oy = 0, sx = 1, sy = 1, cs = 1;
+  if (anim) {
+    const u = Math.min(1, (t - anim.t0) / 140), e = ease(u);
+    ox = anim.dx * cell * (1 - e); oy = anim.dy * cell * (1 - e);
+    let fin = u >= 1;
+    if (anim.flip) { // the land turns over like a card as you come through a twisted doorway, and so does the bell in your beak
+      const tf = Math.min(1, (t - anim.t0) / 520), c = -Math.cos(Math.PI * ease(tf));
+      if (anim.fx < 0) sx = c; if (anim.fy < 0) sy = c;
+      cs = c; fin = tf >= 1;
+    }
+    if (fin) anim = null;
+  }
+  let bx = 0, by = 0;
+  if (bump) { const u = Math.min(1, (t - bump.t0) / 220); const a = Math.sin(u * Math.PI) * cell * 0.12; bx = bump.dx * a; by = bump.dy * a; if (u >= 1) bump = null; }
+  const strong = flash && t - flash.t0 < 1100 ? flash : null;
+  if (flash && !strong) flash = null;
+  const cx = W / 2, cy = H / 2, { cells, idx } = view;
+  const here = bellOn(st, st.x, st.y), hearHere = (here && here.mode === 'hung') || standOn(lvl, st.x, st.y);
+  ctx.save(); ctx.translate(cx + ox, cy + oy); ctx.scale(sx, sy);
+  for (let j = -R; j <= R; j++) for (let i = -R; i <= R; i++) {
+    const c = cells[idx(i, j)]; if (!c) continue;
+    ctx.save(); ctx.translate(i * cell, j * cell);
+    if (c.kind === 'void') drawVoid(cell);
+    else if (c.kind === 'fold') drawFold(cell);
+    else {
+      ctx.save(); ctx.scale(c.q.fx, c.q.fy);
+      drawTile(tileAt(c.q.x, c.q.y), cell, 1);
+      ctx.restore();
+      ctx.strokeStyle = 'rgba(45,43,37,0.18)'; ctx.lineWidth = 1; ctx.strokeRect(-cell / 2, -cell / 2, cell, cell);
+      // where a bell on your field would be heard: two fields out, through doorways and over water
+      if (hearHere && (i || j) && Math.abs(i) + Math.abs(j) <= REACH) {
+        ctx.strokeStyle = 'rgba(185,138,46,0.55)'; ctx.lineWidth = Math.max(1, cell * 0.02); ctx.setLineDash([cell * 0.04, cell * 0.06]);
+        ctx.beginPath(); ctx.arc(0, 0, cell * 0.4, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
+      }
+      // stands and bells keep their own hand as they sit on the land, so they are drawn mirrored where the land is
+      ctx.save(); ctx.scale(c.q.fx * c.q.fy, 1); // kept upright: a mirrored field shows its bells and stands with the other hand
+      const s0 = standOn(lvl, c.q.x, c.q.y), b = bellOn(st, c.q.x, c.q.y);
+      const sw = b && swing.has(b.id) ? Math.max(0, 1 - (t - swing.get(b.id)) / 1400) : 0;
+      const wob = sw > 0 && t >= swing.get(b.id) ? Math.sin((t - swing.get(b.id)) / 70) * 0.35 * sw : 0;
+      if (s0) drawStand(cell, s0.h);
+      if (b && b.mode === 'hung') { ctx.save(); ctx.translate(0, -cell * 0.24); ctx.rotate(wob); ctx.translate(0, cell * 0.17); drawBell(cell * 0.8, false, b.h, 0); ctx.restore(); }
+      if (b && b.mode === 'lie') { ctx.save(); ctx.translate(0, cell * 0.08); drawBell(cell * 0.75, true, b.h, 0.5 * b.h); ctx.restore(); }
+      if (b && b.mode === 'old') { ctx.save(); ctx.rotate(wob * 0.4); drawOldBell(cell, st.rung.has(b.id)); ctx.restore(); }
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+  // doorways and fences between neighbouring fields
+  for (let j = -R; j <= R; j++) for (let i = -R; i <= R; i++) {
+    const c = cells[idx(i, j)]; if (!c || c.kind !== 'field') continue;
+    for (const [di, dj] of [[1, 0], [0, 1], [-1, 0], [0, -1]]) {
+      const ni = i + di, nj = j + dj;
+      const x1 = (i + di / 2) * cell - (dj ? cell / 2 : 0), y1 = (j + dj / 2) * cell - (di ? cell / 2 : 0);
+      const x2 = x1 + (dj ? cell : 0), y2 = y1 + (di ? cell : 0);
+      const q = stepLocal(st.g, c.q, di, dj);
+      if (!q) { ctx.strokeStyle = '#2d2b25'; ctx.lineWidth = Math.max(2, cell * 0.05); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); continue; }
+      if (!q.axis) continue;
+      const tw = q.axis === 'x' ? twinOf(c.q.y) : twinOf(c.q.x), hot = strong && strong.axis === q.axis && strong.twin === tw;
+      if (di < 0 || dj < 0) { if (Math.abs(ni) > R || Math.abs(nj) > R) seamLine(x1, y1, x2, y2, q.axis, q.flip, hot); continue; }
+      if (Math.abs(ni) > R || Math.abs(nj) > R) { seamLine(x1, y1, x2, y2, q.axis, q.flip, hot); continue; }
+      const n = cells[idx(ni, nj)];
+      if (n && n.kind === 'field' && same(n.q, q)) seamLine(x1, y1, x2, y2, q.axis, q.flip, hot);
+    }
+  }
+  // the ring travelling from bell to bell
+  for (const w of waves) {
+    const age = t - w.t; if (age < 0 || age > 1300) continue;
+    const to = slotsOf(w.x, w.y), fr = w.from ? slotsOf(w.from.x, w.from.y) : [];
+    if (to.length && fr.length && age < 700) {
+      let best = null; for (const a of fr) for (const b of to) { const d = Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]); if (!best || d < best.d) best = { a, b, d }; }
+      if (best.d <= REACH) { ctx.save(); ctx.globalAlpha = 1 - age / 700; ctx.strokeStyle = '#b98a2e'; ctx.lineWidth = Math.max(1.5, cell * 0.035); ctx.setLineDash([cell * 0.06, cell * 0.06]);
+        ctx.beginPath(); ctx.moveTo(best.a[0] * cell, best.a[1] * cell); ctx.lineTo(best.b[0] * cell, best.b[1] * cell); ctx.stroke(); ctx.restore(); }
+    }
+    for (const [i, j] of to) {
+      const u = age / 1300;
+      ctx.save(); ctx.globalAlpha = (1 - u) * (w.old ? 0.95 : 0.8); ctx.strokeStyle = w.old ? '#a8761f' : '#c79a3a'; ctx.lineWidth = Math.max(1.5, cell * (w.old ? 0.05 : 0.035));
+      for (const k of [0, 0.25]) { const rr = cell * (0.3 + (u + k) * (REACH + 0.2)); if (u + k <= 1.05) { ctx.beginPath(); ctx.arc(i * cell, j * cell, rr, 0, Math.PI * 2); ctx.stroke(); } }
+      ctx.restore();
+    }
+  }
+  ctx.restore();
+  // fog: the farther a field, the more it fades back into the paper
+  const g = ctx.createRadialGradient(cx, cy, cell * 2.0, cx, cy, cell * 4.0);
+  g.addColorStop(0, 'rgba(235,230,214,0)'); g.addColorStop(0.5, 'rgba(235,230,214,0.4)'); g.addColorStop(1, 'rgba(235,230,214,0.96)');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  // with a stand or bell on your field, the bird steps to one side of it and faces it, so both can be seen
+  const busy = !!(here || standOn(lvl, st.x, st.y)), k = busy ? 0.85 : 1;
+  ctx.save(); ctx.translate(cx + bx - (busy ? face * cell * 0.27 : 0), cy + by + (busy ? cell * 0.17 : 0)); ctx.scale(k, k);
+  drawBird(cell * 0.58, face, t, st.carry ? st.carry.h : 0, cs); ctx.restore();
+}
+
+function arrowLetter(x, y, txt, col, mirror, size) {
+  ctx.save(); ctx.translate(x, y); if (mirror) ctx.scale(1, -1);
+  ctx.fillStyle = col; ctx.font = 'bold ' + Math.round(size) + 'px Georgia, serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText(txt, 0, 0); ctx.restore();
+}
+// The true map: the square, every doorway lettered at both ends (a mirrored letter is a twisted doorway), the stands and bells
+// as they ended, the bells that rang in your last peck numbered in order, and your path.
+function drawReveal() {
+  const S = Math.min(W, H) * 0.78, c = S / N, x0 = (W - S) / 2, y0 = (H - S) / 2;
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { ctx.save(); ctx.translate(x0 + (x + 0.5) * c, y0 + (y + 0.5) * c); drawTile(tileAt(x, y), c, 0.5); ctx.restore(); }
+  ctx.strokeStyle = 'rgba(45,43,37,0.15)'; ctx.lineWidth = 1;
+  for (let k = 1; k < N; k++) { ctx.beginPath(); ctx.moveTo(x0 + k * c, y0); ctx.lineTo(x0 + k * c, y0 + S); ctx.moveTo(x0, y0 + k * c); ctx.lineTo(x0 + S, y0 + k * c); ctx.stroke(); }
+  const ctr = p => [x0 + (p.x + 0.5) * c, y0 + (p.y + 0.5) * c];
+  for (const s of lvl.stands) { ctx.save(); ctx.translate(...ctr(s)); drawStand(c * 0.8, s.h); ctx.restore(); }
+  for (const b of st.bells) { if (b.mode === 'carried') continue; ctx.save(); ctx.translate(...ctr(b));
+    if (b.mode === 'old') drawOldBell(c * 0.9, st.rung.has(b.id)); else if (b.mode === 'hung') { ctx.translate(0, -c * 0.06); drawBell(c * 0.7, false, b.h, 0); } else drawBell(c * 0.65, true, b.h, 0.5 * b.h);
+    ctx.restore(); }
+  // the walk: thin where your beak was empty, dark while carrying a right-handed bell, red while carrying a left-handed one
+  const col = h => h > 0 ? 'rgba(45,43,37,0.85)' : h < 0 ? 'rgba(181,82,59,0.92)' : 'rgba(45,43,37,0.4)';
+  const wid = h => h ? Math.max(2, c * 0.07) : Math.max(1, c * 0.025);
+  ctx.lineCap = 'round';
+  path.forEach(s => {
+    const [ax, ay] = ctr(s.from), [bx, by] = ctr(s.to);
+    if (!s.crossed) { ctx.strokeStyle = col(s.c1); ctx.lineWidth = wid(s.c1); ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke(); }
+    else {
+      ctx.strokeStyle = col(s.c0); ctx.lineWidth = wid(s.c0); ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(ax + s.dx * c / 2, ay + s.dy * c / 2); ctx.stroke();
+      const ex = s.to.x === 0 ? -1 : s.to.x === N - 1 ? 1 : 0, ey = s.to.y === 0 ? -1 : s.to.y === N - 1 ? 1 : 0, vx = s.dx ? ex : 0, vy = s.dy ? ey : 0;
+      ctx.strokeStyle = col(s.c1); ctx.lineWidth = wid(s.c1); ctx.beginPath(); ctx.moveTo(bx + vx * c / 2, by + vy * c / 2); ctx.lineTo(bx, by); ctx.stroke();
+    }
+  });
+  const [sx, sy] = ctr(lvl.start);
+  ctx.strokeStyle = '#2d2b25'; ctx.fillStyle = '#ebe6d6'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(sx, sy, c * 0.1, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  const [ex, ey] = ctr(st); ctx.fillStyle = birdColor(0.62, 1); ctx.beginPath(); ctx.arc(ex, ey, c * 0.11, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  // the last peck that rang the old bells: numbered in the order the ring reached them
+  if (lastChain) lastChain.forEach((o, n) => {
+    const [bx, by] = ctr(o); ctx.fillStyle = '#b98a2e'; ctx.beginPath(); ctx.arc(bx + c * 0.32, by - c * 0.32, c * 0.15, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#fff'; ctx.font = 'bold ' + Math.round(c * 0.2) + 'px system-ui, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(n + 1), bx + c * 0.32, by - c * 0.31);
+  });
+  // the square, its fences, and its doorways: letters down the sides, numbers along the ends; where a doorway is twisted, its letter comes out mirrored
+  const g = st.g, fs = Math.max(9, c * 0.32);
+  ctx.strokeStyle = '#2d2b25'; ctx.lineWidth = 2; ctx.strokeRect(x0, y0, S, S);
+  ctx.lineWidth = 5; ctx.beginPath();
+  if (!g.gy) { ctx.moveTo(x0, y0); ctx.lineTo(x0 + S, y0); ctx.moveTo(x0, y0 + S); ctx.lineTo(x0 + S, y0 + S); }
+  if (!g.gx) { ctx.moveTo(x0, y0); ctx.lineTo(x0, y0 + S); ctx.moveTo(x0 + S, y0); ctx.lineTo(x0 + S, y0 + S); }
+  ctx.stroke();
+  const LET = 'ABCDEFG';
+  if (g.gx) for (let y = 0; y < N; y++) {
+    const tw = g.gx[twinOf(y)] === 'flip', y2 = tw ? N - 1 - y : y;
+    arrowLetter(x0 - fs * 0.6, y0 + (y + 0.5) * c, LET[y], SEAMCOL.x, false, fs);
+    arrowLetter(x0 + S + fs * 0.6, y0 + (y2 + 0.5) * c, LET[y], SEAMCOL.x, tw, fs);
+  }
+  if (g.gy) for (let x = 0; x < N; x++) {
+    const tw = g.gy[twinOf(x)] === 'flip', x2 = tw ? N - 1 - x : x;
+    ctx.save(); ctx.translate(x0 + (x + 0.5) * c, y0 - fs * 0.6); arrowLetter(0, 0, String(x + 1), SEAMCOL.y, false, fs); ctx.restore();
+    ctx.save(); ctx.translate(x0 + (x2 + 0.5) * c, y0 + S + fs * 0.6); if (tw) ctx.scale(-1, 1); arrowLetter(0, 0, String(x + 1), SEAMCOL.y, false, fs); ctx.restore();
+  }
+}
+
+function frame(t) {
+  if (typeof t !== 'number') t = now();
+  if (layoutDirty) layout();
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  ctx.fillStyle = '#ebe6d6'; ctx.fillRect(0, 0, W, H);
+  if (revealed) drawReveal(); else drawWalk(t);
+  requestAnimationFrame(frame);
+}
+
+// ---------- input ----------
+const help = $('help'), hb = $('hb');
+function setHelp(open) {
+  help.hidden = !open; hb.setAttribute('aria-expanded', String(open));
+  if (!open) store.set('gc3-help-seen', '1');
+}
+const KEYS = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1], a: [-1, 0], d: [1, 0], w: [0, -1], s: [0, 1], A: [-1, 0], D: [1, 0], W: [0, -1], S: [0, 1] };
+window.addEventListener('keydown', ev => {
+  if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+  const onButton = ev.target && ev.target.tagName === 'BUTTON';
+  if (ev.key === 'Escape') { if (!help.hidden) setHelp(false); return; }
+  if (KEYS[ev.key]) { ev.preventDefault(); if (!help.hidden) setHelp(false); if (!revealed) move(...KEYS[ev.key]); }
+  else if ((ev.key === ' ' || ev.key === 'Enter') && !onButton) { ev.preventDefault(); ring(); }
+  else if (ev.key === 'e' || ev.key === 'E') pickOrDrop();
+  else if (ev.key === '1') twist('x');
+  else if (ev.key === '2') twist('y');
+  else if (ev.key === 'n' || ev.key === 'N') startLevel(lvl.k);
+});
+let down = null;
+cv.addEventListener('pointerdown', ev => { down = { x: ev.clientX, y: ev.clientY }; try { cv.focus({ preventScroll: true }); } catch (e) {} ev.preventDefault(); });
+cv.addEventListener('pointerup', ev => {
+  if (!help.hidden) { setHelp(false); down = null; return; }
+  if (!down || revealed) { down = null; return; }
+  const r = cv.getBoundingClientRect();
+  let dx = ev.clientX - down.x, dy = ev.clientY - down.y;
+  if (Math.hypot(dx, dy) < 18) { dx = ev.clientX - r.left - W / 2; dy = ev.clientY - r.top - H / 2; if (Math.hypot(dx, dy) < cell * 0.4) { down = null; return; } }
+  down = null;
+  if (Math.abs(dx) > Math.abs(dy)) move(Math.sign(dx), 0); else move(0, Math.sign(dy));
+});
+cv.addEventListener('pointercancel', () => { down = null; });
+$('ring').onclick = ring;
+$('pick').onclick = pickOrDrop;
+$('twx').onclick = () => twist('x');
+$('twy').onclick = () => twist('y');
+$('see').onclick = reveal;
+$('next').onclick = () => startLevel(lvl.k === LEVELS.length - 1 ? 0 : lvl.k + 1);
+$('again').onclick = () => startLevel(lvl.k);
+$('restart').onclick = () => startLevel(lvl.k);
+hb.onclick = () => setHelp(help.hidden);
+$('gotit').onclick = () => { setHelp(false); try { cv.focus({ preventScroll: true }); } catch (e) {} };
+if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => { layoutDirty = true; }).observe(stage);
+window.addEventListener('resize', () => { layoutDirty = true; });
+
+startLevel(0);
+if (!store.get('gc3-help-seen')) setHelp(true);
+window.__gc = { get lvl() { return lvl; }, get st() { return st; }, get path() { return path; }, get view() { return view; }, get waves() { return waves; },
+  get revealed() { return revealed; }, get done() { return done; }, get layout() { return { W, H, cell }; }, get lastChain() { return lastChain; },
+  LEVELS, makeLevel, newState, act_move, act_pick, act_drop, act_ring, act_twist, stepWorld, viewOf, hearing, move, ring, pickOrDrop, twist };
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

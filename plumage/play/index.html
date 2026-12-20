@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+/* Inside a frame, the frame's own bar already clears the top of the screen, so the toy drops its top safe-area inset. */
+try { if (window.frameElement) document.documentElement.classList.add('framed'); } catch (e) {}
+</script>
+<title>Plumage</title>
+<style>
+  /* TOY · Round 4 · Plumage v2 · lo-fi shapes, no art */
+  :root { --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); --sal:env(safe-area-inset-left,0px); --sar:env(safe-area-inset-right,0px); }
+  :root.framed { --sat:0px; }
+  :root { --bg:#f6f0e2; --ink:#4a4238; --dim:#7d7365; --faint:#c9bfae; --line:#ddd3c1; --btn:#fbf7ee; --accent:#c98a8a; --hawk:#b4544f; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.35 Georgia, 'Times New Roman', serif; overflow:hidden; -webkit-user-select:none; user-select:none; -webkit-tap-highlight-color:transparent; }
+  .wrap { height:100vh; height:100dvh; box-sizing:border-box; padding-left:var(--sal); padding-right:var(--sar); display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto minmax(0,1fr) auto auto; grid-template-areas:"top" "goal" "stage" "panel" "bar"; }
+  .top { grid-area:top; padding:calc(4px + var(--sat)) 8px 0 12px; display:flex; justify-content:space-between; align-items:center; gap:8px; color:var(--dim); font:11px/1.3 system-ui, sans-serif; letter-spacing:.08em; }
+  .top b { color:var(--ink); font-weight:600; }
+  .top .tr { display:flex; gap:6px; flex:none; }
+  .goal { grid-area:goal; padding:2px 14px 0; font-size:14px; line-height:1.35; color:var(--ink); text-align:center; }
+  .stage { grid-area:stage; position:relative; min-height:0; min-width:0; overflow:hidden; }
+  .stage canvas { position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:none; outline:none; }
+  .panel { grid-area:panel; padding:2px 10px 0; display:flex; flex-direction:column; gap:3px; min-width:0; }
+  .tabs { display:flex; align-items:center; gap:6px; }
+  .tabs button { min-height:40px; padding:6px 14px; font-size:14px; }
+  .tabs button[aria-pressed="true"] { border-color:var(--ink); background:#fff; font-weight:600; }
+  .note { margin-left:auto; font:11.5px/1.25 system-ui, sans-serif; color:var(--dim); text-align:right; }
+  #rows { display:flex; flex-direction:column; gap:3px; }
+  .row { display:grid; grid-template-columns:50px 42px minmax(0,1fr) 42px; gap:4px; align-items:center; }
+  .row .lab { font:12.5px/1.2 system-ui, sans-serif; color:var(--ink); }
+  .row.sel .lab { text-decoration:underline; text-underline-offset:3px; }
+  .track { position:relative; height:40px; min-width:0; }
+  .track canvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+  .key { font:11px/1.3 system-ui, sans-serif; color:var(--dim); text-align:center; padding-top:1px; }
+  .key i { font-style:normal; font-weight:700; }
+  .k-won { color:var(--accent); } .k-hawk { color:var(--hawk); } .k-hungry { color:#8d8473; }
+  .bar { grid-area:bar; display:flex; flex-direction:column; align-items:center; gap:5px; padding:4px 12px calc(10px + var(--sab)); }
+  .sub { font:12.5px/1.35 system-ui, sans-serif; color:var(--dim); min-height:17px; text-align:center; letter-spacing:.02em; }
+  .ways { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+  button { background:var(--btn); color:var(--ink); border:1px solid var(--line); border-radius:999px; font:inherit; cursor:pointer; touch-action:manipulation; }
+  button:focus-visible { outline:2px solid var(--ink); outline-offset:1px; }
+  button:disabled { opacity:.4; cursor:default; }
+  .nb { height:40px; min-height:40px; padding:0; font:20px/1 system-ui, sans-serif; }
+  .ways button { min-height:44px; padding:8px 22px; font-size:16px; }
+  .ways button.main { border-color:var(--accent); }
+  .small { min-height:40px; min-width:44px; padding:5px 12px; font:12px/1 system-ui, sans-serif; color:var(--dim); }
+  .small[aria-expanded="true"] { border-color:var(--ink); color:var(--ink); }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  @media (min-width:860px) and (min-height:560px) {
+    .wrap { grid-template-columns:minmax(0,1fr) 410px; grid-template-rows:auto auto minmax(0,1fr) auto; grid-template-areas:"top top" "goal goal" "stage panel" "stage bar"; }
+    .panel { align-self:end; padding:0 18px 0 6px; gap:5px; }
+    .bar { padding-right:18px; padding-left:6px; }
+    .row { grid-template-columns:62px 44px minmax(0,1fr) 44px; }
+    .track { height:46px; }
+    .nb { height:44px; }
+    .goal { padding-top:4px; }
+  }
+  @media (orientation:landscape) and (max-height:520px) {
+    .wrap { grid-template-columns:minmax(0,1fr) 300px; grid-template-rows:auto minmax(0,1fr) auto; grid-template-areas:"top top" "stage panel" "stage bar"; }
+    .goal, .key { display:none; }
+    .panel { align-self:end; padding:0 10px 0 4px; gap:2px; }
+    .bar { padding:2px 10px calc(6px + var(--sab)) 4px; gap:3px; }
+  }
+  .card { position:fixed; top:calc(48px + var(--sat)); right:8px; left:8px; margin:0 auto; max-width:380px; background:var(--btn); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font:13px/1.5 system-ui, sans-serif; color:var(--ink); z-index:3; box-shadow:0 6px 24px rgba(74,66,56,.14); max-height:calc(100% - 64px - var(--sat) - var(--sab)); overflow:auto; box-sizing:border-box; -webkit-user-select:text; user-select:text; }
+  .card[hidden] { display:none; }
+  .card p { margin:0 0 8px; }
+  .card .ways { margin-top:6px; }
+  .card h2 { margin:0 0 6px; font:italic 20px/1.2 Georgia, serif; }
+  .portraits { display:flex; gap:10px; justify-content:center; margin:4px 0 8px; }
+  .portraits figure { margin:0; flex:1 1 0; min-width:0; text-align:center; }
+  .portraits canvas { width:100%; max-width:160px; height:110px; display:block; margin:0 auto; background:#eef0d8; border-radius:8px; }
+  .portraits figcaption { font:12px/1.35 system-ui, sans-serif; color:var(--dim); margin-top:4px; }
+  .portraits figcaption b { color:var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>TOY · Round 4 · <b>Plumage</b></span><span class="tr"><button class="small" id="helpBtn" aria-expanded="false" aria-controls="help" aria-label="How to play">?</button><button class="small" id="restart">Restart</button></span></div>
+  <div class="goal">You nudge taste, never a bird.</div>
+  <div class="stage" id="stage"><canvas id="c" tabindex="0" aria-label="Two meadows of small birds, side by side. Each has a food bar under it. Tap a meadow to pick it."></canvas></div>
+  <div class="panel">
+    <div class="tabs" role="group" aria-label="Which meadow's taste to nudge">
+      <button id="tab0" aria-pressed="true">Fennel</button><button id="tab1" aria-pressed="false">Thistle</button>
+      <span class="note" id="note"></span>
+    </div>
+    <div id="rows"></div>
+    <div class="key" aria-hidden="true"><i class="k-won">●</i> won mates · <i>○</i> no mate · <i class="k-hawk">×</i> hawk · <i class="k-hungry">×</i> hungry (last 3 seasons)</div>
+  </div>
+  <div class="bar">
+    <div class="sub" id="ledger" aria-live="polite"></div>
+    <div class="ways"><button id="next" class="main">Next season</button></div>
+  </div>
+</div>
+<div class="sr" id="say" aria-live="polite"></div>
+<div class="card" id="help" hidden role="dialog" aria-label="How to play">
+  <p>Two meadows of small birds. You set what each meadow finds beautiful: tail, color, crest and song. You never touch a bird.</p>
+  <p>Tap <b>−</b> or <b>+</b> to nudge a meadow's taste, then press <b>Next season</b>. Birds closest to taste win mates, and chicks take after their parents, give or take.</p>
+  <p>You see taste only in the first season. After that it hides, and it drifts on its own. Read it from the birds: solid dots won mates.</p>
+  <p>Each meadow grows the same 50 seeds of food a season, and nothing changes that. Showing off costs food, and a hawk notices show-offs. Which looks cost what is yours to find out: watch the food bar and the × marks.</p>
+  <p>Now and then a bird strays into the other meadow. Twenty seasons.</p>
+  <p style="color:var(--dim)">Keys: ↑ ↓ pick a trait · ← → nudge · M switch meadow · Enter next season · R restart.</p>
+  <div class="ways"><button id="helpOk" class="main">Got it</button></div>
+</div>
+<div class="card" id="end" hidden role="dialog" aria-labelledby="endTitle">
+  <h2 id="endTitle">Twenty seasons.</h2>
+  <p id="endText"></p>
+  <div class="portraits">
+    <figure><canvas id="p0" aria-hidden="true"></canvas><figcaption id="cap0"></figcaption></figure>
+    <figure><canvas id="p1" aria-hidden="true"></canvas><figcaption id="cap1"></figcaption></figure>
+  </div>
+  <div class="ways"><button id="look">See where taste went</button><button id="again" class="main">Play again</button></div>
+</div>
+<script>
+// ---- Tuning knobs ----
+const KNOBS = {
+  start: 24,        // birds per meadow at the start
+  cap: 34,          // most birds one meadow holds
+  food: 50,         // seeds each meadow grows a season: the fixed budget, nothing in the toy changes it
+  chick: 1.0,       // seeds it takes to raise one chick
+  pick: 0.12,       // how picky taste is (smaller = pickier)
+  mut: 0.07,        // how much a chick differs from its parents
+  drift: 0.15,      // how far taste slides toward the flock each season
+  run: 0.5,         // how much taste follows the flock's last change (runaway)
+  step: 0.07,       // how far one nudge moves taste
+  maxNudge: 4,      // most nudges per trait per season, each way
+  hawk0: 0.03,      // hawk risk for a plain bird
+  hawkSeen: 0.32,   // extra hawk risk for being easy to see and hear
+  hawkSlow: 0.4,    // extra hawk risk for a long tail (slow to get away)
+  stray: 0.35,      // chance a bird wanders into the other meadow each season
+  oldAge: 2,        // seasons a bird lives, mostly
+  brood: 1.0,       // most chicks a season per bird, however much food is left
+  seasons: 20       // seasons in one play
+};
+// cost: extra seeds a season at full show. seen: how much it draws the hawk's eye or ear.
+const TRAITS = [
+  { name: 'Tail',  lo: 'short', hi: 'long',   cost: 2.0, seen: 0,    less: 'shorter tails',  more: 'longer tails' },
+  { name: 'Color', lo: 'dull',  hi: 'bright', cost: 0.5, seen: 1.0,  less: 'duller color',   more: 'brighter color' },
+  { name: 'Crest', lo: 'small', hi: 'big',    cost: 1.3, seen: 0.25, less: 'smaller crests', more: 'bigger crests' },
+  { name: 'Song',  lo: 'quiet', hi: 'loud',   cost: 1.6, seen: 0.7,  less: 'quieter songs',  more: 'louder songs' }
+];
+const NAMES = ['Fennel', 'Thistle'];
+
+// ==CORE START== (pure logic, no page; the self-check runs this part in node)
+const K = KNOBS, NT = TRAITS.length;
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function gauss(rnd) { let u = 0, v = 0; while (u === 0) u = rnd(); v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+function makeBird(w, v, m, rnd) { return { id: w.nextId++, v: v.map(x => clamp(x, 0, 1)), m, age: 0, x: 0.06 + 0.88 * rnd(), y: rnd(), ph: rnd() * 6.28, won: 0 }; }
+function meanV(birds) { const s = new Array(NT).fill(0); if (!birds.length) return s; for (const b of birds) for (let i = 0; i < NT; i++) s[i] += b.v[i]; return s.map(x => x / birds.length); }
+// food one bird eats in a season: 1 to live, plus the upkeep of its looks
+function upkeep(b) { let u = 1; for (let i = 0; i < NT; i++) u += TRAITS[i].cost * Math.pow(b.v[i], 1.5); return u; }
+// chance the hawk takes a bird: bright and loud birds are easy to find, long tails are slow to get away
+function hawkRisk(b) {
+  let look = 0; for (let i = 0; i < NT; i++) look += TRAITS[i].seen * b.v[i]; look = Math.min(1, look / 1.2);
+  const slow = Math.max(0, b.v[0] - 0.5) / 0.5;
+  return Math.min(0.85, K.hawk0 + K.hawkSeen * Math.pow(look, 1.5) + K.hawkSlow * Math.pow(slow, 1.4));
+}
+function appeal(b, taste) { let d = 0; for (let i = 0; i < NT; i++) { const x = (b.v[i] - taste[i]) / K.pick; d += x * x; } return d; }
+function weights(birds, taste) {
+  if (!birds.length) return [];
+  const d = birds.map(b => appeal(b, taste)), lo = Math.min(...d);
+  return d.map(v => 0.04 + Math.exp(-(v - lo) * 0.3)); // closest always wins most; a little luck for everyone
+}
+function pick(ws, sum, rnd) { let r = rnd() * sum; for (let i = 0; i < ws.length; i++) { r -= ws[i]; if (r <= 0) return i; } return ws.length - 1; }
+function newWorld(seed) {
+  const rnd = mulberry32(seed), w = { seed, rnd, nextId: 1, season: 1, over: false, ended: '', meadows: [], strays: [] };
+  for (let m = 0; m < 2; m++) {
+    const base = [0.16, 0.2, 0.16, 0.2].map(x => x + 0.05 * gauss(rnd));
+    const M = { name: NAMES[m], birds: [], taste: null, prevMean: null, nudge: new Array(NT).fill(0), trail: [], word: '', rep: null, gone: [], lost: [] };
+    for (let i = 0; i < K.start; i++) { const b = makeBird(w, base.map(x => x + 0.06 * gauss(rnd)), m, rnd); b.age = Math.floor(rnd() * 3); M.birds.push(b); }
+    const mu = meanV(M.birds); M.taste = mu.slice(); M.prevMean = mu.slice(); M.trail.push(mu.slice());
+    w.meadows.push(M);
+  }
+  return w;
+}
+function demandOf(birds) { let all = 0; for (const b of birds) all += upkeep(b); return { all, show: all - birds.length }; }
+// One season in each meadow: food, the hawk, old age, chicks from what food is left. Then strays, then taste drifts.
+function season(w) {
+  if (w.over) return w;
+  const rnd = w.rnd; w.strays = [];
+  w.meadows.forEach((M, mi) => {
+    for (let i = 0; i < NT; i++) M.taste[i] = clamp(M.taste[i] + M.nudge[i] * K.step, 0, 1);
+    M.nudge = new Array(NT).fill(0);
+    const birds = M.birds, ups = birds.map(upkeep), demand = ups.reduce((a, b) => a + b, 0);
+    const rep = { hawk: 0, hungry: 0, old: 0, chicks: 0, demand, show: demand - birds.length, before: birds.length };
+    for (const b of birds) b.won = 0;
+    const short = demand > K.food ? 1 - K.food / demand : 0, meanUp = birds.length ? demand / birds.length : 1;
+    const ws = weights(birds, M.taste), sum = ws.reduce((a, b) => a + b, 0);
+    const kept = [], gone = [];
+    birds.forEach((b, i) => {
+      if (short > 0 && rnd() < Math.min(0.95, short * ups[i] / meanUp)) { rep.hungry++; gone.push({ b, why: 'hungry', m: mi }); return; }
+      if (rnd() < hawkRisk(b)) { rep.hawk++; gone.push({ b, why: 'hawk', m: mi }); return; }
+      if (b.age + 1 >= K.oldAge && rnd() < 0.7) { rep.old++; gone.push({ b, why: 'old', m: mi }); return; }
+      kept.push(b);
+    });
+    let n = 0;
+    if (birds.length >= 2) n = Math.max(0, Math.min(K.cap - kept.length, Math.floor(Math.max(0, K.food - demand) / K.chick), Math.round(birds.length * K.brood)));
+    const chicks = [];
+    for (let c = 0; c < n; c++) {
+      const ia = pick(ws, sum, rnd); let ib = pick(ws, sum, rnd), tries = 0;
+      while (ib === ia && tries++ < 5) ib = pick(ws, sum, rnd);
+      const a = birds[ia], b = birds[ib];
+      a.won++; b.won++;
+      // each look comes mostly from one parent or the other, give or take
+      chicks.push(makeBird(w, a.v.map((x, i) => { const r = rnd(); return (r < 0.4 ? x : r < 0.8 ? b.v[i] : (x + b.v[i]) / 2) + K.mut * gauss(rnd); }), mi, rnd));
+    }
+    for (const b of kept) b.age++;
+    rep.chicks = n;
+    M.birds = kept.concat(chicks); M.rep = rep; M.gone = gone;
+    // the last three seasons of birds lost to the hawk or to hunger, so a pattern can build up
+    M.lost = M.lost.filter(q => w.season - q.s < 3).concat(gone.filter(q => q.why !== 'old').map(q => ({ id: q.b.id, v: q.b.v, why: q.why, s: w.season })));
+  });
+  // now and then a bird wanders over the hedge
+  if (rnd() < K.stray) {
+    const a = w.meadows[0].birds.length, b = w.meadows[1].birds.length;
+    const from = rnd() < a / Math.max(1, a + b) ? 0 : 1, F = w.meadows[from], T = w.meadows[1 - from];
+    if (F.birds.length > 2) {
+      const s = F.birds.splice(Math.floor(rnd() * F.birds.length), 1)[0];
+      w.strays.push({ id: s.id, fromM: from, fromX: s.x, fromY: s.y });
+      s.m = 1 - from; s.x = from === 0 ? 0.06 + 0.2 * rnd() : 0.74 + 0.2 * rnd();
+      T.birds.push(s);
+    }
+  }
+  // taste drifts toward what each flock looks like now, and keeps a little of the flock's last change
+  for (const M of w.meadows) {
+    const mu = meanV(M.birds);
+    if (M.birds.length >= 2) {
+      const steady = M.rep.before < 2;
+      for (let i = 0; i < NT; i++) M.taste[i] = clamp(M.taste[i] + K.drift * (mu[i] - M.taste[i]) + (steady ? 0 : K.run * (mu[i] - M.prevMean[i])), 0, 1);
+      M.prevMean = mu;
+    }
+    M.trail.push(M.taste.slice());
+    M.word = remark(M, rnd);
+  }
+  w.season++;
+  const n0 = w.meadows[0].birds.length, n1 = w.meadows[1].birds.length;
+  if (n0 + n1 < 4 || (n0 < 2 && n1 < 2)) { w.over = true; w.ended = 'quiet'; }
+  else if (w.season > K.seasons) { w.over = true; w.ended = 'done'; }
+  return w;
+}
+const FLAVOR = [['Swishy.', 'Trailing.'], ['Gaudy.', 'Dazzling.'], ['Tufted.', 'Plumed.'], ['Warbling.', 'Shrill.']];
+function remark(M, rnd) {
+  const r = M.rep, now = M.birds.length;
+  if (now < 2) return 'Quiet.';
+  if (r.hungry >= 2) return pickOne(['Hungry.', 'Lean.', 'Peckish.'], rnd);
+  if (r.hawk >= Math.max(4, r.before * 0.3)) return pickOne(['Hawk.', 'Feathers everywhere.', 'Fewer.'], rnd);
+  if (now < r.before - 4) return pickOne(['Hm.', 'Fewer.', 'Quieter.'], rnd);
+  const mu = meanV(M.birds); let top = 0; for (let i = 1; i < NT; i++) if (mu[i] > mu[top]) top = i;
+  if (mu[top] > 0.55 && rnd() < 0.6) return pickOne(FLAVOR[top], rnd);
+  return pickOne(['Hm.', 'Preening.', 'Courting.', 'Mostly.', 'Fine.', 'Breezy.', 'Plump.', 'Smug.', 'Trilling.'], rnd);
+}
+function pickOne(a, rnd) { return a[Math.floor(rnd() * a.length)]; }
+// ==CORE END==
+
+// ---------- page ----------
+const $ = id => document.getElementById(id);
+const store = (() => { const mem = {}; return {
+  get(k) { try { const v = window.localStorage.getItem(k); return v === null ? mem[k] : v; } catch (e) { return mem[k]; } },
+  set(k, v) { mem[k] = v; try { window.localStorage.setItem(k, v); } catch (e) {} }
+}; })();
+const stage = $('stage'), cv = $('c'), ctx = cv.getContext('2d'), ledger = $('ledger'), nextBtn = $('next'), say = $('say'), note = $('note');
+let w = newWorld((Math.random() * 4294967296) >>> 0);
+let W = 0, H = 0, DPR = 1, layoutDirty = true, MB = [], footY = 0;
+let anim = null, ANIM_MS = 1900, selM = 0, selRow = 0, kbd = false, endShown = false;
+
+// rows of taste controls, one per trait
+const rowsEl = $('rows'), strips = [], minusB = [], plusB = [], rowEls = [];
+TRAITS.forEach((t, i) => {
+  const row = document.createElement('div'); row.className = 'row';
+  const lab = document.createElement('span'); lab.className = 'lab'; lab.textContent = t.name;
+  const mb = document.createElement('button'); mb.className = 'nb'; mb.textContent = '−';
+  const tr = document.createElement('div'); tr.className = 'track';
+  const sc = document.createElement('canvas'); sc.setAttribute('aria-hidden', 'true'); tr.appendChild(sc);
+  const pb = document.createElement('button'); pb.className = 'nb'; pb.textContent = '+';
+  mb.onclick = () => { selRow = i; nudge(i, -1); };
+  pb.onclick = () => { selRow = i; nudge(i, 1); };
+  row.append(lab, mb, tr, pb); rowsEl.appendChild(row);
+  strips.push({ box: tr, cv: sc, g: sc.getContext('2d'), w: 0, h: 0, d: 0 }); minusB.push(mb); plusB.push(pb); rowEls.push(row);
+});
+
+const tasteShown = () => w.season === 1 || w.over;
+function birdColor(c, a) { const hue = (35 - 57 * c + 360) % 360, sat = 14 + 66 * c, li = 63 - 5 * c; return 'hsla(' + hue.toFixed(1) + ',' + sat.toFixed(1) + '%,' + li.toFixed(1) + '%,' + a + ')'; }
+
+function layout() {
+  const r = stage.getBoundingClientRect(); // sized from the box around the canvas, never from the canvas itself
+  W = Math.max(1, r.width); H = Math.max(1, r.height); DPR = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+  const pad = 8, gap = 12, foot = 40;
+  const mw = Math.max(20, (W - 2 * pad - gap) / 2), mh = Math.max(30, H - 2 * pad - foot);
+  MB = [0, 1].map(i => ({ x: pad + i * (mw + gap), y: pad, w: mw, h: mh }));
+  footY = pad + mh + 4;
+  layoutDirty = false;
+}
+function spot(m, x, y) { const B = MB[m]; return [B.x + x * B.w, B.y + B.h * 0.42 + y * (B.h * 0.52)]; }
+function birdSize(B, n) { return clamp(Math.sqrt(B.w * B.h / Math.max(18, n)) * 0.3, 7, 24); }
+
+function drawNote(g, x, y, sz, a) {
+  g.save(); g.globalAlpha *= a; g.fillStyle = g.strokeStyle = '#7d6f5f'; g.lineWidth = Math.max(1, sz * 0.13); g.lineCap = 'round';
+  g.beginPath(); g.ellipse(x, y, sz * 0.3, sz * 0.22, -0.4, 0, 6.29); g.fill();
+  g.beginPath(); g.moveTo(x + sz * 0.26, y); g.lineTo(x + sz * 0.26, y - sz * 0.95); g.quadraticCurveTo(x + sz * 0.6, y - sz * 0.8, x + sz * 0.55, y - sz * 0.45); g.stroke();
+  g.restore();
+}
+function drawHeart(g, x, y, sz, a) {
+  g.save(); g.globalAlpha = a; g.fillStyle = '#c98a8a'; g.beginPath();
+  g.moveTo(x, y + sz * 0.35); g.bezierCurveTo(x - sz * 0.9, y - sz * 0.25, x - sz * 0.35, y - sz * 0.85, x, y - sz * 0.3);
+  g.bezierCurveTo(x + sz * 0.35, y - sz * 0.85, x + sz * 0.9, y - sz * 0.25, x, y + sz * 0.35); g.fill(); g.restore();
+}
+// one bird; its four looks are tail length, color brightness, crest size and song
+function drawBird(g, b, gx, gy, s, alpha, now) {
+  const v = b.v, bob = Math.sin(now / 700 + b.ph) * s * 0.04;
+  const cx = gx, cy = gy - s * 0.5 + bob, face = b.ph > 3.14 ? 1 : -1;
+  g.save(); g.globalAlpha = alpha;
+  g.fillStyle = 'rgba(120,105,80,.12)'; g.beginPath(); g.ellipse(gx, gy, s * 0.55, s * 0.12, 0, 0, 6.29); g.fill();
+  // tail
+  const L = s * (0.25 + v[0] * 1.9), sway = Math.sin(now / 900 + b.ph) * 0.12;
+  g.strokeStyle = birdColor(v[1], 0.92); g.lineCap = 'round'; g.lineWidth = Math.max(1, s * 0.09);
+  for (const k of [-0.18, 0, 0.18]) {
+    g.beginPath(); g.moveTo(cx - face * s * 0.35, cy + s * 0.05);
+    const ex = cx - face * (s * 0.35 + L * Math.cos(0.35 + k + sway)), ey = cy + s * 0.05 + L * Math.sin(0.35 + k + sway);
+    g.quadraticCurveTo(cx - face * (s * 0.35 + L * 0.5), cy - s * 0.12 + k * L * 0.2, ex, ey); g.stroke();
+  }
+  // body and breast
+  g.fillStyle = '#d9c7ac'; g.beginPath(); g.ellipse(cx, cy, s * 0.42, s * 0.3, 0, 0, 6.29); g.fill();
+  g.fillStyle = '#efe3cf'; g.beginPath(); g.ellipse(cx + face * s * 0.05, cy + s * 0.08, s * 0.26, s * 0.17, 0, 0, 6.29); g.fill();
+  g.fillStyle = birdColor(v[1], (0.1 + 0.6 * v[1]).toFixed(2)); g.fill();
+  // crest: more plumes and taller as it grows
+  const hx = cx + face * s * 0.32, hyy = cy - s * 0.28, cs = 0.12 + 0.62 * v[2], plumes = v[2] > 0.55 ? 3 : v[2] > 0.28 ? 2 : 1;
+  g.fillStyle = birdColor(v[1], 1);
+  for (let p = 0; p < plumes; p++) {
+    const lean = (p - (plumes - 1) / 2) * 0.13;
+    g.beginPath(); g.moveTo(hx - face * s * 0.06, hyy - s * 0.11); g.lineTo(hx - face * s * (0.16 + lean + 0.2 * v[2]), hyy - s * (0.2 + cs) + Math.abs(lean) * s); g.lineTo(hx + face * s * 0.08, hyy - s * 0.15); g.fill();
+  }
+  g.fillStyle = '#d9c7ac'; g.beginPath(); g.arc(hx, hyy, s * 0.19, 0, 6.29); g.fill();
+  g.fillStyle = '#4a4238'; g.beginPath(); g.arc(hx + face * s * 0.07, hyy - s * 0.03, Math.max(1, s * 0.035), 0, 6.29); g.fill();
+  g.fillStyle = '#e2b36e'; g.beginPath(); g.moveTo(hx + face * s * 0.17, hyy - s * 0.03); g.lineTo(hx + face * s * 0.3, hyy + s * 0.02); g.lineTo(hx + face * s * 0.16, hyy + s * 0.05); g.fill();
+  if (v[1] > 0.6) { g.fillStyle = 'rgba(255,255,255,' + ((v[1] - 0.6) * 1.6).toFixed(2) + ')'; g.beginPath(); g.arc(cx - face * s * 0.1, cy - s * 0.1, Math.max(1, s * 0.06), 0, 6.29); g.fill(); }
+  // song: little notes drift up from loud singers
+  if (v[3] > 0.2) {
+    const rate = 0.35 + v[3] * 0.9, nn = v[3] > 0.62 ? 2 : 1;
+    for (let j = 0; j < nn; j++) {
+      const q = ((now / 1000) * rate + b.ph + j * 0.5) % 1;
+      drawNote(g, hx + face * s * (0.3 + q * 0.5), hyy - s * (0.35 + q * 0.9), s * (0.2 + 0.25 * v[3]), (1 - q) * Math.min(1, (v[3] - 0.2) * 2.5));
+    }
+  }
+  g.restore();
+}
+
+function frame(now) {
+  if (layoutDirty) layout();
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  let k = 1;
+  if (anim) { k = Math.min(1, (now - anim.t0) / ANIM_MS); if (k >= 1) { anim = null; afterSeason(); } }
+  // the hedge between the meadows
+  const hx = MB[0].x + MB[0].w + (MB[1].x - MB[0].x - MB[0].w) / 2;
+  ctx.strokeStyle = '#d6cfb4'; ctx.lineWidth = 2; ctx.setLineDash([2, 5]); ctx.beginPath(); ctx.moveTo(hx, MB[0].y + MB[0].h * 0.36); ctx.lineTo(hx, MB[0].y + MB[0].h); ctx.stroke(); ctx.setLineDash([]);
+  drawMeadow(0, k, now); drawMeadow(1, k, now);
+  drawStrays(k, now);
+  drawFood(0); drawFood(1);
+  drawStrips(k);
+  requestAnimationFrame(frame);
+}
+
+function drawMeadow(i, k, now) {
+  const B = MB[i], M = w.meadows[i], sel = i === selM;
+  const gTop = B.y + B.h * 0.38;
+  ctx.fillStyle = '#eef0d8'; ctx.beginPath();
+  ctx.moveTo(B.x, gTop + 8); ctx.quadraticCurveTo(B.x + B.w * 0.35, gTop - 10, B.x + B.w * 0.6, gTop + 2); ctx.quadraticCurveTo(B.x + B.w * 0.85, gTop + 12, B.x + B.w, gTop);
+  ctx.lineTo(B.x + B.w, B.y + B.h); ctx.lineTo(B.x, B.y + B.h); ctx.closePath(); ctx.fill();
+  if (sel) { ctx.strokeStyle = 'rgba(74,66,56,.35)'; ctx.lineWidth = 1.5; ctx.stroke(); }
+  ctx.strokeStyle = '#dfe2c2'; ctx.lineWidth = 1;
+  for (let j = 0; j < 14; j++) { const x = B.x + ((j * 97 + i * 31) % 100) / 100 * B.w, y = gTop + 20 + ((j * 53) % 100) / 100 * (B.h * 0.55); ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 2, y - 6); ctx.moveTo(x + 3, y); ctx.lineTo(x + 4, y - 5); ctx.stroke(); }
+  if (i === 1) { ctx.fillStyle = '#f7dcc0'; ctx.beginPath(); ctx.arc(B.x + B.w * 0.84, B.y + B.h * 0.12, Math.min(B.w, B.h) * 0.06, 0, 6.29); ctx.fill(); }
+  // name and the one-word remark
+  ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+  ctx.font = (sel ? '600 ' : '') + '12px system-ui, sans-serif'; ctx.fillStyle = sel ? '#4a4238' : '#8c8273';
+  ctx.fillText(M.name + ' · ' + M.birds.length, B.x + 4, B.y + 1);
+  if (M.word && (!anim || k > 0.6)) { ctx.font = 'italic 14px Georgia, serif'; ctx.fillStyle = M.birds.length < 2 ? '#4a4238' : '#8c8273'; ctx.fillText(M.word, B.x + 4, B.y + 17); }
+  const s = birdSize(B, M.birds.length);
+  const list = [];
+  for (const b of M.birds) { if (anim && anim.strays.has(b.id)) continue; list.push({ b, a: anim && anim.born.has(b.id) ? clamp((k - 0.55) / 0.35, 0, 1) : 1, why: '' }); }
+  if (anim) for (const q of anim.gone) if (q.m === i) {
+    const t0 = q.why === 'hungry' ? 0.12 : q.why === 'hawk' ? 0.1 + 0.6 * q.b.x : 0.05;
+    list.push({ b: q.b, a: 1 - clamp((k - t0) / 0.3, 0, 1), why: q.why, mark: clamp((k - t0 + 0.12) / 0.12, 0, 1) });
+  }
+  list.sort((p, q) => p.b.y - q.b.y);
+  for (const it of list) {
+    if (it.a <= 0) continue;
+    const [gx, gy] = spot(i, it.b.x, it.b.y), sz = it.b.age === 0 && !it.why ? s * 0.82 : s;
+    drawBird(ctx, it.b, gx, gy, sz, it.a, now);
+    if (it.why === 'hawk' || it.why === 'hungry') {
+      ctx.save(); ctx.globalAlpha = Math.min(it.a + 0.3, 1) * it.mark; ctx.strokeStyle = it.why === 'hawk' ? '#b4544f' : '#9a9080'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(gx, gy - s * 0.5, s * 0.75, 0, 6.29); ctx.stroke(); ctx.restore();
+    }
+  }
+  // hearts over the birds that won mates this season
+  if (anim && k > 0.3) for (const b of M.birds) if (b.won > 0 && !anim.strays.has(b.id)) { const [gx, gy] = spot(i, b.x, b.y); drawHeart(ctx, gx, gy - s * 1.35, Math.max(4, s * 0.28) * (b.won > 2 ? 1.35 : 1), Math.min(1, (k - 0.3) / 0.2) * (1 - clamp((k - 0.85) / 0.15, 0, 1))); }
+  // the hawk passes over, low where it strikes
+  if (anim && k < 0.7) {
+    const q = k / 0.7, x = B.x - 30 + q * (B.w + 60), y0 = B.y + B.h * 0.2 + Math.sin(q * 3.14) * B.h * 0.1, hs = s * 1.2;
+    ctx.strokeStyle = 'rgba(74,66,56,.6)'; ctx.lineWidth = 2; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    const flap = Math.sin(now / 90) * hs * 0.18;
+    ctx.beginPath(); ctx.moveTo(x - hs, y0 - hs * 0.2 + flap); ctx.quadraticCurveTo(x - hs * 0.4, y0 - hs * 0.3, x, y0); ctx.quadraticCurveTo(x + hs * 0.4, y0 - hs * 0.3, x + hs, y0 - hs * 0.2 + flap); ctx.stroke();
+  }
+}
+function drawStrays(k, now) {
+  if (!anim || !anim.strays.size) return;
+  for (const [id, st] of anim.strays) {
+    let b = null, to = 0;
+    for (let m = 0; m < 2; m++) for (const x of w.meadows[m].birds) if (x.id === id) { b = x; to = m; }
+    if (!b) continue;
+    const q = clamp((k - 0.15) / 0.6, 0, 1), e = q * q * (3 - 2 * q);
+    const [ax, ay] = spot(st.fromM, st.fromX, st.fromY), [bx, by] = spot(to, b.x, b.y), s = birdSize(MB[to], w.meadows[to].birds.length);
+    drawBird(ctx, b, ax + (bx - ax) * e, ay + (by - ay) * e - Math.sin(q * 3.14) * s * 2.2, s, 1, now);
+    if (q > 0 && q < 1) { ctx.font = 'italic 12px Georgia, serif'; ctx.fillStyle = '#8c8273'; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'; ctx.fillText('a stray', ax + (bx - ax) * e, ay + (by - ay) * e - Math.sin(q * 3.14) * s * 2.2 - s * 1.3); }
+  }
+}
+// the fixed food budget under each meadow: living (1 seed a bird), showing off, and what's left for chicks
+function drawFood(i) {
+  const B = MB[i], M = w.meadows[i], d = demandOf(M.birds), base = M.birds.length;
+  const x = B.x + 2, bw = B.w - 4, sc = bw / (K.food * 1.2), y = footY, h = 9, fx = x + K.food * sc;
+  ctx.fillStyle = '#fbf7ee'; ctx.fillRect(x, y, K.food * sc, h);
+  const bl = Math.min(base, K.food * 1.2) * sc; ctx.fillStyle = '#cdbb9c'; ctx.fillRect(x, y, bl, h);
+  const sl = Math.min(d.show, K.food * 1.2 - base) * sc; if (sl > 0) { ctx.fillStyle = '#c98a8a'; ctx.fillRect(x + bl, y, sl, h); }
+  if (d.all < K.food) { ctx.fillStyle = '#b5cf98'; ctx.fillRect(x + d.all * sc, y, (K.food - d.all) * sc, h); }
+  else { ctx.fillStyle = 'rgba(180,84,79,.55)'; ctx.fillRect(fx, y - 2, Math.min(d.all - K.food, K.food * 0.2) * sc, h + 4); }
+  ctx.strokeStyle = '#b8ab95'; ctx.lineWidth = 1; ctx.strokeRect(x + 0.5, y + 0.5, K.food * sc - 1, h - 1);
+  ctx.fillStyle = '#4a4238'; ctx.fillRect(fx - 1, y - 3, 2, h + 6);
+  ctx.font = '10px system-ui, sans-serif'; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+  const over = d.all > K.food;
+  ctx.fillStyle = over ? '#b4544f' : '#7d7365';
+  ctx.fillText(over ? 'over by ' + Math.round(d.all - K.food) + ' · some go hungry' : 'show eats ' + Math.round(d.show) + ' of ' + K.food + ' food', x, y + h + 3);
+  if (M.rep && !anim) { ctx.fillStyle = '#8c8273'; ctx.fillText('hawk ' + M.rep.hawk + ' · hungry ' + M.rep.hungry + ' · chicks ' + M.rep.chicks, x, y + h + 15); }
+}
+
+function rrect(g, x, y, ww, hh, r) { g.beginPath(); g.moveTo(x + r, y); g.lineTo(x + ww - r, y); g.quadraticCurveTo(x + ww, y, x + ww, y + r); g.lineTo(x + ww, y + hh - r); g.quadraticCurveTo(x + ww, y + hh, x + ww - r, y + hh); g.lineTo(x + r, y + hh); g.quadraticCurveTo(x, y + hh, x, y + hh - r); g.lineTo(x, y + r); g.quadraticCurveTo(x, y, x + r, y); g.closePath(); }
+const jit = id => ((Math.imul(id, 2654435761) >>> 0) % 1000) / 1000;
+// one strip per trait for the chosen meadow: the flock as dots, who won mates, who was lost, and taste (when you can see it)
+function drawStrips(k) {
+  const M = w.meadows[selM], shown = tasteShown();
+  strips.forEach((S, i) => {
+    const r = S.box.getBoundingClientRect(), sw = Math.max(1, r.width), sh = Math.max(1, r.height);
+    if (S.w !== sw || S.h !== sh || S.d !== DPR) { S.cv.width = Math.round(sw * DPR); S.cv.height = Math.round(sh * DPR); S.w = sw; S.h = sh; S.d = DPR; }
+    const g = S.g; g.setTransform(DPR, 0, 0, DPR, 0, 0); g.clearRect(0, 0, sw, sh);
+    const x0 = 12, x1 = sw - 12, X = v => x0 + v * (x1 - x0), top = sh * 0.36, band = sh * 0.5;
+    g.fillStyle = '#fbf7ee'; rrect(g, 0.5, 0.5, sw - 1, sh - 1, 8); g.fill();
+    g.strokeStyle = kbd && i === selRow ? '#4a4238' : '#ddd3c1'; g.lineWidth = kbd && i === selRow ? 1.5 : 1; g.stroke();
+    g.font = '9px system-ui, sans-serif'; g.fillStyle = '#8c8273'; g.textBaseline = 'top';
+    g.textAlign = 'left'; g.fillText(TRAITS[i].lo, 6, 3); g.textAlign = 'right'; g.fillText(TRAITS[i].hi, sw - 6, 3);
+    g.strokeStyle = '#e6dccb'; g.beginPath(); g.moveTo(x0, top + band); g.lineTo(x1, top + band); g.stroke();
+    const yy = id => top + 2 + jit(id) * (band - 4);
+    // lost in the last three seasons, the newest boldest
+    for (const q of M.lost) {
+      const age = w.season - 1 - q.s; if (age === 0 && anim && k < 0.5) continue;
+      const x = X(q.v[i]), y = yy(q.id), r2 = 3;
+      g.globalAlpha = age <= 0 ? 1 : age === 1 ? 0.5 : 0.28;
+      g.strokeStyle = q.why === 'hawk' ? '#b4544f' : '#9a9080'; g.lineWidth = 1.6;
+      g.beginPath(); g.moveTo(x - r2, y - r2); g.lineTo(x + r2, y + r2); g.moveTo(x + r2, y - r2); g.lineTo(x - r2, y + r2); g.stroke();
+    }
+    g.globalAlpha = 1;
+    // the flock
+    for (const b of M.birds) {
+      const a = anim && anim.born.has(b.id) ? clamp((k - 0.55) / 0.35, 0, 1) : 1; if (a <= 0) continue;
+      g.globalAlpha = a; g.lineWidth = 1;
+      if (b.won > 0) { g.fillStyle = '#c98a8a'; g.strokeStyle = 'rgba(74,66,56,.5)'; } else { g.fillStyle = '#fbf7ee'; g.strokeStyle = '#a89c88'; }
+      g.beginPath(); g.arc(X(b.v[i]), yy(b.id), b.won > 2 ? 3.6 : 2.8, 0, 6.29); g.fill(); g.stroke();
+    }
+    g.globalAlpha = 1;
+    if (shown) {
+      if (w.over && M.trail.length > 1) { g.fillStyle = 'rgba(201,138,138,.35)'; M.trail.forEach((t, j) => { g.beginPath(); g.arc(X(t[i]), top + band * 0.15 + (j / (M.trail.length - 1)) * band * 0.8, 1.8, 0, 6.29); g.fill(); }); }
+      const t = clamp(M.taste[i] + (w.over ? 0 : M.nudge[i] * K.step), 0, 1), mx = X(t), my = top + band / 2, rr = Math.max(7, Math.min(10, sh * 0.2));
+      g.strokeStyle = 'rgba(201,138,138,.25)'; g.lineWidth = rr * 0.8; g.beginPath(); g.arc(mx, my, rr * 1.3, 0, 6.29); g.stroke();
+      g.strokeStyle = '#b06e6e'; g.lineWidth = 2; g.beginPath(); g.arc(mx, my, rr, 0, 6.29); g.stroke();
+    } else if (M.nudge[i]) {
+      // taste is hidden: show only which way you've nudged it this season
+      const n = M.nudge[i], dir = Math.sign(n), cx = sw / 2, cy = top + band / 2;
+      g.strokeStyle = '#b06e6e'; g.lineWidth = 2; g.lineCap = 'round'; g.lineJoin = 'round';
+      for (let j = 0; j < Math.abs(n); j++) { const x = cx + dir * (j * 8 - (Math.abs(n) - 1) * 4); g.beginPath(); g.moveTo(x - dir * 3, cy - 5); g.lineTo(x + dir * 3, cy); g.lineTo(x - dir * 3, cy + 5); g.stroke(); }
+    }
+  });
+}
+
+function nudge(i, d) {
+  if (w.over || anim) return;
+  const M = w.meadows[selM], n = clamp(M.nudge[i] + d, -K.maxNudge, K.maxNudge);
+  if (n === M.nudge[i]) return;
+  M.nudge[i] = n;
+  say.textContent = M.name + ': ' + (n === 0 ? TRAITS[i].name.toLowerCase() + ' left as it is' : (n > 0 ? TRAITS[i].more : TRAITS[i].less) + ' · ' + Math.abs(n) + ' of ' + K.maxNudge);
+  updateUi();
+}
+function selectMeadow(m) { selM = m; updateUi(); }
+function updateUi() {
+  const M = w.meadows[selM], n0 = w.meadows[0].birds.length, n1 = w.meadows[1].birds.length;
+  ledger.textContent = w.over ? (w.ended === 'quiet' ? 'The meadows went quiet in season ' + (w.season - 1) : 'All ' + K.seasons + ' seasons') + ' · Fennel ' + n0 + ' · Thistle ' + n1
+    : 'Season ' + w.season + ' of ' + K.seasons + ' · Fennel ' + n0 + ' birds · Thistle ' + n1 + ' birds';
+  nextBtn.disabled = w.over;
+  note.textContent = w.over ? 'Taste shown: ring is where it ended' : w.season === 1 ? 'Taste shown this season only' : 'Taste hidden: read the birds';
+  [0, 1].forEach(m => $('tab' + m).setAttribute('aria-pressed', String(m === selM)));
+  TRAITS.forEach((t, i) => {
+    minusB[i].disabled = w.over || M.nudge[i] <= -K.maxNudge;
+    plusB[i].disabled = w.over || M.nudge[i] >= K.maxNudge;
+    minusB[i].setAttribute('aria-label', M.name + ': find ' + t.less + ' beautiful');
+    plusB[i].setAttribute('aria-label', M.name + ': find ' + t.more + ' beautiful');
+    rowEls[i].classList.toggle('sel', kbd && i === selRow);
+  });
+}
+function nextSeason() {
+  if (w.over || anim) return;
+  const before = new Set(); for (const M of w.meadows) for (const b of M.birds) before.add(b.id);
+  season(w);
+  const born = new Set(); for (const M of w.meadows) for (const b of M.birds) if (!before.has(b.id)) born.add(b.id);
+  const gone = []; for (const M of w.meadows) for (const q of M.gone) gone.push(q);
+  anim = { t0: performance.now(), gone, born, strays: new Map(w.strays.map(s => [s.id, s])), done: false };
+  say.textContent = w.meadows.map(M => M.name + ': hawk took ' + M.rep.hawk + ', ' + M.rep.hungry + ' went hungry, ' + M.rep.chicks + ' chicks.').join(' ') + (w.strays.length ? ' A bird strayed into ' + w.meadows[w.meadows[0].birds.some(b => b.id === w.strays[0].id) ? 0 : 1].name + '.' : '');
+  updateUi();
+}
+function afterSeason() { if (w.over && !endShown) showEnd(); }
+function describe(b) {
+  const v = b.v, p = (x, a) => a[x < 0.33 ? 0 : x < 0.66 ? 1 : 2];
+  return [p(v[0], ['short tail', 'middling tail', 'long tail']), p(v[1], ['dull', 'soft color', 'bright']), p(v[2], ['small crest', 'tufted', 'big crest']), p(v[3], ['quiet', 'chirpy', 'loud'])].join(', ');
+}
+function showEnd() {
+  endShown = true;
+  $('endTitle').textContent = w.ended === 'quiet' ? 'The meadows are quiet.' : 'Twenty seasons.';
+  $('endText').textContent = (w.ended === 'quiet' ? 'Not enough birds were left to go on. ' : '') + 'Here is the bird each meadow found most beautiful at the end. The taste strips now show where taste really went.';
+  w.meadows.forEach((M, m) => {
+    const pc = $('p' + m), cap = $('cap' + m);
+    let best = null, bd = Infinity; for (const b of M.birds) { const d = appeal(b, M.taste); if (d < bd) { bd = d; best = b; } }
+    const r = pc.getBoundingClientRect(), pw = Math.max(1, r.width) || 140, ph = Math.max(1, r.height) || 110, dpr = Math.min(2, window.devicePixelRatio || 1);
+    pc.width = Math.round(pw * dpr); pc.height = Math.round(ph * dpr);
+    const g = pc.getContext('2d');
+    if (g) { g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, pw, ph); if (best) drawBird(g, Object.assign({}, best, { ph: 4 }), pw * 0.64, ph * 0.86, Math.min(36, pw * 0.24, ph * 0.36), 1, 0); }
+    cap.innerHTML = '';
+    const bn = document.createElement('b'); bn.textContent = M.name; cap.appendChild(bn);
+    cap.appendChild(document.createTextNode(best ? ' · ' + M.birds.length + (M.birds.length === 1 ? ' bird' : ' birds') + '. Finest: ' + describe(best) + '.' : ' · empty.'));
+  });
+  $('end').hidden = false; $('again').focus();
+}
+function restart() { w = newWorld((Math.random() * 4294967296) >>> 0); anim = null; endShown = false; $('end').hidden = true; say.textContent = 'A new pair of meadows.'; updateUi(); }
+
+// pointer: tap a meadow to pick it
+cv.addEventListener('pointerdown', ev => {
+  const r = cv.getBoundingClientRect(), x = ev.clientX - r.left;
+  if (MB.length === 2) selectMeadow(x < MB[1].x - 6 ? 0 : 1);
+});
+window.addEventListener('keydown', ev => {
+  const tag = ev.target && ev.target.tagName;
+  if (tag === 'BUTTON' && (ev.key === 'Enter' || ev.key === ' ')) return;
+  if (ev.key === 'Escape') { closeHelp(); if (!$('end').hidden) { $('end').hidden = true; nextBtn.focus(); } return; }
+  if (!$('help').hidden || !$('end').hidden) return;
+  if (ev.key === 'ArrowUp' || ev.key === 'ArrowDown') { kbd = true; selRow = (selRow + (ev.key === 'ArrowUp' ? NT - 1 : 1)) % NT; updateUi(); }
+  else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { kbd = true; nudge(selRow, ev.key === 'ArrowLeft' ? -1 : 1); updateUi(); }
+  else if (ev.key === 'm' || ev.key === 'M') selectMeadow(1 - selM);
+  else if (ev.key === '1' || ev.key === '2') selectMeadow(+ev.key - 1);
+  else if (ev.key === 'Enter' || ev.key === 'n' || ev.key === 'N') nextSeason();
+  else if (ev.key === 'r' || ev.key === 'R') restart();
+  else return;
+  ev.preventDefault();
+});
+nextBtn.onclick = nextSeason;
+$('restart').onclick = restart;
+$('tab0').onclick = () => selectMeadow(0);
+$('tab1').onclick = () => selectMeadow(1);
+$('again').onclick = () => { restart(); nextBtn.focus(); };
+$('look').onclick = () => { $('end').hidden = true; nextBtn.focus(); };
+const help = $('help'), helpBtn = $('helpBtn');
+function openHelp() { help.hidden = false; helpBtn.setAttribute('aria-expanded', 'true'); $('helpOk').focus(); }
+function closeHelp() { if (help.hidden) return; help.hidden = true; helpBtn.setAttribute('aria-expanded', 'false'); store.set('plumage-v2-help', '1'); }
+helpBtn.onclick = () => { if (help.hidden) openHelp(); else closeHelp(); };
+$('helpOk').onclick = () => { closeHelp(); nextBtn.focus(); };
+
+if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => { layoutDirty = true; }).observe(stage);
+window.addEventListener('resize', () => { layoutDirty = true; });
+updateUi();
+if (!store.get('plumage-v2-help')) openHelp();
+window.__pl = { get w() { return w; }, nextSeason, restart, nudge, selectMeadow, get anim() { return anim; }, set animMs(v) { ANIM_MS = v; }, get layout() { return { W, H, MB }; } }; // for the self-check
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

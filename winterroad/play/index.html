@@ -1,0 +1,1931 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<script>
+/* Inside a frame, the frame's own bar already clears the top of the screen, so the toy drops its top safe-area inset. */
+try { if (window.frameElement) document.documentElement.classList.add('framed'); } catch (e) {}
+</script>
+<title>Winter Road</title>
+<style>
+  /* TOY · Round 4 · winter road v4 · days on the road, honest or expedient, bargains in town · placeholder drawing, lo-fi */
+  :root { --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); --sal:env(safe-area-inset-left,0px); --sar:env(safe-area-inset-right,0px); }
+  :root.framed { --sat:0px; }
+  :root { --bg:#ecebe6; --ink:#2b2a28; --dim:#686560; --faint:#a9a59c; --line:#cfcbc2; --btn:#f6f5f1; --bread:#9a5f1f; --breadfill:#b8742a; --up:#2f6a33; --down:#9a3324; --wed:#a2405e; --wedfill:#f6e7ec; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.35 Georgia, 'Times New Roman', serif; overflow:hidden; -webkit-user-select:none; user-select:none; -webkit-tap-highlight-color:transparent; }
+  .wrap { height:100vh; height:100dvh; box-sizing:border-box; padding-left:var(--sal); padding-right:var(--sar); display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto minmax(110px,1fr) auto auto; grid-template-areas:"top" "meters" "stage" "sky" "panel"; }
+  .top { grid-area:top; padding:calc(6px + var(--sat)) 8px 0 12px; display:flex; justify-content:space-between; align-items:center; gap:8px; color:var(--dim); font:11px/1.3 system-ui, sans-serif; letter-spacing:.08em; }
+  .top b { color:var(--ink); font-weight:600; }
+  .top .tr { display:flex; gap:6px; flex:none; }
+  .top > span:first-child { min-width:0; }
+  @media (max-width:420px) { .top .small { padding:5px 9px; } }
+  .meters { grid-area:meters; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:3px; padding:6px 6px 2px; }
+  .m { position:relative; background:var(--btn); border:1px solid var(--line); border-radius:8px; padding:4px 4px 5px; text-align:center; min-width:0; }
+  button.m { font:inherit; color:inherit; border-radius:8px; }
+  .ml { display:block; font:9.5px/1.2 system-ui, sans-serif; letter-spacing:.03em; text-transform:uppercase; color:var(--dim); }
+  .mv { display:block; font-size:15px; line-height:1.25; font-variant-numeric:tabular-nums; white-space:nowrap; overflow:hidden; text-overflow:clip; }
+  .ms { display:block; font:10.5px/1.2 system-ui, sans-serif; color:var(--dim); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .m .barl { display:block; height:3px; margin:2px 4px 0; background:#dedad2; border-radius:2px; overflow:hidden; }
+  .m .barl i { display:block; height:100%; background:var(--ink); width:50%; transition:width .4s; }
+  .m.flash-up { border-color:var(--up); }
+  .m.flash-down { border-color:var(--down); }
+  .delta { position:absolute; right:3px; top:-9px; font:600 11px/1 system-ui, sans-serif; padding:2px 4px; border-radius:6px; background:var(--bg); pointer-events:none; animation:rise 1.8s ease-out forwards; }
+  .delta.up { color:var(--up); } .delta.down { color:var(--down); }
+  @keyframes rise { 0% { opacity:0; transform:translateY(4px); } 12% { opacity:1; transform:translateY(0); } 75% { opacity:1; } 100% { opacity:0; transform:translateY(-6px); } }
+  .stage { grid-area:stage; position:relative; min-height:0; min-width:0; overflow:hidden; }
+  .stage canvas { position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:none; outline:none; }
+  .sky { grid-area:sky; display:flex; align-items:center; gap:4px; padding:2px 10px 4px; font:11px/1.2 system-ui, sans-serif; color:var(--dim); flex-wrap:nowrap; overflow:hidden; }
+  .sky .lab { flex:none; margin-right:2px; letter-spacing:.04em; }
+  .sky .d { flex:1 1 0; min-width:0; text-align:center; border:1px solid var(--line); border-radius:6px; padding:3px 2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .sky .clear { background:#f8f7f3; color:var(--ink); }
+  .sky .snow { background:#d9d6cf; color:var(--ink); }
+  .sky .storm { background:#57534d; color:#f6f5f1; border-color:#57534d; }
+  .sky .unk { background:transparent; color:var(--faint); border-style:dashed; }
+  .panel { grid-area:panel; max-height:58vh; max-height:58dvh; overflow:auto; -webkit-overflow-scrolling:touch; padding:6px 14px calc(12px + var(--sab)); border-top:1px solid var(--line); background:#f1f0eb; box-sizing:border-box; }
+  .where { font:11px/1.3 system-ui, sans-serif; color:var(--dim); letter-spacing:.06em; text-transform:uppercase; }
+  .panel h2 { margin:2px 0 4px; font-size:19px; font-weight:normal; font-style:italic; }
+  .calls { margin:0 0 6px; }
+  .calls p { margin:0 0 4px; padding-left:9px; border-left:2px solid var(--breadfill); color:var(--bread); font-size:14px; line-height:1.35; }
+  .calls p.folk { border-left-color:var(--faint); color:var(--ink); }
+  .calls p.wed { border:1px solid #e3c3cd; border-left:3px solid var(--wed); background:var(--wedfill); color:var(--wed); padding:6px 9px; border-radius:0 8px 8px 0; font-size:15px; }
+  .calls p.wed b { display:block; font:600 11px/1.3 system-ui, sans-serif; letter-spacing:.08em; text-transform:uppercase; }
+  .ptext { margin:0 0 8px; font-size:15px; line-height:1.4; }
+  .opts, .roads { display:flex; flex-direction:column; gap:6px; }
+  button { background:var(--btn); color:var(--ink); border:1px solid var(--line); border-radius:12px; font:inherit; cursor:pointer; touch-action:manipulation; }
+  button:focus-visible { outline:2px solid var(--ink); outline-offset:2px; }
+  button[hidden], [hidden] { display:none !important; }
+  button:disabled { cursor:default; opacity:.55; }
+  .opt { display:block; width:100%; min-height:48px; text-align:left; padding:7px 12px; }
+  .opt .ol { display:block; font-size:15.5px; line-height:1.3; }
+  .opt .ol .n { display:inline-block; min-width:1.2em; color:var(--dim); font:12px system-ui, sans-serif; }
+  .opt .fx { display:block; font:12px/1.35 system-ui, sans-serif; color:var(--dim); margin-top:2px; }
+  .opt .fx.ask { color:var(--wed); }
+  .opt.chosen { border-color:var(--ink); background:#fbfaf7; opacity:1; }
+  .road { border-color:var(--breadfill); }
+  .result { margin:8px 0 2px; font-size:15px; line-height:1.4; }
+  .result:empty { display:none; }
+  .marchbox { margin-top:8px; }
+  .rrow { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+  .rrow .lab, .roadlab { font:12px system-ui, sans-serif; color:var(--dim); margin-right:2px; }
+  .roadlab { display:block; margin:8px 0 4px; letter-spacing:.04em; }
+  .rat { min-height:40px; min-width:64px; padding:6px 12px; border-radius:999px; font-size:14px; }
+  .rat[aria-pressed="true"] { border-color:var(--ink); background:var(--ink); color:var(--btn); }
+  .rhint { font:12px/1.35 system-ui, sans-serif; color:var(--dim); margin:4px 0 2px; min-height:16px; }
+  .marching { margin:6px 0 0; font:13px/1.35 system-ui, sans-serif; color:var(--bread); }
+  .log { list-style:none; margin:8px 0 0; padding:0; font:13px/1.4 system-ui, sans-serif; color:var(--dim); }
+  .log li { padding:2px 0; }
+  .log li.ev { color:var(--ink); }
+  .log li.ev::before { content:''; display:inline-block; width:6px; height:6px; border-radius:50%; background:var(--breadfill); margin-right:6px; vertical-align:1px; }
+  .log li.tie { color:var(--ink); }
+  .log li.tie::before { content:''; display:inline-block; width:6px; height:6px; border-radius:50%; border:1px solid var(--ink); margin-right:6px; vertical-align:0; box-sizing:border-box; }
+  .log li.wed { color:var(--wed); }
+  .small { min-height:40px; min-width:44px; padding:5px 11px; font:12px/1 system-ui, sans-serif; color:var(--dim); border-radius:999px; }
+  .small[aria-expanded="true"] { border-color:var(--ink); color:var(--ink); }
+  @media (min-width:820px) and (min-height:540px) {
+    .wrap { grid-template-columns:minmax(0,1fr) 400px; grid-template-rows:auto auto minmax(0,1fr) auto; grid-template-areas:"top top" "meters meters" "stage panel" "sky panel"; }
+    .meters { padding:8px 12px 4px; gap:8px; }
+    .mv { font-size:19px; }
+    .panel { max-height:none; border-top:0; border-left:1px solid var(--line); padding:12px 18px calc(14px + var(--sab)); }
+    .panel h2 { font-size:22px; }
+  }
+  @media (orientation:landscape) and (max-height:539px) {
+    .wrap { grid-template-columns:minmax(0,1fr) minmax(280px,44%); grid-template-rows:auto auto minmax(0,1fr) auto; grid-template-areas:"top top" "meters panel" "stage panel" "sky panel"; }
+    .meters { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .panel { max-height:none; border-top:0; border-left:1px solid var(--line); }
+  }
+  .help, .intro, .sheet { position:fixed; z-index:3; background:var(--btn); border:1px solid var(--line); border-radius:12px; box-sizing:border-box; overflow:auto; font-size:14.5px; line-height:1.45; }
+  .help { top:calc(44px + var(--sat)); right:8px; width:330px; max-width:calc(100% - 16px); max-height:calc(100% - 60px - var(--sat) - var(--sab)); padding:12px 14px; }
+  .help p, .intro p, .sheet p { margin:0 0 8px; }
+  .help .k, .intro .k, .sheet .k { color:var(--bread); }
+  .intro { left:50%; top:50%; transform:translate(-50%,-50%); width:min(440px, calc(100% - 24px)); max-height:calc(100% - 24px - var(--sat) - var(--sab)); padding:18px 18px 14px; box-shadow:0 8px 30px rgba(0,0,0,.12); }
+  .intro h1, .end h1 { font-weight:normal; font-style:italic; font-size:24px; margin:0 0 8px; }
+  .intro .go { margin-top:10px; }
+  .go { display:block; width:100%; min-height:48px; padding:8px 16px; font-size:16.5px; border-radius:999px; border-color:var(--breadfill); color:var(--bread); background:var(--btn); }
+  .sheet { left:8px; right:8px; top:calc(8px + var(--sat)); bottom:calc(8px + var(--sab)); max-width:580px; margin:0 auto; padding:14px 16px; -webkit-user-select:text; user-select:text; }
+  .sheet h2 { margin:0 0 6px; font-size:22px; font-weight:normal; font-style:italic; }
+  .sheet .rule { font:13px/1.4 system-ui, sans-serif; color:var(--dim); }
+  .webbox { position:relative; height:220px; margin:0 0 8px; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:#f6f5f1; }
+  .webbox canvas { position:absolute; inset:0; width:100%; height:100%; }
+  .keyl { font:11.5px/1.35 system-ui, sans-serif; color:var(--dim); margin:0 0 8px; }
+  .folk, .ties { list-style:none; margin:0 0 10px; padding:0; }
+  .folk li, .ties li { padding:5px 0; border-bottom:1px dotted var(--line); font-size:14.5px; }
+  .folk li.gone { color:var(--faint); }
+  .folk small, .ties small { display:block; font:12.5px/1.35 system-ui, sans-serif; color:var(--dim); }
+  .ties .lb { font:12.5px system-ui, sans-serif; color:var(--dim); }
+  .ties .lb.cold { color:var(--down); } .ties .lb.wed { color:var(--wed); } .ties .lb.gone { color:var(--faint); }
+  .sheet h3, .end h2 { font-size:15px; font-weight:normal; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); font-family:system-ui, sans-serif; margin:14px 0 6px; border-bottom:1px solid var(--line); padding-bottom:4px; }
+  .scrim { position:fixed; inset:0; background:rgba(40,38,34,.25); z-index:2; }
+  .end { position:fixed; inset:0; z-index:4; background:var(--bg); overflow:auto; -webkit-overflow-scrolling:touch; }
+  .endin { max-width:640px; margin:0 auto; padding:calc(14px + var(--sat)) calc(16px + var(--sar)) calc(20px + var(--sab)) calc(16px + var(--sal)); box-sizing:border-box; }
+  .end .kick { font:11px/1.3 system-ui, sans-serif; letter-spacing:.08em; color:var(--dim); text-transform:uppercase; }
+  .end h1 { font-size:28px; margin:4px 0 6px; }
+  .end .sum { font-size:16px; line-height:1.45; margin:0 0 12px; }
+  .stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:0 0 14px; }
+  .stats div { background:var(--btn); border:1px solid var(--line); border-radius:8px; padding:6px; text-align:center; }
+  .stats b { display:block; font-weight:normal; font-size:18px; }
+  .stats span { font:10.5px/1.2 system-ui, sans-serif; color:var(--dim); letter-spacing:.04em; }
+  .quarter { background:var(--btn); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+  .quarter .qn { font-size:20px; font-style:italic; margin:0 0 4px; }
+  .quarter p { margin:0; font-size:15px; line-height:1.45; }
+  .weds p { margin:0 0 6px; padding:6px 9px; border-left:3px solid var(--wed); background:var(--wedfill); color:var(--wed); border-radius:0 8px 8px 0; font-size:15px; }
+  .weds p.feud { border-left-color:var(--down); background:#f3e6e3; color:var(--down); }
+  .weds p.none { border-left-color:var(--line); background:transparent; color:var(--dim); }
+  .ledger { list-style:none; margin:0; padding:0; }
+  .ledger li { padding:8px 0; border-bottom:1px dotted var(--line); }
+  .ledger .lw { font:11px/1.3 system-ui, sans-serif; color:var(--dim); letter-spacing:.05em; text-transform:uppercase; }
+  .ledger .lc { font-size:16px; font-style:italic; margin:2px 0; }
+  .ledger .ln { font-size:14px; line-height:1.4; }
+  .ledger .ll { font-size:14px; line-height:1.4; color:var(--bread); margin-top:3px; padding-left:10px; border-left:2px solid var(--breadfill); }
+  .ledger .ll.wed { color:var(--wed); border-left-color:var(--wed); }
+  .notes p { margin:0 0 6px; font-size:14.5px; line-height:1.45; }
+  .endbtns { display:flex; gap:8px; flex-wrap:wrap; margin-top:16px; }
+  .endbtns button { flex:1 1 140px; min-height:48px; border-radius:999px; font-size:16px; }
+  .endbtns .pri { border-color:var(--breadfill); color:var(--bread); flex-basis:100%; }
+  /* v4: the day on the road, the bargain at the gate, and the price of shortcuts */
+  .calls p.tie { border-left-color:var(--ink); color:var(--ink); }
+  .calls p.tie::before { content:''; display:inline-block; width:7px; height:7px; border-radius:50%; border:1.5px solid var(--ink); margin-right:6px; vertical-align:0; box-sizing:border-box; }
+  .calls p.due { border-left-color:var(--down); color:var(--down); }
+  .calls p.talk { border-left-color:var(--faint); color:var(--ink); font-style:italic; }
+  .opt .fx.x { color:var(--bread); }
+  .deal { margin:0 0 8px; padding:8px 10px; border:1px solid var(--line); border-radius:10px; background:var(--btn); font:13px/1.4 system-ui, sans-serif; }
+  .deal .who { font:italic 14.5px/1.35 Georgia, serif; color:var(--ink); margin:0 0 6px; }
+  .deal .tbl { display:flex; flex-wrap:wrap; gap:4px 6px; align-items:center; margin:0 0 6px; }
+  .deal .tbl .lab { color:var(--dim); }
+  .deal .chip { border:1px solid var(--breadfill); color:var(--bread); border-radius:999px; padding:2px 8px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .deal .pat { color:var(--dim); margin-left:auto; white-space:nowrap; }
+  .deal .facts { display:grid; grid-template-columns:1fr 1fr; gap:5px; }
+  .deal .fact { border:1px dashed var(--line); border-radius:8px; padding:4px 6px; font-size:12px; line-height:1.3; }
+  .deal .fact b { font-weight:600; }
+  .deal .fact.up b { color:var(--up); } .deal .fact.dn b { color:var(--down); }
+  .deal .fact.known { border-style:solid; border-color:var(--faint); }
+  .deal .fact small { display:block; color:var(--dim); font-size:11px; }
+  .opts.grid { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  .opts.grid .opt { min-height:52px; padding:6px 9px; }
+  .opts.grid .opt .ol { font-size:14.5px; }
+  .opts.grid .opt .fx { font-size:11.5px; }
+  .pips { display:inline-flex; gap:3px; vertical-align:0; margin-left:4px; }
+  .pips i { width:7px; height:7px; border-radius:50%; background:var(--breadfill); display:inline-block; }
+  .pips i.off { background:transparent; border:1px solid var(--faint); box-sizing:border-box; }
+  .short p { margin:0 0 6px; padding:6px 9px; border-left:3px solid var(--down); background:#f3e6e3; color:var(--ink); border-radius:0 8px 8px 0; font-size:14.5px; line-height:1.4; }
+  .short p.kept { border-left-color:var(--up); background:#e8efe6; }
+  .short p.none { border-left-color:var(--line); background:transparent; color:var(--dim); }
+  @media (max-width:340px) { .opts.grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>TOY · Round 4 · <b>Winter Road</b></span><span class="tr"><button class="small" id="hb" aria-expanded="false" aria-controls="help" aria-label="How to play">?</button><button class="small" id="fb" aria-expanded="false" aria-controls="folksheet">Folk</button><button class="small" id="restart">New road</button></span></div>
+  <div class="meters" id="meters" role="group" aria-label="Your supply train">
+    <button class="m" id="m-folk" aria-label="Folk of the train: open the list"><span class="ml">Folk</span><span class="mv"></span><span class="ms"></span></button>
+    <div class="m" id="m-bread"><span class="ml">Bread</span><span class="mv"></span><span class="ms"></span></div>
+    <div class="m" id="m-wagons"><span class="ml">Wagons</span><span class="mv"></span><span class="ms"></span></div>
+    <div class="m" id="m-spirit"><span class="ml">Spirit</span><span class="mv"></span><span class="barl"><i></i></span><span class="ms"></span></div>
+    <div class="m" id="m-coin"><span class="ml">Coin</span><span class="mv"></span><span class="ms"></span></div>
+    <div class="m" id="m-welcome"><span class="ml">Welcome</span><span class="mv"></span><span class="barl"><i></i></span><span class="ms"></span></div>
+  </div>
+  <div class="stage" id="stage"><canvas id="c" role="img" aria-label="A snowy map read from the new depot to the old city. Each stop has two or three roads forward. Your wagons follow the column."></canvas></div>
+  <div class="sky" id="sky" aria-label="Sky ahead"></div>
+  <div class="panel" id="panel">
+    <div class="where" id="where"></div>
+    <h2 id="ptitle"></h2>
+    <div class="calls" id="calls"></div>
+    <p class="ptext" id="ptext"></p>
+    <div class="deal" id="deal" hidden></div>
+    <div class="opts" id="opts"></div>
+    <div class="result" id="result" aria-live="polite"></div>
+    <div class="marchbox" id="marchbox" hidden>
+      <div class="rrow" role="group" aria-label="Rations"><span class="lab">Rations</span><button class="rat" id="r-short" aria-pressed="false">Short</button><button class="rat" id="r-full" aria-pressed="true">Full</button><button class="rat" id="r-extra" aria-pressed="false">Extra</button></div>
+      <div class="rhint" id="rhint"></div>
+      <span class="roadlab" id="roadlab">Roads ahead</span>
+      <div class="roads" id="roads" role="group" aria-labelledby="roadlab"></div>
+      <div class="marching" id="marching" hidden></div>
+    </div>
+    <ol class="log" id="log" aria-live="polite"></ol>
+  </div>
+</div>
+<div class="help" id="help" hidden>
+  <p>You run the <span class="k">supply train</span> behind a winter column: the wagons, the bread, the pay chest, and the <b>folk</b> who drive and cook and shoe the horses. The road runs one way, from a new place to an old city where the army winters.</p>
+  <p>Each road between stops takes <b>a few days</b>. Every day brings one thing: a storm, a cracked wheel, a fever, a stranger, a quarrel. Pick an answer or march on.</p>
+  <p><b>Honest or quick.</b> The straight answer costs you something now: coin, bread, a day. The quick one pays at once, and its price, if it comes, comes later and out of sight: a town remembers, a lie is found out, someone leaves. Answers marked <span class="k">later?</span> can come back.</p>
+  <p>In villages and towns you <b>bargain</b> for bread. The trader opens high and has a lowest price you can't see. You hold two facts: one that helps you if they know it (▲) and one that hurts (▼). Show it, bluff, or lie when they ask. Lies can catch up with you on the road.</p>
+  <p>Then you pick the <b>road ahead</b>: two or three stops, never back. A ⚑ marks a stop someone in the train has asked for.</p>
+  <p><b>Ties</b> (kin, friend, rival, debt) warm and cool from day to day: a rescue, a hard night shared, a quarrel, your calls. When two who are not kin grow close enough, they marry. Close kin hold people to the road; old friends and debts bring strangers to the gate.</p>
+  <p><b>Bread</b> fills wagons; the column eats about 4 loads a day. Rations can change any day. <b>Welcome</b> is how the country greets you. Every day, winter gets deeper.</p>
+  <p>Keys: 1 to 6 choose, M marches on (or takes the first road), F opens the folk.</p>
+  <p><button class="small" id="hclose">Close</button></p>
+</div>
+<div class="sheet" id="folksheet" role="dialog" aria-modal="true" aria-labelledby="ftitle" hidden>
+  <h2 id="ftitle">The folk of the train</h2>
+  <p class="rule" id="frule"></p>
+  <div class="webbox"><canvas id="web"></canvas></div>
+  <p class="keyl">Each line is a tie. Dark and thick: warm. Rose: married. Red and dashed: cold. Faint: one of them turned back.</p>
+  <h3>Who rides with you</h3>
+  <ul class="folk" id="folkl"></ul>
+  <h3>How they are tied</h3>
+  <ul class="ties" id="tiel"></ul>
+  <p><button class="small" id="fclose">Close</button></p>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="ititle" hidden>
+  <h1 id="ititle">Winter Road</h1>
+  <p>The army marches to winter quarters in an old city, six stops away. You are its <span class="k">quartermaster</span>: 30 wagons, 24 loads of bread, a small pay chest, and the folk of the train, who already know each other in ways that matter.</p>
+  <p>Each road takes a few days, and each day brings something to answer. The honest answer costs you now. The quick one pays now, and may cost you later, out of sight. In towns you bargain for bread, and what you say at the table can follow you down the road.</p>
+  <p>Along the way, people grow close, fall out, ask for stops, and sometimes marry. At the end, your ledger tells the story of the march, and the quarter your folk build for the winter. About ten minutes.</p>
+  <button class="go" id="begin">Take the reins</button>
+  <button class="go" id="beginq" hidden></button>
+</div>
+<div class="end" id="end" role="dialog" aria-modal="true" aria-labelledby="etitle" hidden>
+  <div class="endin">
+    <div class="kick" id="ekick">The quartermaster's ledger</div>
+    <h1 id="etitle"></h1>
+    <p class="sum" id="esum"></p>
+    <div class="stats" id="estats"></div>
+    <h2>Where they wintered</h2>
+    <div class="quarter"><div class="qn" id="qname"></div><p id="qdesc"></p></div>
+    <h2>Weddings and feuds</h2>
+    <div class="weds" id="eweds"></div>
+    <h2>Shortcuts, and what they cost</h2>
+    <div class="short" id="eshort"></div>
+    <h2>Your calls, and what came of them</h2>
+    <ol class="ledger" id="eledger"></ol>
+    <h2>How the train was tied</h2>
+    <div class="webbox"><canvas id="eweb"></canvas></div>
+    <ul class="ties" id="eties"></ul>
+    <h2>Roads not taken</h2>
+    <div class="notes" id="enotes"></div>
+    <div class="endbtns"><button id="again" class="pri">March again, twenty winters on</button><button id="same">Same road again</button><button id="fresh">New road</button></div>
+  </div>
+</div>
+<script>
+// ==CORE START== (pure logic, no page; the self-check runs this part in node)
+const RULES = {
+  men: 12000,          // the column
+  perLoad: 3000,       // one wagonload feeds 3,000 men for a day
+  wagons: 30, bread: 24, coin: 6, spirit: 70, welcome: 60,
+  fodder: 6            // fodder fills six wagons if you load it
+};
+const COLD = { clear: 0.004, snow: 0.008, storm: 0.016 };   // share of men lost to cold in a day, before winter deepens
+const SKY_SPIRIT = { clear: 1, snow: -2, storm: -6 };
+const RATIONS = { short: 0.5, full: 1, extra: 1.25 };
+const NCOL = 7;      // the new place, five columns of stops, the old city
+// [as said in a sentence, as written on the map]
+const NAMES = {
+  village: [['Halm', 'Halm'], ['Teel', 'Teel'], ['Marrow', 'Marrow'], ['Lusk', 'Lusk'], ['Wendle', 'Wendle'], ['Brask', 'Brask']],
+  town: [['Sorn', 'Sorn'], ['Gatt', 'Gatt'], ['Velden', 'Velden'], ['Rask', 'Rask'], ['Ostmer', 'Ostmer']],
+  forest: [['the Black Pines', 'Black Pines'], ['the Larchwood', 'Larchwood'], ['the Grey Firs', 'Grey Firs']],
+  camp: [['the crossroads at Pell', 'Pell crossroads'], ['the old toll-house', 'Toll-house'], ['the burned mill', 'Burned mill']],
+  river: [['the river Vey', 'River Vey'], ['the river Askel', 'River Askel'], ['the river Morra', 'River Morra']],
+  abbey: [['the abbey at Orle', 'Orle abbey'], ['the abbey at Fenn', 'Fenn abbey']],
+  pass: [['the High Pass', 'High Pass']],
+  valley: [['the Long Valley', 'Long Valley']]
+};
+const OLD = ['Brennau', 'Kessel', 'Old Varn', 'Ostra', 'Hallowmere'];
+const KIND_WORD = { village: 'village', town: 'town', forest: 'forest', camp: 'stragglers', river: 'river', abbey: 'abbey', pass: 'pass', valley: 'valley', end: 'old city' };
+// Each column of stops: kinds it always has, and kinds it may add. Every road meets bread in columns 1 and 4.
+const COLPLAN = [null, { need: ['village'], pool: ['town', 'camp'] }, { need: ['forest'], pool: ['village', 'camp'] }, { need: ['river'], pool: ['town', 'village'] }, { need: ['town'], pool: ['abbey', 'village'] }, { need: ['pass', 'valley'], pool: [] }];
+// v4: every road takes a few days, and every day brings one thing to answer.
+const DAYS = { village: 2, town: 2, forest: 2, camp: 2, river: 2, abbey: 2, pass: 2, valley: 3 };
+const ROLES = ['wagoner', 'sutler', 'laundress', 'drover', 'clerk', 'smith', 'carter', 'wheelwright'];
+const ROLE_FX = { farrier: 'keeps one team going each march', cook: 'spirit +2 at every stop', guide: 'sees the sky five days out, and reads river ice' };
+const SA = ['Al', 'Ba', 'Ca', 'Da', 'E', 'Fe', 'Ga', 'Ha', 'I', 'Jo', 'Ke', 'La', 'Ma', 'Ne', 'O', 'Pe', 'Ri', 'Sa', 'Ta', 'Ve', 'Wy', 'Ze', 'Bo', 'Lu'];
+const SB = ['da', 'ren', 'lin', 'mar', 'so', 'ric', 'bel', 'na', 'vel', 'tha', 'li', 'ro', 'wen', 'dor', 'mi', 'sk'];
+const TIE_W0 = { kin: 1, friend: 1, debt: 0, rival: -1 };
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const pick = (r, a) => a[Math.floor(r() * a.length)];
+function wpick(r, items, ws) { let t = ws.reduce((a, w) => a + w, 0), x = r() * t; for (let i = 0; i < items.length; i++) { x -= ws[i]; if (x < 0) return items[i]; } return items[items.length - 1]; }
+function shuffle(r, a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+const cap = t => t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+function listOf(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
+const loads = n => { n = Math.round(n); return n <= 0 ? 'not one load (the wagons are full)' : n + ' load' + (n === 1 ? '' : 's'); };
+const fmtN = n => Math.round(n).toLocaleString('en-US');
+
+// ---- the map: one way only, from the new place to the old city ----
+function makeMap(rnd, startThe, startLabel, endName) {
+  const nodes = [], used = {}, cols = [[0]];
+  const nm = k => { const pool = NAMES[k].filter(p => !used[p[0]]); const p = pick(rnd, pool.length ? pool : NAMES[k]); used[p[0]] = 1; return p; };
+  nodes.push({ id: 0, col: 0, kind: 'start', the: startThe, label: startLabel, x: 0, y: 0.5 });
+  for (let c = 1; c <= 5; c++) {
+    const plan = COLPLAN[c], kinds = plan.need.slice(), pool = shuffle(rnd, plan.pool.slice());
+    const n = c === 5 ? 2 : (rnd() < 0.55 ? 2 : 3);
+    while (kinds.length < n && pool.length) kinds.push(pool.shift());
+    shuffle(rnd, kinds);
+    cols.push([]);
+    kinds.forEach((k, i) => {
+      const [the, label] = nm(k), id = nodes.length;
+      nodes.push({ id, col: c, kind: k, the, label, x: c / (NCOL - 1), y: clamp((i + 0.5) / kinds.length + (rnd() - 0.5) * 0.12, 0.1, 0.9) });
+      cols[c].push(id);
+    });
+  }
+  nodes.push({ id: nodes.length, col: 6, kind: 'end', the: endName, label: endName, x: 1, y: 0.5 });
+  cols.push([nodes.length - 1]);
+  // Roads: each stop reaches the two or three nearest stops in the next column.
+  const edges = [];
+  for (let c = 0; c < NCOL - 1; c++) {
+    const A = cols[c], B = cols[c + 1];
+    A.forEach((a, i) => {
+      const center = A.length === 1 ? (B.length - 1) / 2 : i * (B.length - 1) / (A.length - 1);
+      B.forEach((b, j) => {
+        if (Math.abs(j - center) > 1.001) return;
+        const to = nodes[b];
+        let days = to.kind === 'end' ? 2 : DAYS[to.kind] + (rnd() < 0.25 ? 1 : 0);
+        edges.push({ a, b, days });
+      });
+    });
+  }
+  return { nodes, edges, cols };
+}
+const roadsFrom = (s, id) => s.map.edges.filter(e => e.a === id);
+function reach(s, from) { const seen = {}, q = [from]; seen[from] = 1; while (q.length) { const a = q.shift(); for (const e of roadsFrom(s, a)) if (!seen[e.b]) { seen[e.b] = 1; q.push(e.b); } } return seen; }
+
+// ---- people ----
+function makeName(s) { for (let k = 0; k < 200; k++) { const n = pick(s.fx, SA) + pick(s.fx, SB); if (!s.used[n] && n.length > 2) { s.used[n] = 1; return n; } } return 'Wen' + s.people.length; }
+function addPerson(s, o) { const p = Object.assign({ pid: s.people.length, first: makeName(s), role: 'wagoner', gone: null, spouse: null, leader: false, joined: null, heir: null }, o); s.people.push(p); return p; }
+const present = s => s.people.filter(p => !p.gone);
+const nm = p => p.leader ? 'you' : p.first;
+const who = p => p.leader ? 'you' : p.first + ' the ' + p.role;
+const live = t => !t.ended;
+const hasPair = (s, a, b) => s.ties.some(t => live(t) && ((t.a === a && t.b === b) || (t.a === b && t.b === a)));
+function addTie(s, a, b, kind, met, o) {
+  if (a === b || hasPair(s, a, b)) return -1;
+  if (s.people[b].leader) { const x = a; a = b; b = x; }   // "you" comes first: "you and Ama"
+  s.ties.push(Object.assign({ a, b, kind, k0: kind, dir: s.fx() < 0.5 ? 'a' : 'b', w: TIE_W0[kind], met, hist: [], ended: null, peaceAt: null, married: false, src: null, inh: null }, o || {}));
+  return s.ties.length - 1;
+}
+const atP = place => /^on the road/.test(place) ? ' ' + place : ' at ' + place;
+const pairOf = (s, t) => nm(s.people[t.a]) + ' and ' + nm(s.people[t.b]);
+const debtorOf = (s, t) => t.dir === 'a' ? [s.people[t.a], s.people[t.b]] : [s.people[t.b], s.people[t.a]];
+function tieLabel(t) {
+  const w = t.w;
+  if (t.married) return 'married' + ({ friend: ', once friends', debt: ', once over a debt', rival: ', once rivals', met: ', once strangers' }[t.k0] || '');
+  switch (t.kind) {
+    case 'kin': return w >= 2 ? 'close kin' : w === 1 ? 'kin' : w === 0 ? 'kin, gone quiet' : 'estranged kin';
+    case 'friend': return w >= 2 ? 'sworn friends' : w === 1 ? 'friends' : w === 0 ? 'drifting apart' : w === -1 ? 'fallen out' : 'bitter ex-friends';
+    case 'debt': return w >= 2 ? 'debt repaid, now friends' : w === 1 ? 'debt repaid' : w === 0 ? 'a debt unpaid' : w === -1 ? 'a debt gone sour' : 'a debt turned feud';
+    default: return w >= 2 ? 'rivals turned friends' : w === 1 ? 'made peace' : w === 0 ? 'an uneasy truce' : w === -1 ? 'rivals' : 'sworn enemies';
+  }
+}
+function startWord(s, t) {
+  if (t.inh) return t.inh;
+  if (t.k0 === 'debt') { const [d, c] = debtorOf(s, t); return nm(d) + (d.leader ? ' owed ' : ' owed ') + nm(c) + ' money'; }
+  return { kin: 'kin', friend: 'old friends', rival: 'old rivals', met: 'strangers' }[t.k0];
+}
+const startFull = (s, t) => t.k0 === 'met' ? 'strangers until they met' + atP(t.met) : startWord(s, t) + ', from ' + t.met;
+function verbFor(kind, old, w) {
+  if (w > old) {
+    if (kind === 'kin') return 'grew close';
+    if (kind === 'friend') return w >= 2 ? 'became sworn friends' : 'made up';
+    if (kind === 'debt') return w >= 2 ? 'became friends' : w <= -1 ? 'stopped feuding over the debt' : 'came to terms over the debt';
+    return w >= 2 ? 'became friends' : w === 1 ? 'made peace' : w === 0 ? 'called a truce' : 'eased off a little';
+  }
+  if (kind === 'kin') return w <= -1 ? 'stopped speaking' : 'went quiet with each other';
+  if (kind === 'friend') return w <= -1 ? 'fell out' : 'drifted apart';
+  if (kind === 'debt') return w <= -2 ? 'turned the debt into a feud' : w === -1 ? 'quarrelled over the debt' : 'let the debt hang';
+  return w <= -2 ? 'swore to be enemies' : 'went back to quarrelling';
+}
+// One step warmer or colder. Returns { line: whole sentence, tail: what follows "A and B" } or null.
+function changeTie(s, ti, step, place) {
+  const t = s.ties[ti]; if (!t || !live(t)) return null;
+  const old = t.w; t.w = clamp(t.w + step, -2, 2);
+  if (t.w === old) return null;
+  if (step > 0) t.up = (t.up || 0) + 1;
+  const at = atP(place);
+  if (t.married) { t.hist.push((step > 0 ? 'grew closer' : 'had a hard winter') + at); news(s, cap(pairOf(s, t)) + (step > 0 ? ' grew closer.' : ' had a hard day of it.')); return { line: pairOf(s, t) + (step > 0 ? ' grew closer' : ' had a hard day of it'), tail: step > 0 ? 'grew closer' : 'had a hard day of it' }; }
+  if (t.kind === 'debt' && old <= 0 && t.w >= 1) { const [d, c] = debtorOf(s, t); t.hist.push('the debt was paid' + at); const l = nm(d) + ' paid ' + nm(c) + ' back'; news(s, cap(l) + '.'); return { line: l, tail: null }; }
+  if (t.kind === 'rival' && old < 1 && t.w >= 1) t.peaceAt = place;
+  const v = t.k0 === 'met' && old === 0 && t.w === 1 ? 'became friends' : verbFor(t.kind, old, t.w); t.hist.push(v + at);
+  if (t.w <= -2 && old > -2) s.feuds.push({ ti, at: place, day: s.day });
+  news(s, cap(pairOf(s, t)) + ' ' + v + '.');
+  return { line: pairOf(s, t) + ' ' + v, tail: v };
+}
+// v4: every change in a tie is also told at the top of the next day, so bonds are seen forming on the road.
+function news(s, t) { (s.news || (s.news = [])).push(t); }
+// A small scene with a tie in it: "Around the fire, Ama and Ivo talked till dawn, and made up."
+function tieScene(s, ti, step, place, tmpl, srcIdx) {
+  const t = s.ties[ti], r = changeTie(s, ti, step, place);
+  const A = nm(s.people[t.a]), B = nm(s.people[t.b]);
+  const scene = tmpl.replace(/\{A\}/g, A).replace(/\{B\}/g, B);
+  if (r && srcIdx != null && step > 0) t.src = srcIdx;
+  if (!r) return cap(scene) + '.';
+  return cap(scene) + ', and ' + (r.tail ? (s.people[t.a].leader ? 'you ' : 'they ') + r.tail : r.line) + '.';
+}
+// Pick a tie between two people who are still with the train.
+function someTie(s, mode, skip, noLeader) {
+  const ok = s.ties.map((t, i) => i).filter(i => {
+    const t = s.ties[i]; if (!live(t) || (skip && skip.indexOf(i) >= 0)) return false;
+    if (noLeader && s.people[t.a].leader) return false;
+    if (s.people[t.a].gone || s.people[t.b].gone) return false;
+    return mode === 'warm' ? t.w < 2 : t.w > -2;
+  });
+  if (!ok.length) return -1;
+  return wpick(s.fx, ok, ok.map(i => (s.ties[i].married ? 0.4 : 1) + (mode === 'warm' && s.ties[i].kind !== 'kin' ? 0.6 : 0)));
+}
+function warmSome(s, n, place, tmpls, srcIdx) {
+  const out = [], done = [];
+  for (let k = 0; k < n; k++) {
+    // Hard days and good ones also make new bonds, between folk who had never spoken.
+    let i = s.fx() < 0.35 ? newBond(s, place) : -1;
+    if (i < 0) i = someTie(s, 'warm', done);
+    if (i < 0) break; done.push(i); out.push(tieScene(s, i, 1, place, pick(s.fx, tmpls), srcIdx));
+  }
+  return out.join(' ');
+}
+function newBond(s, place) {
+  const P = present(s).filter(p => !p.leader), pairs = [];
+  for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) if (!hasPair(s, P[i].pid, P[j].pid)) pairs.push([P[i].pid, P[j].pid]);
+  if (!pairs.length) return -1;
+  const [a, b] = pick(s.fx, pairs);
+  return addTie(s, a, b, 'friend', place, { k0: 'met', w: 0 });
+}
+function coolOne(s, place, tmpls, noLeader) { const i = someTie(s, 'cool', null, noLeader); return i < 0 ? '' : tieScene(s, i, -1, place, pick(s.fx, tmpls)); }
+// Hard days: someone means to turn back. Close kin (or a spouse) hold them to the road. Others go.
+function strain(s, cause, place) {
+  const cands = present(s).filter(p => !p.leader);
+  if (cands.length < 2) return '';
+  const cold = p => s.ties.filter(t => live(t) && (t.a === p.pid || t.b === p.pid) && t.w <= -1).length;
+  const P = wpick(s.fx, cands, cands.map(p => 1 + (p.joined ? 1 : 0) + cold(p)));
+  const kinI = s.ties.map((t, i) => i).find(i => { const t = s.ties[i]; if (!live(t) || (t.a !== P.pid && t.b !== P.pid) || !(t.married || (t.kind === 'kin' && t.w >= 1))) return false; const o = s.people[t.a === P.pid ? t.b : t.a]; return !o.gone && !o.leader; });
+  if (kinI != null) {
+    const t = s.ties[kinI], o = s.people[t.a === P.pid ? t.b : t.a];
+    t.w = Math.min(2, t.w + 1); t.hist.push('held each other to the road after ' + cause);
+    s.held.push({ pid: P.pid, by: o.pid, cause, place });
+    return P.first + ' meant to turn back after ' + cause + ', but ' + o.first + ', ' + P.first + '\'s ' + (t.married ? 'spouse' : 'kin') + ', would not let go of them. They walked on together.';
+  }
+  return 'After ' + cause + ', ' + who(P) + ' turned back' + leave(s, P, cause, place) + '.';
+}
+// Someone leaves the train. Returns how the one closest to them took it.
+function leave(s, P, cause, place) {
+  P.gone = place; s.left.push({ pid: P.pid, cause, place, day: s.day });
+  let react = '';
+  for (const t of s.ties) {
+    if (!live(t) || (t.a !== P.pid && t.b !== P.pid)) continue;
+    t.ended = 'turned back at ' + place; t.hist.push(P.first + ' turned back after ' + cause);
+    if (react) continue;
+    const B = s.people[t.a === P.pid ? t.b : t.a];
+    if (t.kind === 'debt' && t.w <= 0) react = debtorOf(s, t)[0] === P ? ', still owing ' + nm(B) + ' money' : ', and took with them the debt ' + nm(B) + (B.leader ? ' owe' : ' owes');
+    else react = t.w >= 1 ? '; ' + nm(B) + ' walked on without them' : t.w <= -1 ? '; ' + nm(B) + (B.leader ? ' did' : ' did') + ' not look sorry' : '; ' + nm(B) + ' watched them go';
+  }
+  s.asks = s.asks.filter(a => a.asker !== P.pid && live(s.ties[a.tie]));
+  news(s, P.first + ' left the train.');
+  return react;
+}
+// Someone asks for a stop ahead, for the sake of one of their ties.
+const ASK_WHY = {
+  kin: (A, B) => ['family graves', 'where ' + A + ' and ' + B + ' have family buried'],
+  friend: (A, B) => ['an old promise', 'to keep an old promise made with ' + B],
+  rival: (A, B) => ['a quarrel to settle', 'to settle the old quarrel with ' + B + ' there, in front of witnesses'],
+  debtOwe: (A, B) => ['a debt to pay', 'where ' + A + ' can earn enough to pay ' + B + ' back'],
+  debtOwed: (A, B) => ['a debt to collect', 'where ' + B + ' has promised to pay ' + A + ' back']
+};
+function maybeAsk(s, pid, ti, force) {
+  if (ti == null || ti < 0 || s.asks.length >= 2) return '';
+  if (!force && s.fx() > 0.5) return '';
+  const base = s.phase === 'road' && s.next != null ? s.next : s.at;   // on the road, ask for a stop beyond the next one
+  const here = s.map.nodes[base], R = reach(s, base), taken = s.asks.map(a => a.node);
+  const cands = s.map.nodes.filter(n => R[n.id] && n.col > here.col && n.col <= here.col + 3 && n.kind !== 'end' && taken.indexOf(n.id) < 0 && n.kind !== 'pass' && n.kind !== 'valley');
+  if (!cands.length) return '';
+  const pref = cands.filter(n => n.kind === 'village' || n.kind === 'town' || n.kind === 'abbey');
+  const node = pick(s.fx, pref.length ? pref : cands), t = s.ties[ti], A = s.people[pid], B = s.people[t.a === pid ? t.b : t.a];
+  const key = t.kind === 'debt' ? (debtorOf(s, t)[0] === A ? 'debtOwe' : 'debtOwed') : t.kind;
+  const [short, long] = ASK_WHY[key](A.first, nm(B));
+  s.asks.push({ asker: pid, tie: ti, node: node.id, the: node.the, label: node.label, short, made: s.day });
+  t.hist.push(A.first + ' asked to stop at ' + node.the);
+  return A.first + ' asks to stop at ' + node.the + ', ' + long + '.';
+}
+function keepAsk(s, a, node) {
+  const t = s.ties[a.tie], A = s.people[a.asker];
+  s.asks.splice(s.asks.indexOf(a), 1);
+  if (!live(t) || A.gone) return '';
+  const old = t.w; t.w = t.kind === 'kin' || t.kind === 'friend' ? Math.min(2, t.w + 1) : Math.min(2, Math.max(t.w + 2, 1)); t.up = (t.up || 0) + 1;
+  if (t.kind === 'rival' && old < 1) t.peaceAt = node.the;
+  const B = s.people[t.a === A.pid ? t.b : t.a];
+  let line;
+  if (t.kind === 'kin') { line = A.first + ' and ' + nm(B) + ' stood together at the family graves'; t.hist.push('stood at the family graves at ' + node.the); }
+  else if (t.kind === 'friend') { line = A.first + ' and ' + nm(B) + ' kept their old promise'; t.hist.push('kept their promise at ' + node.the); }
+  else if (t.kind === 'debt') { const [d, c] = debtorOf(s, t); line = cap(nm(d)) + ' paid ' + nm(c) + ' back in full'; t.hist.push('the debt was paid at ' + node.the); }
+  else { line = A.first + ' and ' + nm(B) + ' settled their old quarrel'; t.hist.push('settled their quarrel at ' + node.the); }
+  const gift = Math.min(2, Math.max(0, cap0(s) - s.bread)); s.bread += gift; s.spirit = clamp(s.spirit + 4, 0, 100);
+  s.kept.push({ ti: a.tie, kind: t.kind, the: node.the, asker: A.pid });
+  return 'As ' + A.first + ' had asked, ' + line + '.' + (gift > 0 ? ' Their people at ' + node.the + ' sent ' + loads(gift) + ' for the train.' : '');
+}
+function checkAsks(s) {
+  const out = [], R = reach(s, s.at);
+  for (const a of s.asks.slice()) {
+    const t = s.ties[a.tie];
+    if (!live(t) || s.people[a.asker].gone) { s.asks.splice(s.asks.indexOf(a), 1); continue; }
+    if (R[a.node]) continue;
+    s.asks.splice(s.asks.indexOf(a), 1);
+    t.w = Math.max(-2, t.w - 1); s.spirit = clamp(s.spirit - 3, 0, 100);
+    t.hist.push('never got to ' + a.the);
+    s.missed.push({ ti: a.tie, kind: t.kind, the: a.the, asker: a.asker });
+    out.push(cap(a.the) + ' is out of reach now. ' + s.people[a.asker].first + ' never got there, and has not forgiven the road.');
+  }
+  return out;
+}
+// When two who are not kin grow as close as a tie gets, they marry at the next stop.
+function wedding(s, place) {
+  for (let i = 0; i < s.ties.length; i++) {
+    const t = s.ties[i], A = s.people[t.a], B = s.people[t.b];
+    if (!live(t) || t.married || t.kind === 'kin' || t.w < 2 || (t.up || 0) < 2 || A.leader || B.leader || A.gone || B.gone || A.spouse != null || B.spouse != null) continue;
+    if (s.fx() > 0.8) continue;
+    t.married = true; A.spouse = B.pid; B.spouse = A.pid; t.hist.push('married at ' + place);
+    s.spirit = clamp(s.spirit + 8, 0, 100);
+    const strangers = A.joined || B.joined;
+    const once = t.inh ? ', who ' + t.inh + ',' : t.k0 === 'met' ? ', who were strangers until they met' + atP(t.met) + ',' : t.k0 === 'rival' ? ', who began the march as rivals,' : t.k0 === 'debt' ? ', who began the march quarrelling over a debt,' : strangers ? ', old friends who found each other again at ' + t.met + ',' : ', old friends,';
+    s.weddings.push({ ti: i, a: A.pid, b: B.pid, at: place, day: s.day, k0: t.k0, met: t.met, inh: t.inh });
+    const line = who(A) + ' and ' + who(B) + once + ' were married at ' + place + '. The whole train danced in the snow.';
+    if (t.src != null && s.ledger[t.src]) s.ledger[t.src].later.push({ t: 'Day ' + s.day + ', ' + place + ': ' + A.first + ' and ' + B.first + ' were married.', wed: true });
+    return cap(line);
+  }
+  return '';
+}
+
+// ---- the game ----
+function makeGame(seed, from) {
+  const rnd = mulberry32(seed);
+  const sky = [null, 'clear'];
+  for (let d = 2; d <= 40; d++) {
+    const prev = sky[d - 1], stormP = 0.05 + 0.013 * d, r = rnd();
+    if (prev === 'storm' && sky[d - 2] !== 'storm' && r < 0.55) sky.push('storm');
+    else sky.push(r < stormP ? 'storm' : r < stormP + 0.5 ? 'snow' : 'clear');
+  }
+  if (!sky.slice(5, 13).includes('storm')) { const d = 6 + Math.floor(rnd() * 6); sky[d] = 'storm'; }
+  const iceThin = rnd() < 0.45;
+  const olds = OLD.filter(o => !from || o !== from.old);
+  const endName = from ? olds[Math.floor(rnd() * olds.length)] : OLD[0];
+  const map = from ? makeMap(rnd, from.name, from.name, endName) : makeMap(rnd, 'the new depot at Dorvik', 'Dorvik depot', endName);
+  const trees = []; for (let i = 0; i < 80; i++) trees.push([rnd(), rnd(), rnd()]);
+  const s = {
+    seed, from: from || null, sky, iceThin, map, trees, ev: mulberry32(seed ^ 0x9e3779b9), fx: mulberry32(seed ^ 0x51ed27),
+    men: RULES.men, bread: RULES.bread, wagons: RULES.wagons, fodder: 0, coin: RULES.coin, spirit: RULES.spirit, welcome: RULES.welcome,
+    day: 1, at: 0, next: null, route: [0], step: 0, phase: 'decide', ration: 'full', legExtra: 0, legLossMul: 1, safe: 0, lostTotal: 0, breadLost: 0,
+    flags: {}, src: {}, towns: {}, ledger: [], calls: [], rationDays: { short: 0, full: 0, extra: 0 }, hungryDays: 0, over: false,
+    people: [], ties: [], used: {}, asks: [], weddings: [], feuds: [], kept: [], missed: [], held: [], left: [], joins: [], offer: null, startLog: [], farrierUsed: 0, quarter: null,
+    // v4: the days on the road, the delayed price of shortcuts, and the bargain at the gate
+    phaseDay: 0, dayEv: null, evUsed: {}, marks: [], bargain: null, deals: [], tags: { h: 0, x: 0 }, lies: { told: 0, caught: 0, found: 0 }, truths: 0, yesterday: null, dayShift: 0, dayLoss: 1
+  };
+  makeFolk(s);
+  return s;
+}
+// The train's own folk at the start, and how they already know each other.
+function makeFolk(s) {
+  const start = s.map.nodes[0].the;
+  addPerson(s, { first: 'you', role: 'quartermaster', leader: true });
+  const heirs = s.from ? inherit(s) : 0;
+  const roles = ['farrier', 'cook'].concat(shuffle(s.fx, ROLES.slice()));
+  let ri = 0;
+  for (const p of s.people) if (!p.leader) { const k = roles.indexOf(p.role); if (k >= 0) roles.splice(k, 1); }
+  while (s.people.length < 8) addPerson(s, { role: roles[ri++] || 'wagoner' });
+  const crew = s.people.filter(p => !p.leader && !p.heir).map(p => p.pid);
+  shuffle(s.fx, crew);
+  // kin first (a caravan of cousins holds), then loose ties (friends, debts), a rival, and a tie to you
+  addTie(s, crew[0], crew[1], 'kin', start);
+  if (s.fx() < 0.5 && crew.length > 3) addTie(s, crew[2], crew[3], 'kin', start);
+  const all = s.people.filter(p => !p.leader).map(p => p.pid);
+  const tryTie = kind => { for (let k = 0; k < 20; k++) { const a = pick(s.fx, all), b = pick(s.fx, all); if (addTie(s, a, b, kind, start) >= 0) return; } };
+  tryTie('friend'); tryTie('friend'); tryTie('rival'); tryTie('debt');
+  if (!heirs) { if (s.fx() < 0.5) tryTie('friend'); else tryTie('debt'); }
+  addTie(s, 0, pick(s.fx, all), s.fx() < 0.5 ? 'friend' : 'debt', start);
+}
+// Twenty winters on: the grandchildren of the last train sign on, with their elders' ties.
+function inherit(s) {
+  const f = s.from, F = f.folk || [], T = (f.ties || []).filter(t => F[t.a] && F[t.b]);
+  const score = t => t.w <= -2 ? 6 : (t.kind === 'debt' && t.w <= 0) ? 5 : t.w <= -1 ? 4 : t.married ? 3 : t.w >= 2 ? 2 : 0;
+  const pickT = T.filter(t => score(t) > 0).sort((x, y) => score(y) - score(x));
+  const usedF = {}, chosen = [];
+  for (const fo of F) if (fo && fo.first) s.used[fo.first] = 1;
+  for (const t of pickT) { if (chosen.length >= 2) break; if (usedF[t.a] || usedF[t.b]) continue; usedF[t.a] = usedF[t.b] = 1; chosen.push(t); }
+  let n = 0;
+  const heirOf = i => { const fo = F[i]; if (fo.leader) return 0; const p = addPerson(s, { role: fo.role === 'guide' ? 'wagoner' : fo.role, heir: fo.first }); n++; return p.pid; };
+  for (const t of chosen) {
+    const A = F[t.a].leader ? 'you' : F[t.a].first, B = F[t.b].leader ? 'you' : F[t.b].first;
+    if (t.married) {
+      const p1 = addPerson(s, { role: F[t.a].role === 'guide' ? 'wagoner' : F[t.a].role, heir: A + ' and ' + B }), p2 = addPerson(s, { role: F[t.b].role === 'guide' ? 'wagoner' : F[t.b].role, heir: A + ' and ' + B }); n += 2;
+      addTie(s, p1.pid, p2.pid, 'kin', s.map.nodes[0].the, { inh: 'cousins, grandchildren of ' + A + ' and ' + B + ', who married on the last march', w: 1 });
+      s.startLog.push(p1.first + ' and ' + p2.first + ', grandchildren of ' + A + ' and ' + B + ', sign on as ' + (p1.role === p2.role ? p1.role + 's' : 'a ' + p1.role + ' and a ' + p2.role) + '.');
+      continue;
+    }
+    const a = heirOf(t.a), b = heirOf(t.b), pa = s.people[a], pb = s.people[b];
+    let kind = t.kind === 'kin' ? 'friend' : t.kind, w = t.w, inh;
+    if (t.w <= -2) { kind = t.kind === 'debt' ? 'debt' : 'rival'; w = -2; inh = 'inherited the feud between ' + A + ' and ' + B; }
+    else if (t.kind === 'debt' && t.w <= 0) { w = Math.min(0, t.w); inh = 'inherited the old debt between ' + A + ' and ' + B; }
+    else if (t.w <= -1) { kind = 'rival'; w = -1; inh = 'inherited the quarrel between ' + A + ' and ' + B; }
+    else { kind = 'friend'; w = 1; inh = 'inherited the friendship of ' + A + ' and ' + B; }
+    const ti = addTie(s, a, b, kind, s.map.nodes[0].the, { inh, w });
+    if (ti >= 0 && kind === 'debt') s.ties[ti].dir = (s.ties[ti].a === a) === (t.dir === 'a') ? 'a' : 'b';
+    const desc = p => p.leader ? '' : p.first + ' (' + p.heir + '\'s grandchild)';
+    const names = [pa, pb].filter(p => !p.leader).map(desc);
+    s.startLog.push(cap(listOf(names)) + (names.length > 1 ? ' sign on.' : ' signs on.') + ' ' + cap(inh.replace(/^inherited /, 'The ').replace(/^The the /, 'The ')) + ' came with them.');
+  }
+  return n;
+}
+const dayf = s => 1 + 0.05 * (s.day - 1);
+const need = s => s.men / RULES.perLoad;
+function cap0(s) { return Math.max(0, s.wagons - Math.ceil(s.fodder - 1e-9)); }
+const space = s => Math.max(0, cap0(s) - s.bread);
+function fit(s) { const c = cap0(s); if (s.bread > c) { const lost = s.bread - c; s.bread = c; s.breadLost += lost; return lost; } return 0; }
+function addBread(s, n) { const took = Math.max(0, Math.min(n, space(s))); s.bread += took; return took; }
+function loseWagons(s, n, keepLoad) {
+  const w = Math.min(n, s.wagons);
+  let gone = keepLoad || !s.wagons ? 0 : Math.min(s.bread, w * s.bread / s.wagons);
+  s.bread -= gone; s.breadLost += gone; s.wagons -= w;
+  return { w, bread: gone + fit(s) };
+}
+function loseMen(s, share) { const n = Math.round(s.men * share); s.men -= n; s.lostTotal += n; return n; }
+function later(s, key, text) { if (s.src[key] != null && s.ledger[s.src[key]]) s.ledger[s.src[key]].later.push({ t: text }); }
+const node = s => s.map.nodes[s.at];
+const has = (s, role) => present(s).filter(p => p.role === role);
+const guides = s => has(s, 'guide').length > 0;
+// A farrier keeps one team going each march.
+function farrierSaves(s) { const f = has(s, 'farrier'); if (f.length > s.farrierUsed) { s.farrierUsed++; return f[s.farrierUsed - 1]; } return null; }
+const WARM_FIRE = ['around the fire, {A} and {B} talked until dawn', '{A} gave {B} the warm side of the fire', '{A} and {B} sang the old songs together'];
+const WARM_WORK = ['{A} and {B} went into the dark for wood together', '{A} and {B} handed out the loaves side by side', '{A} carried {B}\'s pack the whole way'];
+const WARM_REST = ['{A} and {B} spent the day under one roof', '{A} cooked for {B}', '{A} and {B} sat up late talking'];
+const WARM_ROAD = ['{A} and {B} shared a wagon seat all day', '{A} taught {B} a marching song', '{A} and {B} walked together at the back of the train', '{A} mended {B}\'s boots by the fire'];
+const WARM_STORM = ['{A} and {B} kept each other warm in the storm', '{A} dug {B}\'s wagon out of a drift', '{A} and {B} held one canvas against the wind all night'];
+const COOL_SEARCH = ['{A} and {B} glared at each other over the opened packs', '{A} would not forgive {B} for the search', '{A} said {B} had pointed at their pack'];
+const COOL_TAKE = ['{A} would not help load the stolen grain; {B} called {A} soft', '{A} and {B} argued over the paper notes', '{A} said it was theft; {B} said it was war'];
+const COOL_HUNGER = ['{A} and {B} quarrelled over the last loaf', '{A} said {B} had been eating more than a share', '{A} and {B} stopped sharing a fire'];
+const COOL_LEAVE = ['{A} wanted to stop; {B} said there was no bread to spare', '{A} and {B} did not speak for a day after that'];
+
+function arrive(s) {
+  s.calls = []; s.step = 0; s.phase = 'decide'; s.offer = null; s.farrierUsed = 0; s.dayEv = null; s.bargain = null;
+  const n = node(s), k = n.kind;
+  const add = (t, c) => { if (t) s.calls.push({ t, k: c || 'back' }); };
+  if (k === 'start') {
+    if (s.from) add('Twenty winters on, a new army marches out from ' + s.from.name + ', the quarter your train built under the walls of ' + s.from.old + '.', 'folk');
+    for (const l of s.startLog) add(l, 'folk');
+    const ti = s.ties.findIndex(t => live(t) && !s.people[t.a].leader && t.kind !== 'kin');
+    const t = s.ties[ti >= 0 ? ti : 0];
+    if (t) add(maybeAsk(s, s.people[t.a].leader ? t.b : t.a, ti >= 0 ? ti : 0, true), 'folk');
+    return;
+  }
+  for (const a of s.asks.slice()) if (a.node === n.id) add(keepAsk(s, a, n), 'folk');
+  for (const l of checkAsks(s)) add(l, 'folk');
+  for (const l of stopMarks(s)) add(l, 'due');
+  if (has(s, 'cook').length) s.spirit = clamp(s.spirit + 2, 0, 100);
+  add(wedding(s, n.the), 'wed');
+  if (k === 'end') { s.over = true; s.phase = 'over'; for (const m of s.marks) if (!m.done) m.never = true; foundQuarter(s); return; }
+  const lt = s.src.lastTaken != null ? s.ledger[s.src.lastTaken] : null;
+  if (k === 'village' && s.flags.anyTaken && s.welcome < 45) { add('Shutters close as your wagons come up the lane. They have heard about ' + lt.place + '.'); later(s, 'lastTaken', 'Day ' + s.day + ', ' + n.label + ': they had heard, and hid half their grain.'); }
+  if (k === 'village' && space(s) < 4) add('Your wagons are nearly full. There is room for ' + loads(space(s)) + ' more.');
+  if (k === 'town') {
+    if (s.flags.anyTaken) { add('Word of ' + lt.place + ' got here before you did. The mayor has doubled every price.'); later(s, 'lastTaken', 'Day ' + s.day + ', ' + n.label + ': word got there first. Bread cost double.'); }
+    else if (s.flags.anyPaid) { add('The mayor heard you paid your way. Fair prices at the gate.'); later(s, 'lastPaid', 'Day ' + s.day + ', ' + n.label + ': they had heard you paid. Fair prices at the gate.'); }
+    if (s.welcome < 30) add('The granary doors are already barred. This town expects to be robbed.');
+  }
+  if (k === 'river') {
+    if (guides(s)) { add(s.iceThin ? 'Your guides walked the ice at dawn. It is thin in the middle.' : 'Your guides walked the ice at dawn. It will hold wagons.'); later(s, 'depot', 'Day ' + s.day + ', ' + n.label + ': the guides tested the ice before anyone set a wheel on it. It was ' + (s.iceThin ? 'thin' : 'thick') + '.'); }
+    else if (s.flags.scouts) add('Your guides turned back. Nobody here knows how thick the ice is.');
+  }
+  if (k === 'pass') add(s.flags.fodder ? 'The horses have had their oats all the way. They look ready for the climb.' : 'The horses are thin. Some of them will not make the climb.');
+  if ((k === 'pass' || k === 'abbey') && s.welcome >= 60) add('The abbot has heard how you treat towns. His door is open.');
+  if (k === 'valley' && s.welcome < 35) add('Doors close as your wagons pass. The valley has heard about you.');
+  if (s.spirit < 30) add(strain(s, 'too many hard days', n.the), 'folk');
+  // Strangers at the gate. Loose ties (old friends, debts) bring them; a train of kin draws few.
+  if (k === 'town' || k === 'village') {
+    const loose = s.ties.filter(t => live(t) && (t.kind === 'friend' || t.kind === 'debt') && !t.married && !s.people[t.a].gone && !s.people[t.b].gone).length;
+    const p = Math.min(0.92, (k === 'town' ? 0.3 : 0.15) + 0.13 * loose);
+    if (s.fx() < p) makeOffer(s, loose);
+    s.bargain = makeBargain(s);
+  }
+}
+function makeOffer(s, loose) {
+  const pres = present(s);
+  const looseOf = p => s.ties.filter(t => live(t) && (t.kind === 'friend' || t.kind === 'debt') && (t.a === p.pid || t.b === p.pid)).length;
+  const contact = wpick(s.fx, pres, pres.map(p => 0.4 + looseOf(p)));
+  const n = 1 + (s.fx() < 0.55 ? 1 : 0) + (s.fx() < 0.2 ? 1 : 0);
+  const roles = shuffle(s.fx, ['farrier', 'cook', 'wagoner', 'laundress', 'drover', 'carter', 'smith']);
+  const ppl = []; for (let i = 0; i < n; i++) ppl.push({ first: makeName(s), role: roles[i] });
+  s.offer = { ppl, contact: contact.pid, kind: s.fx() < 0.55 ? 'friend' : 'debt', dir: s.fx() < 0.5 ? 'a' : 'b', cart: s.fx() < 0.4, loose };
+}
+function offerText(s) {
+  const o = s.offer, C = s.people[o.contact], P = o.ppl[0];
+  const names = o.ppl.map(p => p.first + ' the ' + p.role);
+  const rel = o.kind === 'friend' ? (C.leader ? 'an old friend of yours' : 'an old friend of ' + C.first + '\'s') : (o.dir === 'a' ? (C.leader ? 'who owes you money' : 'who owes ' + C.first + ' money') : (C.leader ? 'to whom you owe money' : 'to whom ' + C.first + ' owes money'));
+  return (o.ppl.length > 1 ? cap(listOf(names)) + ', kin to each other, ask' : cap(names[0]) + ' asks') + ' to come along' + (o.cart ? ', with a cart of their own' : '') + '. ' + P.first + ' is ' + rel + ', and heard ' + (C.leader ? 'you were' : C.first + ' was') + ' with the train.';
+}
+// Take strangers on: they come with their tie to the one who brought them, and maybe an ask.
+function takeOn(s, which, place) {
+  const o = s.offer, made = [];
+  for (const i of which) { const q = o.ppl[i]; const p = addPerson(s, { first: q.first, role: q.role, joined: place }); s.used[q.first] = 1; made.push(p); s.joins.push({ pid: p.pid, at: place, day: s.day, kind: node(s).kind }); }
+  for (let i = 1; i < made.length; i++) addTie(s, made[0].pid, made[i].pid, 'kin', place);
+  const ti = addTie(s, made[0].pid, o.contact, o.kind, place);
+  if (ti >= 0 && o.kind === 'debt') { const t = s.ties[ti]; const debtorNew = o.dir === 'a'; t.dir = (t.a === made[0].pid) === debtorNew ? 'a' : 'b'; }
+  const ask = maybeAsk(s, made[0].pid, ti, false);
+  return ask;
+}
+
+// ---- the calls ----
+function scene(s) {
+  const n = node(s), k = n.kind, place = n.label, the = n.the;
+  if (s.step > 0 && k !== 'town' && k !== 'village') return null;
+  if (k === 'start' && s.step === 0) return {
+    id: 'depot', place, title: s.from ? 'Setting out from ' + n.label : 'The new depot at Dorvik',
+    text: (s.from ? 'The depot under your old quarter gave you' : 'The depot was built this autumn and smells of fresh pine. It gave you') + ' 24 loads of bread for 30 wagons. Six wagons stand empty and the column marches at first light. What goes in them?',
+    opts: [
+      { label: 'Buy bread from the town bakers', fx: '+6 bread · −2 coin', off: s.coin < 2 ? 'not enough coin' : '',
+        pick: s => { s.coin -= 2; addBread(s, 6); s.welcome += 5; s.flags.depotBread = true; s.flags.anyPaid = true; s.src.lastPaid = s.ledger.length - 1; return 'The bakers worked all night. Every wagon is full of bread.'; } },
+      { label: 'Load fodder for the horses', fx: 'fills the 6 wagons · horses stay strong', off: '',
+        pick: s => { s.fodder = RULES.fodder; s.flags.fodder = true; return 'Hay and oats for the teams. Less room for bread, but the horses will be fed in the hills.'; } },
+      { label: 'Hire two local guides to ride ahead', fx: '−2 coin · +2 folk · see the sky 5 days out', off: s.coin < 2 ? 'not enough coin' : '',
+        pick: s => { s.coin -= 2; s.flags.scouts = true; const a = addPerson(s, { role: 'guide', joined: place }), b = addPerson(s, { role: 'guide', joined: place }); addTie(s, a.pid, b.pid, 'kin', the);
+          return a.first + ' and ' + b.first + ', kin who farm along this road, ride ahead. You now see the weather five days out, and they will read the river ice for you.'; } }
+    ]
+  };
+  if ((k === 'village' || k === 'town') && s.step === 0 && s.bargain) return dealScene(s);
+  if ((k === 'town' || k === 'village') && s.step === 1 && s.offer) {
+    const o = s.offer, N = o.ppl.length;
+    const opts = [
+      { tag: 'h', label: N > 1 ? 'Take them all on' : 'Take ' + o.ppl[0].first + ' on', fx: '+' + N + ' folk · −' + (2 * N) + ' bread' + (o.cart ? ' · +1 wagon' : ''), off: '',
+        pick: s => { s.bread -= Math.min(2 * N, s.bread); if (o.cart) s.wagons += 1; const ask = takeOn(s, o.ppl.map((_, i) => i), place); s.spirit += 2;
+          return cap(listOf(o.ppl.map(p => p.first))) + (N > 1 ? ' climb' : ' climbs') + ' onto the wagons' + (o.cart ? (N > 1 ? ' and add their cart' : ' and adds a cart') + ' to the train' : '') + '. ' + (ask ? ask : ''); } }
+    ];
+    if (N > 1) opts.push({ label: 'Take only ' + o.ppl[0].first + ' the ' + o.ppl[0].role, fx: '+1 folk · −2 bread · the others stay behind', off: '',
+      pick: s => { s.bread -= Math.min(2, s.bread); const ask = takeOn(s, [0], place); return o.ppl[0].first + ' says goodbye to ' + listOf(o.ppl.slice(1).map(p => p.first)) + ' at the gate and climbs on. ' + (ask || ''); } });
+    opts.push({ tag: 'x', label: 'Turn them away', fx: 'bread kept · ' + (s.people[o.contact].leader ? 'they remember it' : s.people[o.contact].first + ' takes it hard'), off: '',
+      pick: s => { s.spirit -= 3; const C = s.people[o.contact];
+        if (C.leader) return 'You shake your head. ' + o.ppl[0].first + ' turns away without a word.';
+        let ti = s.ties.findIndex(t => live(t) && ((t.a === 0 && t.b === C.pid) || (t.b === 0 && t.a === C.pid)));
+        if (ti < 0) { ti = addTie(s, 0, C.pid, 'rival', place, { w: -1 }); s.ties[ti].hist.push(C.first + ' never forgave you for turning away ' + o.ppl[0].first); return 'You shake your head. ' + C.first + ' has not looked at you since.'; }
+        const r = changeTie(s, ti, -1, the); return 'You shake your head. ' + C.first + ' walked away from the gate without a word' + (r ? '; you and ' + C.first + ' ' + (r.tail || 'are colder now') : '') + '.'; } });
+    return { id: 'strangers', place, title: 'Strangers at the gate', text: offerText(s) + (o.loose >= 3 ? ' A train with this many old friends and debts draws people in.' : ''), opts };
+  }
+  if (k === 'camp') {
+    const N = 300 + Math.round(s.map.nodes[s.at].y * 200);
+    return {
+      id: 'camp', place, title: 'Stragglers at ' + n.label,
+      text: 'Some ' + N + ' men from another column huddle at ' + the + ', with a few camp followers. They have no bread, and they watch your wagons.',
+      opts: [
+        { tag: 'h', label: 'Take them in', fx: '+' + N + ' men · more mouths to feed · spirit up · folk may join', off: '',
+          pick: s => { s.men += N; s.spirit += 6; s.flags.tookIn = true;
+            const loose = s.ties.filter(t => live(t) && (t.kind === 'friend' || t.kind === 'debt')).length;
+            makeOffer(s, loose); const o = s.offer; const which = loose >= 3 && o.ppl.length > 1 ? [0, 1] : [0];
+            const ask = takeOn(s, which, place); s.offer = null;
+            return N + ' hungry men fall in behind the column. ' + cap(listOf(which.map(i => o.ppl[i].first + ' the ' + o.ppl[i].role))) + (which.length > 1 ? ' join' : ' joins') + ' the train; ' + o.ppl[0].first + ' knew ' + nm(s.people[o.contact]) + ' from the depot days. ' + (ask || ''); } },
+        { tag: 'h', label: 'Give them a day\'s bread and go', fx: '−4 bread · welcome up · the train works together', off: s.bread < 1 ? 'no bread to give' : '',
+          pick: s => { const g = Math.min(4, s.bread); s.bread -= g; s.welcome += 6; s.flags.gave = true; return 'You hand out ' + loads(g) + '. ' + warmSome(s, 1, place, WARM_WORK, s.ledger.length - 1); } },
+        { tag: 'x', label: 'Leave them', fx: 'bread kept · spirit down · the train argues', off: '',
+          pick: s => { s.spirit -= 8; s.flags.leftThem = true; return 'You march past. Nobody looks back. ' + coolOne(s, place, COOL_LEAVE, true); } }
+      ]
+    };
+  }
+  if (k === 'forest') return {
+    id: 'forest', place, title: cap(the) + ', at night',
+    text: 'The hardest frost yet. The green wood won\'t burn and the men are huddled in the snow.',
+    opts: [
+      { label: 'Burn a wagon for the fires', fx: '−1 wagon · a warm night · spirit up · ties warm', off: s.wagons < 2 ? 'no wagon to spare' : '',
+        pick: s => { const r = loseWagons(s, 1, true); const m = loseMen(s, 0.003 * dayf(s)); s.spirit += 10; s.flags.burned = true; return 'The wagon burned until dawn and somebody sang. ' + fmtN(m) + ' men were lost to the frost' + (r.bread > 0 ? ', and ' + loads(r.bread) + ' of bread had nowhere to go' : '') + '. ' + warmSome(s, 2, place, WARM_FIRE, s.ledger.length - 1); } },
+      { label: 'Send folk out for deadwood', fx: 'a colder night · next leg a day longer', off: '',
+        pick: s => { const m = loseMen(s, 0.012 * dayf(s)); s.legExtra += 1; s.flags.deadwood = true; return 'They found enough deadwood by midnight, too late for some. ' + fmtN(m) + ' lost to the frost, and the column starts late. ' + warmSome(s, 1, place, WARM_WORK, s.ledger.length - 1); } },
+      { label: 'March on through the night', fx: 'next leg a day shorter · hard on everyone', off: '',
+        pick: s => { const m = loseMen(s, 0.025 * dayf(s)); s.spirit -= 12; s.legExtra -= 1; s.flags.nightMarch = true; return 'Walking kept most of them warm. ' + fmtN(m) + ' fell out in the dark. You gain a day on the road. ' + strain(s, 'the night march', the); } }
+    ]
+  };
+  if (k === 'river') {
+    const known = guides(s);
+    return {
+      id: 'river', place, title: cap(the),
+      text: cap(the) + ' is frozen from bank to bank. The nearest bridge is a day downstream.' + (known ? '' : ' Nobody here knows how thick the ice is.'),
+      opts: [
+        { label: 'Cross on the ice now', fx: known ? (s.iceThin ? 'fast · the ice is thin' : 'fast · the ice will hold') : 'fast · the ice is a guess', off: '',
+          pick: s => {
+            s.flags.ice = true;
+            if (s.iceThin) {
+              const r = loseWagons(s, 4); const m = loseMen(s, 0.012); s.spirit -= 10; s.flags.iceLoss = r.w;
+              const i = someTie(s, 'warm'); const rescue = i >= 0 ? tieScene(s, i, 2, place, '{A} pulled {B} out of the black water', s.ledger.length - 1) : '';
+              return 'The ice cracked under the heavy wagons. ' + r.w + ' went through with their bread, and ' + fmtN(m) + ' men with them. ' + rescue + ' ' + strain(s, 'the ice', the);
+            }
+            s.spirit += 4; return 'The ice held. You were across by noon.';
+          } },
+        { label: 'Unload some bread and cross light', fx: '−4 bread · safer on thin ice', off: '',
+          pick: s => {
+            const left = Math.min(4, s.bread); s.bread -= left; s.breadLost += left; s.flags.lighten = true;
+            if (s.iceThin) { loseWagons(s, 1); return loads(left) + ' left on the bank. The ice groaned and one light wagon went through. The rest crossed.'; }
+            return loads(left) + ' left on the bank. The ice was thick after all.';
+          } },
+        { label: 'Go round by the bridge', fx: 'safe · next leg a day longer', off: '',
+          pick: s => { s.legExtra += 1; s.flags.bridge = true; return 'A day\'s detour downstream. Every wagon crossed dry.'; } }
+      ]
+    };
+  }
+  if (k === 'abbey') {
+    const free = s.welcome >= 60;
+    return {
+      id: 'abbey', place, title: cap(the),
+      text: 'Grey walls, a bell, and monks at the gate with lanterns. The abbey has a granary and an infirmary.',
+      opts: [
+        { tag: 'h', label: 'Ask the monks for bread', fx: '+6 bread · ' + (free ? 'free, they trust you' : '−2 coin'), off: (!free && s.coin < 2) ? 'not enough coin' : '',
+          pick: s => { if (!free) s.coin -= 2; else later(s, 'lastPaid', 'Day ' + s.day + ', ' + n.label + ': the monks had heard how you paid your way, and gave bread for nothing.'); const t = addBread(s, 6); s.flags.anyPaid = true; s.towns[n.id] = 'paid'; return 'The monks filled ' + loads(t) + (free ? ' and would not take a coin.' : ' for 2 coin.'); } },
+        { label: 'Leave the sick with the monks', fx: (free ? 'free' : '−2 coin') + ' · fewer mouths · the column eases', off: (!free && s.coin < 2) ? 'not enough coin' : '',
+          pick: s => { if (!free) s.coin -= 2; const m = Math.round(s.men * 0.06); s.men -= m; s.safe += m; s.legLossMul = 0.8; s.spirit += 5; s.flags.monastery = true; return fmtN(m) + ' sick and lame stay with the monks' + (free ? ', free of charge' : ' for 2 coin') + '. They will rejoin in spring.'; } },
+        { label: 'Shelter a day in the cloister', fx: 'spirit up · ties warm · a day later · eats a day\'s bread', off: '',
+          pick: s => { s.day += 1; const ate = Math.min(s.bread, need(s)); s.bread -= ate; s.spirit += 15; s.flags.rest = true; const wed = wedding(s, the); return 'A day of quiet and bells. ' + warmSome(s, 2, place, WARM_REST, s.ledger.length - 1) + (wed ? ' ' + wed : ''); } }
+      ]
+    };
+  }
+  if (k === 'pass') {
+    const free = s.welcome >= 60;
+    return {
+      id: 'pass', place, title: 'The foot of the high pass',
+      text: 'The road climbs into cloud, one wagon wide. The vanguard is already climbing and has eaten its packs. Your train is half a day behind it.',
+      opts: [
+        { tag: 'h', label: 'Send bread up to the vanguard', fx: '−4 bread · the front eats · your wagons climb alone', off: '',
+          pick: s => { const g = Math.min(4, s.bread); s.bread -= g; s.legLossMul = 0.6; s.spirit += 12; s.flags.vanguard = true; return 'Men carried ' + loads(g) + ' up the mountain on their backs. Your wagons will climb without an escort.'; } },
+        { label: 'Keep the train with the column', fx: 'safe · a slow climb, a day longer', off: '',
+          pick: s => { s.legExtra += 1; s.spirit -= 5; s.flags.together = true; return 'The whole column waits for the wagons at every bend. It will take an extra day. ' + warmSome(s, 1, place, ['{A} and {B} pushed the same wagon up the bends', '{A} and {B} walked at the horses\' heads together'], s.ledger.length - 1); } },
+        { label: 'Leave the sick at the hut below the pass', fx: (free ? 'the abbot takes them for free' : '−2 coin') + ' · fewer mouths on the climb', off: (!free && s.coin < 2) ? 'not enough coin' : '',
+          pick: s => { if (!free) s.coin -= 2; else { s.flags.abbotFree = true; later(s, 'lastPaid', 'Day ' + s.day + ', the pass: the abbot had heard how you treated the towns, and took your sick for nothing.'); } const m = Math.round(s.men * 0.06); s.men -= m; s.safe += m; s.legLossMul = 0.8; s.spirit += 5; s.flags.monastery = true;
+            return fmtN(m) + ' sick and lame stay with the monks' + (free ? ', free of charge' : ' for 2 coin') + '. They will rejoin in spring.'; } }
+      ]
+    };
+  }
+  if (k === 'valley') return {
+    id: 'valley', place, title: 'The long valley road',
+    text: 'No climb this way, but a longer road through farms that will see every wagon you bring.',
+    opts: [
+      { tag: 'h', label: 'Buy from the valley farms', fx: '+5 bread · −2 coin · welcome up', off: s.coin < 2 ? 'not enough coin' : '',
+        pick: s => { s.coin -= 2; const t = addBread(s, 5); s.welcome += 8; s.flags.anyPaid = true; s.flags.paid = (s.flags.paid || 0) + 1; s.src.lastPaid = s.ledger.length - 1; return 'The farms sold you ' + loads(t) + ' and hay for the teams.'; } },
+      { tag: 'x', label: 'Forage as you go', fx: '+6 bread · welcome down · later?', off: '',
+        pick: s => { const t = addBread(s, 6); s.welcome -= 15; s.flags.anyTaken = true; s.flags.taken = (s.flags.taken || 0) + 1; s.src.lastTaken = s.ledger.length - 1; return 'Foragers brought in ' + loads(t) + ' from barns along the road. ' + coolOne(s, place, COOL_TAKE, true); } },
+      { label: 'Keep to the road', fx: 'nothing spent · spirit down a little', off: '',
+        pick: s => { s.spirit -= 3; s.flags.keptRoad = true; return 'You keep the wagons moving and the pay chest shut.'; } }
+    ]
+  };
+  return null;
+}
+function hasNext(s) { s.step++; const sc = scene(s); s.step--; return !!sc; }
+const tagOf = o => o.tag === 'h' || o.tag === 'x' ? o.tag : null;
+// Make one choice: a call at a stop, a move at the bargaining table, or the answer to a day on the road.
+// Returns { kind: 'call' | 'move' | 'day', text, entry } or null if that option can't be picked now.
+function choose(s, i) {
+  if (s.phase === 'road') return chooseDay(s, i);
+  if (s.phase !== 'decide') return null;
+  const sc = scene(s); if (!sc) return null;
+  const o = sc.opts[i]; if (!o || o.off) return null;
+  if (sc.deal) {
+    const r = dealMove(s, o.mv);
+    if (!r) return null;
+    if (!r.closed) { tidy(s); return { kind: 'move', text: r.text }; }
+    afterCall(s);
+    return { kind: 'call', text: r.entry.now, entry: r.entry };
+  }
+  const idx = s.ledger.length;
+  const entry = { day: s.day, place: sc.place, choice: o.label, now: '', later: [], id: sc.id, tag: tagOf(o) };
+  s.ledger.push(entry);
+  if (entry.tag) s.tags[entry.tag]++;
+  entry.now = o.pick(s).replace(/\s+/g, ' ').trim();
+  s.src[sc.id] = idx;
+  afterCall(s);
+  return { kind: 'call', text: entry.now, entry };
+}
+function tidy(s) { s.spirit = clamp(Math.round(s.spirit), 0, 100); s.welcome = clamp(Math.round(s.welcome), 0, 100); s.bread = Math.max(0, s.bread); s.coin = Math.max(0, s.coin); fit(s); }
+function afterCall(s) { tidy(s); if (hasNext(s)) s.step++; else { s.phase = 'ready'; s.offer = null; } }
+// A day on the road: answer it (or march on), then the column marches the day.
+function chooseDay(s, i) {
+  const ev = s.dayEv; if (!ev) return null;
+  const o = ev.opts[i]; if (!o || o.off) return null;
+  s.dayShift = 0; s.dayLoss = 1;
+  let entry = null;
+  if (!o.on) {
+    entry = { day: s.day, place: 'on the road to ' + s.map.nodes[s.next].label, choice: o.label, now: '', later: [], id: ev.id, tag: tagOf(o), road: true };
+    s.ledger.push(entry); if (entry.tag) s.tags[entry.tag]++;
+  }
+  const text = (o.pick ? o.pick(s) || '' : '').replace(/\s+/g, ' ').trim();
+  if (entry) entry.now = text || o.label + '.';
+  if (!o.on && ev.mark && ev.mark.src != null && s.ledger[ev.mark.src]) s.ledger[ev.mark.src].later.push({ t: 'Day ' + s.day + ', on the road: ' + (ev.mark.why || ev.title.toLowerCase()) + '. ' + (o.later || cap(o.label) + '.') });
+  tidy(s);
+  const day = marchDay(s);
+  if (s.dayShift) { s.legLeft = Math.max(0, s.legLeft + s.dayShift); s.legLen = Math.max(1, s.legLen + s.dayShift); }
+  s.dayShift = 0; s.dayLoss = 1;
+  s.yesterday = { text, title: ev.title, day: day.day };
+  let arrived = false;
+  if (s.legLeft <= 0) { endLeg(s); arrived = true; } else s.dayEv = dayEvent(s);
+  return { kind: 'day', text, entry, day, arrived };
+}
+function legDays(s, e) { return Math.max(2, e.days + s.legExtra); }
+// Start the march down one road. Returns notes for things that happen at the outset.
+function startLeg(s, to) {
+  if (s.phase !== 'ready') return null;
+  const e = roadsFrom(s, s.at).find(x => x.b === to); if (!e) return null;
+  const notes = [], n = node(s), place = n.the;
+  s.next = to; s.legLen = legDays(s, e); s.legExtra = 0; s.legLeft = s.legLen; s.phase = 'road'; s.hungerStrain = false;
+  if (s.welcome < 30 && s.ev() < 0.7 && s.wagons > 1) {
+    loseWagons(s, 1);
+    notes.push('Villagers cut a wagon out of the rear in the night, bread and all.');
+    later(s, 'lastTaken', 'Day ' + s.day + ', leaving ' + n.label + ': villagers who remembered cut a wagon out of the rear.');
+  }
+  if (n.kind === 'pass') {
+    if (!s.flags.fodder) {
+      const f = farrierSaves(s), lost = f ? 2 : 3, r = loseWagons(s, lost); s.flags.horsesFailed = r.w;
+      notes.push('On the first switchbacks, ' + (f ? 'teams gave out. ' + f.first + ' the farrier kept one going, but ' + r.w + ' wagons' : r.w + ' teams of horses gave out. Their wagons') + ' were left on the mountain.');
+      later(s, 'depot', 'Day ' + s.day + ', the pass: with no fodder, teams gave out on the climb. ' + r.w + ' wagons left behind.');
+    } else later(s, 'depot', 'Day ' + s.day + ', the pass: the fed horses pulled every wagon up the climb.');
+    if (s.flags.vanguard) {
+      if (s.welcome < 40) { loseWagons(s, 3); s.flags.raided = true; notes.push('Partisans from the valley caught your wagons alone on the climb. Three wagons gone.'); later(s, 'pass', 'Day ' + s.day + ': partisans found the wagons alone on the climb and took three.'); later(s, 'lastTaken', 'Day ' + s.day + ', the pass: the valley remembered. Partisans hit the unguarded train.'); }
+      else { notes.push('The valley stayed quiet. Your wagons climbed alone and nobody touched them.'); later(s, 'pass', 'Day ' + s.day + ': the valley stayed quiet, and the wagons climbed alone in peace.'); }
+    }
+  }
+  if (n.kind === 'valley' && s.welcome < 35) {
+    loseWagons(s, 2); s.flags.raided = true; notes.push('Farm boys with hay forks cut two wagons out of the train on the valley road.');
+    later(s, 'lastTaken', 'Day ' + s.day + ', the valley: the farms remembered. Two wagons cut out of the train.');
+  }
+  tidy(s);
+  s.dayEv = dayEvent(s);
+  return notes;
+}
+// One day on the road.
+function marchDay(s) {
+  const sky = s.sky[Math.min(s.day, s.sky.length - 1)] || 'snow';
+  const want = need(s) * RATIONS[s.ration];
+  const ate = Math.min(s.bread, want); s.bread -= ate;
+  const fed = want > 0 ? (ate / want) * RATIONS[s.ration] : 1;
+  const hunger = Math.max(0, 1 - fed), extra = fed > 1.01;
+  s.rationDays[s.ration]++;
+  if (hunger > 0.05) s.hungryDays++;
+  const hostile = s.welcome < 30 ? 0.003 : s.welcome < 45 ? 0.001 : 0;
+  let rate = COLD[sky] * dayf(s) + 0.055 * hunger + (s.spirit < 40 ? (40 - s.spirit) * 0.0003 : 0) + hostile - (extra ? 0.003 : 0);
+  rate = Math.max(0.001, rate) * s.legLossMul * s.dayLoss;
+  const before = s.men; loseMen(s, rate);
+  s.spirit = clamp(Math.round(s.spirit + SKY_SPIRIT[sky] - 16 * hunger + (extra ? 5 : 0)), 0, 100);
+  const notes = [], ties = [], place = 'on the road to ' + s.map.nodes[s.next].label;
+  if (s.welcome < 30 && s.legLeft === s.legLen) notes.push('Hostile country: men who fall behind are not coming back.');
+  if (sky === 'storm' && !s.flags.fodder && s.wagons > 1 && node(s).kind !== 'pass') {
+    const f = farrierSaves(s);
+    if (f) notes.push('A team stumbled in the storm. ' + f.first + ' the farrier kept it going.');
+    else { loseWagons(s, 1); notes.push('A team gave out in the storm. One wagon left in a drift.'); later(s, 'depot', 'Day ' + s.day + ', a storm: with no fodder, a team gave out. One wagon left in a drift.'); }
+  }
+  // the folk, day by day: shared hardship draws them together; hunger and low spirit pull them apart
+  const r = s.ev();
+  if (hunger > 0.05) {
+    if (!s.hungerStrain) { s.hungerStrain = true; const l = strain(s, 'the bread ran out', place); if (l) ties.push(l); }
+    else if (r < 0.45) { const l = coolOne(s, place, COOL_HUNGER); if (l) ties.push(l); }
+  } else if (sky === 'storm' && r < 0.3) { const l = warmSome(s, 1, place, WARM_STORM); if (l) ties.push(l); }
+  else if (s.spirit >= 60 && r < 0.25) { const l = warmSome(s, 1, place, WARM_ROAD); if (l) ties.push(l); }
+  else if (s.spirit < 35 && r < 0.3) { const l = coolOne(s, place, COOL_HUNGER); if (l) ties.push(l); }
+  if (s.fodder > 0) s.fodder = Math.max(0, s.fodder - 0.5);
+  const out = { day: s.day, sky, ate, lost: before - s.men, hunger, notes, ties, ranOut: s.bread <= 1e-6 && hunger > 0.05 };
+  s.day++; s.legLeft--;
+  return out;
+}
+function endLeg(s) { s.at = s.next; s.route.push(s.at); s.next = null; s.legLossMul = 1; s.dayEv = null; arrive(s); }
+
+// ---- shortcuts and their price ----
+// An expedient answer pays now. Its cost waits here, and may come due on a later day or at a later stop. Or never.
+// [chance each day on the road, chance at each stop that fits]
+const MARKP = { lie: [0.12, 0.35], fields: [0, 0.7], cart: [0, 0.6], peddler: [0, 0.6], blame: [0.16, 0], short: [0.15, 0], promise: [0.16, 0], fever: [0.28, 0], cellar: [0.17, 0], festers: [0.18, 0], deserter: [0.22, 0], goodwill: [0.12, 0.25] };
+const MARK_STOPS = { lie: ['town', 'village'], fields: ['village', 'town', 'valley'], cart: ['town', 'village'], peddler: ['town', 'village'], goodwill: ['village', 'town', 'abbey', 'camp'] };
+function mark(s, kind, o) { const m = Object.assign({ kind, src: s.ledger.length - 1, made: s.day, after: s.day + 1, done: false }, o || {}); s.marks.push(m); return m; }
+const markGone = (s, m) => m.pid != null && s.people[m.pid].gone;
+function dueMark(s) {
+  for (const m of s.marks) {
+    if (m.done || s.day < m.after) continue;
+    if (markGone(s, m)) { m.done = true; m.void = true; continue; }
+    const p = MARKP[m.kind][0];
+    if (p && s.ev() < p) return m;
+  }
+  return null;
+}
+function laterOn(s, m, t) { if (m.src != null && s.ledger[m.src]) s.ledger[m.src].later.push({ t }); }
+function settle(s, m, how) { m.done = true; m.day = s.day; m.how = how; if (m.kind === 'lie') s.lies.found++; }
+// At a stop: towns and villages hear what you did on the road.
+function stopMarks(s) {
+  const n = node(s), out = [];
+  for (const m of s.marks) {
+    if (m.done || s.day < m.after || !MARK_STOPS[m.kind] || MARK_STOPS[m.kind].indexOf(n.kind) < 0) continue;
+    if (markGone(s, m)) { m.done = true; m.void = true; continue; }
+    if (s.ev() >= MARKP[m.kind][1]) continue;
+    let t = '';
+    if (m.kind === 'lie') { s.welcome -= 10; s.flags.known = (s.flags.known || 0) + 1; const w = s.people[m.witness]; const c = w && !w.gone ? tieWithYou(s, w, -1, n.the) : ''; t = 'Word from ' + m.town + ' got here first: ' + m.who + ' knows now that ' + m.truth + '. Prices are up.' + (c ? ' ' + w.first + ' was at the table when you said it. ' + c : ''); }
+    else if (m.kind === 'fields') { s.welcome -= 10; t = 'The farmers whose wheat you cut through sent word ahead. Doors close as you come in.'; }
+    else if (m.kind === 'cart') { s.welcome -= 10; t = m.name + ' got here before you and told the market how you took the cart.'; }
+    else if (m.kind === 'peddler') { s.welcome -= 8; s.flags.noted = true; t = 'The peddler you paid in paper got here first. Nobody here wants your notes.'; }
+    else if (m.kind === 'goodwill') { const g = addBread(s, 2); s.spirit += 3; t = 'A farmer\'s son was waiting at the gate with ' + loads(g) + ' of meal, from the family whose cellar you left alone.'; }
+    settle(s, m, 'at ' + n.label);
+    laterOn(s, m, 'Day ' + s.day + ', ' + n.label + ': ' + t);
+    out.push(t);
+  }
+  return out;
+}
+// On the road: the day a shortcut comes due.
+function reckoning(s, m) {
+  const P = m.pid != null ? s.people[m.pid] : null, place = roadPlace(s);
+  const sc = { mark: m, title: '', text: '', opts: [] };
+  const fin = (how, t) => { settle(s, m, how); return t; };
+  if (m.kind === 'lie') {
+    const W = s.people[m.witness];
+    sc.title = 'Found out'; m.why = 'the lie at ' + m.town + ' was found out';
+    sc.text = 'A rider from ' + m.town + ' catches up with the train. ' + m.who + ' knows now that ' + m.truth + ', and will tell every market ahead.';
+    sc.opts = [
+      { tag: 'h', label: 'Send a coin back with the rider', fx: '−1 coin · welcome down a little', off: s.coin < 1 ? 'no coin' : '', later: 'You sent a coin back.', pick: s => { s.coin -= 1; s.welcome -= 4; return fin('paid back', 'The rider takes the coin. It will not stop the talk, but it slows it.'); } },
+      { tag: 'x', label: 'Shrug it off', fx: 'welcome down · prices up ahead' + (W && !W.gone ? ' · ' + W.first + ' cools' : ''), later: 'You shrugged it off.', pick: s => { s.welcome -= 12; s.flags.known = (s.flags.known || 0) + 1; const c = W && !W.gone ? tieWithYou(s, W, -1, place) : ''; return fin('shrugged off', 'The rider turns back toward ' + m.town + '.' + (c ? ' ' + W.first + ' was at the table when you said it. ' + c : '')); } }
+    ];
+  } else if (m.kind === 'blame') {
+    sc.title = 'The real thief'; m.why = 'the real thief was caught, and it was not ' + P.first;
+    sc.text = 'A soldier from the column was caught with his arms full of your bread. ' + P.first + ' never took a crumb.';
+    sc.opts = [
+      { tag: 'h', label: 'Say you were wrong, and give back the bread', fx: '−2 bread · spirit down now', later: 'You owned it in front of everyone.', pick: s => { s.spirit -= 4; s.bread -= Math.min(2, s.bread); return fin('owned up', 'You say it in front of everyone. ' + tieWithYou(s, P, 1, place)); } },
+      { tag: 'x', label: 'Say nothing', fx: P.first + ' and their friends cool toward you', later: 'You said nothing.', pick: s => { const out = [tieWithYou(s, P, -1, place)]; const C = closest(s, P); if (C) out.push(tieWithYou(s, C, -1, place)); s.spirit -= 2; return fin('kept quiet', 'Everyone knows anyway. ' + out.join(' ')); } }
+    ];
+  } else if (m.kind === 'short') {
+    sc.title = 'The count'; m.why = 'the general\'s clerk counted the wagons';
+    sc.text = 'The general\'s clerk is back, and counts your wagons himself. The numbers do not match what you told him.';
+    const fine = Math.min(2, s.coin);
+    sc.opts = [
+      { tag: 'h', label: 'Own up and pay the fine', fx: '−' + fine + ' coin' + (fine < 2 ? ' · −2 bread' : ''), later: 'You owned up and paid.', pick: s => { s.coin -= fine; if (fine < 2) s.bread -= Math.min(s.bread, 2); return fin('paid the fine', 'The clerk takes the fine and a long look at you.'); } },
+      { tag: 'x', label: 'Blame a drover who turned back', fx: 'spirit down · the train knows', later: 'You blamed someone who was not there.', pick: s => { s.spirit -= 8; const P2 = anyone(s); const c = P2 ? tieWithYou(s, P2, -1, place) : ''; return fin('blamed another', 'The clerk writes down a name. The train knows whose name it should have been. ' + c); } }
+    ];
+  } else if (m.kind === 'promise') {
+    sc.title = 'The promise'; m.why = P.first + ' asked for the promised pay';
+    sc.text = P.first + ' wants the pay you promised. Not at ' + s.map.nodes[s.map.nodes.length - 1].the + '. Now.';
+    sc.opts = [
+      { tag: 'h', label: 'Pay ' + P.first + ' now', fx: '−2 coin, a coin more for the wait', off: s.coin < 2 ? 'not enough coin' : '', later: 'You paid, with a coin for the wait.', pick: s => { s.coin -= 2; return fin('paid late', P.first + ' counts it twice and puts it away.'); } },
+      { tag: 'x', label: 'Not yet', fx: P.first + ' may leave', later: 'You said not yet.', pick: s => { if (s.ev() < 0.45) { const r = leave(s, P, 'an unpaid promise', place); return fin('left unpaid', P.first + ' took a mule and turned back' + r + '.'); } const c = tieWithYou(s, P, -1, place); return fin('still owed', P.first + ' walks on, and says nothing to you for a day. ' + c); } }
+    ];
+  } else if (m.kind === 'fever' && s.ev() < 0.4) {
+    sc.title = 'The fever breaks'; m.why = P.first + '\'s fever broke';
+    sc.text = P.first + '\'s fever broke in the night, with nobody sitting up. They are walking again.';
+    sc.opts = onward('it passed on its own', s => { s.flags.fever = Math.max(0, (s.flags.fever || 1) - 1); laterOn(s, m, 'Day ' + s.day + ', on the road: the fever broke on its own.'); const r = fin('passed', ''); m.never = true; m.lucky = true; return r; });
+  } else if (m.kind === 'fever') {
+    sc.title = 'The fever'; m.why = P.first + '\'s fever got worse';
+    sc.text = P.first + '\'s fever is worse in the cold. They cannot sit up in the wagon.';
+    sc.opts = [
+      { tag: 'h', label: 'Stop a day and nurse them', fx: '+1 day on this road · −2 bread', later: 'You stopped a day to nurse them.', pick: s => { s.dayShift += 1; s.bread -= Math.min(s.bread, 2); s.flags.fever = Math.max(0, (s.flags.fever || 1) - 1); const C = closest(s, P); const t = C ? warmPair(s, C, P, place, ['{A} sat with {B} until the fever broke']) : ''; return fin('nursed', 'The fever breaks on the second night. ' + t); } },
+      { tag: 'x', label: 'Leave them at a farm', fx: '−1 folk · their people cool toward you', later: 'You left them at a farm.', pick: s => { s.flags.fever = Math.max(0, (s.flags.fever || 1) - 1); const C = closest(s, P); const r = leave(s, P, 'the fever', place); const c = C && !C.gone ? tieWithYou(s, C, -1, place) : ''; return fin('left at a farm', 'You leave ' + P.first + ' with a farm family and march on' + r + '. ' + c); } }
+    ];
+  } else if (m.kind === 'deserter') {
+    sc.title = 'The provosts'; m.why = 'the provosts searched the train';
+    sc.text = 'Provosts ride down the train lifting every canvas. ' + P.first + ' is under one of them.';
+    sc.opts = [
+      { tag: 'h', label: 'Hand ' + P.first + ' over and pay the fine', fx: '−1 folk · −' + Math.min(2, s.coin) + ' coin', later: 'You handed them over and paid.', pick: s => { s.coin -= Math.min(2, s.coin); const C = closest(s, P); const r = leave(s, P, 'the provosts', place); const c = C && !C.gone ? tieWithYou(s, C, -1, place) : ''; return fin('handed over', 'The provosts take ' + P.first + ' and the fine' + r + '. ' + c); } },
+      { tag: 'x', label: 'Swear there is nobody', fx: 'they may believe you · or worse', later: 'You swore there was nobody.', pick: s => { s.lies.told++; if (s.ev() < 0.5) return fin('bluffed', 'The provost looks at you a long time, then rides on. ' + P.first + ' stays.'); s.lies.caught++; s.coin -= Math.min(3, s.coin); s.spirit -= 6; const r = leave(s, P, 'the provosts', place); return fin('caught', 'They find ' + P.first + ' under the flour sacks. A heavy fine, and they take ' + P.first + ' away' + r + '.'); } }
+    ];
+  } else if (m.kind === 'festers') {
+    const t = s.ties[m.ti];
+    sc.title = 'The quarrel again'; m.why = 'the quarrel broke out again';
+    sc.text = 'The quarrel between ' + pairOf(s, t) + ' broke out again, worse, in front of the whole train.';
+    sc.opts = [{ on: true, label: 'March on', fx: 'it was left to fester', pick: s => { s.spirit -= 3; const r = changeTie(s, m.ti, -1, place); laterOn(s, m, 'Day ' + s.day + ', on the road: the quarrel broke out again' + (r ? ', and ' + pairOf(s, t) + ' ' + (r.tail || 'fell further apart') : '') + '.'); return fin('broke out again', r ? cap(r.line) + '.' : ''); } }];
+  } else if (m.kind === 'cellar') {
+    sc.title = 'In the night'; m.why = 'the farmer\'s sons followed';
+    sc.text = 'The farmer\'s sons followed the train from the cellar you emptied. In the night they cut a wagon loose and drove it off.';
+    sc.opts = [{ on: true, label: 'March on', fx: '−1 wagon, bread and all', pick: s => { const r = loseWagons(s, 1); laterOn(s, m, 'Day ' + s.day + ', on the road: the farmer\'s sons cut a wagon loose' + (r.bread >= 1 ? ', with ' + loads(r.bread) + ' in it' : '') + '.'); return fin('a wagon taken', 'One wagon gone' + (r.bread >= 1 ? ', with ' + loads(r.bread) : '') + '.'); } }];
+  } else {   // goodwill
+    sc.title = 'A sack of meal'; m.why = 'the farmer sent meal';
+    sc.text = 'A boy runs up the road after the train with a sack of meal, from the family whose cellar you left alone.';
+    sc.opts = [{ on: true, label: 'March on', fx: '+2 bread', pick: s => { const g = addBread(s, 2); s.spirit += 3; laterOn(s, m, 'Day ' + s.day + ', on the road: the family sent ' + loads(g) + ' of meal after you.'); return fin('repaid', 'The boy will not take a coin for it.'); } }];
+  }
+  return sc;
+}
+
+// ---- the days on the road ----
+const roadPlace = s => 'on the road to ' + s.map.nodes[s.next].label;
+const folkNow = s => present(s).filter(p => !p.leader);
+function anyone(s, f) { const P = folkNow(s).filter(f || (() => true)); return P.length ? pick(s.fx, P) : null; }
+const tieBetween = (s, a, b) => s.ties.findIndex(t => live(t) && ((t.a === a && t.b === b) || (t.a === b && t.b === a)));
+// The one closest to p: a spouse, then kin, then the warmest friend.
+function closest(s, p) {
+  let best = null, bw = -9;
+  for (const t of s.ties) { if (!live(t) || (t.a !== p.pid && t.b !== p.pid)) continue; const o = s.people[t.a === p.pid ? t.b : t.a]; if (o.gone || o.leader) continue; const w = t.w + (t.married ? 3 : t.kind === 'kin' ? 1 : 0); if (w > bw) { bw = w; best = o; } }
+  return best;
+}
+// Warm or cool your own tie with p. Makes one if there is none.
+function tieWithYou(s, p, step, place) {
+  let ti = tieBetween(s, 0, p.pid);
+  if (ti < 0) {
+    if (step > 0) ti = addTie(s, 0, p.pid, 'friend', place, { k0: 'met', w: 0 });
+    else { ti = addTie(s, 0, p.pid, 'rival', place, { w: -1 }); s.ties[ti].hist.push('fell out with you' + atP(place)); news(s, 'You and ' + p.first + ' fell out.'); return 'You and ' + p.first + ' are cold now.'; }
+  }
+  const r = changeTie(s, ti, step, place);
+  return r ? (r.tail ? 'You and ' + p.first + ' ' + r.tail + '.' : cap(r.line) + '.') : '';
+}
+// Warm the tie between two people, or start one between strangers.
+function warmPair(s, A, B, place, tmpls, src) {
+  let ti = tieBetween(s, A.pid, B.pid);
+  if (ti < 0) ti = addTie(s, A.pid, B.pid, 'friend', place, { k0: 'met', w: 0 });
+  if (ti < 0) return '';
+  return tieScene(s, ti, 1, place, pick(s.fx, tmpls), src);
+}
+function twoFolk(s) { const P = folkNow(s); if (P.length < 2) return null; const A = pick(s.fx, P), B = pick(s.fx, P.filter(p => p !== A)); return [A, B]; }
+const ROAD_QUIET = ['The road is long and white, and nothing happens. That is a good day.', 'Crows over the column all day, and a thin sun.', 'A day of frozen ruts and nobody talking much.', 'The column moves like a slow grey river. The wagons follow.'];
+const mo = (label, fx, pick, extra) => Object.assign({ label, fx, pick }, extra || {});
+const onward = (fx, pick) => [{ on: true, label: 'March on', fx: fx || 'nothing to decide today', pick: pick || (() => '') }];
+// Each day brings one of these. ok: can it happen today. A plain day (pure) now and then.
+const EV = [
+  { id: 'wheel', ok: s => s.wagons > 3 && folkNow(s).length >= 2, make: s => {
+    const A = anyone(s), F = anyone(s, p => p !== A && /smith|wheelwright|farrier|carter/.test(p.role)) || anyone(s, p => p !== A);
+    return { title: 'A cracked wheel', text: 'A wheel cracked under ' + A.first + '\'s wagon on the frozen ruts.', opts: [
+      mo('Stop and mend it', '−2 bread while the column waits · ' + F.first + ' helps', s => { s.bread -= Math.min(2, s.bread); return 'The column waits. ' + warmPair(s, F, A, roadPlace(s), ['{A} and {B} mended the wheel by lantern light'], s.ledger.length - 1); }),
+      mo('Leave the wagon, share out its load', '−1 wagon · no time lost', s => { const r = loseWagons(s, 1, true); return 'You leave the wagon in the snow. Its bread rides on the others' + (r.bread >= 1 ? ', all but ' + loads(r.bread) : '') + '.'; })
+    ] }; } },
+  { id: 'fever', ok: s => folkNow(s).length >= 3 && !s.marks.some(m => m.kind === 'fever' && !m.done), make: s => {
+    const A = anyone(s);
+    return { title: 'Fever in the wagons', text: A.first + ' the ' + A.role + ' is burning with fever and can barely walk.', opts: [
+      mo('Give ' + A.first + ' a wagon bed and extra bread', '−2 bread · someone sits with them', s => { s.bread -= Math.min(2, s.bread); const C = closest(s, A) || anyone(s, p => p !== A); return A.first + ' rides in the warmest wagon. ' + (C ? warmPair(s, C, A, roadPlace(s), ['{A} sat with {B} all day', '{A} kept {B} wrapped and fed'], s.ledger.length - 1) : ''); }, { tag: 'h' }),
+      mo('Keep moving; ' + A.first + ' rides when they can', 'nothing spent · later?', s => { mark(s, 'fever', { pid: A.pid }); s.flags.fever = (s.flags.fever || 0) + 1; return A.first + ' walks at the back, coughing.'; }, { tag: 'x' })
+    ] }; } },
+  { id: 'pay', ok: s => folkNow(s).length >= 3, make: s => {
+    const A = anyone(s, p => p.role !== 'guide') || anyone(s);
+    return { title: 'Pay owed', text: A.first + ' the ' + A.role + ' has not been paid since ' + s.map.nodes[0].the + ', and says so in front of everyone.', opts: [
+      mo('Pay ' + A.first + ' from the chest', '−1 coin · ' + A.first + ' warms to you', s => { s.coin -= 1; return A.first + ' counts the coin and nods. ' + tieWithYou(s, A, 1, roadPlace(s)); }, { tag: 'h', off: s.coin < 1 ? 'no coin' : '' }),
+      mo('Promise pay at ' + s.map.nodes[s.map.nodes.length - 1].the, 'nothing now · later?', s => { mark(s, 'promise', { pid: A.pid, after: s.day + 2 }); return A.first + ' takes your word for it. For now.'; }, { tag: 'x' })
+    ] }; } },
+  { id: 'shortcut', w: 1.2, ok: s => s.legLeft >= 2, make: s => ({ title: 'A track through the wheat', text: 'A farm track cuts straight across someone\'s winter wheat. It would save a day. The farmers would not thank you.', opts: [
+      mo('Keep to the road', 'the day stays on the road', () => 'You keep to the road, and the long way round.', { tag: 'h' }),
+      mo('Cut through the fields', 'a day saved · later?', s => { s.dayShift -= 1; mark(s, 'fields'); return 'The wagons churn the wheat to mud. You save a day.'; }, { tag: 'x' })
+    ] }) },
+  { id: 'count', ok: s => s.day >= 3, make: s => ({ title: 'The general\'s clerk', text: 'A clerk from headquarters asks how much bread you carry. Report it short, and the army reserve will send you more.', opts: [
+      mo('Report it true', 'nothing gained', () => 'The clerk writes it down and rides on.', { tag: 'h' }),
+      mo('Report it short', '+5 bread · later?', s => { const g = addBread(s, 5); mark(s, 'short'); return 'The reserve sends ' + loads(g) + ' down the road by evening.'; }, { tag: 'x' })
+    ] }) },
+  { id: 'thief', ok: s => folkNow(s).length >= 4, make: s => {
+    const X = anyone(s, p => p.joined) || anyone(s);
+    return { title: 'Bread missing', text: 'Bread has gone from the wagons three nights running. The train whispers about ' + X.first + (X.joined ? ', who joined' + atP(X.joined) : '') + '.', opts: [
+      mo('Search every pack, yours too', '−2 bread · spirit down · ' + X.first + ' warms to you, others bristle', s => { s.bread -= Math.min(2, s.bread); s.spirit -= 4; const w = tieWithYou(s, X, 1, roadPlace(s)); const c = coolOne(s, roadPlace(s), COOL_SEARCH, true); return 'Nothing in any pack. It was a soldier from the column, slipping in at night. ' + w + (c ? ' ' + c : ''); }, { tag: 'h' }),
+      mo('Blame ' + X.first + ' and dock their bread', '+2 bread · the thefts stop · later?', s => { addBread(s, 2); mark(s, 'blame', { name: X.first, pid: X.pid }); return 'You take ' + X.first + '\'s share for a week. Nobody steals after that, or nobody is caught.'; }, { tag: 'x' }),
+      mo('Post a guard and say nothing', '−1 bread · spirit down a little', s => { s.bread -= Math.min(1, s.bread); s.spirit -= 2; return 'The guard sees nothing. Some bread still goes.'; })
+    ] }; } },
+  { id: 'deserter', ok: s => s.day >= 2 && folkNow(s).length >= 1 && s.joins.length < 6, make: s => {
+    const Z = makeName(s), F = anyone(s);
+    return { title: 'A deserter', text: 'A soldier called ' + Z + ' slips out of the column at dusk and begs ' + (F ? F.first : 'your drivers') + ' to hide them in the wagons. The provosts are counting heads.', opts: [
+      mo('Hide ' + Z + ' under the canvas', '+1 folk, a strong back · later?', s => { const p = addPerson(s, { first: Z, role: 'deserter', joined: roadPlace(s) }); s.joins.push({ pid: p.pid, at: roadPlace(s), day: s.day, kind: 'road' }); mark(s, 'deserter', { pid: p.pid, name: Z }); const t = F && !F.gone ? warmPair(s, F, p, roadPlace(s), ['{A} hid {B} under the canvas', '{A} brought {B} bread in the dark'], s.ledger.length - 1) : ''; return Z + ' lies flat under the canvas all night. ' + t; }, { tag: 'x' }),
+      mo('Hand ' + Z + ' to the provosts', 'the law kept · spirit down · ' + (F ? F.first + ' cools' : 'the train is quiet'), s => { s.spirit -= 4; const c = F && !F.gone ? tieWithYou(s, F, -1, roadPlace(s)) : ''; return 'The provosts take ' + Z + ' away up the column. Nobody in the train sings that night. ' + c; }, { tag: 'h' }),
+      mo('Give ' + Z + ' bread and point them home', '−1 bread', s => { s.bread -= Math.min(1, s.bread); return Z + ' takes the bread and walks back the way the army came.'; })
+    ] }; } },
+  { id: 'stranger', ok: s => folkNow(s).length >= 1 && s.joins.length < 6, make: s => {
+    const Z = makeName(s), role = pick(s.fx, ['carter', 'drover', 'laundress', 'smith', 'cook', 'wagoner']), cart = s.fx() < 0.6;
+    return { title: 'A stranger on the road', text: Z + ' the ' + role + ', walking alone ' + (cart ? 'beside a handcart' : 'with a sack of meal') + ', asks to walk with the train.', opts: [
+      mo('Take ' + Z + ' on', '+1 folk' + (cart ? ' · +1 wagon' : '') + ' · −2 bread, one more mouth', s => { const p = addPerson(s, { first: Z, role, joined: roadPlace(s) }); s.joins.push({ pid: p.pid, at: roadPlace(s), day: s.day, kind: 'road' }); if (cart) s.wagons += 1; s.bread -= Math.min(2, s.bread); const F = anyone(s, q => q !== p); return Z + ' falls in with the wagons. ' + (F ? warmPair(s, F, p, roadPlace(s), ['{A} shared a fire with {B} that night', '{A} showed {B} how the train runs'], s.ledger.length - 1) : ''); }, { tag: 'h' }),
+      mo(cart ? 'Take the cart, leave the ' + role : 'Take the meal, leave the ' + role, (cart ? '+1 wagon · +2 bread' : '+3 bread') + ' · later?', s => { if (cart) { s.wagons += 1; addBread(s, 2); } else addBread(s, 3); s.welcome -= 4; mark(s, 'cart', { name: Z }); return 'Soldiers take the ' + (cart ? 'cart' : 'sack') + '. ' + Z + ' stands in the road and shouts after you.'; }, { tag: 'x' }),
+      mo('Pass them by', 'nothing', () => 'You leave ' + Z + ' standing in the road.')
+    ] }; } },
+  { id: 'cellar', ok: s => s.day >= 2, make: s => ({ title: 'A hidden cellar', text: 'Foragers found a cellar of potatoes under a farmhouse, and a family hiding in the loft above it.', opts: [
+      mo('Take the potatoes', '+5 bread · welcome down · later?', s => { const g = addBread(s, 5); s.welcome -= 6; mark(s, 'cellar'); return 'The foragers carry out ' + loads(g) + '. The family watches from the loft.'; }, { tag: 'x' }),
+      mo('Leave them, and leave a coin', '−1 coin · welcome up', s => { s.coin -= 1; s.welcome += 5; mark(s, 'goodwill'); return 'You leave a coin on the cellar step.'; }, { tag: 'h', off: s.coin < 1 ? 'no coin' : '' }),
+      mo('Leave them be', 'nothing taken', s => { s.welcome += 2; return 'The foragers come back empty-handed.'; })
+    ] }) },
+  { id: 'close', w: 1.6, ok: s => !!closeTie(s), make: s => {
+    const ti = closeTie(s), t = s.ties[ti], A = s.people[t.a], B = s.people[t.b];
+    return { title: 'Two at the back', text: A.first + ' and ' + B.first + ' have walked together at the back of the train for days, and talk until the fires go out.', opts: [
+      mo('Let them be', 'their tie warms', s => tieScene(s, ti, 1, roadPlace(s), pick(s.fx, ['{A} and {B} walked the whole day side by side', '{A} gave {B} the warm side of the fire', '{A} and {B} talked until the fire went out']), s.ledger.length - 1), { tag: 'h' }),
+      mo('Put ' + A.first + ' on the foragers', '+3 bread · they see less of each other', s => { const g = addBread(s, 3); return A.first + ' rides out with the foragers and ' + (g > 0 ? 'brings back ' + loads(g) : 'finds more than the full wagons can carry') + '. ' + B.first + ' walks alone.'; }, { tag: 'x' })
+    ] }; } },
+  { id: 'quarrel', w: 1.3, ok: s => !!coldTie(s), make: s => {
+    const ti = coldTie(s), t = s.ties[ti], A = s.people[t.a], B = s.people[t.b];
+    const what = t.kind === 'debt' ? 'the old debt' : t.kind === 'rival' ? 'the warm side of the fire' : 'a stolen blanket';
+    return { title: 'A quarrel', text: A.first + ' and ' + B.first + ' came to blows over ' + what + '.', opts: [
+      mo('Hear them both out tonight', 'a long night · −1 bread · spirit −2 · they may settle', s => { s.spirit -= 2; s.bread -= Math.min(1, s.bread); if (s.fx() < 0.4) { const t = s.ties[ti], A = s.people[t.a], B = s.people[t.b]; return A.first + ' and ' + B.first + ' talked half the night by your fire, and walked off still not speaking.'; } return tieScene(s, ti, 1, roadPlace(s), '{A} and {B} talked it through by your fire', s.ledger.length - 1); }, { tag: 'h' }),
+      mo('Take ' + A.first + '\'s side', A.first + ' warms to you · ' + B.first + ' does not', s => { const a = tieWithYou(s, A, 1, roadPlace(s)), r = changeTie(s, ti, -1, roadPlace(s)); return a + (r ? ' ' + cap(r.line) + '.' : ''); }),
+      mo('Split them up and march', 'no time lost · later?', s => { mark(s, 'festers', { ti }); return 'You put a wagon between them and march.'; }, { tag: 'x' })
+    ] }; } },
+  { id: 'frost', ok: s => s.day >= 4 && s.wagons >= 3 && (s.sky[s.day] || 'snow') !== 'clear', make: s => ({ title: 'Frostbite at the rear', text: 'Men at the rear of the column are losing toes to the cold.', opts: [
+      mo('Burn a wagon for fires', '−1 wagon · fewer lost today · ties warm', s => { loseWagons(s, 1, true); s.dayLoss = 0.4; return 'The wagon burns all night. ' + warmSome(s, 1, roadPlace(s), WARM_FIRE, s.ledger.length - 1); }),
+      { on: true, label: 'Keep marching', fx: 'the cold takes its share', pick: () => '' }
+    ] }) },
+  { id: 'peddler', ok: s => true, make: s => ({ title: 'A peddler with a sledge', text: 'A peddler with a sledge of salt pork offers three loads for 2 coin.', opts: [
+      mo('Buy the pork', '+3 bread · −2 coin', s => { s.coin -= 2; const g = addBread(s, 3); s.welcome += 3; return 'You buy ' + loads(g) + ' of salt pork.'; }, { tag: 'h', off: s.coin < 2 ? 'not enough coin' : '' }),
+      mo('Take it, and leave him a paper note', '+3 bread · later?', s => { const g = addBread(s, 3); s.welcome -= 4; mark(s, 'peddler'); return 'Soldiers unload ' + loads(g) + '. The peddler reads your note and spits.'; }, { tag: 'x' }),
+      mo('Wave him on', 'nothing', () => 'The peddler drags his sledge on toward the next market.')
+    ] }) },
+  { id: 'storm', w: 3, ok: s => s.sky[s.day] === 'storm', make: s => ({ title: 'Storm coming', text: 'The sky to the north has gone black. A storm will be on the road within the hour.', opts: [
+      mo('Make camp and wait it out', '+1 day · fewer lost · folk huddle together', s => { s.dayShift += 1; s.dayLoss = 0.35; return 'You circle the wagons and wait. ' + warmSome(s, 1, roadPlace(s), WARM_STORM, s.ledger.length - 1); }),
+      mo('Push through it', 'no day lost · more fall out', s => { s.dayLoss = 1.6; s.spirit -= 3; return 'You push on into the storm.'; })
+    ] }) },
+  // plain days: something happens to the folk, and you march on
+  { id: 'rescue', pure: true, rep: 2, ok: s => (s.sky[s.day] || 'snow') !== 'clear' && folkNow(s).length >= 2, make: s => { const [A, B] = twoFolk(s); return { title: 'In the ditch', text: warmPair(s, B, A, roadPlace(s), ['{B}\'s wagon slid into a ditch, and {A} hauled it out', '{A} pulled {B} out of a snowdrift']), opts: onward() }; } },
+  { id: 'song', pure: true, rep: 2, ok: s => s.spirit >= 50 && folkNow(s).length >= 2, make: s => ({ title: 'A good day', text: 'The sun comes out over the snow. ' + warmSome(s, 1, roadPlace(s), WARM_ROAD), opts: onward() }) },
+  { id: 'ask', pure: true, ok: s => s.asks.length < 2 && folkNow(s).length >= 2, make: s => { const ok = s.ties.map((t, i) => i).filter(i => { const t = s.ties[i]; return live(t) && !s.people[t.a].leader && !s.people[t.a].gone && !s.people[t.b].gone && !s.asks.some(a => a.tie === i || a.asker === t.a); }); if (!ok.length) return null; const ti = pick(s.fx, ok), t = s.ties[ti]; const a = maybeAsk(s, t.a, ti, true); return a ? { title: 'An ask', text: a, opts: onward('you can choose the road at the next stop') } : null; } },
+  { id: 'quiet', pure: true, rep: 9, w: 0.5, ok: () => true, make: s => ({ title: 'On the road', text: pick(s.fx, ROAD_QUIET), opts: onward() }) }
+];
+function closeTie(s) { const ok = s.ties.map((t, i) => i).filter(i => { const t = s.ties[i], A = s.people[t.a], B = s.people[t.b]; return live(t) && !A.leader && !A.gone && !B.gone && t.kind !== 'kin' && !t.married && t.w >= 0 && t.w < 2 && A.spouse == null && B.spouse == null; }); return ok.length ? pick(s.fx, ok) : null; }
+function coldTie(s) { const ok = s.ties.map((t, i) => i).filter(i => { const t = s.ties[i]; return live(t) && !s.people[t.a].leader && !s.people[t.a].gone && !s.people[t.b].gone && t.w <= 0 && t.w > -2; }); return ok.length ? pick(s.fx, ok) : null; }
+function dayEvent(s) {
+  const m = dueMark(s);
+  let sc = m ? reckoning(s, m) : null;
+  for (let k = 0; !sc && k < 6; k++) {
+    const cands = EV.filter(e => (s.evUsed[e.id] || 0) < (e.rep || 1) && e.ok(s));
+    const choice = cands.filter(e => !e.pure), plain = cands.filter(e => e.pure);
+    const pool = !choice.length || (plain.length && s.ev() < 0.22) ? plain : choice;
+    if (!pool.length) break;
+    const e = wpick(s.ev, pool, pool.map(x => x.w || 1));
+    s.evUsed[e.id] = (s.evUsed[e.id] || 0) + 1;
+    sc = e.make(s); if (sc) sc.id = e.id;
+  }
+  if (!sc) sc = { id: 'quiet', title: 'On the road', text: pick(s.fx, ROAD_QUIET), opts: onward() };
+  if (m) sc.id = 'due-' + m.kind;
+  sc.place = roadPlace(s); sc.text = sc.text.replace(/\s+/g, ' ').trim();
+  return sc;
+}
+
+// ---- the bargain at the gate ----
+// From Terms: the trader has limits you can't see and opens leaning their way. You hold two facts: one that helps you
+// if they know it, one that hurts. You can show the good one (or bluff it), and they will ask about the bad one.
+const MANNERS = {
+  fair: { line: 'I will match you, word for word.', bluff: 0.6, lie: 0.7 },
+  talker: { line: 'Forgive me. I talk too much.', bluff: 0.85, lie: 0.85 },
+  close: { line: 'I keep my own counsel.', bluff: 0.3, lie: 0.5 }
+};
+const TRADER = { town: ['baker', 'miller', 'granary-keeper'], village: ['headman', 'miller', 'farmer'] };
+const UPS = {
+  coin: { t: 'We pay in good coin, not paper', truth: s => s.coin >= 3, found: 'your chest could not have paid in coin' },
+  ahead: { t: 'Another market ahead will sell to us', truth: s => breadAhead(s), found: 'there was no other market on your road' },
+  full: { t: 'We carry a week of bread already', truth: s => s.bread >= need(s) * 6, found: 'your wagons were nearly empty' }
+};
+const DOWNS = {
+  hungry: { t: 'The train is down to its last loaves', truth: s => s.bread < need(s) * 2.5, q: 'Tell me straight, quartermaster. Is your train hungry?', lie: 'Say the train is well fed', yes: 'Yes. We are down to our last loaves.', no: 'No. We have bread enough.', found: 'your train was starving all along' },
+  fever: { t: 'There is fever in the wagons', truth: s => (s.flags.fever || 0) > 0, q: 'Is there sickness in your wagons? I have children.', lie: 'Say there is no sickness', yes: 'There is fever. One of ours.', no: 'No sickness. None.', found: 'there was fever in your wagons' },
+  notes: { t: 'We paid the last market in paper', truth: s => !!s.flags.anyTaken || !!s.flags.noted, q: 'Did you pay the last market in coin, or in paper?', lie: 'Say you paid in coin', yes: 'In paper. I won\'t pretend.', no: 'In coin, every time.', found: 'you paid the last market in paper' },
+  poor: { t: 'The pay chest is nearly empty', truth: s => s.coin <= 2, q: 'Can you even pay? Let me see the chest.', lie: 'Say the chest is full', yes: 'It is nearly empty.', no: 'The chest is full enough.', found: 'your pay chest was nearly empty' }
+};
+const lc = t => t.charAt(0).toLowerCase() + t.slice(1);
+const yours = t => lc(t).replace(/\bwe\b/g, 'you').replace(/\bus\b/g, 'you').replace(/\bour\b/g, 'your');
+function breadAhead(s) { const here = node(s), R = reach(s, s.at); return s.map.nodes.some(n => R[n.id] && n.col > here.col && n.col <= here.col + 2 && /village|town|abbey|valley/.test(n.kind)); }
+const floorOf = b => Math.max(1, Math.round(b.loads * b.rate) + (b.shelter ? 1 : 0) + b.adj);
+function makeBargain(s) {
+  const n = node(s), town = n.kind === 'town';
+  const hid = s.flags.anyTaken && s.welcome < 45;
+  const stock = (town ? 11 : 9) + Math.floor(s.fx() * 4) - (hid ? 4 : 0);            // hidden: the most they will sell
+  const rate = town ? 0.28 + s.fx() * 0.1 : 0.24 + s.fx() * 0.08;                   // hidden: coin per load
+  const adj = (s.welcome < 30 ? 2 : s.welcome < 45 ? 1 : 0) + (town && s.flags.anyTaken ? 2 : 0) + (s.flags.known || 0) + (s.flags.noted ? 1 : 0) - (s.flags.anyPaid && !s.flags.anyTaken ? 1 : 0);
+  const b = { town, place: n.label, the: n.the, node: n.id, man: pick(s.fx, ['fair', 'talker', 'close']), who: makeName(s), role: pick(s.fx, TRADER[town ? 'town' : 'village']),
+    stock, rate, adj, loads: Math.min(stock, town ? 10 : 8), shelter: false, patience: town ? 3 : 2, pat0: town ? 3 : 2, refused: 0, asked: false, asking: null, upUsed: false, moreUsed: false, last: false, moves: [], marks: [], done: false };
+  b.up = pick(s.fx, Object.keys(UPS)); b.upTrue = UPS[b.up].truth(s);
+  const downs = Object.keys(DOWNS), trueD = downs.filter(k => DOWNS[k].truth(s));
+  b.down = trueD.length && s.fx() < 0.85 ? pick(s.fx, trueD) : pick(s.fx, downs); b.downTrue = DOWNS[b.down].truth(s);
+  b.price = floorOf(b) + (town ? 2 : 1) + (s.fx() < 0.4 ? 1 : 0); b.open = b.price;   // their opening leans their way
+  b.say = '"' + MANNERS[b.man].line + ' ' + cap(loads(b.loads)) + ' for ' + b.price + ' coin."';
+  return b;
+}
+function dealScene(s) {
+  const b = s.bargain, D = DOWNS[b.down], U = UPS[b.up];
+  const title = b.place + ', ' + (b.town ? 'a market town' : 'a grain village');
+  const sc = { id: 'deal', deal: true, place: b.place, title, text: b.who + ' the ' + b.role + ': ' + b.say, opts: [] };
+  if (b.asking) {
+    sc.text = b.who + ' leans across the table: "' + D.q + '"';
+    sc.opts.push({ mv: 'truth', tag: 'h', label: 'Tell the truth: "' + (b.downTrue ? D.yes : D.no) + '"', fx: b.downTrue ? 'price up a coin · they will remember you were straight' : 'costs nothing' });
+    if (b.downTrue) sc.opts.push({ mv: 'lie', tag: 'x', label: D.lie, fx: 'price holds · they may see through it · later?' });
+    sc.opts.push({ mv: 'dodge', label: 'Change the subject', fx: 'patience −1' });
+    return sc;
+  }
+  const forceN = Math.min(b.stock, s.welcome < 30 ? Math.ceil(b.stock / 2) : b.stock);
+  sc.opts.push({ mv: 'take', tag: 'h', label: 'Shake on it', fx: '+' + b.loads + ' bread · −' + b.price + ' coin' + (b.shelter ? ' · a night in the barns' : ''), off: s.coin < b.price ? 'not enough coin' : '' });
+  if (!b.last) {
+    sc.opts.push({ mv: 'less', label: 'Ask one coin less', fx: 'they may agree, or lose patience', off: b.price <= 1 ? 'as low as it goes' : '' });
+    if (!b.moreUsed) sc.opts.push(b.town ? { mv: 'more', label: 'Ask for a night in their barns', fx: 'rest · ties warm · a day later' } : { mv: 'more', label: 'Ask for 3 more loads', fx: 'if they have them' });
+    if (!b.upUsed) sc.opts.push(b.upTrue ? { mv: 'show', tag: 'h', label: 'Tell them: ' + lc(U.t), fx: 'true · their lowest price drops' } : { mv: 'bluff', tag: 'x', label: 'Bluff: ' + lc(U.t), fx: 'not true · it may work · later?' });
+  }
+  sc.opts.push({ mv: 'force', tag: 'x', label: b.town ? 'Take the granary by force' : 'Requisition the barn', fx: '+' + forceN + ' bread, no coin · welcome down hard · later?' });
+  sc.opts.push({ mv: 'walk', label: 'Walk away', fx: 'nothing bought' });
+  return sc;
+}
+// One move at the table. Returns { closed, text, entry } or null.
+function dealMove(s, mv) {
+  const b = s.bargain; if (!b || b.done) return null;
+  const M = MANNERS[b.man], fl = () => floorOf(b), D = DOWNS[b.down], U = UPS[b.up];
+  const q = t => '"' + t + '"';
+  let closed = false;
+  if (mv === 'less') {
+    if (b.price - 1 >= fl()) { b.price--; b.say = q(pick(s.fx, ['Fine. ' + b.price + '.', b.price + ', then. You drive a hard bargain.', 'For you, ' + b.price + '.'])); b.moves.push('talked the price down to ' + b.price); }
+    else {
+      b.refused++; b.patience--;
+      b.say = b.man === 'close' ? q('No.') : (b.man === 'talker' || b.refused >= 2) ? q(fl() + ' is as low as I go' + (b.man === 'talker' ? ', and I should not have told you that.' : '.')) : q('Lower than that and my children eat paper.');
+    }
+  } else if (mv === 'more') {
+    b.moreUsed = true;
+    if (b.town) { b.shelter = true; if (b.price < fl()) { b.price = fl(); b.say = q('The barns are another coin. ' + b.price + ' in all.'); } else b.say = q('The barns too? Done, at ' + b.price + '.'); }
+    else if (b.stock >= b.loads + 3) { b.loads += 3; if (b.price < fl()) { b.price = fl(); b.say = q('Three more? Then ' + b.price + ' coin.'); } else b.say = q('Three more, same price. Don\'t tell my wife.'); }
+    else b.say = q('That is all we have. ' + cap(loads(b.loads)) + '.');
+  } else if (mv === 'show') {
+    b.upUsed = true; b.upKnown = true; b.adj -= (b.up === 'coin' && s.flags.anyTaken) ? 2 : 1;
+    if (b.price > fl()) b.price--;
+    b.say = q((b.man === 'close' ? 'Hm.' : b.man === 'talker' ? 'Is that so! Well.' : 'Then we can talk.') + ' ' + b.price + ' coin.');
+    b.moves.push('told them that ' + yours(U.t));
+  } else if (mv === 'bluff') {
+    b.upUsed = true; s.lies.told++;
+    if (s.fx() < M.bluff) { b.adj -= 1; if (b.price > fl()) b.price--; b.marks.push({ fact: U.t, truth: U.found }); b.upKnown = true; b.say = q('Is that so. ' + b.price + ' coin, then.'); b.moves.push('bluffed that ' + yours(U.t) + ', and they believed it'); }
+    else { b.patience--; b.adj += 1; s.welcome -= 4; s.lies.caught++; b.say = q('You must think I was born this morning.'); b.moves.push('bluffed that ' + yours(U.t) + ', and they saw through it'); }
+  } else if (mv === 'truth') {
+    b.asking = null; b.asked = true; b.downKnown = true;
+    if (b.downTrue) { b.adj += 1; b.price += 1; s.welcome += 4; s.truths++; b.say = q('Then you need me more than I need you. ' + b.price + ' coin.'); b.moves.push('told the truth when they asked, and paid a coin more for it'); }
+    else { b.say = q('Good. Good.'); b.moves.push('answered their question straight'); }
+  } else if (mv === 'lie') {
+    b.asking = null; b.asked = true; s.lies.told++;
+    if (s.fx() < M.lie) { b.marks.push({ fact: D.t, truth: D.found }); b.say = q('Good. Then ' + b.price + ' stands.'); b.moves.push('lied when they asked: ' + lc(D.lie.replace(/^Say /, 'said '))); }
+    else { b.adj += 2; b.price += 1; b.patience--; s.welcome -= 6; s.lies.caught++; b.downKnown = true; b.say = q('I can see your wagons from here, quartermaster. ' + b.price + ' coin.'); b.moves.push('lied when they asked, and were caught'); }
+  } else if (mv === 'dodge') {
+    b.asking = null; b.asked = true; b.patience--; b.say = q('As you like. ' + b.price + ' coin.');
+  } else if (mv === 'take' || mv === 'force' || mv === 'walk') closed = true;
+  else return null;
+  if (!closed) {
+    b.price = Math.max(1, b.price);
+    if (!b.asked && !b.asking && b.patience > 0 && (mv === 'less' || mv === 'more' || mv === 'show' || mv === 'bluff')) b.asking = b.down;   // they ask once, after your first move
+    if (b.patience <= 0 && !b.last) { b.last = true; b.asking = null; b.asked = true; b.say = b.say.replace(/"$/, ' That is my last word."'); }
+    return { closed: false, text: b.say };
+  }
+  // the bargain closes: one ledger line for the whole table
+  const n = node(s), idx = s.ledger.length, who = b.who + ' the ' + b.role;
+  const entry = { day: s.day, place: b.place, choice: '', now: '', later: [], id: 'deal', tag: null };
+  s.ledger.push(entry);
+  let now;
+  if (mv === 'take') {
+    s.coin -= b.price; const t = addBread(s, b.loads); s.welcome += 8; s.flags.anyPaid = true; s.flags.paid = (s.flags.paid || 0) + 1; s.towns[n.id] = 'paid'; s.src.lastPaid = idx;
+    entry.choice = 'Bought ' + loads(b.loads) + ' for ' + b.price + ' coin' + (b.shelter ? ', and a night in the barns' : '');
+    now = who + ' filled ' + loads(t) + (t > 0 && t < b.loads ? ' (all you had room for)' : '') + '. They opened at ' + b.open + ' coin.';
+    if (b.shelter) {
+      s.day += 1; const ate = Math.min(s.bread, need(s)); s.bread -= ate; s.flags.rest = true; s.spirit += 15;
+      const back = Math.round(s.lostTotal * 0.1); s.men += back; s.lostTotal -= back;
+      const wed = wedding(s, b.the);
+      now += ' A night of roofs and soup; ' + fmtN(back) + ' stragglers walked back in. ' + warmSome(s, 2, b.place, WARM_REST, idx) + (wed ? ' ' + wed : '');
+    }
+    entry.tag = b.marks.length ? 'x' : 'h';
+  } else if (mv === 'force') {
+    const t = addBread(s, Math.min(b.stock, s.welcome < 30 ? Math.ceil(b.stock / 2) : b.stock));
+    s.welcome -= 20; s.flags.anyTaken = true; s.flags.taken = (s.flags.taken || 0) + 1; s.towns[n.id] = 'taken'; s.src.lastTaken = idx;
+    entry.choice = b.town ? 'Took the granary by force' : 'Requisitioned the barn';
+    now = 'Soldiers emptied ' + (b.town ? 'the granary' : 'the barn') + ' into ' + loads(t) + ', and you left paper notes for ' + b.who + '. ' + coolOne(s, b.place, COOL_TAKE, true);
+    entry.tag = 'x';
+  } else {
+    s.welcome += 2;
+    entry.choice = 'Walked away from ' + who;
+    now = 'You thank ' + b.who + ' and march on what you carry.';
+    entry.tag = b.marks.length ? 'x' : null;
+  }
+  if (b.moves.length) now += ' At the table you ' + b.moves.join('; then you ') + '.';
+  entry.now = now.replace(/\s+/g, ' ').trim();
+  if (entry.tag) s.tags[entry.tag]++;
+  if (b.marks.length) {
+    const W = anyone(s);
+    for (const m of b.marks) mark(s, 'lie', { src: idx, town: b.place, who, fact: m.fact, truth: m.truth, witness: W ? W.pid : null });
+  }
+  s.deals.push({ place: b.place, open: b.open, price: b.price, loads: b.loads, how: mv, lies: b.marks.length, shelter: b.shelter });
+  s.src.deal = idx; b.done = true;
+  return { closed: true, text: entry.now, entry };
+}
+
+// ---- the end: the quarter they build, and the ledger ----
+function foundQuarter(s) {
+  if (s.quarter) return s.quarter;
+  const end = node(s).the, P = present(s), L = s.ties.filter(t => live(t) && !s.people[t.a].gone && !s.people[t.b].gone);
+  const warm = L.filter(t => t.w >= 1), cold = L.filter(t => t.w <= -1);
+  const warmest = warm.slice().sort((x, y) => y.w - x.w)[0], coldest = cold.slice().sort((x, y) => x.w - y.w)[0];
+  const cands = [];
+  if (s.weddings.length) { const w = s.weddings[0]; cands.push([4, 'Wedding Row', 'It is named for the wedding of ' + s.people[w.a].first + ' and ' + s.people[w.b].first + ' at ' + w.at + '.']); }
+  const truce = L.find(t => t.kind === 'rival' && t.w >= 1 && t.peaceAt);
+  if (truce) cands.push([3, 'Truce Yard', 'It is named for the peace ' + pairOf(s, truce) + ' made at ' + truce.peaceAt + '.']);
+  const feud = L.find(t => t.w <= -2);
+  if (feud) cands.push([2, 'Spite Lane', 'It is named, people say, for the quarrel between ' + pairOf(s, feud) + ', which is older than the walls.']);
+  if (L.filter(t => (t.kind === 'kin' || t.married) && t.w >= 1).length >= 3) cands.push([2, 'Cousins\' Yard', 'It is named for how many of its people turned out to be kin.']);
+  const joinedHere = {}; for (const j of s.joins) if (!s.people[j.pid].gone && (j.kind === 'town' || j.kind === 'village')) joinedHere[j.at] = (joinedHere[j.at] || 0) + 1;
+  const topJ = Object.keys(joinedHere).sort((a, b) => joinedHere[b] - joinedHere[a])[0];
+  if (topJ && joinedHere[topJ] >= 2) cands.push([2, 'Little ' + topJ, 'It is named for ' + topJ + ', where ' + joinedHere[topJ] + ' of its people joined the train.']);
+  cands.push([1, 'Wagon Row', 'It is named for the wagons, which were all its people had for walls the first week.']);
+  let tw = cands.reduce((t, c) => t + c[0], 0), x = s.fx() * tw, ch = cands[0];
+  for (const c of cands) { x -= c[0]; if (x < 0) { ch = c; break; } }
+  const name = ch[1], D = [];
+  const folk = P.length - 1;
+  D.push(name + ' is the quarter your train built for the winter under the old walls of ' + end + ': ' + folk + ' folk of the train, and you.');
+  D.push(ch[2]);
+  if (L.length >= 2) {
+    if (!cold.length && warm.length >= 2) D.push('It has a saying, "the same road," for anyone you can count on. It began with ' + pairOf(s, warmest) + '.');
+    else if (cold.length && warm.length >= cold.length) D.push('It is a close quarter with one old quarrel, between ' + pairOf(s, coldest) + ', and everyone knows which side of the well to stand on.');
+    else if (cold.length > warm.length) D.push('It has two wells and two bakeries, because ' + pairOf(s, coldest) + ' would not share.');
+    else D.push('Its people are polite with one another, and a little careful, the way people are who still owe each other things.');
+  }
+  if (s.weddings.length && (name !== 'Wedding Row' || s.weddings.length > 1)) { const w = s.weddings[s.weddings.length - 1]; D.push('Its first spring feast was for ' + s.people[w.a].first + ' and ' + s.people[w.b].first + ', married at ' + w.at + (w.k0 === 'met' ? ', who had been strangers until they met' + atP(w.met) : '') + '.'); }
+  if (s.kept.length) { const k = s.kept[0], t = s.ties[k.ti]; D.push('Its people still tell how ' + pairOf(s, t) + ' got to ' + k.the + ', because you took that road.'); }
+  if (s.missed.length) { const k = s.missed[0]; D.push('Some there still say the quartermaster should have gone by ' + k.the + ', for the sake of ' + s.people[k.asker].first + '.'); }
+  const inh = s.ties.find(t => t.inh && !/^cousins/.test(t.inh));
+  if (inh) D.push(inh.married ? 'The old ' + (inh.k0 === 'debt' ? 'debt' : 'feud') + ' from ' + s.from.name + ' ended at a wedding.' : inh.w >= 1 ? 'The old ' + (inh.k0 === 'debt' ? 'debt' : 'quarrel') + ' from ' + s.from.name + ' was settled on this road.' : 'The old ' + (inh.k0 === 'debt' ? 'debt' : 'quarrel') + ' from ' + s.from.name + ' came all the way here with them.');
+  const desc = D.slice(0, 6);
+  const idx = {}; s.people.forEach((p, i) => { if (!p.gone) idx[p.pid] = Object.keys(idx).length; });
+  const folkRec = s.people.filter(p => !p.gone).map(p => ({ first: p.first, role: p.role, leader: !!p.leader }));
+  const tieRec = L.map(t => ({ a: idx[t.a], b: idx[t.b], kind: t.kind, w: t.w, married: !!t.married, dir: t.dir }));
+  s.quarter = { v: 4, name, old: end, desc, seed: s.seed, winter: s.from ? (s.from.winter || 1) + 1 : 1, folk: folkRec, ties: tieRec, day: s.day,
+    weddings: s.weddings.map(w => s.people[w.a].first + ' and ' + s.people[w.b].first), when: Date.now() };
+  return s.quarter;
+}
+function verdict(s) {
+  const f = s.flags;
+  const paid = (f.depotBread ? 1 : 0) + (f.paid || 0) + (f.monastery && !f.abbotFree ? 1 : 0);
+  const taken = f.taken || 0;
+  const push = [f.nightMarch, f.ice, f.dawn, f.vanguard, f.keptRoad].filter(Boolean).length;
+  const patience = [f.deadwood, f.bridge, f.lighten, f.rest, f.together].filter(Boolean).length;
+  const care = [f.burned, f.monastery, f.tookIn, f.gave, s.rationDays.extra >= 2].filter(Boolean).length;
+  const joined = s.joins.filter(j => !s.people[j.pid].gone).length;
+  let title;
+  if (taken >= 2) title = 'The Hard Requisition';
+  else if (s.lies.told >= 2) title = 'The Easy Lie';
+  else if (s.weddings.length >= 2) title = 'The Wedding Train';
+  else if (s.tags.h >= 7 && s.tags.x <= 1) title = 'The Straight Road';
+  else if (joined >= 4) title = 'The Open Gate';
+  else if (push >= 3) title = 'The Forced March';
+  else if (patience >= 3) title = 'The Long Patience';
+  else if (paid >= 2) title = 'The Honest Purse';
+  else if (care >= 2) title = 'The Warm Fires';
+  else title = 'The Steady Hand';
+  const money = taken >= 2 ? 'You fed the column from other people\'s barns' : taken === 1 ? 'You took once and paid where you could' : paid >= 1 ? 'You paid your way' : 'You marched on what you carried';
+  const pace = push > patience ? 'pushed hard when it counted' : patience > push ? 'spent days to spare men and wagons' : 'traded haste and patience';
+  const folk = present(s).length - 1;
+  const L = s.lies, way = s.tags.x + s.tags.h ? ' You took the quick way ' + times(s.tags.x) + ' and the straight way ' + times(s.tags.h) + (L.told ? '; you told ' + (L.told === 1 ? 'one lie' : L.told + ' lies') + ', and ' + (L.found + L.caught ? L.found + L.caught + ' caught up with you' : 'none caught up with you') : '') + '.' : '';
+  const sum = money + ', ' + pace + ', and brought ' + s.wagons + ' wagon' + (s.wagons === 1 ? '' : 's') + ' and ' + folk + ' folk into ' + node(s).the + ' on day ' + s.day + (s.weddings.length ? ', with ' + (s.weddings.length === 1 ? 'one wedding' : s.weddings.length + ' weddings') + ' along the way' : '') + '.' + way;
+  return { title, sum, paid, taken, push, patience, joined };
+}
+const times = n => n === 1 ? 'once' : n === 2 ? 'twice' : n + ' times';
+// The quick choices, and whether their price came due.
+function shortList(s) {
+  const out = [];
+  s.ledger.forEach((e, i) => {
+    if (e.tag !== 'x') return;
+    const ms = s.marks.filter(m => m.src === i && m.kind !== 'goodwill');
+    const head = 'Day ' + e.day + ', ' + (e.road ? e.place : 'at ' + e.place) + ': ' + e.choice + '. ';
+    if (!ms.length) { out.push({ t: head + (e.later.length ? 'Later: ' + e.later[e.later.length - 1].t : 'Its price was paid on the spot.'), c: '' }); return; }
+    const fired = ms.filter(m => m.done && !m.void && !m.never), never = ms.filter(m => m.never), gone = ms.filter(m => m.void);
+    let t = head;
+    if (fired.length) t += 'It came due on day ' + fired.map(m => m.day).join(' and ') + (fired[0].how ? ' (' + fired.map(m => m.how).join(', ') + ')' : '') + '. ';
+    if (never.length) t += fired.length ? 'Some of it never did.' : never.some(m => m.lucky) ? 'It passed on its own.' : 'It never came due.';
+    if (gone.length && !fired.length && !never.length) t += 'The one it would have hurt was gone by then.';
+    out.push({ t: t.trim(), c: fired.length ? '' : 'kept' });
+  });
+  return out;
+}
+function tieStories(s) {
+  return s.ties.map(t => ({ head: cap(nm(s.people[t.a])) + ' · ' + cap(nm(s.people[t.b])), label: t.ended ? 'parted' : tieLabel(t), tone: t.ended ? 'gone' : t.married ? 'wed' : t.w <= -1 ? 'cold' : '',
+    text: cap([startFull(s, t)].concat(t.hist).join('; ')) + '.' }));
+}
+function webOf(s) { return { nodes: s.people.map(p => ({ n: p.leader ? 'You' : p.first, gone: !!p.gone, leader: !!p.leader })), edges: s.ties.map(t => ({ a: t.a, b: t.b, w: t.w, ended: !!t.ended, wed: !!t.married })) }; }
+function notTaken(s) {
+  const f = s.flags, out = [];
+  if (f.anyTaken) out.push('Pay instead of taking, and the next town keeps its old prices. Towns talk.');
+  if (f.ice && s.iceThin && !guides(s)) out.push('Guides from the depot would have read the thin ice before your wagons found it.');
+  if (f.bridge && !s.iceThin) out.push('The ice was thick this time. Crossing would have saved the day you spent at the bridge.');
+  if (!f.fodder && (f.horsesFailed || s.ledger.some(e => e.later.some(l => l.t.indexOf('fodder') >= 0)))) out.push('Fodder from the depot would have kept more teams pulling in the storms and on the climb.');
+  if (f.raided) out.push('A friendlier country, or a train kept close to the column, would have saved the wagons that were cut out.');
+  if (f.wornOut) out.push('Resting in a town that has heard you rob costs more than it gives.');
+  if (s.left.length) out.push(s.left.length === 1 ? s.people[s.left[0].pid].first + ' turned back with no close kin to hold them. Kin keep people on the road.' : s.left.length + ' folk turned back with no close kin to hold them. Kin keep people on the road.');
+  if (s.missed.length) out.push('The road through ' + s.missed[0].the + ' would have kept a promise. Asks cool when you pass them by.');
+  if (!s.joins.length) out.push('Nobody new joined. Old friends and debts in the train bring strangers to the gate, and kin do not.');
+  if (s.rationDays.short >= 3) out.push('Short rations stretched the bread, but cost spirit every day.');
+  if (s.hungryDays >= 2 && s.rationDays.short < 3) out.push('The bread ran out on the road for ' + s.hungryDays + ' days. Hunger costs more than cold, and it pulls people apart.');
+  const away = s.marks.filter(m => m.never && m.kind !== 'goodwill').length, due = s.marks.filter(m => m.done && !m.void && !m.never && m.kind !== 'goodwill').length;
+  if (away) out.push((away === 1 ? 'One shortcut' : away + ' shortcuts') + ' never came due. Sometimes the quick way is only quicker' + (due ? '; ' + due + ' others did come due' : '') + '.');
+  else if (due) out.push('Every shortcut you took came due before the end. The road keeps accounts.');
+  if (s.lies.found) out.push('Traders talk. A lie found out raised prices at every market after it.');
+  if (!s.tags.x) out.push('You never took the quick way. It cost you coin, bread and days; the ledger shows where.');
+  const dear = s.deals.find(d => d.how === 'take' && d.price >= d.open);
+  if (dear) out.push('At ' + dear.place + ' you paid their opening price. Traders open high; their lowest was further down.');
+  const storms = []; for (let d = 1; d < s.day; d++) if (s.sky[d] === 'storm') storms.push(d);
+  out.push('On this road the ice was ' + (s.iceThin ? 'thin' : 'thick') + (storms.length ? ', and ' + (storms.length === 1 ? 'a storm came on day ' + storms[0] : 'storms came on days ' + storms.slice(0, -1).join(', ') + ' and ' + storms[storms.length - 1]) : '') + '. Same road again keeps both, and the same folk.');
+  return out;
+}
+// ==CORE END==
+
+// ---------- page ----------
+const $ = id => document.getElementById(id);
+const stage = $('stage'), cv = $('c');
+function ctx2d(c) { try { return c && c.getContext ? c.getContext('2d') : null; } catch (e) { return null; } }
+const ctx = ctx2d(cv);
+const store = (() => { const mem = {}; return {
+  get(k) { try { const v = window.localStorage.getItem(k); return v == null ? mem[k] : v; } catch (e) { return mem[k]; } },
+  set(k, v) { mem[k] = v; try { window.localStorage.setItem(k, v); } catch (e) {} }
+}; })();
+const QKEY = 'wr4-quarters';
+function loadQuarters() { try { const a = JSON.parse(store.get(QKEY) || '[]'); return Array.isArray(a) ? a.filter(q => q && q.v === 4 && typeof q.name === 'string' && Array.isArray(q.folk) && Array.isArray(q.ties)) : []; } catch (e) { return []; } }
+function saveQuarter(q) { try { const a = loadQuarters(); a.push(q); store.set(QKEY, JSON.stringify(a.slice(-10))); } catch (e) {} }
+let s = null, timer = 0, legT0 = 0, prevShown = null, busy = false, readyAt = 0, moveAt = -1e9;
+let W = 0, H = 0, DPR = 1, layoutDirty = true, tall = false, pad = 24, scr = [];
+const opt = { dayMs: 900 };
+const runs = {};
+
+function newGame(seed, from) {
+  clearTimeout(timer); busy = false;
+  s = makeGame(seed == null ? (Math.random() * 4294967296) >>> 0 : seed, from || null);
+  arrive(s);
+  prevShown = null; layoutDirty = true;
+  $('log').innerHTML = ''; $('roads').innerHTML = '';
+  $('end').hidden = true; closeFolk();
+  setRation(s.ration);
+  render(true);
+}
+const SNAP = ['folk', 'bread', 'wagons', 'spirit', 'coin', 'welcome'];
+function snap() { const o = {}; for (const k of SNAP) o[k] = k === 'folk' ? present(s).length - 1 : Math.round(s[k]); return o; }
+const spiritWord = v => v >= 75 ? 'high' : v >= 50 ? 'steady' : v >= 30 ? 'low' : 'breaking';
+const welcomeWord = v => v >= 70 ? 'warm' : v >= 45 ? 'polite' : v >= 30 ? 'wary' : 'hostile';
+function warmCount() { const L = s.ties.filter(t => live(t) && !s.people[t.a].gone && !s.people[t.b].gone); return [L.filter(t => t.w >= 1).length, L.filter(t => t.w <= -1).length]; }
+function meters() {
+  const now = snap();
+  const set = (k, v, sub, bar) => {
+    const el = $('m-' + k);
+    el.querySelector('.mv').textContent = v;
+    el.querySelector('.ms').textContent = sub;
+    if (bar != null) el.querySelector('.barl i').style.width = clamp(bar, 0, 100) + '%';
+    if (prevShown && prevShown[k] !== now[k]) {
+      const d = now[k] - prevShown[k], sp = document.createElement('span');
+      sp.className = 'delta ' + (d > 0 ? 'up' : 'down');
+      sp.textContent = (d > 0 ? '+' : '−') + fmtN(Math.abs(d));
+      sp.setAttribute('aria-hidden', 'true');
+      el.appendChild(sp);
+      el.classList.remove('flash-up', 'flash-down'); el.classList.add(d > 0 ? 'flash-up' : 'flash-down');
+      setTimeout(() => { sp.remove(); el.classList.remove('flash-up', 'flash-down'); }, 1800);
+    }
+  };
+  const days = need(s) > 0 ? s.bread / need(s) : 0, [wm, cl] = warmCount();
+  set('folk', String(now.folk), wm + ' warm · ' + cl + ' cold');
+  set('bread', String(now.bread), (days < 10 ? days.toFixed(1) : Math.round(days)) + ' days');
+  set('wagons', String(now.wagons), s.fodder > 0 ? 'fodder ' + Math.ceil(s.fodder) : space(s) >= 1 ? Math.floor(space(s)) + ' empty' : 'all full');
+  set('spirit', String(now.spirit), spiritWord(s.spirit), s.spirit);
+  set('coin', String(now.coin), 'in chest');
+  set('welcome', String(now.welcome), welcomeWord(s.welcome), s.welcome);
+  prevShown = now;
+}
+function sky() {
+  const el = $('sky'), ahead = guides(s) ? 5 : 2, parts = ['<span class="lab">Sky ahead</span>'];
+  for (let i = 0; i < 5; i++) {
+    const d = s.day + i, w = s.sky[Math.min(d, s.sky.length - 1)];
+    const known = i < ahead && !s.over;
+    parts.push('<span class="d ' + (known ? w : 'unk') + '">' + (i === 0 ? 'today' : 'd' + d) + ' ' + (known ? w : '?') + '</span>');
+  }
+  el.innerHTML = parts.join('');
+  el.setAttribute('aria-label', 'Sky ahead: ' + Array.from({ length: ahead }, (_, i) => (i === 0 ? 'today ' : 'day ' + (s.day + i) + ' ') + s.sky[Math.min(s.day + i, s.sky.length - 1)]).join(', ') + (ahead < 5 ? '. Further ahead unknown.' : '.'));
+}
+function roadInfo(e) {
+  const to = s.map.nodes[e.b], bits = [KIND_WORD[to.kind], legDays(s, e) + ' day' + (legDays(s, e) === 1 ? '' : 's')];
+  if (to.kind === 'river' && guides(s)) bits.push('ice ' + (s.iceThin ? 'thin' : 'thick'));
+  if (to.kind === 'pass') bits.push('a climb');
+  const asks = s.asks.filter(a => a.node === to.id).map(a => '⚑ ' + s.people[a.asker].first + ': ' + a.short);
+  const miss = s.asks.filter(a => a.node !== to.id && !reach(s, to.id)[a.node]).map(a => 'misses ' + s.people[a.asker].first + '\'s stop');
+  return { to, fx: bits.join(' · '), ask: asks.concat(miss).join(' · ') };
+}
+function render(fresh) {
+  meters(); sky();
+  if (s.over) return;
+  const n = node(s), road = s.phase === 'road', ready = s.phase === 'ready';
+  if (road) $('where').textContent = 'Day ' + s.day + ' · road to ' + s.map.nodes[s.next].label + ' · day ' + Math.min(s.legLen, s.legLen - s.legLeft + 1) + ' of ' + s.legLen + ' · ' + fmtN(s.men) + ' men';
+  else $('where').textContent = 'Day ' + s.day + ' · stop ' + (n.col + 1) + ' of 7 · column ' + fmtN(s.men) + ' men' + (s.safe ? ', ' + fmtN(s.safe) + ' safe' : '');
+  const sc = road ? s.dayEv : scene(s);
+  if (fresh) {
+    $('ptitle').textContent = sc ? sc.title : cap(n.the);
+    const calls = $('calls'); calls.innerHTML = '';
+    const line = (t, c, head) => { const p = document.createElement('p'); if (c) p.className = c; if (head) { const b = document.createElement('b'); b.textContent = head; p.appendChild(b); } p.appendChild(document.createTextNode(t)); calls.appendChild(p); };
+    // bonds that changed since your last answer: seen as they happen, day by day
+    for (const t of (s.news || []).slice(-4)) line(t, 'tie');
+    s.news = [];
+    if (road) { if (s.yesterday && s.yesterday.text) line('Yesterday: ' + s.yesterday.text, 'folk'); if (sc && sc.mark) line('A shortcut comes due.', 'due'); }
+    else for (const c of s.calls) line(c.t, c.k === 'back' ? '' : c.k, c.k === 'wed' ? 'A wedding' : '');
+    $('ptext').textContent = sc ? sc.text : '';
+    $('result').textContent = '';
+    renderDeal(sc);
+    const box = $('opts'); box.innerHTML = '';
+    box.className = 'opts' + (sc && sc.deal && !s.bargain.asking ? ' grid' : '');
+    if (sc && (s.phase === 'decide' || road)) sc.opts.forEach((o, i) => {
+      const b = document.createElement('button');
+      b.className = 'opt'; b.id = 'opt-' + i; b.disabled = !!o.off; b.dataset.i = i;
+      b.innerHTML = '<span class="ol"><span class="n">' + (i + 1) + '</span></span><span class="fx"></span>';
+      b.querySelector('.ol').appendChild(document.createTextNode(o.label));
+      const fx = b.querySelector('.fx'); fx.textContent = o.off ? o.fx + ' · ' + o.off : o.fx;
+      if (/later\?/.test(o.fx)) fx.classList.add('x');
+      b.onclick = () => pickCall(i);
+      box.appendChild(b);
+    });
+    $('panel').scrollTop = 0;
+  }
+  $('marchbox').hidden = !(ready || road);
+  for (const k of ['short', 'full', 'extra']) $('r-' + k).disabled = !(ready || (road && !busy));
+  const rb = $('roads');
+  if (ready && !rb.children.length) roadsFrom(s, s.at).forEach((e, i) => {
+    const info = roadInfo(e), b = document.createElement('button');
+    b.className = 'opt road'; b.id = 'road-' + i; b.dataset.to = e.b;
+    b.innerHTML = '<span class="ol"><span class="n">' + (i + 1) + '</span></span><span class="fx"></span>';
+    b.querySelector('.ol').appendChild(document.createTextNode('March to ' + info.to.label));
+    b.querySelector('.fx').textContent = info.fx;
+    if (info.ask) { const a = document.createElement('span'); a.className = 'fx ask'; a.textContent = info.ask; b.appendChild(a); }
+    b.onclick = () => march(e.b);
+    rb.appendChild(b);
+  });
+  if (ready || road) {
+    const want = need(s) * RATIONS[s.ration];
+    $('rhint').textContent = { short: 'Half bread: ', full: 'Full bread: ', extra: 'Extra bread: ' }[s.ration] + loads(want) + ' a day' + (s.ration === 'short' ? ', hungry men, spirit falls.' : s.ration === 'extra' ? ', spirit rises, fewer fall out.' : '.') + ' Bread for ' + (want > 0 ? (s.bread / want).toFixed(1) : '0') + ' days.';
+  }
+  rb.hidden = !ready; $('roadlab').hidden = !ready;
+  $('marching').hidden = !(road && busy);
+  if (road && busy) $('marching').textContent = 'Marching to ' + s.map.nodes[s.next].label + '…';
+}
+// The bargaining table: who you face, what is on the table, their patience, and the two facts you hold.
+function renderDeal(sc) {
+  const box = $('deal');
+  box.innerHTML = '';
+  if (!sc || !sc.deal) { box.hidden = true; return; }
+  const b = s.bargain, U = UPS[b.up], D = DOWNS[b.down];
+  const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  box.hidden = false;
+  box.appendChild(el('div', 'who', b.who + ' the ' + b.role + ', ' + ({ fair: 'who matches word for word', talker: 'who talks too much', close: 'who keeps their own counsel' })[b.man]));
+  const tbl = el('div', 'tbl');
+  tbl.append(el('span', 'lab', 'On the table'), el('span', 'chip', loads(b.loads)), el('span', 'chip', b.price + ' coin'));
+  if (b.town) tbl.appendChild(el('span', 'chip', b.shelter ? 'a night in the barns' : 'no roof'));
+  const pat = el('span', 'pat', 'patience'), pips = el('span', 'pips');
+  for (let i = 0; i < b.pat0; i++) pips.appendChild(el('i', i < b.patience ? '' : 'off'));
+  pat.appendChild(pips); tbl.appendChild(pat); box.appendChild(tbl);
+  const facts = el('div', 'facts');
+  const f1 = el('div', 'fact up' + (b.upKnown ? ' known' : '')); f1.append(el('b', '', '▲ ' + U.t), el('small', '', (b.upTrue ? 'true' : 'not true') + ' · ' + (b.upKnown ? 'they believe it' : b.upUsed ? 'they did not buy it' : 'helps if they know')));
+  const f2 = el('div', 'fact dn' + (b.downKnown ? ' known' : '')); f2.append(el('b', '', '▼ ' + D.t), el('small', '', (b.downTrue ? 'true' : 'not true') + ' · ' + (b.downKnown ? 'they know' : 'hurts if they know')));
+  facts.append(f1, f2); box.appendChild(facts);
+}
+function pickCall(i) {
+  if (busy || !s || (s.phase !== 'decide' && s.phase !== 'road')) return;
+  if (performance.now() - moveAt < 350) return;   // a double tap on a bargain move must not also press the new button under the finger
+  const ev = s.dayEv, r = choose(s, i);
+  if (!r) return;
+  if (r.kind === 'move') { s.news = []; moveAt = performance.now(); render(true); focusFirst(); return; }   // the bargain goes on
+  const box = $('opts');
+  Array.from(box.children).forEach((b, j) => { if (j === i) { b.classList.add('chosen'); b.disabled = true; b.setAttribute('aria-pressed', 'true'); b.id = 'chosen-' + j; } else b.remove(); });
+  box.className = 'opts'; $('deal').hidden = true;
+  $('result').textContent = r.text || (r.kind === 'day' ? 'You march on.' : '');
+  if (r.kind === 'day') {
+    const d = r.day;
+    addLog('Day ' + d.day + ' · ' + d.sky + ' · ' + (d.ranOut ? 'the bread ran out' : loads(d.ate) + ' eaten') + (d.hunger > 0.05 && !d.ranOut ? ', men hungry' : '') + ' · ' + fmtN(d.lost) + ' fell behind', '');
+    const said = r.text || (ev && ev.text);
+    if (said) addLog(said, 'ev');
+    for (const n of d.notes) addLog(n, 'ev');
+    for (const n of d.ties) addLog(n, 'tie');
+    busy = true; legT0 = performance.now(); render(false);
+    timer = setTimeout(() => {
+      busy = false;
+      if (s.over) { meters(); sky(); showEnd(); return; }
+      render(true); focusFirst();
+    }, opt.dayMs);
+    return;
+  }
+  s.news = [];
+  if (s.phase === 'decide') {
+    // a second call here
+    busy = true; render(false);
+    timer = setTimeout(() => { busy = false; const keep = $('result').textContent; render(true); const p = document.createElement('p'); p.className = 'folk'; p.textContent = 'Earlier today: ' + keep; $('calls').prepend(p); focusFirst(); }, 1400 * (opt.dayMs / 900));
+    return;
+  }
+  readyAt = performance.now();   // a double press on a call must not also choose a road
+  render(false);
+  const r0 = $('road-0'); if (r0 && r0.focus) r0.focus({ preventScroll: true });
+  const mb = $('marchbox'); if (mb.scrollIntoView) mb.scrollIntoView({ block: 'nearest' });
+}
+function focusFirst() { const b = document.querySelector('#opts .opt:not(:disabled)'); if (b && b.focus) b.focus({ preventScroll: true }); }
+function setRation(k) {
+  if (!s || busy || (s.phase !== 'ready' && s.phase !== 'decide' && s.phase !== 'road')) return;
+  s.ration = k;
+  for (const r of ['short', 'full', 'extra']) $('r-' + r).setAttribute('aria-pressed', String(r === k));
+  render(false);
+}
+function march(to) {
+  if (busy || !s || s.phase !== 'ready' || performance.now() - readyAt < 400) return;
+  const notes = startLeg(s, to);
+  if (!notes) return;
+  legT0 = performance.now();
+  $('roads').innerHTML = '';
+  const log = $('log'); log.innerHTML = '';
+  for (const n of notes) addLog(n, 'ev');
+  s.yesterday = null;
+  render(true); focusFirst();
+}
+function addLog(t, cls) { const li = document.createElement('li'); li.textContent = t; if (cls) li.className = cls; $('log').appendChild(li); }
+// ---- folk sheet ----
+function fillTies(ul, stories) {
+  ul.innerHTML = '';
+  for (const t of stories) {
+    const li = document.createElement('li'), b = document.createElement('b'), lb = document.createElement('span'), sm = document.createElement('small');
+    b.textContent = t.head; lb.className = 'lb' + (t.tone ? ' ' + t.tone : ''); lb.textContent = ' · ' + t.label; sm.textContent = t.text;
+    li.append(b, lb, sm); ul.appendChild(li);
+  }
+  if (!ul.children.length) { const li = document.createElement('li'); li.textContent = 'No ties yet.'; ul.appendChild(li); }
+}
+function paint(canvas, fn) {
+  const box = canvas.parentNode.getBoundingClientRect(), g = ctx2d(canvas);
+  if (!g || !box.width) return;
+  const d = Math.min(2, window.devicePixelRatio || 1);
+  canvas.width = Math.round(box.width * d); canvas.height = Math.round(box.height * d); g.setTransform(d, 0, 0, d, 0, 0);
+  fn(g, box.width, box.height);
+}
+function drawWeb(g, w, h, web) {
+  g.fillStyle = '#f6f5f1'; g.fillRect(0, 0, w, h);
+  const N = web.nodes.length; if (!N) return;
+  const cx = w / 2, cy = h / 2, rx = Math.max(20, w / 2 - 58), ry = Math.max(20, h / 2 - 22);
+  const P = web.nodes.map((_, i) => N === 1 ? [cx, cy] : [cx + rx * Math.sin(2 * Math.PI * i / N), cy - ry * Math.cos(2 * Math.PI * i / N)]);
+  g.lineCap = 'round';
+  for (const e of web.edges) {
+    const a = P[e.a], b = P[e.b]; if (!a || !b) continue;
+    if (g.setLineDash) g.setLineDash(e.ended ? [1, 4] : e.w <= -1 && !e.wed ? [5, 4] : []);
+    g.strokeStyle = e.ended ? '#bdb8ad' : e.wed ? '#a2405e' : e.w >= 1 ? '#2b2a28' : e.w <= -1 ? '#a3362a' : '#8f8b82';
+    g.lineWidth = e.ended ? 1.2 : e.wed ? 3.4 : e.w >= 1 ? 1 + e.w * 1.2 : e.w <= -1 ? 1.2 - e.w * 0.6 : 1.2;
+    g.beginPath(); g.moveTo(a[0], a[1]); g.lineTo(b[0], b[1]); g.stroke();
+  }
+  if (g.setLineDash) g.setLineDash([]);
+  g.font = '11px system-ui, sans-serif'; g.textBaseline = 'middle';
+  web.nodes.forEach((n, i) => {
+    const [x, y] = P[i], r = n.leader ? 6 : 4.5;
+    g.beginPath(); g.arc(x, y, r, 0, 7);
+    if (n.gone) { g.fillStyle = '#f6f5f1'; g.fill(); g.strokeStyle = '#a9a59c'; g.lineWidth = 1.2; g.stroke(); } else { g.fillStyle = '#2b2a28'; g.fill(); }
+    const left = x < cx - 6, right = x > cx + 6;
+    g.textAlign = left ? 'right' : right ? 'left' : 'center';
+    const lx = left ? x - 9 : right ? x + 9 : x, ly = (left || right) ? y : (y < cy ? y - 13 : y + 13);
+    g.fillStyle = n.gone ? '#8f8b82' : '#2b2a28'; g.fillText(n.n, lx, ly);
+  });
+}
+function openFolk() {
+  if (!s) return;
+  const loose = s.ties.filter(t => live(t) && (t.kind === 'friend' || t.kind === 'debt') && !t.married && !s.people[t.a].gone && !s.people[t.b].gone).length;
+  const kin = s.ties.filter(t => live(t) && (t.married || (t.kind === 'kin' && t.w >= 1)) && !s.people[t.a].gone && !s.people[t.b].gone).length;
+  $('frule').textContent = 'Loose ties (old friends, debts): ' + loose + '. They bring strangers to the gate in towns. Close kin and spouses: ' + kin + '. They hold people to the road on hard days.';
+  const ul = $('folkl'); ul.innerHTML = '';
+  for (const p of s.people) {
+    if (p.leader) continue;
+    const li = document.createElement('li'), sm = document.createElement('small');
+    if (p.gone) li.className = 'gone';
+    li.appendChild(document.createTextNode(p.first + ' · ' + p.role + (p.spouse != null ? ' · married to ' + s.people[p.spouse].first : '')));
+    const bits = [];
+    if (ROLE_FX[p.role]) bits.push(ROLE_FX[p.role]);
+    if (p.heir) bits.push(p.heir + '\'s grandchild');
+    if (p.joined) bits.push('joined' + atP(p.joined));
+    if (p.gone) bits.push('turned back' + atP(p.gone));
+    const ask = s.asks.find(a => a.asker === p.pid); if (ask) bits.push('⚑ asks to stop at ' + ask.the);
+    sm.textContent = bits.join(' · '); li.appendChild(sm); ul.appendChild(li);
+  }
+  fillTies($('tiel'), tieStories(s));
+  $('folksheet').hidden = false; $('fb').setAttribute('aria-expanded', 'true');
+  paint($('web'), (g, w, h) => drawWeb(g, w, h, webOf(s)));
+}
+function closeFolk() { $('folksheet').hidden = true; $('fb').setAttribute('aria-expanded', 'false'); }
+// ---- the end ----
+function showEnd() {
+  const v = verdict(s), q = foundQuarter(s);
+  $('ekick').textContent = 'The quartermaster\'s ledger' + (q.winter > 1 ? ' · winter ' + q.winter : '');
+  $('etitle').textContent = v.title;
+  $('esum').textContent = v.sum;
+  const stats = [[present(s).length - 1, 'folk who stayed'], [s.weddings.length, s.weddings.length === 1 ? 'wedding' : 'weddings'], [s.wagons, 'wagons kept'], [fmtN(s.men), 'men at ' + node(s).label], ['Day ' + s.day, 'arrived'], [welcomeWord(s.welcome), 'welcome']];
+  $('estats').innerHTML = '';
+  for (const [b, t] of stats) { const d = document.createElement('div'); const bb = document.createElement('b'); bb.textContent = b; const sp = document.createElement('span'); sp.textContent = t; d.append(bb, sp); $('estats').appendChild(d); }
+  $('qname').textContent = q.name;
+  $('qdesc').textContent = q.desc.join(' ');
+  const wb = $('eweds'); wb.innerHTML = '';
+  const para = (t, c) => { const p = document.createElement('p'); p.textContent = t; if (c) p.className = c; wb.appendChild(p); };
+  for (const w of s.weddings) para('Wedding · ' + s.people[w.a].first + ' the ' + s.people[w.a].role + ' and ' + s.people[w.b].first + ' the ' + s.people[w.b].role + ', married at ' + w.at + ' on day ' + w.day + (w.inh ? ', ending what their grandparents began' : w.k0 === 'met' ? ', strangers until they met' + atP(w.met) : w.k0 === 'rival' ? ', once rivals' : w.k0 === 'debt' ? ', once over a debt' : ', old friends') + '.');
+  const feuds = s.ties.filter(t => live(t) && t.w <= -2 && !s.people[t.a].gone && !s.people[t.b].gone);
+  for (const t of feuds) para('Feud · ' + cap(pairOf(s, t)) + ', ' + tieLabel(t) + (t.inh ? ', ' + t.inh : '') + '. It goes into the quarter with them.', 'feud');
+  for (const h of s.held) para('Held · ' + s.people[h.pid].first + ' meant to turn back after ' + h.cause + '; ' + s.people[h.by].first + ' held them to the road.', 'none');
+  if (!wb.children.length) para('No weddings and no feuds this winter. The ties held steady.', 'none');
+  const sh = $('eshort'); sh.innerHTML = '';
+  const shp = (t, c) => { const p = document.createElement('p'); p.textContent = t; if (c) p.className = c; sh.appendChild(p); };
+  shp('You took the straight way ' + times(s.tags.h) + ' and the quick way ' + times(s.tags.x) + '.' + (s.lies.told ? ' You told ' + (s.lies.told === 1 ? 'one lie' : s.lies.told + ' lies') + ': ' + s.lies.caught + ' caught at the table, ' + s.lies.found + ' found out later.' : ''), 'none');
+  for (const x of shortList(s)) shp(x.t, x.c);
+  const ol = $('eledger'); ol.innerHTML = '';
+  for (const e of s.ledger) {
+    const li = document.createElement('li');
+    const w = document.createElement('div'); w.className = 'lw'; w.textContent = 'Day ' + e.day + ' · ' + e.place;
+    const c = document.createElement('div'); c.className = 'lc'; c.textContent = e.choice;
+    const n = document.createElement('div'); n.className = 'ln'; n.textContent = e.now;
+    li.append(w, c, n);
+    for (const l of e.later) { const d = document.createElement('div'); d.className = 'll' + (l.wed ? ' wed' : ''); d.textContent = 'Later: ' + l.t; li.appendChild(d); }
+    ol.appendChild(li);
+  }
+  const rd = s.rationDays, li = document.createElement('li');
+  li.innerHTML = '<div class="lw">On the road</div><div class="lc">Rations, and the road you chose</div><div class="ln"></div>';
+  li.querySelector('.ln').textContent = 'You went by ' + listOf(s.route.slice(1, -1).map(i => s.map.nodes[i].label)) + '. Full rations for ' + rd.full + ' days, short for ' + rd.short + ', extra for ' + rd.extra + '.' + (s.hungryDays ? ' The bread ran out on ' + s.hungryDays + ' of them.' : ' The bread never ran out.') + (s.breadLost >= 1 ? ' ' + loads(s.breadLost) + ' lost along the way.' : '');
+  ol.appendChild(li);
+  fillTies($('eties'), tieStories(s));
+  const notes = $('enotes'); notes.innerHTML = '';
+  const key = s.seed + '|' + (s.from ? s.from.name : '');
+  const prev = runs[key];
+  for (const t of notTaken(s).slice(-5)) { const p = document.createElement('p'); p.textContent = t; notes.appendChild(p); }
+  if (prev) { const p = document.createElement('p'); p.textContent = 'Last time on this road: ' + prev.title + ', ' + prev.folk + ' folk, ' + prev.weds + ' wedding' + (prev.weds === 1 ? '' : 's') + ', ' + prev.wagons + ' wagons, day ' + prev.day + '.'; notes.appendChild(p); }
+  runs[key] = { title: v.title, folk: present(s).length - 1, weds: s.weddings.length, wagons: s.wagons, day: s.day };
+  if (!s.saved) { s.saved = true; saveQuarter(q); }
+  $('again').textContent = 'March again from ' + q.name + ', twenty winters on';
+  $('end').hidden = false; $('end').scrollTop = 0;
+  paint($('eweb'), (g, w, h) => drawWeb(g, w, h, webOf(s)));
+  const b = $('again'); if (b.focus) b.focus({ preventScroll: true });
+}
+
+// ---------- map ----------
+function layout() {
+  const r = stage.getBoundingClientRect();
+  W = Math.max(1, r.width); H = Math.max(1, r.height); DPR = Math.min(2, window.devicePixelRatio || 1);
+  if (ctx) { cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR); }
+  pad = Math.max(18, Math.min(40, Math.min(W, H) * 0.14));
+  tall = H > W * 1.1;
+  const px = tall ? Math.max(40, W * 0.14) : Math.max(44, W * 0.07);
+  scr = s.map.nodes.map(n => tall ? [px + n.y * (W - 2 * px), H - pad - n.x * (H - 2 * pad)] : [px + n.x * (W - 2 * px), pad + n.y * (H - 2 * pad)]);
+  layoutDirty = false;
+}
+function here() {
+  const a = scr[s.at];
+  if (s.phase === 'road' && s.next != null) {
+    const b = scr[s.next], done = s.legLen - s.legLeft, t = busy ? Math.min(1, (performance.now() - legT0) / opt.dayMs) : 1;
+    const k = clamp((done - 1 + t) / s.legLen, 0, 1);
+    return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, b[0] - a[0], b[1] - a[1]];
+  }
+  const nx = roadsFrom(s, s.at)[0], b = nx ? scr[nx.b] : [a[0] + 1, a[1]];
+  return [a[0], a[1], b[0] - a[0], b[1] - a[1]];
+}
+function draw() {
+  if (!s) return;
+  if (layoutDirty) layout();
+  if (!ctx) return;
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  ctx.fillStyle = '#ecebe6'; ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = '#c6c2b9'; ctx.lineWidth = 1;
+  for (const [a, b, c] of s.trees) {
+    const x = a * W, y = b * H, h = 4 + c * 6;
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y - h); ctx.moveTo(x, y - h * 0.6); ctx.lineTo(x - h * 0.3, y - h * 0.9); ctx.moveTo(x, y - h * 0.45); ctx.lineTo(x + h * 0.3, y - h * 0.75); ctx.stroke();
+  }
+  ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+  const onRoute = (a, b) => { for (let i = 1; i < s.route.length; i++) if (s.route[i - 1] === a && s.route[i] === b) return true; return false; };
+  const choosing = s.phase === 'ready' && !busy;
+  for (const e of s.map.edges) {
+    const a = scr[e.a], b = scr[e.b], done = onRoute(e.a, e.b), going = s.phase === 'road' && e.a === s.at && e.b === s.next, open = choosing && e.a === s.at;
+    ctx.strokeStyle = done || going ? '#2b2a28' : open ? '#b8742a' : '#cdc9bf';
+    ctx.lineWidth = done || going ? 2.2 : open ? 2 : 1.2;
+    if (ctx.setLineDash) ctx.setLineDash(open ? [5, 4] : []);
+    ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
+  }
+  if (ctx.setLineDash) ctx.setLineDash([]);
+  s.map.nodes.forEach((n, i) => {
+    const [x, y] = scr[i], past = s.route.indexOf(i) >= 0 && i !== s.at, col = past ? '#8d897f' : '#2b2a28';
+    icon(n.kind, x, y, col);
+    if (i === s.at) { ctx.strokeStyle = '#2b2a28'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y, 13, 0, 7); ctx.stroke(); }
+    for (const a of s.asks) if (a.node === i) { ctx.fillStyle = '#a2405e'; ctx.fillRect(x + 9, y - 19, 1.5, 13); ctx.beginPath(); ctx.moveTo(x + 10.5, y - 19); ctx.lineTo(x + 19, y - 15.5); ctx.lineTo(x + 10.5, y - 12); ctx.fill(); }
+    const tag = s.towns[i] ? ' · ' + s.towns[i] : '';
+    ctx.font = (i === s.at ? 'italic ' : '') + '11px Georgia, serif';
+    ctx.fillStyle = i === s.at ? '#2b2a28' : s.towns[i] === 'taken' ? '#9a3324' : '#686560';
+    const text = n.label + tag, tw = ctx.measureText(text).width;
+    let lx = Math.max(3 + tw / 2, Math.min(W - 3 - tw / 2, x)), ly = y + (i % 2 ? -20 : 21);
+    ly = Math.max(8, Math.min(H - 6, ly));
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, lx, ly);
+  });
+  // the column ahead, your wagons behind it
+  const [hx, hy, dx, dy] = here(), len = Math.hypot(dx, dy) || 1, ux = dx / len, uy = dy / len, nxv = -uy, nyv = ux;
+  const nF = Math.max(1, Math.ceil(s.men / 600));
+  ctx.fillStyle = '#2b2a28';
+  for (let i = 0; i < nF; i++) { const t = 10 - i * 1.4, o = i % 2 ? 2 : -2; ctx.fillRect(hx + ux * t + nxv * o - 0.9, hy + uy * t + nyv * o - 1.8, 1.8, 3.4); }
+  for (let i = 0; i < Math.min(s.wagons, 30); i++) { const t = -4 - i * 1.6, o = i % 2 ? 2.4 : -2.4; ctx.fillStyle = i < Math.ceil(s.bread) ? '#b8742a' : '#c9c4ba'; ctx.fillRect(hx + ux * t + nxv * o - 2, hy + uy * t + nyv * o - 1.5, 4, 3); }
+}
+function icon(k, x, y, col) {
+  ctx.fillStyle = col; ctx.strokeStyle = col;
+  const box = (dx, dy, sz) => ctx.fillRect(x + dx - sz / 2, y + dy - sz / 2, sz, sz);
+  if (k === 'town' || k === 'end' || k === 'start') { box(-5, 2, 5); box(1, -1, 5); box(6, 3, 5); box(-1, 6, 4); if (k === 'end') { box(-9, -2, 4); ctx.beginPath(); ctx.moveTo(-2 + x, y - 3); ctx.lineTo(x + 1, y - 13); ctx.lineTo(x + 4, y - 3); ctx.fill(); } if (k === 'start') { ctx.fillRect(x - 0.75, y - 14, 1.5, 10); ctx.fillRect(x, y - 14, 7, 4); } }
+  else if (k === 'village') { box(-4, 1, 4.5); box(3, -2, 4.5); box(4, 5, 4.5); }
+  else if (k === 'forest') { for (let i = 0; i < 6; i++) { const a = i * 2.1, r = 4 + (i % 3) * 3.5, px = x + Math.cos(a) * r, py = y + Math.sin(a) * r; ctx.beginPath(); ctx.moveTo(px, py - 6); ctx.lineTo(px - 3, py + 2); ctx.lineTo(px + 3, py + 2); ctx.fill(); } }
+  else if (k === 'river') { ctx.strokeStyle = '#8fa0a5'; ctx.lineWidth = 3.5; ctx.beginPath(); for (let i = -1; i <= 1.001; i += 0.1) { const px = x + Math.sin(i * 7) * 3, py = y + i * 14; i === -1 ? ctx.moveTo(px, py) : ctx.lineTo(px, py); } ctx.stroke(); }
+  else if (k === 'pass') { for (const [ox, sz] of [[-6, 11], [6, 15]]) { ctx.beginPath(); ctx.moveTo(x + ox - sz * 0.8, y + 6); ctx.lineTo(x + ox, y + 6 - sz); ctx.lineTo(x + ox + sz * 0.8, y + 6); ctx.fill(); } }
+  else if (k === 'valley') { ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(x - 12, y + 3); ctx.quadraticCurveTo(x - 6, y - 7, x, y + 3); ctx.quadraticCurveTo(x + 6, y - 7, x + 12, y + 3); ctx.stroke(); }
+  else if (k === 'camp') { ctx.lineWidth = 1.4; for (const ox of [-5, 5]) { ctx.beginPath(); ctx.moveTo(x + ox - 5, y + 5); ctx.lineTo(x + ox, y - 4); ctx.lineTo(x + ox + 5, y + 5); ctx.closePath(); ctx.stroke(); } }
+  else if (k === 'abbey') { ctx.fillRect(x - 6, y - 3, 12, 9); ctx.fillRect(x - 0.75, y - 12, 1.5, 9); ctx.fillRect(x - 3, y - 9.5, 6, 1.5); }
+}
+function frame() { draw(); requestAnimationFrame(frame); }
+function tapAt(x, y) {
+  if (busy || !s || s.phase !== 'ready' || !scr.length) return;
+  let best = null, bd = 30;
+  for (const e of roadsFrom(s, s.at)) { const p = scr[e.b], d = Math.hypot(p[0] - x, p[1] - y); if (d < bd) { bd = d; best = e.b; } }
+  if (best != null) march(best);
+}
+
+// ---------- controls ----------
+$('r-short').onclick = () => setRation('short');
+$('r-full').onclick = () => setRation('full');
+$('r-extra').onclick = () => setRation('extra');
+const endUp = () => !$('end').hidden;
+$('again').onclick = () => { if (!endUp() || !s.quarter) return; newGame(null, s.quarter); };
+$('same').onclick = () => { if (!endUp()) return; newGame(s.seed, s.from); };
+$('fresh').onclick = () => { if (!endUp()) return; newGame(); };
+$('restart').onclick = () => newGame();
+const helpEl = $('help'), hb = $('hb');
+hb.onclick = () => { helpEl.hidden = !helpEl.hidden; hb.setAttribute('aria-expanded', String(!helpEl.hidden)); };
+$('hclose').onclick = () => { helpEl.hidden = true; hb.setAttribute('aria-expanded', 'false'); };
+$('fb').onclick = () => { if ($('folksheet').hidden) openFolk(); else closeFolk(); };
+$('m-folk').onclick = () => openFolk();
+$('fclose').onclick = closeFolk;
+function closeIntro() { if ($('intro').hidden) return; $('intro').hidden = true; $('scrim').hidden = true; store.set('wr4-seen', '1'); focusFirst(); }
+$('begin').onclick = closeIntro;
+$('beginq').onclick = () => { if ($('intro').hidden) return; const q = loadQuarters().pop(); closeIntro(); if (q) newGame(null, q); };
+$('scrim').onclick = closeIntro;
+cv.addEventListener('pointerdown', ev => { const r = cv.getBoundingClientRect(); tapAt(ev.clientX - r.left, ev.clientY - r.top); });
+window.addEventListener('keydown', ev => {
+  if (ev.key === 'Escape') { if (!$('intro').hidden) closeIntro(); else if (!$('folksheet').hidden) closeFolk(); else $('hclose').onclick(); return; }
+  if (!$('intro').hidden || !$('end').hidden) return;
+  if (ev.key === 'f' || ev.key === 'F') { $('fb').onclick(); return; }
+  if (!$('folksheet').hidden) return;
+  if (/^[1-6]$/.test(ev.key)) {
+    const i = +ev.key - 1;
+    if (s.phase === 'decide' || s.phase === 'road') { const b = $('opt-' + i); if (b && !b.disabled) { ev.preventDefault(); b.click(); } }
+    else if (s.phase === 'ready') { const b = $('road-' + i); if (b && !b.disabled) { ev.preventDefault(); b.click(); } }
+  } else if (ev.key === 'm' || ev.key === 'M') {
+    if (s.phase === 'ready') { const b = $('road-0'); if (b) { ev.preventDefault(); b.click(); } }
+    else if (s.phase === 'road' && s.dayEv) { const j = s.dayEv.opts.findIndex(o => o.on); const b = j >= 0 ? $('opt-' + j) : null; if (b && !b.disabled) { ev.preventDefault(); b.click(); } }
+  }
+});
+if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => { layoutDirty = true; }).observe(stage);
+window.addEventListener('resize', () => { layoutDirty = true; });
+newGame();
+if (!store.get('wr4-seen')) { $('intro').hidden = false; $('scrim').hidden = false; }
+{ const q = loadQuarters().pop(); if (q) { $('intro').hidden = false; $('scrim').hidden = false; $('beginq').hidden = false; $('beginq').textContent = 'Set out from ' + q.name + ', twenty winters on'; } }
+if (!$('intro').hidden) { const b = $('begin'); if (b.focus) b.focus({ preventScroll: true }); }
+window.__wr = { get s() { return s; }, opt, makeGame, choose, startLeg, marchDay, endLeg, scene, verdict, notTaken, newGame, foundQuarter, loadQuarters, shortList, QKEY };
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

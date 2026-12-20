@@ -1,0 +1,1680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+/* Inside a frame, the frame's own bar already clears the top of the screen, so the toy drops its top safe-area inset. */
+try { if (window.frameElement) document.documentElement.classList.add('framed'); } catch (e) {}
+</script>
+<title>Terms</title>
+<style>
+  /* TOY · Round 5 · Terms · v4 · a home-computer screen sitting on a Memphis border, with pixel faces */
+  :root { --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); --sal:env(safe-area-inset-left,0px); --sar:env(safe-area-inset-right,0px); }
+  :root.framed { --sat:0px; }
+  :root {
+    --scr:#3b30a6; --brd:#7b71e6; --ink:#f4f2ff; --dim:#cbc6ff; --faint:#b4aeff; --line:#6e63dc;
+    --yel:#ffe45c; --pink:#ff9fcb; --mint:#8ff0c8; --lil:#d6caff; --red:#c8231b; --blk:#111; --cream:#fff8e7; --key:#e2d6c1; --keyd:#5b4630;
+    --mono:ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  }
+  html, body { margin:0; height:100%; color:var(--ink); font:700 14px/1.35 var(--mono); overflow:hidden; -webkit-user-select:none; user-select:none; -webkit-tap-highlight-color:transparent; -webkit-font-smoothing:none; }
+  /* the border: C64 light blue, Memphis confetti, squiggles and terrazzo specks */
+  body { background-color:var(--brd); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cpath d='M14 30 q9 -12 18 0 t18 0 t18 0' stroke='%23111' stroke-width='3.5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='140' cy='26' r='7' fill='%23ffe45c' stroke='%23111' stroke-width='2'/%3E%3Crect x='96' y='118' width='16' height='16' fill='%23ff9fcb' transform='rotate(24 104 126)'/%3E%3Cpolygon points='34,120 50,148 18,148' fill='%238ff0c8' stroke='%23111' stroke-width='2.5'/%3E%3Cpath d='M120 70 l10 10 m0 -10 l-10 10' stroke='%23111' stroke-width='3'/%3E%3Cpath d='M128 150 q6 -10 12 0 t12 0' stroke='%23ffe45c' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='70' cy='80' r='2.5' fill='%23111'/%3E%3Ccircle cx='160' cy='100' r='2' fill='%23fff'/%3E%3Ccircle cx='20' cy='80' r='2' fill='%23ff9fcb'/%3E%3Crect x='64' y='20' width='5' height='5' fill='%23fff'/%3E%3Crect x='150' y='166' width='4' height='4' fill='%23111'/%3E%3Ccircle cx='86' cy='164' r='3' fill='%238ff0c8'/%3E%3C/svg%3E"); }
+  .wrap { height:calc(100vh - 12px); height:calc(100dvh - 12px); max-width:1000px; margin:6px auto; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto minmax(0,1fr) auto; grid-template-areas:"top" "main" "bar"; box-sizing:border-box; background:var(--scr); border:3px solid var(--blk); box-shadow:5px 5px 0 var(--blk); margin-left:max(6px, var(--sal)); margin-right:max(11px, calc(var(--sar) + 5px)); }
+  .top { grid-area:top; padding:calc(5px + var(--sat)) 8px 2px 10px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:4px 8px; color:var(--dim); font:700 11px/1.3 var(--mono); letter-spacing:.06em; }
+  .top .ttl { min-width:0; flex:1 1 9em; }
+  .top b { color:var(--yel); }
+  .top .tr { display:flex; gap:6px; flex:none; }
+  .banner { display:none; }
+  .main { grid-area:main; min-height:0; overflow-x:hidden; overflow-y:auto; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto auto auto; grid-template-areas:"party" "third" "issues" "foot"; align-content:start; gap:6px; padding:4px 10px 4px; }
+  .party { grid-area:party; display:flex; gap:9px; align-items:flex-start; min-width:0; }
+  /* pixel faces: drawn as SVG squares in the 16 C64 colours */
+  .face { flex:none; width:80px; height:90px; box-sizing:content-box; border:3px solid var(--blk); box-shadow:3px 3px 0 var(--blk); background:var(--blk); }
+  .face svg, .mface svg, .dface svg, .pface svg { display:block; width:100%; height:100%; image-rendering:pixelated; }
+  .ptext { min-width:0; flex:1; display:flex; flex-direction:column; gap:4px; }
+  .who { font:700 11.5px/1.3 var(--mono); color:var(--dim); overflow-wrap:anywhere; }
+  .who b { color:var(--ink); }
+  .say { position:relative; background:#fff; color:var(--blk); border:2px solid var(--blk); border-radius:14px; padding:5px 8px; font:700 13.5px/1.3 var(--mono); min-height:3.9em; box-sizing:border-box; overflow-wrap:anywhere; }
+  .say::before { content:''; position:absolute; left:-9px; top:12px; border:6px solid transparent; border-right:8px solid var(--blk); border-left:0; }
+  .pat { font:700 12px/1.2 var(--mono); color:var(--dim); letter-spacing:.04em; overflow-wrap:anywhere; }
+  .pat .m { color:var(--mint); }
+  .pat.low .m { color:var(--pink); }
+  .facts { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:4px; }
+  .tile { min-width:0; min-height:44px; text-align:left; display:flex; flex-direction:column; justify-content:center; gap:1px; border:2px dashed var(--faint); background:transparent; box-shadow:none; padding:2px 5px; font:700 10.5px/1.25 var(--mono); color:var(--dim); overflow-wrap:anywhere; }
+  .tile b { display:block; color:var(--ink); }
+  .tile span { display:block; font-size:10px; }
+  .tile.on { border:2px solid var(--blk); color:var(--blk); box-shadow:2px 2px 0 var(--blk); }
+  .tile.on b { color:var(--blk); }
+  .tile.you.on { background:var(--mint); } .tile.you.down.on { background:var(--pink); }
+  .tile.them.on { background:var(--lil); }
+  .tile.them.bluff { background:var(--cream); text-decoration:line-through; }
+  .tile.news { outline:3px solid var(--yel); outline-offset:1px; }
+  .tile .nw { color:var(--yel); }
+  .tile.on .nw { color:var(--red); }
+  .setting { font:700 11px/1.3 var(--mono); color:var(--faint); overflow-wrap:anywhere; }
+  .setting b { color:var(--dim); }
+  .setting .nwl { color:var(--yel); }
+  .third { grid-area:third; display:flex; gap:8px; align-items:center; min-width:0; border:2px solid var(--blk); background:var(--lil); color:var(--blk); padding:3px 8px; box-shadow:3px 3px 0 var(--blk); }
+  .third[hidden] { display:none; }
+  .mface { flex:none; width:32px; height:36px; border:2px solid var(--blk); }
+  .third .tt { min-width:0; font:700 11.5px/1.3 var(--mono); overflow-wrap:anywhere; }
+  .third .tt i { font-style:normal; }
+  .issues { grid-area:issues; display:flex; flex-direction:column; min-width:0; }
+  .row { display:grid; grid-template-columns:minmax(0,1fr) 44px 54px 44px 78px; align-items:center; column-gap:4px; min-height:50px; border-top:2px dotted var(--line); padding:2px 0; }
+  .row:last-child { border-bottom:2px dotted var(--line); }
+  .row.scale { grid-template-columns:minmax(0,1fr) 78px; grid-template-areas:"lab chip" "track track"; row-gap:2px; padding:2px 0 4px; }
+  .row.scale .lab { grid-area:lab; }
+  .row.scale .chip { grid-area:chip; }
+  .lab { min-width:0; overflow-wrap:anywhere; }
+  .lab .n { font-size:14px; color:var(--ink); text-transform:uppercase; letter-spacing:.03em; }
+  .lab .eye { color:var(--yel); margin-left:4px; }
+  .lab .w { font-size:12.5px; color:var(--yel); margin-left:6px; }
+  .lab .u { font-size:10.5px; line-height:1.2; color:var(--faint); display:block; }
+  .lab .ml { font-size:10.5px; line-height:1.2; color:var(--pink); display:block; }
+  .lab .ml:empty { display:none; }
+  .lab .r { font-size:11px; line-height:1.25; color:var(--dim); display:block; min-height:14px; }
+  .lab .r.fine { color:var(--mint); } .lab .r.clash { color:var(--pink); } .lab .r.counter { color:var(--yel); } .lab .r.stale { opacity:.55; }
+  .val { text-align:center; font-size:21px; color:var(--yel); font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
+  .row.locked .val { color:var(--dim); }
+  .row.waiting .val { color:var(--faint); }
+  button { background:var(--cream); color:var(--blk); border:2px solid var(--blk); border-radius:0; font:inherit; cursor:pointer; touch-action:manipulation; box-shadow:3px 3px 0 var(--blk); }
+  button:active:not(:disabled) { transform:translate(2px,2px); box-shadow:1px 1px 0 var(--blk); }
+  button:focus-visible { outline:3px solid var(--yel); outline-offset:2px; }
+  button[hidden] { display:none; }
+  button:disabled { cursor:default; opacity:.45; box-shadow:none; }
+  .st { width:44px; height:44px; padding:0; font:800 22px/1 var(--mono); background:var(--key); color:var(--keyd); border-color:var(--blk); box-shadow:0 4px 0 var(--keyd), 0 4px 0 1px var(--blk); }
+  .st:active:not(:disabled) { transform:translateY(3px); box-shadow:0 1px 0 var(--keyd); }
+  .track { grid-area:track; display:grid; grid-template-columns:repeat(7, minmax(0,1fr)); gap:4px; }
+  .tk { height:44px; min-width:0; padding:0; display:flex; align-items:center; justify-content:center; background:#5248c4; border-color:var(--blk); box-shadow:2px 2px 0 var(--blk); }
+  .tk .dot { width:11px; height:11px; border:2px solid var(--dim); box-sizing:border-box; transform:rotate(45deg); }
+  .tk.on { background:var(--yel); }
+  .tk.on .dot { width:16px; height:16px; background:var(--blk); border-color:var(--blk); }
+  .tk:disabled { opacity:.45; }
+  .tk.on:disabled { opacity:1; }
+  .row.locked .tk.on { background:var(--dim); }
+  .chip { min-height:44px; padding:3px 5px; font:700 11.5px/1.15 var(--mono); color:var(--blk); overflow-wrap:anywhere; }
+  .chip:disabled { opacity:1; color:var(--dim); background:transparent; border:2px dashed var(--line); box-shadow:none; }
+  .chip.agree { background:var(--mint); }
+  .chip.agreed:disabled { color:var(--ink); border:2px solid var(--dim); }
+  .chip.re { background:var(--pink); }
+  .chip.wait { color:var(--faint); }
+  .foot { grid-area:foot; display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+  .lbtn { min-height:44px; padding:5px 10px; font:700 11.5px/1.15 var(--mono); background:var(--lil); }
+  .mine { font:700 12px/1.3 var(--mono); color:var(--dim); }
+  .mine b { color:var(--yel); font-size:15px; }
+  .learned { grid-area:learned; display:none; font:700 12px/1.4 var(--mono); color:var(--ink); overflow-wrap:anywhere; }
+  .lhead { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .learned h3 { font:800 11px/1.3 var(--mono); letter-spacing:.1em; color:var(--yel); margin:0 0 4px; text-transform:uppercase; }
+  .learned ul { margin:0; padding-left:16px; }
+  .learned li { margin:0 0 3px; }
+  .learned .pt { color:var(--dim); }
+  .learned.open { display:block; position:fixed; left:10px; right:14px; bottom:calc(92px + var(--sab)); background:var(--scr); border:3px solid var(--blk); box-shadow:4px 4px 0 var(--blk); padding:0 12px 10px; z-index:3; max-height:min(60%, calc(100% - 150px)); overflow:auto; overscroll-behavior:contain; box-sizing:border-box; }
+  .learned.open .lhead { position:sticky; top:0; background:var(--scr); padding:6px 0 4px; z-index:1; }
+  .learned.open h3 { margin:0; }
+  .bar { grid-area:bar; display:flex; flex-direction:column; align-items:center; gap:4px; padding:6px 10px calc(8px + var(--sab)); border-top:3px solid var(--blk); background:#2f2690; }
+  .ways { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .ways button { min-height:46px; padding:8px 20px; font:800 16px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; }
+  .ways button.ready { background:var(--yel); }
+  .ways button.sign { position:relative; background:var(--red); color:#fff; padding-right:28px; clip-path:polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%); box-shadow:none; outline-offset:-5px; }
+  .ways button.sign::after { content:'★'; position:absolute; top:-2px; left:-2px; font-size:12px; color:var(--yel); }
+  .sub { font:700 11.5px/1.3 var(--mono); color:var(--dim); min-height:16px; text-align:center; overflow-wrap:anywhere; }
+  .sub .rd { color:var(--ink); }
+  .cur { display:inline-block; width:.6em; height:1em; vertical-align:-2px; margin-left:3px; background:var(--dim); animation:blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity:0; } }
+  @media (prefers-reduced-motion:reduce) { .cur { animation:none; } }
+  .small { min-height:44px; min-width:44px; padding:5px 10px; font:700 11.5px/1 var(--mono); }
+  .small[aria-expanded="true"] { background:var(--yel); }
+  /* the close key on every panel, popup and dialog: 44 px square, always at the top */
+  .x { flex:none; width:44px; height:44px; min-width:44px; min-height:44px; padding:0; font:800 18px/1 var(--mono); background:#fff; color:var(--blk); }
+  .xw { display:flex; align-items:center; gap:6px; flex:none; }
+  .xl { font:700 11px/1.15 var(--mono); text-align:right; max-width:8.5em; }
+  /* phones narrower than 430 px: slimmer controls so the issue names have room */
+  @media (max-width:430px) {
+    .row { grid-template-columns:minmax(0,1fr) 44px 42px 44px 66px; column-gap:3px; }
+    .row.scale { grid-template-columns:minmax(0,1fr) 66px; }
+    .val { font-size:18px; }
+    .chip { font-size:10.5px; padding:3px 4px; }
+    .lab .n { font-size:13px; }
+    .squig { display:none; }
+  }
+  /* very small phones (320 px): tighter still, so the names keep about 100 px */
+  @media (max-width:340px) {
+    .main { padding-left:6px; padding-right:6px; }
+    .row { grid-template-columns:minmax(0,1fr) 40px 36px 40px 58px; column-gap:2px; }
+    .row.scale { grid-template-columns:minmax(0,1fr) 58px; }
+    .st { width:40px; }
+    .val { font-size:16px; }
+    .track { gap:2px; }
+  }
+  /* two columns: laptop, tablet, landscape phone */
+  @media (min-width:700px), (orientation:landscape) {
+    .main { grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); grid-template-rows:auto auto minmax(0,1fr); grid-template-areas:"party issues" "third issues" "learned foot"; column-gap:20px; align-content:stretch; }
+    .party { flex-direction:column; }
+    .party .ptext { width:100%; }
+    .learned, .learned.open { display:block; position:static; background:none; border:0; box-shadow:none; padding:0; max-height:none; overflow:auto; min-height:0; }
+    .learned .x { display:none; }
+    .learned.open .lhead { position:static; padding:0; }
+    .lbtn { display:none; }
+    .foot { align-self:start; justify-content:flex-end; }
+    .third { align-self:start; }
+    .facts { grid-template-columns:repeat(4, minmax(0,1fr)); }
+  }
+  @media (min-width:700px) and (min-height:560px) {
+    .wrap { height:calc(100vh - 48px); height:calc(100dvh - 48px); margin-top:24px; margin-bottom:24px; }
+    .banner { display:block; text-align:center; color:var(--dim); font:800 12px/1.4 var(--mono); letter-spacing:.12em; padding:2px 0 0; }
+    .party { flex-direction:row; }
+    .face { width:112px; height:126px; }
+    .say { font-size:15px; }
+    .main { padding-top:10px; row-gap:10px; }
+    .row { min-height:58px; }
+  }
+  @media (orientation:landscape) and (max-height:520px) {
+    .party { flex-direction:row; }
+    .face { width:56px; height:63px; }
+    .say { font-size:13px; min-height:2.7em; }
+    .row { min-height:46px; }
+    .bar { flex-direction:row; justify-content:center; padding-top:4px; padding-bottom:calc(5px + var(--sab)); gap:12px; }
+    .facts { grid-template-columns:repeat(2, minmax(0,1fr)); }
+  }
+  @media (max-height:700px) and (orientation:portrait) {
+    .face { width:72px; height:81px; }
+    .row { min-height:46px; }
+    .say { font-size:13px; min-height:3.75em; }
+    .main { gap:5px; }
+  }
+  /* overlays: Memphis cards with hard shadows */
+  .help { position:fixed; top:calc(48px + var(--sat)); right:12px; background:var(--cream); color:var(--blk); border:3px solid var(--blk); box-shadow:5px 5px 0 var(--blk); padding:0 14px 12px; width:min(360px, calc(100% - 30px)); box-sizing:border-box; z-index:8; max-height:calc(100% - 64px - var(--sat) - var(--sab)); overflow:auto; overscroll-behavior:contain; font:700 13px/1.42 var(--mono); overflow-wrap:anywhere; }
+  .help[hidden] { display:none; }
+  .hhead { position:sticky; top:0; z-index:1; display:flex; align-items:center; justify-content:space-between; gap:8px; background:var(--cream); padding:8px 0 6px; margin-bottom:8px; border-bottom:2px solid var(--blk); font:800 12px/1.2 var(--mono); letter-spacing:.1em; }
+  .help p { margin:0 0 7px; }
+  .help .k { background:var(--yel); padding:0 2px; }
+  .help .done { width:100%; min-height:44px; margin-top:4px; background:var(--yel); }
+  .dlg, .pop { position:fixed; inset:0; z-index:5; background:rgba(40,32,140,.78); display:flex; align-items:center; justify-content:center; padding:calc(10px + var(--sat)) 14px calc(10px + var(--sab)) 10px; box-sizing:border-box; }
+  .pop { z-index:7; }
+  .dlg[hidden], .pop[hidden] { display:none; }
+  .dbox, .pbox { position:relative; color:var(--blk); background:var(--pink); border:3px solid var(--blk); box-shadow:6px 6px 0 var(--blk); padding:0 14px 14px; width:100%; max-width:440px; max-height:100%; overflow:auto; overscroll-behavior:contain; box-sizing:border-box; display:flex; flex-direction:column; gap:8px; font:700 13px/1.4 var(--mono); overflow-wrap:anywhere; }
+  .pbox { max-width:360px; background:var(--cream); }
+  .dbox.boss { background:var(--lil); } .dbox.council { background:var(--mint); } .dbox.claim { background:var(--yel); } .dbox.news { background:var(--cream); }
+  .dbar { position:sticky; top:0; z-index:1; display:flex; align-items:center; gap:8px; margin:0 -14px; padding:8px 8px 6px 14px; background:inherit; border-bottom:2px solid var(--blk); }
+  .dhead { flex:1; min-width:0; font:800 11.5px/1.3 var(--mono); letter-spacing:.1em; text-transform:uppercase; }
+  .squig { flex:none; width:48px; height:14px; pointer-events:none; }
+  .dtop { display:flex; gap:10px; align-items:center; }
+  .dface { flex:none; width:64px; height:72px; border:2px solid var(--blk); }
+  .pface { flex:none; width:40px; height:45px; border:2px solid var(--blk); }
+  .dnar { margin:0; }
+  .dsay { margin:0; background:#fff; border:2px solid var(--blk); border-radius:12px; padding:6px 9px; font-size:14px; }
+  .opt { text-align:left; padding:7px 10px; min-height:54px; display:flex; flex-direction:column; gap:2px; background:#fff; border:2px solid var(--blk); box-shadow:3px 3px 0 var(--blk); }
+  .opt b { font:800 14px/1.25 var(--mono); text-transform:uppercase; }
+  .opt .ol { font:700 12.5px/1.3 var(--mono); }
+  .opt .tz { font:700 11.5px/1.3 var(--mono); color:#3a3550; }
+  .topics { display:flex; flex-wrap:wrap; gap:6px; margin-top:4px; }
+  .topics button { min-height:44px; padding:4px 9px; font:700 12px/1.2 var(--mono); background:var(--yel); }
+  .chg { margin:0; padding-left:18px; }
+  .dbox .ways button, .pbox .ways button { min-width:min(180px, 100%); }
+  .nhead { font:800 22px/1.1 var(--mono); letter-spacing:.04em; border-top:3px double var(--blk); border-bottom:3px double var(--blk); padding:4px 0; text-align:center; }
+  table.ntab { width:100%; border-collapse:collapse; font:700 11.5px/1.3 var(--mono); }
+  .ntab th, .ntab td { border:2px solid var(--blk); padding:3px 4px; text-align:left; vertical-align:top; }
+  .ntab th { background:var(--yel); }
+  .end { position:fixed; inset:0; z-index:4; overflow:auto; padding:calc(12px + var(--sat)) 16px calc(14px + var(--sab)) 12px; box-sizing:border-box; background:inherit; background-color:var(--brd); }
+  .end[hidden] { display:none; }
+  .card { max-width:600px; margin:0 auto; display:flex; flex-direction:column; gap:7px; background:var(--cream); color:var(--blk); border:3px solid var(--blk); box-shadow:6px 6px 0 var(--blk); padding:12px; font:700 12.5px/1.4 var(--mono); overflow-wrap:anywhere; }
+  .sign-h { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .motel { position:relative; display:inline-block; background:var(--blk); color:var(--yel); font:800 24px/1 var(--mono); letter-spacing:.12em; padding:8px 30px 8px 14px; clip-path:polygon(0 0, calc(100% - 18px) 0, 100% 50%, calc(100% - 18px) 100%, 0 100%); text-shadow:0 0 6px rgba(255,159,203,.9); }
+  .motel.no { color:var(--pink); text-shadow:0 0 6px rgba(255,228,92,.8); }
+  .motel::after { content:'• • • • •'; position:absolute; left:14px; bottom:1px; font-size:7px; letter-spacing:.3em; color:var(--yel); text-shadow:none; }
+  .sign-h .where { font-size:11.5px; color:#3a3550; }
+  .escore { font-size:15px; }
+  .escore b { font-size:26px; background:var(--yel); padding:0 4px; border:2px solid var(--blk); }
+  .esub, .elist, .ehist, .elegend, .etot { font-size:12px; color:#2c2840; }
+  .etot { font-size:13px; color:var(--blk); background:var(--mint); border:2px solid var(--blk); padding:6px 8px; }
+  .elist ul { margin:2px 0 0; padding-left:16px; }
+  .etell { display:flex; gap:10px; align-items:flex-start; background:var(--lil); border:2px solid var(--blk); padding:8px; font-size:12px; }
+  .etell ul { margin:2px 0 0; padding-left:16px; }
+  .eform { font:700 11.5px/1.6 var(--mono); }
+  .eform sup { font-size:9px; }
+  .edet { display:flex; flex-direction:column; gap:6px; border-top:2px dashed var(--blk); padding-top:6px; }
+  .edet[hidden] { display:none; }
+  .guess { background:var(--lil); border:2px solid var(--blk); padding:8px; display:flex; flex-direction:column; gap:6px; }
+  .guess .gb { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:8px; }
+  .guess .gb button { min-height:44px; padding:4px 6px; font:700 12px/1.2 var(--mono); background:#fff; }
+  .guess .gb button.right { background:var(--mint); } .guess .gb button.wrong { background:var(--pink); }
+  .gres { font-size:12.5px; }
+  svg.chart { width:100%; height:auto; display:block; background:var(--scr); border:2px solid var(--blk); }
+  .chart text { font:700 9px var(--mono); fill:var(--dim); }
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap">
+  <div class="top"><span class="ttl">TOY · Round 5 · <b>Terms</b></span><span class="tr"><button class="small" id="hb" aria-expanded="false" aria-controls="help" aria-label="How to play">?</button><button class="small" id="newt">New game</button></span></div>
+  <div class="main">
+    <div class="party">
+      <div class="face" id="face" role="img" aria-label=""></div>
+      <div class="ptext">
+        <div class="banner" aria-hidden="true">**** TERMS BASIC **** 38911 DEALS FREE</div>
+        <div class="who" id="who"></div>
+        <div class="say" id="say" aria-live="polite"></div>
+        <div class="pat" id="pat"></div>
+        <div class="facts" id="facts" aria-label="Cards: facts each side holds. Tap a card to read it."></div>
+        <div class="setting" id="setting"></div>
+      </div>
+    </div>
+    <div class="third" id="third" hidden><div class="mface" id="mini" aria-hidden="true"></div><div class="tt" id="tt" aria-live="polite"></div></div>
+    <div class="issues" id="issues"></div>
+    <div class="learned" id="learned" aria-label="What you've learned"><div class="lhead"><h3>What you've learned</h3><button class="x" id="lx" aria-label="Close what you've learned">✕</button></div><ul id="lul"></ul></div>
+    <div class="foot"><button class="lbtn" id="lb" aria-expanded="false" aria-controls="learned">What you've learned</button><span class="mine" id="mine"></span></div>
+  </div>
+  <div class="bar">
+    <div class="ways"><button id="go" class="ready">Propose</button><button id="sign" class="sign" hidden>Sign</button></div>
+    <div class="sub" id="sub" aria-live="polite"></div>
+  </div>
+</div>
+<div class="help" id="help" role="dialog" aria-label="How to play" hidden>
+  <div class="hhead"><span>HOW TO PLAY</span><button class="x" id="hx" aria-label="Close how to play">✕</button></div>
+  <p><b>TWO SITTINGS.</b> A trade, then a peace accord where a keeper must sign too. Find the deal they will sign that is <span class="k">best for you</span>.</p>
+  <p>They open with their terms. Their first offer leans their way: you can always do better.</p>
+  <p>Set the issues with − and + (or tap a spot on a scale), then PROPOSE. Each costs one mark of patience. They answer every issue: <i>fine</i>, a counter (→), or a clash (✗). Hidden limits tie issues together; hit one again and they say more.</p>
+  <p>Tap <i>agree</i> to lock a fine issue. Once all but one are agreed, you can reopen one (costs a mark).</p>
+  <p><b>FACES.</b> Watch their face and how they talk. Faces and words leak what people hide: how close a deal is to their limit, a secret they are sitting on, a lie. Each person leaks in their own way, and not every time.</p>
+  <p><b>CARDS.</b> Each side holds facts. ▲ helps its owner once the other side knows it; ▼ hurts its owner. The number on a card is what it does to their bar (what they need from a deal). Tap a card to read it. Early on they play a ▲ card of their own. <span class="k">It may be a bluff.</span> Believe it, call it, or check it once (costs patience). After round 2 you get a pause: show a card, admit one, bluff, ask, or say nothing.</p>
+  <p><b>NEWS.</b> Partway through, something happens that everyone can see. Every card about it changes value at once.</p>
+  <p><b>YOUR COUNCIL.</b> Partway in, your own side sends a new line you cannot go past. Carry it back to the table without losing the deal.</p>
+  <p><b>THEIR BOSS.</b> Your first Sign goes to their boss, who says no. <span class="k">The same boss stands behind both tables</span> and has one habit. Learn it at the trade, use it at the accord, and name it at the end. ◉ marks the issue their boss watches.</p>
+  <p>Score: your deal against the best deal they would have signed at the start, inside your council's line.</p>
+  <button class="done" id="hclose">Got it</button>
+</div>
+<div class="dlg" id="dlg" hidden><div class="dbox" id="dbox" role="dialog" aria-modal="true" aria-labelledby="dhead"></div></div>
+<div class="pop" id="pop" hidden><div class="pbox" id="pbox" role="dialog" aria-modal="true" aria-labelledby="phead"></div></div>
+<div class="end" id="end" hidden><div class="card" id="card" role="dialog" aria-label="Result"></div></div>
+<script>
+// ==CORE START== (pure logic, no page; the self-check runs this part in node)
+const LOWBALL = 12, MINF = 3, PAT = [8, 9], BOSS_GIFT = 2, RUNNER_GIFT = 1, NEWS_GIFT = 1, CHECK_COST = 2;
+const CLAIM_AT = 1, TALK_AT = 2, COUNCIL_AT = 3, NEWS_AT = 4;
+// what a card does to their bar (the value they need from a deal, 0 to 100) once it is known. News can change these mid-sitting.
+const FX = { yp: -5, yw: 4, tw: -5, tp: 5, bluff: -7, caught: -3, insult: 4 };
+// how often the other side's ▲ card is a bluff, by how they handle cards
+const BLUFF_P = { fair: 0.5, talker: 0.4, cagey: 0.6 };
+// tells: a person's own rates are drawn inside these ranges
+const TELL = { lie: [0.65, 0.85], honest: [0.1, 0.25], face: [0.65, 0.85], slip: 0.85, slipTrue: 0.8, tic: 0.8 };
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const R = (a, b, s) => { const o = []; for (let v = a; v <= b + 1e-9; v += s) o.push(Math.round(v * 100) / 100); return o; };
+const U = (rnd, a, b) => a + (b - a) * rnd();
+const pick = (rnd, arr) => arr[Math.floor(rnd() * arr.length)];
+const r1 = x => Math.round(x * 10) / 10;
+const r2 = x => Math.round(x * 100) / 100;
+function shuffle(arr, rnd) { for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; }
+function nice(x) { // round to a friendly number: 1, 1.5, 2, 2.5, 3, 4, 5, 6, 8 times a power of ten
+  if (x === 0) return 0;
+  const s = Math.sign(x), m = Math.abs(x), e = Math.floor(Math.log10(m)), f = m / Math.pow(10, e);
+  let best = 1; for (const t of [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10]) if (Math.abs(t - f) < Math.abs(best - f)) best = t;
+  return s * +(best * Math.pow(10, e)).toPrecision(3);
+}
+const plural = (v, one, many) => v + ' ' + (v === 1 ? one : many);
+const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '±') + Math.abs(v);
+
+// ---- pixel faces: 16 × 18 squares in the Commodore 64's 16 colours, drawn from a seed. Procedural; never a real person. ----
+const PAL = ['#000000', '#ffffff', '#68372b', '#70a4b2', '#6f3d86', '#588d43', '#352879', '#b8c76f', '#6f4f25', '#433900', '#9a6759', '#444444', '#6c6c6c', '#9ad284', '#6c5eb5', '#959595'];
+// 0 black 1 white 2 red 3 cyan 4 purple 5 green 6 blue 7 yellow 8 orange 9 brown 10 light red 11 dark grey 12 grey 13 light green 14 light blue 15 light grey
+const SKIN = [{ s: 10, sh: 8, m: 0 }, { s: 8, sh: 9, m: 0 }, { s: 9, sh: 0, m: 10 }, { s: 7, sh: 8, m: 2 }];
+const EXPRS = ['neutral', 'pleased', 'annoyed', 'nervous', 'smug', 'shifty', 'leaving'];
+const EXPR_WORDS = { neutral: 'a straight face', pleased: 'looks pleased', annoyed: 'looks annoyed', nervous: 'looks nervous, sweating', smug: 'a small smug smile', shifty: 'eyes slide to the side', leaving: 'red-faced, leaving' };
+function makeFace(rnd) {
+  const skin = Math.floor(rnd() * SKIN.length), sk = SKIN[skin].s;
+  return { skin, w: rnd() < 0.5 ? 5 : 6, jaw: Math.floor(rnd() * 3), hair: pick(rnd, [0, 9, 8, 7, 12, 1, 2, 11].filter(c => c !== sk)), hs: Math.floor(rnd() * 6),
+    hat: rnd() < 0.3 ? 1 + Math.floor(rnd() * 3) : 0, hatc: pick(rnd, [2, 4, 5, 6, 14, 0, 1, 13]), bg: pick(rnd, [3, 14, 4, 5, 13, 15, 12].filter(c => c !== sk)),
+    shirt: pick(rnd, [2, 4, 5, 6, 14, 12, 1, 13, 8, 3]), nose: Math.floor(rnd() * 3), tash: rnd() < 0.3, beard: rnd() < 0.2,
+    glasses: rnd() < 0.22 ? pick(rnd, [1, 7, 14, 3]) : -1, earring: rnd() < 0.2, freckles: rnd() < 0.2, mole: rnd() < 0.15, big: rnd() < 0.3 };
+}
+function headSpan(F, y) { // [left, right] of the head on row y
+  if (y < 3 || y > 15) return null;
+  const d = y === 3 ? 2 : y === 4 ? 1 : y <= 11 ? 0 : [[1, 2, 3, 4], [0, 0, 1, 3], [1, 2, 3, 5]][F.jaw][y - 12];
+  const hw = F.w - d; return hw > 0 ? [8 - hw, 7 + hw] : null;
+}
+function faceGrid(F, ex) {
+  const W = 16, H = 18, g = [], fig = [];
+  for (let y = 0; y < H; y++) { g.push(new Array(W).fill(-1)); fig.push(new Array(W).fill(false)); }
+  const set = (x, y, c, f) => { if (x >= 0 && x < W && y >= 0 && y < H) { g[y][x] = c; if (f) fig[y][x] = true; } };
+  const fill = (y, a, b, c, f) => { for (let x = a; x <= b; x++) set(x, y, c, f); };
+  const S = SKIN[F.skin], sk = S.s, hc = F.hair, sp = [];
+  for (let y = 0; y < H; y++) sp.push(headSpan(F, y));
+  fill(16, 3, 12, F.shirt); fill(17, 1, 14, F.shirt); // shoulders
+  for (let x = 6; x <= 9; x++) { set(x, 15, sk); set(x, 16, sk); } set(7, 17, sk); set(8, 17, sk); // neck
+  for (let y = 3; y <= 15; y++) if (sp[y]) fill(y, sp[y][0], sp[y][1], sk, true);
+  const L = sp[8][0], Rr = sp[8][1];
+  for (const y of [8, 9]) { set(L - 1, y, sk, true); set(Rr + 1, y, sk, true); } // ears
+  const edges = (y, c) => { set(sp[y][0], y, c, true); set(sp[y][1], y, c, true); };
+  if (F.hs === 0) { for (let y = 6; y <= 8; y++) edges(y, hc); }
+  else if (F.hs === 4) { fill(3, sp[3][0], sp[3][1], hc, true); fill(4, sp[4][0], sp[4][1], hc, true); fill(5, sp[5][0], sp[5][0] + 3, hc, true); edges(6, hc); }
+  else if (F.hs === 5) { fill(2, 5, 10, hc, true); for (let y = 3; y <= 5; y++) fill(y, sp[y][0] - 1, sp[y][1] + 1, hc, true); edges(6, hc); set(sp[6][0] - 1, 6, hc, true); set(sp[6][1] + 1, 6, hc, true); }
+  else {
+    for (let y = 3; y <= 5; y++) fill(y, sp[y][0], sp[y][1], hc, true); edges(6, hc);
+    if (F.hs === 2) { fill(2, 6, 10, hc, true); fill(1, 7, 9, hc, true); }
+    if (F.hs === 3) for (let y = 6; y <= 14; y++) { if (y <= 13 && sp[y]) edges(y, hc); set(L - 1, y, hc, true); set(Rr + 1, y, hc, true); }
+  }
+  if (F.hat === 1) { fill(2, sp[3][0] + 1, sp[3][1] - 1, F.hatc, true); fill(3, sp[3][0], sp[3][1], F.hatc, true); fill(4, sp[4][0], sp[4][1], F.hatc, true); fill(5, sp[5][0], Math.min(15, sp[5][1] + 3), F.hatc, true); }
+  else if (F.hat === 2) { for (let y = 0; y <= 4; y++) fill(y, 4, 11, F.hatc, true); fill(3, 4, 11, F.hatc === 2 ? 0 : 2, true); fill(5, 2, 13, F.hatc, true); }
+  else if (F.hat === 3) { fill(2, sp[3][0] + 1, sp[3][1] - 1, F.hatc, true); for (let y = 3; y <= 5; y++) fill(y, sp[y][0], sp[y][1], F.hatc, true); for (let x = sp[5][0]; x <= sp[5][1]; x += 2) set(x, 5, F.hatc === 1 ? 15 : 1, true); set(7, 1, 1, true); set(8, 1, 1, true); }
+  // a black ink outline around head, hair and hat
+  const out = [];
+  for (let y = 0; y < 16; y++) for (let x = 0; x < W; x++) if (g[y][x] === -1 && [[1, 0], [-1, 0], [0, 1], [0, -1]].some(([dx, dy]) => fig[y + dy] && fig[y + dy][x + dx])) out.push([x, y]);
+  out.forEach(([x, y]) => { g[y][x] = 0; });
+  const bc = [1, 7, 12, 15].indexOf(hc) >= 0 ? 11 : (hc === sk ? 0 : hc), sh = S.sh, mc = S.m;
+  if (F.beard) { for (let y = 13; y <= 15; y++) if (sp[y]) fill(y, sp[y][0], sp[y][1], hc); for (let y = 9; y <= 12; y++) edges(y, hc); }
+  if (F.tash) fill(11, 6, 9, hc === sk ? 0 : hc);
+  if (F.nose === 0) { set(7, 10, sh); set(8, 10, sh); } else if (F.nose === 1) { set(8, 9, sh); set(8, 10, sh); set(7, 10, sh); } else { set(7, 9, sh); set(8, 9, sh); set(6, 10, sh); set(9, 10, sh); }
+  if (F.freckles) { set(5, 10, sh); set(10, 10, sh); set(4, 11, sh); set(11, 11, sh); }
+  if (F.mole) set(10, 11, 0);
+  const pts = (arr, c) => arr.forEach(([x, y]) => set(x, y, c));
+  const flat = y => pts([[4, y], [5, y], [6, y], [9, y], [10, y], [11, y]], bc);
+  const eyes = (pl, pr, rows) => { rows.forEach(y => pts([[5, y], [6, y], [9, y], [10, y]], 1)); set(pl, 8, 0); set(pr, 8, 0); };
+  const tall = F.big ? [8, 9] : [8];
+  if (ex === 'pleased') { flat(5); pts([[5, 8], [6, 7], [9, 7], [10, 8]], 0); pts([[6, 11], [7, 12], [8, 12], [9, 11]], mc); }
+  else if (ex === 'annoyed') { pts([[4, 6], [5, 6], [6, 7], [9, 7], [10, 6], [11, 6]], bc); eyes(6, 9, [8]); pts([[6, 13], [7, 12], [8, 12], [9, 13]], mc); }
+  else if (ex === 'nervous') { pts([[4, 6], [5, 6], [6, 5], [9, 5], [10, 6], [11, 6]], bc); eyes(6, 9, [8, 9]); pts([[6, 12], [7, 13], [8, 12], [9, 13]], mc); set(Rr, 6, 3); set(Rr, 7, 3); set(Rr - 1, 4, 3); }
+  else if (ex === 'smug') { pts([[4, 6], [5, 6], [6, 6], [9, 5], [10, 5], [11, 5]], bc); eyes(6, 9, [8]); pts([[5, 7], [6, 7], [9, 7], [10, 7]], sh); pts([[6, 12], [7, 12], [8, 12], [9, 11]], mc); }
+  else if (ex === 'shifty') { flat(6); eyes(5, 9, tall); pts([[7, 12], [8, 12]], mc); }
+  else if (ex === 'leaving') { pts([[4, 6], [5, 6], [6, 7], [9, 7], [10, 6], [11, 6]], bc); pts([[5, 8], [6, 8], [9, 8], [10, 8]], 0); pts([[6, 12], [7, 12], [8, 12], [9, 12]], 0); pts([[7, 13], [8, 13]], 2); pts([[4, 10], [11, 10]], 2); }
+  else { flat(6); eyes(6, 9, tall); pts([[6, 12], [7, 12], [8, 12], [9, 12]], mc); }
+  if (F.glasses >= 0) { pts([[4, 8], [7, 8], [8, 8], [11, 8]], F.glasses); fill(9, 4, 11, F.glasses); }
+  if (F.earring) set(L - 1, 10, 7);
+  return g;
+}
+function faceSVG(F, ex) {
+  const g = faceGrid(F, ex);
+  let s = '<svg viewBox="0 0 16 18" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect width="16" height="18" fill="' + PAL[F.bg] + '"/>';
+  for (let y = 0; y < g.length; y++) {
+    let x = 0;
+    while (x < 16) {
+      const c = g[y][x]; if (c < 0) { x++; continue; }
+      let e = x; while (e + 1 < 16 && g[y][e + 1] === c) e++;
+      s += '<rect x="' + x + '" y="' + y + '" width="' + (e - x + 1) + '" height="1" fill="' + PAL[c] + '"/>';
+      x = e + 1;
+    }
+  }
+  return s + '</svg>';
+}
+
+// ---- how people talk: a speaking style, and one tell they give away when they lie (but not every time) ----
+const STYLES = {
+  blunt: { name: 'blunt', how: 'few words', pre: [], post: ['Next.', 'Simple as that.', 'Well?'] },
+  grand: { name: 'grand', how: 'big, friendly words', pre: ['Ah, my friend.', 'My dear friend.'], post: ['Such is trade!', 'A lovely day for it.'] },
+  formal: { name: 'formal', how: 'stiff and polite', pre: ['With respect.', 'If I may.'], post: ['Regrettably so.', 'I trust that is clear.'] },
+  folksy: { name: 'folksy', how: 'homespun', pre: ['Well now.', 'Look here.'], post: ["That's how it is.", 'Mm-hm.'] },
+  fretful: { name: 'fretful', how: 'worried, a lot of words', pre: ['Um.', 'Oh dear.'], post: ['…I think.', 'If that is all right.'] } };
+const STYLE_IDS = Object.keys(STYLES);
+const LIE_TELLS = {
+  glance: { face: 'shifty', name: 'Glances away', how: 'their eyes slide to the side' },
+  smug: { face: 'smug', name: 'Smug smile', how: 'a small smug smile' },
+  honestly: { name: '“Honestly”', how: 'they start with “Honestly” or “Believe me”' },
+  over: { name: 'Over-explains', how: 'they add a line nobody asked for' },
+  clipped: { name: 'Goes short', how: 'they drop their usual words and go short' } };
+const LIE_IDS = Object.keys(LIE_TELLS);
+function voice(P, text, rnd, tell) { // dress a line in the speaker's own words; tell = this line carries their lie tell
+  const St = STYLES[P.style];
+  if (tell && P.lieTell === 'clipped') return text;
+  let pre = '', post = '';
+  if (rnd() < TELL.tic) { if (St.pre.length && (!St.post.length || rnd() < 0.5)) pre = pick(rnd, St.pre) + ' '; else post = ' ' + pick(rnd, St.post); }
+  if (tell && P.lieTell === 'honestly') pre = pick(rnd, ['Honestly.', 'Believe me.']) + ' ' + pre;
+  if (tell && P.lieTell === 'over') post += ' ' + pick(rnd, ['Ask anyone. Everyone knows it.', 'I would not make a thing like that up.', 'It is the talk of the market.']);
+  return pre + text + post;
+}
+
+// Scales: a position 1..7 on a continuum. A side's value on a scale is pos^u · (8 − pos)^d, a monomial in the position and its distance from the far end.
+const AG = ['Strongly disagree', 'Disagree', 'Slightly disagree', 'Neither', 'Slightly agree', 'Agree', 'Strongly agree'];
+const AGS = ['Str. disagree', 'Disagree', 'Sl. disagree', 'Neither', 'Sl. agree', 'Agree', 'Str. agree'];
+const FQ = ['Never', 'Rarely', 'Sometimes', 'Often', 'Mostly', 'Nearly always', 'Always'];
+function scale(o, labels, short) {
+  return Object.assign({ kind: 'scale', vals: [1, 2, 3, 4, 5, 6, 7], top: 8, labels, fmt: v => '“' + labels[v - 1] + '”', d: v => (short || labels)[v - 1], at: v => 'With ' + o.the + ' at “' + labels[v - 1] + '”' }, o);
+}
+// Cards: yp = your good card, yw = your weak spot, tw = their weak spot (their secret), tp = the ▲ card they play (true or a bluff). [short label, what the owner says]
+// topics: what you can ask about at the pause; the first is where their secret really lies, with the line they let slip about it.
+// news: what can come true partway through; set = new card values, pub = cards everyone now knows, truth = their ▲ card comes true.
+const TRADES = [
+  { id: 'salt', kind: 'trade', place: 'Salt on the river', you: 'You are buying salt for the winter.', trade: 'salt trader', from: ['of the Lower Reach', 'from Brackwater', 'of Eel Bend', 'from the delta'],
+    opening: 'Salt, then. Dry crates, good salt.', boss: 'the salt master', ask: 'So tell me. How soon does your town need its salt?',
+    facts: { yp: ['Boats due', 'Another salt boat is two days downriver.'], yw: ['Pans flooded', 'Our own salt pans flooded. We have no salt at all.'],
+      tw: ['Salt spoils', 'Our hold leaks. The salt spoils if it sits much longer.'], tp: ['Other buyers', 'Three other towns have asked for this salt.'], bluff: 'Two boats are coming, and both sell cheaper than you.' },
+    topics: [['the hold', 'The hold is dry. Perfectly dry. Why do you ask?'], ['prices upriver', 'Prices upriver? Same as here. The same.'], ['the crew', 'My crew is loyal. Mostly loyal.']],
+    news: [{ id: 'boats', head: 'THE BOATS COME IN', text: 'Two more salt boats tie up at the quay. The whole town saw them.', set: { yp: -9, tp: 1, tw: -7 }, pub: ['yp'] },
+      { id: 'flood', head: 'THE RIVER FLOODS', text: 'Floodwater shuts the lower river for a week. No boat is coming, and every salt pan is under water.', set: { yp: -1, yw: 6, tp: 7 }, pub: ['yw'] }],
+    issues: [
+      { name: 'Price', sym: 'price', noun: 'the price', the: 'the price', that: 'that price', short: 'price', unit: 'coins a crate', vals: R(8, 16, 1), you: -1, them: 1, fmt: v => v + ' coins a crate', d: v => '' + v, too: ['Too low a price', 'Too high a price'] },
+      { name: 'Crates', sym: 'crates', noun: 'the crates', the: 'the number of crates', that: 'that many crates', short: 'crates', unit: 'crates of salt', vals: R(20, 60, 5), you: 1, them: 1, weak: true, fmt: v => v + ' crates', d: v => '' + v, too: ['Too few crates', 'Too many crates'] },
+      { name: 'Delivery', sym: 'days', noun: 'the delivery', the: 'the delivery date', that: 'that delivery date', short: 'delivery', unit: 'days to deliver', vals: R(2, 9, 1), you: -1, them: 1, fmt: v => plural(v, 'day', 'days'), d: v => v + 'd', too: ['Too quick a delivery', 'Too slow a delivery'] },
+      { name: 'Tolls', sym: 'tolls', noun: 'the tolls', the: 'their share of the tolls', that: 'that share of the tolls', short: 'tolls', unit: '% of river tolls they pay', vals: R(10, 50, 5), you: 1, them: -1, fmt: v => v + '% of the tolls', d: v => v + '%', too: ['Too small a share of tolls', 'Too big a share of tolls'] }],
+    obs: [
+      { a: 1, b: 2, op: 'le', s: 1, why: 'more crates need more days on the river' },
+      { a: 0, b: 3, op: 'ge', s: 1, why: 'the more of the tolls they pay, the higher the price has to be' },
+      { a: 3, b: 2, op: 'le', s: 1, why: 'a slow trip can take the cheap channels, so they can cover more tolls' }] },
+  { id: 'chairs', kind: 'trade', place: 'Chairs for the guild hall', you: "The Joiners' Guild wants to hire your workshop.", trade: 'guild steward', from: ['of the Joiners', 'of Hollin Street', 'of the Old Hall', 'from the river guilds'],
+    opening: 'The hall needs chairs, and your workshop is the one we want.', boss: 'the guild master', ask: 'Be honest with me. How badly does your workshop need this order?',
+    facts: { yp: ['Mill wants us', 'The mill guild has asked for our chairs too.'], yw: ['Rent due', 'Our rent is due. Without this order we close.'],
+      tw: ['Feast soon', 'The hall opens for the winter feast in a month, chairs or no chairs.'], tp: ['Tanner Lane', 'The Tanner Lane workshop has offered to build them.'], bluff: 'The mill guild offered us double. We came here as a favour.' },
+    topics: [['the feast', 'The feast? Plenty of time before the feast. Plenty.'], ['the old chairs', 'The old chairs are fine. They only creak a little.'], ['the guild purse', 'The guild purse is full. Very full.']],
+    news: [{ id: 'feast', head: 'THE FEAST MOVES UP', text: 'The town crier says the winter feast is in two weeks, not a month.', set: { tw: -9, tp: 2 }, pub: ['tw'] },
+      { id: 'mill', head: 'THE MILL GUILD CLOSES', text: 'The mill guild shuts its doors for the winter. It wants no chairs from anyone.', set: { yp: 0, yw: 6 }, pub: ['yp'] }],
+    issues: [
+      { name: 'Fee', sym: 'fee', noun: 'the fee', the: 'the fee', that: 'that fee', short: 'fee', unit: 'coins a chair', vals: R(20, 36, 2), you: 1, them: -1, fmt: v => v + ' coins a chair', d: v => '' + v, too: ['Too low a fee', 'Too high a fee'] },
+      { name: 'Chairs', sym: 'chairs', noun: 'the chairs', the: 'the number of chairs', that: 'that many chairs', short: 'chairs', unit: 'chairs to build', vals: R(30, 70, 5), you: 1, them: 1, weak: true, fmt: v => v + ' chairs', d: v => '' + v, too: ['Too few chairs', 'Too many chairs'] },
+      { name: 'Time', sym: 'weeks', noun: 'the time', the: 'the time you take', that: 'that much time', short: 'time', unit: 'weeks to finish', vals: R(3, 10, 1), you: 1, them: -1, fmt: v => plural(v, 'week', 'weeks'), d: v => v + 'w', too: ['Too short a time', 'Too long a wait'] },
+      { name: 'Advance', sym: 'advance', noun: 'the advance', the: 'the advance', that: 'that advance', short: 'advance', unit: '% paid up front', vals: R(10, 50, 5), you: 1, them: -1, fmt: v => v + '% up front', d: v => v + '%', too: ['Too small an advance', 'Too big an advance'] }],
+    obs: [
+      { a: 2, b: 1, op: 'le', s: 1, why: 'they can wait longer only for a bigger order' },
+      { a: 3, b: 0, op: 'le', s: -1, why: 'a bigger advance only comes with a lower fee' },
+      { a: 0, b: 1, op: 'le', s: -1, why: 'the more chairs, the lower the fee the hall can pay' }] },
+  { id: 'oil', kind: 'trade', place: 'Lamp oil from the caravan', you: "You are buying lamp oil for the town's lamps.", trade: 'caravan master', from: ['of the south road', 'from the salt flats', 'of the long caravans', 'from Qarn'],
+    opening: 'Oil from the south. Clear as water.', boss: "the caravan's owner", ask: 'Between us: how long can your lamps wait?',
+    facts: { yp: ['Caravan near', 'A second caravan is two days behind yours.'], yw: ['Deep purse', 'What we can really afford: the town would pay double if it had to.'],
+      tw: ['Sick camels', 'Our camels are sick. They cannot carry the oil much farther.'], tp: ['Temple pays', 'The temple in the next town pays well for oil.'], bluff: 'Two caravans are behind you, and the second has twice the oil.' },
+    topics: [['the camels', 'The camels are fine. They always cough like that.'], ['the road south', 'The road south is safe. Quite safe.'], ['the jars', 'Every jar is sealed. Nearly every jar.']],
+    news: [{ id: 'caravan', head: 'A SECOND CARAVAN ARRIVES', text: 'A second caravan rolls into the square, loaded with oil.', set: { yp: -9, tp: 2 }, pub: ['yp'] },
+      { id: 'night', head: 'THE LONG NIGHT', text: 'The council orders every lamp in town lit all night for the festival.', set: { yw: 7, yp: -3, tp: 7 }, pub: [] }],
+    issues: [
+      { name: 'Price', sym: 'price', noun: 'the price', the: 'the price', that: 'that price', short: 'price', unit: 'coins a jar', vals: R(5, 13, 1), you: -1, them: 1, fmt: v => v + ' coins a jar', d: v => '' + v, too: ['Too low a price', 'Too high a price'] },
+      { name: 'Jars', sym: 'jars', noun: 'the jars', the: 'the number of jars', that: 'that many jars', short: 'jars', unit: 'jars of oil', vals: R(40, 120, 10), you: 1, them: 1, weak: true, fmt: v => v + ' jars', d: v => '' + v, too: ['Too few jars', 'Too many jars'] },
+      { name: 'Arrival', sym: 'days', noun: 'the arrival', the: 'the arrival date', that: 'that arrival date', short: 'arrival', unit: 'days to arrive', vals: R(3, 10, 1), you: -1, them: 1, fmt: v => plural(v, 'day', 'days'), d: v => v + 'd', too: ['Too quick an arrival', 'Too slow an arrival'] },
+      { name: 'Wicks', sym: 'wicks', noun: 'the wicks', the: 'the wicks thrown in', that: 'that many wicks', short: 'wicks', unit: 'bundles of wicks thrown in', vals: R(1, 9, 1), you: 1, them: -1, fmt: v => plural(v, 'bundle of wicks', 'bundles of wicks'), d: v => '' + v, too: ['Too few wicks', 'Too many wicks'] }],
+    obs: [
+      { a: 1, b: 2, op: 'le', s: 1, why: 'more jars need more days on the road' },
+      { a: 3, b: 0, op: 'le', s: 1, why: 'more wicks only at a higher price' },
+      { a: 0, b: 1, op: 'ge', s: -1, why: 'a small order cannot go cheap' }] },
+  { id: 'wool', kind: 'trade', place: 'Wool across the strait', you: 'You are hiring a ferry to carry your wool.', trade: 'ferry captain', from: ['of the Grey Strait', 'from Tollan pier', 'of the north crossing', 'from the Skerries'],
+    opening: 'My boat, your wool. Speak.', boss: "the boat's owner", ask: 'Straight answer: when does this wool have to cross?',
+    facts: { yp: ['Barge ready', 'A barge from the next harbour would take our wool.'], yw: ['Fair soon', 'The wool must cross before the fair, or it sells for half.'],
+      tw: ['Empty boat', 'My boat has sat empty all week. I need any cargo.'], tp: ['Storms soon', 'Winter storms close the strait soon. Few boats will risk it.'], bluff: 'Every barge in the next harbour wants this wool.' },
+    topics: [['business this week', 'Busy week. Very busy. Lots of cargo.'], ['the weather', 'The weather? Fine. For now.'], ['the old sail', 'The sail holds. It has held for years.']],
+    news: [{ id: 'barge', head: 'THE BARGE TIES UP', text: 'The barge from the next harbour ties up, empty and asking for cargo.', set: { yp: -9, tw: -7 }, pub: ['yp'] },
+      { id: 'storm', head: 'THE STORMS COME EARLY', text: 'The first winter storm hits the strait two weeks early.', set: { tp: 8, yp: -2, yw: 6 }, pub: [], truth: 'tp' }],
+    issues: [
+      { name: 'Fare', sym: 'fare', noun: 'the fare', the: 'the fare', that: 'that fare', short: 'fare', unit: 'coins a bale', vals: R(3, 11, 1), you: -1, them: 1, fmt: v => v + ' coins a bale', d: v => '' + v, too: ['Too low a fare', 'Too high a fare'] },
+      { name: 'Bales', sym: 'bales', noun: 'the bales', the: 'the number of bales', that: 'that many bales', short: 'bales', unit: 'bales of wool', vals: R(40, 120, 10), you: 1, them: 1, weak: true, fmt: v => v + ' bales', d: v => '' + v, too: ['Too few bales', 'Too many bales'] },
+      { name: 'Notice', sym: 'notice', noun: 'the notice', the: 'the notice you give', that: 'that much notice', short: 'notice', unit: "days' notice they get", vals: R(1, 8, 1), you: -1, them: 1, fmt: v => plural(v, "day's notice", "days' notice"), d: v => v + 'd', too: ['Too little notice', 'Too much notice'] },
+      { name: 'Cover', sym: 'cover', noun: 'the cover', the: 'the cover for lost bales', that: 'that much cover', short: 'cover', unit: '% of lost bales repaid', vals: R(20, 60, 5), you: 1, them: -1, fmt: v => v + '% cover', d: v => v + '%', too: ['Too little cover', 'Too much cover'] }],
+    obs: [
+      { a: 1, b: 2, op: 'le', s: 1, why: 'a bigger load needs more notice' },
+      { a: 3, b: 0, op: 'le', s: 1, why: 'more cover only at a higher fare' },
+      { a: 0, b: 1, op: 'ge', s: -1, why: 'a light load has to pay more per bale' }] }
+];
+// The accord: a statement and a shared right, both on a scale, plus what each town pays the third party.
+function accord(o) {
+  const A = o.towns[0], B = o.towns[1];
+  return { id: o.id, kind: 'accord', place: o.place, you: 'You speak for ' + A + '. ' + B + ' wants the quarrel over. ' + o.thirdIntro,
+    trade: 'envoy', from: ['of ' + B, 'from ' + B + ' Hill', 'of the ' + B + ' council', 'for ' + B], other: B, mine: A,
+    ask: 'Tell me honestly. How long can ' + A + ' live with this quarrel?', boss: 'the ' + B + ' council',
+    third: o.third, facts: o.facts, topics: o.topics, news: o.news,
+    issues: [
+      scale({ name: 'Statement', sym: 'stmt', noun: 'the statement', the: 'the statement', that: 'a statement like that', short: 'statement', unit: o.stmt, too: ['Too soft a statement', 'Too strong a statement'] }, AG, AGS),
+      scale({ name: o.right[0], sym: o.right[1], noun: o.right[2], the: o.right[2], that: 'that much of ' + o.right[2], short: o.right[3], unit: o.right[4], too: ['Too little of ' + o.right[2], 'Too much of ' + o.right[2]] }, FQ),
+      { name: A + ' pays', sym: 'ours', noun: 'your share', the: 'your share', that: 'that much from you', short: A + ' pays', unit: 'crowns from you to ' + o.third.thing, vals: R(10, 50, 5), fmt: v => v + ' crowns from ' + A, d: v => '' + v, too: ['Too little from you', 'Too much from you'], late: true },
+      { name: B + ' pays', sym: 'theirs', noun: 'their share', the: B + "'s share", that: 'that much from ' + B, short: B + ' pays', unit: 'crowns from ' + B + ' to ' + o.third.thing, vals: R(10, 50, 5), fmt: v => v + ' crowns from ' + B, d: v => '' + v, too: ['Too little from ' + B, 'Too much from ' + B], late: true }],
+    obs: [
+      { a: 3, b: 1, op: 'le', s: -1, why: 'the more of ' + o.right[2] + ' they share, the less ' + B + ' can put into ' + o.third.thing },
+      { a: 1, b: 2, op: 'le', s: 1, why: 'they open ' + o.right[2] + ' more when you pay more toward ' + o.third.thing },
+      { a: 0, b: 1, op: 'le', s: -1, why: 'they can swallow a stronger statement only if they keep more of ' + o.right[2] }] };
+}
+const ACCORDS = [
+  accord({ id: 'well', place: 'The north well', towns: ['Highmere', 'Corrow'], thirdIntro: 'The Bridge Guild will rebuild the bridge between you, if both towns pay.',
+    stmt: '“The old border was drawn unfairly.”', right: ['The well', 'well', 'the well', 'well', 'how often your herds may drink there'],
+    third: { title: 'keeper of the bridge', tag: 'Keeper', thing: 'the bridge', Thing: 'The bridge', open: 'Settle your quarrel first. Then we talk about what the bridge costs.' },
+    facts: { yp: ['Wells full', 'Our own wells are full this year. We can wait.'], yw: ['Council said', 'What our council really said: “Bring back a deal. Any deal.”'],
+      tw: ['Bad harvest', 'Our harvest failed. We need that water badly.'], tp: ["Duke's help", 'The Duke has offered us help if these talks fail.'], bluff: 'The Duke has offered Highmere help, not Corrow.' },
+    topics: [['the granaries', 'Our granaries are full. Full enough.'], ['the roads', 'The roads are open. Mostly open.'], ['the herds', 'Our herds are fat. Fat and happy.']],
+    news: [{ id: 'harvest', head: 'THE HARVEST FAILS', text: 'Frost takes the harvest in both valleys. Everyone needs that well now.', set: { tw: -7, yp: -1, yw: 6 }, pub: ['tw'] },
+      { id: 'duke', head: 'THE DUKE RIDES IN', text: "The Duke's banners are on the road. He has come to stand behind Corrow.", set: { tp: 8, yw: 6 }, pub: [], truth: 'tp' }] }),
+  accord({ id: 'lake', place: 'The lake between', towns: ['Dunholt', 'Wyecombe'], thirdIntro: 'The Lantern House will light the point for both fleets, if both towns pay.',
+    stmt: '“The lake belongs to both towns.”', right: ['East shore', 'shore', 'the east shore', 'shore', 'how often your boats may fish it'],
+    third: { title: 'keeper of the lantern', tag: 'Keeper', thing: 'the lantern', Thing: 'The lantern', open: 'Settle your quarrel first. Then we talk about what the lantern costs.' },
+    facts: { yp: ['Boats home', 'Our boats came home full. We can wait.'], yw: ['Empty chest', 'What our council really said: “The treasury is empty. Come back with a deal.”'],
+      tw: ['Rotting fleet', 'Our fishing fleet is rotting at the dock.'], tp: ['Rich buyer', 'A rich buyer wants our east shore.'], bluff: 'Half of Wyecombe would rather join Dunholt.' },
+    topics: [['the fleet', 'Our fleet is… resting. Resting.'], ['the nets', 'Our nets are new. Newish.'], ['the winter stores', 'The stores will last. They always last.']],
+    news: [{ id: 'run', head: 'THE FISH RUN EARLY', text: 'The autumn fish run early and huge. Every boat that can float is out on the lake.', set: { yp: -8, tw: -8 }, pub: ['tw'] },
+      { id: 'ship', head: "THE BUYER'S SHIP DOCKS", text: "A rich buyer's ship docks at Wyecombe with gold on deck.", set: { tp: 8, yw: 6 }, pub: [], truth: 'tp' }] })
+];
+// How the other side handles cards. Their opening line gives it away, if you listen.
+const MANNERS = {
+  fair: { name: 'Fair trader', line: 'I will match you, word for word.', how: 'answers a card with a card, but tells you nothing for free' },
+  talker: { name: 'Talker', line: 'Forgive me. I talk too much.', how: 'says more than they should, whatever you do' },
+  cagey: { name: 'Close-mouthed', line: 'I keep my own counsel.', how: 'keeps their cards close, sees through a bluff, and bluffs the most' } };
+const MANNER_IDS = ['fair', 'talker', 'cagey'];
+// The boss's habits. One boss stands behind both tables in a game, with one of these.
+const HABITS = [
+  { id: 'three', name: 'Always wants a little more', how: 'Whatever you sent, they set their bar just above it. Send a deal that is only just good enough for them, and the bar barely moves.' },
+  { id: 'split', name: 'Splits the difference', how: 'They find the issue where your deal is farthest from their first offer and meet you halfway on it. Make that gap one you can spare.' },
+  { id: 'cap', name: 'Caps the issue they watch', how: 'They always cap the ◉ issue one step back from what you sent. Push that issue one step further than you need.' },
+  { id: 'bluff', name: 'Says no, changes nothing', how: 'Their no is a bluff. Nothing changes: send the same deal again.' }];
+const FIRST = ['Odile', 'Bram', 'Tamsin', 'Ferro', 'Ysolde', 'Corin', 'Petra', 'Lusk', 'Marit', 'Anselm', 'Wren', 'Hob', 'Ilse', 'Dace', 'Nell', 'Orrin', 'Sabeth', 'Tobiah'];
+const LAST = ['Marrow', 'Quill', 'Hask', 'Fennimore', 'Thale', 'Brindle', 'Cobb', 'Ostrander', 'Vell', 'Pike', 'Rook', 'Ambry', 'Gant', 'Lisle'];
+function makePerson(rnd, trade, from, not) {
+  let first = pick(rnd, FIRST); while (not && not.indexOf(first) >= 0) first = pick(rnd, FIRST);
+  return { first, name: first + ' ' + pick(rnd, LAST), trade, from, face: makeFace(rnd), style: pick(rnd, STYLE_IDS), lieTell: pick(rnd, LIE_IDS),
+    tellRate: r2(U(rnd, TELL.lie[0], TELL.lie[1])), falseRate: r2(U(rnd, TELL.honest[0], TELL.honest[1])), faceRate: r2(U(rnd, TELL.face[0], TELL.face[1])) };
+}
+
+// ---- the table: values, hidden limits, the best deal ----
+const holds = (o, x) => { const rhs = o.c0 + (o.b == null ? 0 : o.c1 * x[o.b]); return o.op === 'le' ? x[o.a] <= rhs + 1e-9 : x[o.a] >= rhs - 1e-9; };
+const nViol = (T, x) => T.obs.filter(o => !holds(o, x)).length;
+const dirYou = (T, i) => Math.sign(T.E.you[i].u - T.E.you[i].d) || 1; // +1: you want this issue higher
+function drawExps(S, rnd) {
+  const E = { you: [], them: [], guild: null };
+  if (S.kind === 'trade') {
+    S.issues.forEach(d => {
+      E.you.push({ u: r1(d.you * U(rnd, 0.3, 1.4)), d: 0 });
+      E.them.push({ u: r1(d.them * (d.weak ? U(rnd, 0.2, 0.6) : U(rnd, 0.4, 1.4))), d: 0 });
+    });
+    return E;
+  }
+  const p = r1(U(rnd, 0.6, 1.2));
+  E.you = [{ u: r1(U(rnd, 0.4, 1.4)), d: 0 }, { u: r1(U(rnd, 0.4, 1.4)), d: 0 }, { u: -r1(U(rnd, 0.4, 1.2)), d: 0 }, { u: r1(U(rnd, 0.1, 0.3)), d: 0 }];
+  E.them = [{ u: 0, d: r1(U(rnd, 0.4, 1.4)) }, { u: 0, d: r1(U(rnd, 0.4, 1.4)) }, { u: r1(U(rnd, 0.1, 0.3)), d: 0 }, { u: -r1(U(rnd, 0.4, 1.2)), d: 0 }];
+  E.guild = [{ u: p, d: p }, { u: r1(U(rnd, 0.1, 0.4)), d: 0 }, { u: r1(U(rnd, 0.4, 1.0)), d: 0 }, { u: r1(U(rnd, 0.4, 1.0)), d: 0 }];
+  return E;
+}
+function partyNorm(T, ex) { // log of the monomial, scaled so 0 is the worst package on the table and 100 the best
+  const f = T.issues.map((I, i) => I.vals.map(v => ex[i].u * Math.log(v) + (ex[i].d ? ex[i].d * Math.log(I.top - v) : 0)));
+  const raw = new Float64Array(T.N); let mn = Infinity, mx = -Infinity;
+  for (let c = 0; c < T.N; c++) { let s = 0; for (let i = 0; i < T.n; i++) s += f[i][T.K[i][c]]; raw[c] = s; if (s < mn) mn = s; if (s > mx) mx = s; }
+  const out = new Float32Array(T.N);
+  for (let c = 0; c < T.N; c++) out[c] = mx > mn ? 100 * (raw[c] - mn) / (mx - mn) : 50;
+  return out;
+}
+function evaluate(T) { // recompute who would sign what; called again whenever a card, news, a boss or your council changes the table
+  if (!T.Vn) T.Vn = partyNorm(T, T.E.you); // your own values never change
+  if (!T.Wn) T.Wn = partyNorm(T, T.E.them);
+  if (T.E.guild && !T.Qn) T.Qn = partyNorm(T, T.E.guild);
+  T.okObs = new Uint8Array(T.N); T.feas = new Uint8Array(T.N); T.nF = 0; T.opt = -1;
+  for (let c = 0; c < T.N; c++) {
+    const x = T.xs(c), ok = T.obs.every(o => holds(o, x));
+    T.okObs[c] = ok ? 1 : 0;
+    if (ok && T.Wn[c] >= T.wmin && (!T.Qn || T.Qn[c] >= T.qmin) && T.mine.every(o => holds(o, x))) {
+      T.feas[c] = 1; T.nF++;
+      if (T.opt < 0 || T.Vn[c] > T.Vn[T.opt] + 1e-9 || (Math.abs(T.Vn[c] - T.Vn[T.opt]) < 1e-9 && T.Wn[c] > T.Wn[T.opt])) T.opt = c;
+    }
+  }
+  return T;
+}
+function pickOffer(T) { // their opening offer: a deal they'd sign that leans a little their way: worth 75–90% of your best (wider only if none fits), and the best for them among those
+  const best = T.Vn[T.opt];
+  for (const [lo, hi] of [[0.75, 0.9], [0.65, 0.92]]) {
+    let o = -1;
+    for (let c = 0; c < T.N; c++) {
+      if (!T.feas[c]) continue;
+      const v = T.Vn[c];
+      if (v >= lo * best && v <= Math.min(hi * best, best - 4) && (o < 0 || T.Wn[c] > T.Wn[o] + 1e-9)) o = c;
+    }
+    if (o >= 0) return o;
+  }
+  return -1;
+}
+function tryTable(S, rnd) {
+  const issues = S.issues.map(d => Object.assign({ kind: 'num', top: 0 }, d, d.at ? {} : { at: v => 'At ' + d.fmt(v) }));
+  const n = issues.length, L = issues.map(I => I.vals.length), st = [];
+  let N = 1; for (let i = n - 1; i >= 0; i--) { st[i] = N; N *= L[i]; }
+  const K = issues.map((I, i) => { const a = new Uint8Array(N); for (let c = 0; c < N; c++) a[c] = Math.floor(c / st[i]) % L[i]; return a; });
+  const T = { S, issues, n, L, st, N, K, E: drawExps(S, rnd), mine: [] };
+  T.dec = c => issues.map((I, i) => K[i][c]);
+  T.xs = c => issues.map((I, i) => I.vals[K[i][c]]);
+  T.wmin = Math.round(U(rnd, 38, 58));
+  T.qmin = T.E.guild ? Math.round(U(rnd, 40, 56)) : 0;
+  const nObs = S.kind === 'trade' ? (rnd() < 0.6 ? 2 : 1) : 1;
+  T.obs = shuffle(S.obs.slice(), rnd).slice(0, nObs).map(tp => {
+    const A = issues[tp.a], B = issues[tp.b];
+    const ra = A.vals[A.vals.length - 1] - A.vals[0], rb = B.vals[B.vals.length - 1] - B.vals[0];
+    const c1 = nice(tp.s * U(rnd, 0.35, 0.85) * ra / rb);
+    const xb0 = B.vals[0] + U(rnd, 0.3, 0.7) * rb, bound = A.vals[0] + U(rnd, 0.3, 0.75) * ra;
+    let c0 = bound - c1 * xb0; c0 = ra <= 10 ? Math.round(c0 * 2) / 2 : Math.round(c0);
+    return Object.assign({}, tp, { c0, c1 });
+  });
+  evaluate(T);
+  if (!T.nF) return null;
+  const nC = T.obs.length + (T.Qn ? 1 : 0), bestWithout = new Array(nC).fill(-1);
+  for (let c = 0; c < N; c++) {
+    if (T.Wn[c] < T.wmin) continue;
+    const x = T.xs(c), fails = T.obs.map(o => !holds(o, x));
+    if (T.Qn) fails.push(T.Qn[c] < T.qmin);
+    const nf = fails.filter(Boolean).length;
+    if (nf > 1) continue;
+    for (let k = 0; k < nC; k++) if (nf === 0 || fails[k]) { if (bestWithout[k] < 0 || T.Vn[c] > T.Vn[bestWithout[k]]) bestWithout[k] = c; }
+  }
+  const oi = T.dec(T.opt), interior = oi.filter((k, i) => k > 0 && k < L[i] - 1).length;
+  const nBind = bestWithout.filter(c => c >= 0 && T.Vn[c] > T.Vn[T.opt] + 0.5).length;
+  const minF = S.kind === 'trade' ? Math.max(25, 0.03 * N) : 20;
+  T.offer = pickOffer(T);
+  T.grade = 0;
+  if (T.nF >= 10 && interior >= 1 && nBind >= 1 && T.Vn[T.opt] >= 20 && T.offer >= 0) T.grade = 1;
+  if (T.nF >= minF && interior >= 2 && nBind === nC && T.Vn[T.opt] >= 25 && T.Vn[T.opt] <= 92 && T.offer >= 0) T.grade = 2;
+  return T;
+}
+function councilIssue(T) { // the scale issue the envoy cares most about
+  let best = -1; T.issues.forEach((I, i) => { if (I.kind === 'scale' && (best < 0 || T.E.them[i].d > T.E.them[best].d)) best = i; });
+  return best;
+}
+function watchIssue(T) { // the issue their boss watches: in a trade, the one they weigh most (never the one both sides want more of)
+  if (T.S.kind === 'accord') return councilIssue(T);
+  let best = -1; T.issues.forEach((I, i) => { if (!I.weak && (best < 0 || Math.abs(T.E.them[i].u) > Math.abs(T.E.them[best].u))) best = i; });
+  return best;
+}
+function makeTable(S, rnd) {
+  let T = null, fb = null, any = null, tries = 0;
+  for (; tries < 300 && !T; tries++) {
+    const t = tryTable(S, rnd);
+    if (!t) continue;
+    if (t.grade === 2) T = t; else if (t.grade === 1 && !fb) fb = t; else if (!any && t.offer >= 0) any = t;
+  }
+  T = T || fb || any;
+  while (!T) { const t = tryTable(S, rnd); if (t && t.offer >= 0) T = t; } // a table with no deal, or no lean offer, is never dealt
+  T.tries = tries;
+  T.person = makePerson(rnd, S.trade, pick(rnd, S.from));
+  if (S.third) T.keeper = makePerson(rnd, S.third.title, '', [T.person.first]);
+  T.start = T.dec(T.offer);
+  T.waiting = null;
+  if (S.kind === 'trade') {
+    const w = Math.floor(rnd() * 4);
+    T.waiting = { w, key: (w + 1 + Math.floor(rnd() * 3)) % 4 };
+  }
+  T.watch = watchIssue(T);
+  T.newsIdx = Math.floor(rnd() * S.news.length);
+  T.topicOrder = shuffle([0, 1, 2], rnd);
+  T.slipRound = 1 + Math.floor(rnd() * 2);
+  T.v0 = Math.max(1, T.Vn[T.opt]); T.opt0 = T.opt; T.wmin0 = T.wmin; T.qmin0 = T.qmin;
+  T.obs0 = T.obs.slice(); T.W0 = Float32Array.from(T.Wn); T.Q0 = T.Qn ? Float32Array.from(T.Qn) : null;
+  return T;
+}
+function makeMatch(seed, force) {
+  seed = seed >>> 0; force = force || {};
+  const rnd = mulberry32(seed);
+  const A = makeTable(TRADES[Math.floor(rnd() * TRADES.length)], rnd);
+  const B = makeTable(ACCORDS[Math.floor(rnd() * ACCORDS.length)], rnd);
+  const boss = makePerson(rnd, '', '', [A.person.first, B.person.first, B.keeper.first]);
+  let habit = HABITS[Math.floor(rnd() * HABITS.length)].id;
+  A.manner = pick(rnd, MANNER_IDS); B.manner = pick(rnd, MANNER_IDS);
+  if (force.habit) habit = force.habit;
+  if (force.manner) A.manner = B.manner = force.manner;
+  [A, B].forEach(T => { T.claimBluff = rnd() < BLUFF_P[T.manner]; });
+  if (force.bluff != null) A.claimBluff = B.claimBluff = !!force.bluff;
+  if (force.news != null) A.newsIdx = B.newsIdx = force.news;
+  if (force.lieTell) [A.person, B.person, boss].forEach(P => { P.lieTell = force.lieTell; });
+  A.boss = B.boss = boss;
+  A.seed = seed; B.seed = seed ^ 0x9e3779b9;
+  return { seed, T: [A, B], habit, boss };
+}
+const ci = (T, idx) => { let c = 0; for (let i = 0; i < T.n; i++) c += idx[i] * T.st[i]; return c; };
+const valsOf = (T, idx) => idx.map((k, i) => T.issues[i].vals[k]);
+function frontier(T) { // deals they'd sign that nothing else beats for both you and them at once
+  const pts = [];
+  for (let c = 0; c < T.N; c++) if (T.feas[c]) pts.push(c);
+  pts.sort((p, q) => T.Wn[q] - T.Wn[p] || T.Vn[q] - T.Vn[p]);
+  const f = []; let best = -Infinity;
+  for (const c of pts) if (T.Vn[c] > best + 1e-9) { f.push(c); best = T.Vn[c]; }
+  return f.reverse();
+}
+function gridBound(T, k, xb) {
+  const o = T.obs[k], A = T.issues[o.a], rhs = o.c0 + (o.b == null ? 0 : o.c1 * xb);
+  if (o.op === 'le') { let g = null; for (const v of A.vals) if (v <= rhs + 1e-9) g = v; return g; }
+  for (const v of A.vals) if (v >= rhs - 1e-9) return v;
+  return null;
+}
+function hint(T, k, level, x) {
+  const o = T.obs[k], A = T.issues[o.a], hi = o.op === 'le';
+  if (o.b == null) return 'My boss will not go ' + (hi ? 'above ' : 'below ') + A.fmt(o.c0) + ' on ' + A.noun + '.';
+  const B = T.issues[o.b];
+  if (level <= 1) return 'Something about ' + A.noun + ' and ' + B.noun + " doesn't sit right.";
+  if (level === 2) return A.too[hi ? 1 : 0] + ' for ' + B.that + '.';
+  const g = gridBound(T, k, x[o.b]);
+  if (g == null) return B.at(x[o.b]) + ', no ' + A.short + ' works for me.';
+  return B.at(x[o.b]) + ", I can't go " + (hi ? 'above ' : 'below ') + A.fmt(g) + '.';
+}
+function newGame(T, sit, habit) {
+  const n = T.n, status = new Array(n).fill('open'), mn = MANNERS[T.manner || 'fair'];
+  const rnd = mulberry32((T.seed ^ 0x5bd1e995) >>> 0);
+  let say, gsay = null;
+  if (T.waiting) {
+    status[T.waiting.w] = 'waiting';
+    say = T.S.opening + ' ' + mn.line + ' We talk ' + T.issues[T.waiting.w].short + ' after we settle ' + T.issues[T.waiting.key].noun + '. Here are my terms.';
+  } else {
+    say = T.S.other + ' wants this quarrel over. ' + mn.line + ' Here are our terms.';
+    gsay = T.S.third.open;
+  }
+  say = voice(T.person, say, rnd, false);
+  return { T, sit, n, habit: habit || 'three', idx: T.start.slice(), status, last: null, lastFine: new Array(n).fill(false), lastSignable: false, lines: new Array(n).fill(null),
+    P: PAT[sit] || 8, patience: PAT[sit] || 8, round: 0, hits: T.obs.map(() => 0), pts: T.obs.map(() => ({})), offered: false, bestSign: null, counter: null, gcounter: null,
+    reopened: 0, lastChance: false, over: false, result: null, mood: 'neutral', gmood: 'neutral', rnd,
+    say, gsay, opening: say, bossDone: false, bossInfo: null, interDone: false, interResult: null, councilDone: false, councilInfo: null, pending: null,
+    claimDone: false, claim: { played: false, bluff: !!T.claimBluff, state: null, result: null, on: false, applied: 0, tell: false }, checkUsed: false,
+    newsDone: false, newsInfo: null, slip: null, faceLog: [], tells: [],
+    val: { yp: FX.yp, yw: FX.yw, tw: FX.tw, tp: FX.tp }, facts: { yp: 0, yw: 0, tw: 0, tp: 0 }, bluffed: false, caught: false, notes: [], log: [] };
+}
+const same = (a, b) => !!a && !!b && a.every((v, i) => v === b[i]);
+const isFine = (G, i) => G.status[i] === 'open' && G.lastFine[i] && !!G.last && G.idx[i] === G.last[i];
+const mineOK = (T, i, k) => T.mine.every(o => o.a !== i || (o.op === 'le' ? T.issues[i].vals[k] <= o.c0 + 1e-9 : T.issues[i].vals[k] >= o.c0 - 1e-9));
+const canSign = G => !G.over && !G.pending && G.lastSignable && same(G.idx, G.last) && G.idx.every((k, i) => mineOK(G.T, i, k));
+const openCount = G => G.status.filter(s => s === 'open').length;
+const canReopen = (G, i) => !G.over && !G.pending && !G.lastChance && G.status[i] === 'agreed' && !G.status.includes('waiting') && openCount(G) <= 1 && G.patience > 1;
+function step(G, i, d) {
+  if (G.over || G.pending || G.status[i] !== 'open') return false;
+  const n = G.idx[i] + d;
+  if (n < 0 || n >= G.T.L[i] || !mineOK(G.T, i, n)) return false;
+  G.idx[i] = n; return true;
+}
+function setTo(G, i, k) {
+  if (G.over || G.pending || G.status[i] !== 'open' || k < 0 || k >= G.T.L[i] || G.idx[i] === k || !mineOK(G.T, i, k)) return false;
+  G.idx[i] = k; return true;
+}
+function pickCounter(G, arr) { // one step on an open issue that raises this side's value most, preferring steps that don't break a hidden limit (and never past your council's line)
+  const T = G.T, c0 = ci(T, G.idx), v0 = nViol(T, valsOf(T, G.idx));
+  let best = null;
+  for (let i = 0; i < T.n; i++) {
+    if (G.status[i] !== 'open') continue;
+    for (const d of [-1, 1]) {
+      const ni = G.idx[i] + d;
+      if (ni < 0 || ni >= T.L[i] || !mineOK(T, i, ni)) continue;
+      const idx = G.idx.slice(); idx[i] = ni;
+      const c = ci(T, idx), gain = arr[c] - arr[c0];
+      if (gain <= 1e-6) continue;
+      const worse = nViol(T, valsOf(T, idx)) > v0 ? 1 : 0;
+      if (!best || worse < best.worse || (worse === best.worse && gain > best.gain)) best = { i, ni, gain, worse };
+    }
+  }
+  return best;
+}
+// The near-the-limit tell. How far the deal you sent sits above or below their bar, as a face:
+// far below = annoyed, below = straight face, just over (0 to 6) = nervous, well over = pleased. Shown true at their faceRate; otherwise a neighbouring face.
+const NEAR = ['annoyed', 'neutral', 'nervous', 'pleased'];
+const nearCat = m => m < -12 ? 0 : m < 0 ? 1 : m < 6 ? 2 : 3;
+function nearFace(G, margin) {
+  const P = G.T.person, cat = nearCat(margin);
+  let shown = cat;
+  if (G.rnd() >= P.faceRate) { const nb = [cat - 1, cat + 1].filter(c => c >= 0 && c < NEAR.length); shown = pick(G.rnd, nb); }
+  G.faceLog.push({ cat, shown, margin: Math.round(margin) });
+  return NEAR[shown];
+}
+const lateOpen = G => G.T.issues.some((I, i) => !I.late && G.status[i] !== 'agreed');
+function nextEvent(G) { // one interruption per round, in this order: their card, the pause, your council, the news
+  if (G.lastChance || G.over) return;
+  if (!G.claimDone && G.round >= CLAIM_AT) playClaim(G);
+  else if (!G.interDone && G.round >= TALK_AT) G.pending = 'inter';
+  else if (!G.councilDone && G.round >= COUNCIL_AT) council(G);
+  else if (!G.newsDone && G.round >= NEWS_AT) news(G);
+}
+function propose(G) {
+  if (G.over || G.pending) return null;
+  if (G.lastChance) { endGame(G, false); return null; }
+  const T = G.T, n = T.n, c = ci(T, G.idx), x = valsOf(T, G.idx), W = T.Wn[c], Q = T.Qn ? T.Qn[c] : 100, P = T.person;
+  const cost = G.offered && W < T.wmin - LOWBALL ? 2 : 1;
+  G.patience = Math.max(0, G.patience - cost); G.round++;
+  const lines = new Array(n).fill(null), viol = [], says = [];
+  T.obs.forEach((o, k) => { if (!holds(o, x)) viol.push(k); });
+  for (const k of viol) {
+    const o = T.obs[k], level = Math.min(3, ++G.hits[k]);
+    if (level === 3 && o.b != null) G.pts[k][x[o.b]] = gridBound(T, k, x[o.b]);
+    says.push(hint(T, k, level, x));
+    if (o.b == null) { if (!lines[o.a]) lines[o.a] = { t: '✗ past the boss’s line', k: 'clash' }; continue; }
+    const A = T.issues[o.a], B = T.issues[o.b];
+    if (G.status[o.a] !== 'waiting' && !lines[o.a]) lines[o.a] = { t: '✗ with ' + B.short, k: 'clash' };
+    if (G.status[o.b] !== 'waiting' && !lines[o.b]) lines[o.b] = { t: '✗ with ' + A.short, k: 'clash' };
+  }
+  const wOK = W >= T.wmin, qOK = Q >= T.qmin, waiting = G.status.indexOf('waiting');
+  G.counter = null; G.gcounter = null;
+  if (!wOK) {
+    const ct = pickCounter(G, T.Wn);
+    if (ct) { G.counter = ct; const I = T.issues[ct.i]; if (!lines[ct.i]) lines[ct.i] = { t: '→ ' + I.d(I.vals[ct.ni]), k: 'counter' }; }
+  }
+  if (T.Qn && !qOK) {
+    const gt = pickCounter(G, T.Qn);
+    if (gt) { G.gcounter = gt; const I = T.issues[gt.i]; if (!lines[gt.i]) lines[gt.i] = { t: T.S.third.tag + ' → ' + I.d(I.vals[gt.ni]), k: 'counter' }; }
+  }
+  const lo = lateOpen(G);
+  for (let i = 0; i < n; i++) {
+    if (lines[i]) continue;
+    if (G.status[i] === 'waiting') lines[i] = { t: 'later, after ' + T.issues[T.waiting.key].short, k: 'wait' };
+    else if (G.status[i] === 'agreed') lines[i] = { t: 'agreed', k: 'agreed' };
+    else lines[i] = { t: T.issues[i].late && lo ? 'fine for now' : 'fine', k: 'fine' };
+  }
+  const signable = !viol.length && wOK && qOK && waiting < 0;
+  const lowball = cost === 2;
+  if (signable) { G.offered = true; if (!G.bestSign || T.Vn[c] > G.bestSign.v) G.bestSign = { v: T.Vn[c], idx: G.idx.slice() }; }
+  const r = G.rnd;
+  let say;
+  if (signable) say = pick(r, ["I'd sign this.", 'That I can shake on.', 'Yes. This I can live with.', 'Done, if you want it done.']);
+  else if (lowball) say = 'We had a deal in reach, and now this? ' + (says[0] || 'No.');
+  else if (says.length) say = says.join(' ');
+  else if (!wOK && G.counter) { const I = T.issues[G.counter.i]; say = pick(r, ['Not enough for me.', 'That leaves me with too little.', "I can't live on that."]) + ' ' + I.name + ': ' + I.fmt(I.vals[G.counter.ni]) + '?'; }
+  else if (!wOK) say = "We're too far apart, and you've locked what I'd move. Something you agreed has to give.";
+  else if (!qOK) say = pick(r, ['I could live with this. The keeper cannot.', 'Fine by me. Not by the keeper.', 'Ask the keeper, not me.']);
+  else say = 'Close. Settle ' + T.issues[T.waiting.key].noun + ' first, then we talk ' + T.issues[waiting].short + '.';
+  say = voice(P, say, r, false);
+  if (T.Qn) {
+    if (qOK) G.gsay = signable ? pick(r, [T.S.third.Thing + ' can stand on this.', 'I can work with this.', 'This pays for ' + T.S.third.thing + '.']) : 'This works for ' + T.S.third.thing + '.';
+    else if (G.gcounter) { const I = T.issues[G.gcounter.i]; G.gsay = 'That leaves ' + T.S.third.thing + ' short. ' + I.name + ': ' + I.fmt(I.vals[G.gcounter.ni]) + '?'; }
+    else G.gsay = "I can't build on this, and you've locked what I'd move.";
+    G.gmood = qOK ? 'pleased' : 'annoyed';
+  }
+  G.mood = lowball ? 'annoyed' : nearFace(G, W - T.wmin);
+  // a secret they hold leaks once, early: a nervous line about something (usually the thing they are hiding)
+  if (G.round === T.slipRound && !G.slip && !G.facts.tw) {
+    if (r() < TELL.slip) {
+      const topic = r() < TELL.slipTrue ? 0 : 1 + Math.floor(r() * 2);
+      G.slip = { topic, round: G.round };
+      say += ' ' + T.S.topics[topic][1];
+      G.mood = 'nervous';
+      if (G.faceLog.length) G.faceLog[G.faceLog.length - 1].slip = true;
+    } else G.slip = { topic: -1, round: G.round };
+  }
+  G.lines = lines; G.last = G.idx.slice(); G.lastSignable = signable;
+  G.lastFine = lines.map((l, i) => G.status[i] === 'open' && l.k === 'fine');
+  if (G.patience <= 0) {
+    if (signable) { G.lastChance = true; say += ' But that is all the time I have. Sign it, or I go.'; G.mood = 'annoyed'; }
+    else { G.say = say; endGame(G, false); G.say = say + ' ' + "That's enough. We're done here."; return { lines, signable, viol, cost }; }
+  }
+  G.say = say;
+  nextEvent(G);
+  return { lines, signable, viol, cost };
+}
+function agree(G, i) {
+  if (G.over || G.pending || !isFine(G, i)) return false;
+  G.status[i] = 'agreed'; G.lastFine[i] = false;
+  const T = G.T;
+  if (T.waiting && G.status[T.waiting.w] === 'waiting' && i === T.waiting.key) {
+    G.status[T.waiting.w] = 'open'; G.lines[T.waiting.w] = null;
+    G.say = voice(T.person, 'Good. Now, ' + T.issues[T.waiting.w].noun + '.', G.rnd, false); G.lastSignable = false;
+  }
+  if (T.Qn && T.issues[i].late && lateOpen(G)) G.gsay = 'I will hold you to that. For now.';
+  return true;
+}
+function reopen(G, i) {
+  if (!canReopen(G, i)) return false;
+  G.status[i] = 'open'; G.patience -= 1; G.reopened++; G.lastFine[i] = false;
+  G.say = voice(G.T.person, 'Back to ' + G.T.issues[i].noun + '? Quickly, then.', G.rnd, false);
+  G.mood = 'annoyed';
+  return true;
+}
+// ---- changing the table mid-sitting. Every change keeps at least one deal they'd sign. ----
+function raiseBar(T, key, d) {
+  const old = T[key];
+  for (let t = old + d; t > old; t--) { T[key] = t; evaluate(T); if (T.nF >= MINF) return t - old; }
+  T[key] = old; evaluate(T); return 0;
+}
+function moveBar(T, d) { // their bar: down any amount (not below 10), up only while deals remain
+  if (!d) return 0;
+  if (d > 0) return raiseBar(T, 'wmin', d);
+  const old = T.wmin; T.wmin = Math.max(10, T.wmin + d); evaluate(T); return T.wmin - old;
+}
+const barText = d => d < 0 ? 'They will settle for less now (their bar ' + sgn(d) + ').' : d > 0 ? 'They want more from the deal now (their bar ' + sgn(d) + ').' : 'Their bar did not move.';
+function refreshSignable(G) { if (G.lastSignable && (!G.last || !G.T.feas[ci(G.T, G.last)])) G.lastSignable = false; }
+// ---- their ▲ card: played early, true or a bluff. Believe it, call it, or spend your one check. ----
+function playClaim(G) {
+  const T = G.T, P = T.person, F = T.S.facts, c = G.claim;
+  G.claimDone = true; c.played = true;
+  const lying = c.bluff, tell = G.rnd() < (lying ? P.tellRate : P.falseRate), lt = LIE_TELLS[P.lieTell];
+  c.tell = tell; c.face = tell && lt.face ? lt.face : 'neutral';
+  c.line = voice(P, 'Before you go on, you should know this. “' + F.tp[1] + '”', G.rnd, tell);
+  G.tells.push({ who: 'trader', kind: 'claim', lying, tell });
+  G.mood = c.face; G.pending = 'claim';
+  G.log.push('Their card: ' + (lying ? 'bluff' : 'true'));
+  return c;
+}
+function decideClaim(G, how) {
+  const T = G.T, c = G.claim, F = T.S.facts, ch = [];
+  if (G.pending !== 'claim' || c.state || !c.played) return null;
+  if (how === 'check' && G.checkUsed) return null;
+  let reply = '', narr = '';
+  if (how === 'believe') {
+    c.state = 'believed'; c.applied = moveBar(T, G.val.tp); c.on = true;
+    reply = voice(T.person, 'Good. Then you see where I stand.', G.rnd, false);
+    ch.push('You let their card stand. ' + barText(c.applied), 'You can still check it later: tap their card.');
+    G.notes.push('You let their ▲ card stand: ' + F.tp[0] + '.');
+  } else if (how === 'call') {
+    c.state = 'called';
+    if (c.bluff) {
+      c.result = 'bluff'; const d = moveBar(T, FX.caught);
+      reply = voice(T.person, '…Fine. It was worth a try.', G.rnd, false); G.mood = 'annoyed';
+      ch.push('It was a bluff, and they know you saw it. ' + barText(d));
+      G.notes.push('You called their ▲ card, ' + F.tp[0] + ': a bluff.');
+    } else {
+      c.result = 'true'; c.applied = moveBar(T, G.val.tp); c.on = true; c.insult = moveBar(T, FX.insult);
+      G.patience = Math.max(1, G.patience - 1);
+      reply = voice(T.person, 'You call me a liar? It is true, every word.', G.rnd, false); G.mood = 'annoyed';
+      ch.push('It was true, and they are insulted. ' + barText(c.applied + c.insult), 'Patience −1.');
+      G.notes.push('You called their ▲ card, ' + F.tp[0] + ': it was true.');
+    }
+  } else if (how === 'check') {
+    G.checkUsed = true; c.state = 'checked'; G.patience = Math.max(1, G.patience - CHECK_COST);
+    if (c.bluff) {
+      c.result = 'bluff'; const d = moveBar(T, FX.caught);
+      narr = 'Your runner is back: it is not true.'; reply = voice(T.person, '…Ah.', G.rnd, false); G.mood = 'annoyed';
+      ch.push('It was a bluff. ' + barText(d));
+    } else {
+      c.result = 'true'; c.applied = moveBar(T, G.val.tp); c.on = true;
+      narr = 'Your runner is back: it is true.'; reply = voice(T.person, 'As I said.', G.rnd, false); G.mood = 'neutral';
+      ch.push('It is true. ' + barText(c.applied));
+    }
+    ch.push('Patience −' + CHECK_COST + '. That was your one check this sitting.');
+    G.notes.push('You checked their ▲ card, ' + F.tp[0] + ': ' + (c.bluff ? 'a bluff.' : 'true.'));
+  } else return null;
+  refreshSignable(G);
+  c.res = { how, reply, narr, ch };
+  G.log.push('Card: ' + how);
+  return c.res;
+}
+function checkLater(G) { // the one check, spent later on a card you let stand (from its tile)
+  const T = G.T, c = G.claim, ch = [];
+  if (G.over || G.pending || G.checkUsed || c.state !== 'believed' || c.result) return null;
+  G.checkUsed = true; G.patience = Math.max(1, G.patience - CHECK_COST);
+  let narr;
+  if (c.bluff) {
+    c.result = 'bluff'; c.on = false; const d = moveBar(T, -c.applied + FX.caught); c.applied = 0;
+    narr = 'Your runner is back: their card is not true.'; G.mood = 'annoyed';
+    G.say = voice(T.person, '…Ah. Well.', G.rnd, false);
+    ch.push('It was a bluff. ' + barText(d));
+  } else { c.result = 'true'; narr = 'Your runner is back: their card is true.'; ch.push('It is true. Nothing changes.'); }
+  ch.push('Patience −' + CHECK_COST + '. That was your one check this sitting.');
+  G.notes.push('You checked their ▲ card later: ' + (c.bluff ? 'a bluff.' : 'true.'));
+  refreshSignable(G);
+  G.log.push('Card: check later');
+  return { narr, ch };
+}
+function closeClaim(G) { if (G.pending === 'claim' && G.claim.state) G.pending = null; }
+// ---- the pause: cards on the table ----
+function talkOptions(G) {
+  const T = G.T, F = T.S.facts, w = T.waiting && G.status[T.waiting.w] === 'waiting' ? T.issues[T.waiting.w].short : null;
+  return [
+    { id: 'show', title: 'Show your good card', line: '“' + F.yp[1] + '”', tz: 'True. Their bar goes down. A fair trader answers with the truth about their own card.' },
+    { id: 'admit', title: 'Admit your weak spot', line: '“' + F.yw[1] + '”', tz: 'True. Their bar goes up, but they relax: +2 patience' + (w ? ', and ' + w + ' opens now' : '') + '. An open one may admit theirs.' },
+    { id: 'bluff', title: 'Bluff', line: '“' + F.bluff + '”', tz: 'Not true. Their bar drops further, if they believe you. Costs 2 patience.' },
+    { id: 'ask', title: 'Ask about theirs', line: 'Ask about…', tz: 'Costs 1 patience. Ask about the thing they are hiding and even a careful one may tell you. A talker tells you anyway.', topics: T.topicOrder.map(i => ({ i, t: T.S.topics[i][0] })) },
+    { id: 'quiet', title: 'Say nothing', line: '“…Good tea.”', tz: 'Your cards stay hidden. +1 patience.' }];
+}
+function applyTalk(G, id, topic) {
+  if (G.pending !== 'inter' || G.interDone) return null;
+  const T = G.T, F = T.S.facts, man = T.manner || 'fair', ch = [], c = G.claim, P = T.person;
+  let reply = '';
+  const learn = (k, lead) => { G.facts[k] = 1; const d = moveBar(T, G.val[k]); reply = lead + ' “' + F[k][1] + '”'; ch.push('Their card: ' + F[k][0] + '. ' + barText(d)); return d; };
+  const openWaiting = () => { if (T.waiting && G.status[T.waiting.w] === 'waiting') { G.status[T.waiting.w] = 'open'; G.lines[T.waiting.w] = null; ch.push(T.issues[T.waiting.w].name + ' is open now.'); } };
+  G.interDone = true; G.lastSignable = false;
+  if (id === 'show') {
+    G.facts.yp = 1; ch.push('They know: ' + F.yp[0] + '. ' + barText(moveBar(T, G.val.yp)));
+    if (man === 'fair') {
+      if (c.played && !c.result && c.bluff) { // a fair trader comes clean about their bluff
+        const d = c.on ? moveBar(T, -c.applied) : 0; c.on = false; c.applied = 0; c.result = 'bluff'; c.state = c.state || 'admitted';
+        reply = 'Then I will match you, word for word. My card? I made it up.'; ch.push('They admit their ▲ card was a bluff. ' + barText(d));
+      } else if (c.played && !c.result) { c.result = 'true'; reply = 'Then I will match you. My card stands. Every word is true.'; ch.push('They swear their ▲ card is true. It is.'); }
+      else { reply = 'Then we are even.'; ch.push('They told you nothing new.'); }
+    }
+    else if (man === 'talker') learn('tw', 'Ha! Well, since we are being open:');
+    else { reply = 'Noted.'; ch.push('They told you nothing back.'); }
+  } else if (id === 'admit') {
+    G.facts.yw = 1; ch.push('They know: ' + F.yw[0] + '. ' + barText(moveBar(T, G.val.yw)));
+    G.patience += 2; ch.push('Patience +2.'); openWaiting();
+    if (man === 'cagey') { reply = 'Is that so.'; ch.push('They told you nothing back.'); }
+    else learn('tw', 'Then I will be honest too.');
+  } else if (id === 'bluff') {
+    G.bluffed = true; G.patience = Math.max(1, G.patience - 2);
+    if (man === 'cagey') { G.caught = true; reply = 'I know that is not true.'; ch.push('They saw through it. Their bar did not move.'); }
+    else { reply = 'Hm. Is that so.'; ch.push('They believed you. ' + barText(moveBar(T, FX.bluff))); }
+    ch.push('Patience −2.');
+  } else if (id === 'ask') {
+    G.patience = Math.max(1, G.patience - 1);
+    const known = topic != null && topic >= 0, right = topic === 0, about = known ? T.S.topics[topic][0] : '';
+    if (known) ch.push('You asked about ' + about + '.');
+    if (man === 'talker') learn('tw', right ? 'You noticed. Fine, fine:' : 'Oh, between us:');
+    else if (right && (man === 'fair' || G.rnd() < 0.6)) learn('tw', man === 'fair' ? 'You caught that. Fair is fair:' : '…You have sharp ears.');
+    else if (man === 'fair') { reply = known ? (right ? 'You first.' : 'The ' + about.replace(/^the /, '') + '? Nothing to tell. You first.') : 'You first.'; ch.push('They told you nothing.'); }
+    else { // a careful one gives you a spot where a hidden limit really bites, nearest to where you are now
+      const x = valsOf(T, G.idx), ks = T.obs.map((o, k) => k).filter(k => T.obs[k].b != null).sort((p, q) => G.hits[p] - G.hits[q]);
+      if (ks.length) {
+        const k = ks[0], o = T.obs[k], B = T.issues[o.b], A = T.issues[o.a], edge = o.op === 'le' ? A.vals[A.vals.length - 1] : A.vals[0];
+        const free = B.vals.filter(v => G.pts[k][v] === undefined).sort((p, q) => Math.abs(p - x[o.b]) - Math.abs(q - x[o.b]));
+        const bites = free.filter(v => { const g = gridBound(T, k, v); return g !== null && g !== edge; });
+        const xb = bites.length ? bites[0] : free.length ? free[0] : x[o.b];
+        G.hits[k] = Math.max(G.hits[k], 2); G.pts[k][xb] = gridBound(T, k, xb);
+        const xx = x.slice(); xx[o.b] = xb;
+        reply = 'No secrets. But I will tell you this. ' + hint(T, k, 2, xx) + ' ' + hint(T, k, 3, xx);
+        ch.push('No card, but a hidden limit: added to what you have learned.');
+      } else { reply = 'No.'; ch.push('They told you nothing.'); }
+    }
+    ch.push('Patience −1.');
+  } else if (id === 'quiet') {
+    G.patience += 1; reply = 'Hm.'; ch.push('Your cards stay hidden.', 'Patience +1.');
+  } else { G.interDone = false; return null; }
+  reply = voice(P, reply, G.rnd, false);
+  G.mood = G.facts.tw && /Their card/.test(ch.join(' ')) ? 'nervous' : 'neutral';
+  G.log.push('Talk: ' + id);
+  G.notes.push(({ show: 'You showed your good card.', admit: 'You admitted your weak spot.', bluff: G.caught ? 'You bluffed, and they caught it.' : 'You bluffed, and they believed it.', ask: 'You asked about their cards.', quiet: 'You kept your cards hidden.' })[id]);
+  G.interResult = { id, reply, ch };
+  return G.interResult;
+}
+function closeInter(G) { if (G.pending === 'inter' && G.interDone) G.pending = null; }
+// ---- your own council: halfway in, a new line on your side that you must carry back ----
+function reachCount(G, keep) { // deals they'd sign that leave every agreed issue (but one) where it is
+  const T = G.T; let n = 0;
+  for (let c = 0; c < T.N; c++) {
+    if (!T.feas[c]) continue;
+    let ok = true;
+    for (let j = 0; j < T.n; j++) if (j !== keep && G.status[j] === 'agreed' && T.K[j][c] !== G.idx[j]) { ok = false; break; }
+    if (ok) n++;
+  }
+  return n;
+}
+function council(G, atPen) {
+  const T = G.T, cands = [];
+  G.councilDone = true;
+  for (let i = 0; i < T.n; i++) {
+    if (G.status[i] === 'waiting') continue;
+    const dir = dirYou(T, i);
+    for (let k = 1; k <= 2; k++) {
+      const ni = G.idx[i] + dir * k;
+      if (ni < 0 || ni >= T.L[i]) break;
+      const o = { a: i, b: null, op: dir > 0 ? 'ge' : 'le', c0: T.issues[i].vals[ni], c1: 0, mine: true };
+      T.mine.push(o); evaluate(T);
+      cands.push({ i, ni, k, o, nF: T.nF, reach: reachCount(G, i) });
+      T.mine.pop();
+    }
+  }
+  evaluate(T);
+  let pool = cands.filter(c => c.nF >= MINF && c.reach >= 1);
+  if (!pool.length) pool = cands.filter(c => c.nF >= 1);
+  const info = { none: false, ch: [], line: '', i: -1, atPen: !!atPen };
+  if (!pool.length) {
+    info.none = true; info.line = 'Carry on. You are doing well.';
+    info.ch.push('Your council sent no new line this time.');
+  } else {
+    const kmin = Math.min.apply(null, pool.map(c => c.k));
+    const ch = pick(G.rnd, pool.filter(c => c.k === kmin)), I = T.issues[ch.i];
+    T.mine.push(ch.o); evaluate(T);
+    G.idx[ch.i] = ch.ni; info.i = ch.i; info.o = ch.o;
+    info.line = I.name + ': no ' + (ch.o.op === 'le' ? 'more' : 'less') + ' than ' + I.fmt(ch.o.c0) + '.';
+    info.ch.push('Your line: ' + I.the + ' can go no ' + (ch.o.op === 'le' ? 'higher' : 'lower') + ' than ' + I.fmt(ch.o.c0) + '. You cannot set it past that.');
+    info.ch.push(I.name + ' moved to ' + I.fmt(ch.o.c0) + '.');
+    if (G.status[ch.i] === 'agreed') { G.status[ch.i] = 'open'; info.ch.push(I.name + ' is open again, free.'); }
+    G.lastSignable = false; G.lastFine = G.lastFine.map(() => false);
+    G.notes.push('Your council: ' + info.line);
+  }
+  G.patience += RUNNER_GIFT; G.lastChance = false;
+  info.ch.push('Patience +' + RUNNER_GIFT + ' while you read it.');
+  G.log.push('Council: ' + (info.none ? 'none' : T.issues[info.i].short));
+  G.councilInfo = info; G.pending = 'council';
+  return info;
+}
+function closeCouncil(G) { if (G.pending === 'council') G.pending = null; }
+// ---- the news: partway through, a fact comes true for everyone, and every card about it changes value at once ----
+const CARD_KEYS = ['yp', 'yw', 'tw', 'tp'];
+const onTable = (G, k) => k === 'tp' ? G.claim.on : !!G.facts[k];
+function news(G, atPen) {
+  const T = G.T, ev = T.S.news[T.newsIdx], F = T.S.facts, c = G.claim, rows = [];
+  G.newsDone = true; G.lastChance = false;
+  let total = 0;
+  for (const k of CARD_KEYS) {
+    const has = Object.prototype.hasOwnProperty.call(ev.set, k), pub = ev.pub.indexOf(k) >= 0, makeTrue = ev.truth === k;
+    if (!has && !pub && !makeTrue) continue;
+    const old = G.val[k], nw = has ? ev.set[k] : old;
+    G.val[k] = nw;
+    const row = { k, label: F[k][0], old, nw, applied: 0, note: '' };
+    if (onTable(G, k)) {
+      row.applied = moveBar(T, nw - old); if (k === 'tp') c.applied += row.applied;
+      row.note = 'on the table: applied now';
+      if (makeTrue) { if (c.result === null || c.bluff) c.result = 'true'; c.bluff = false; row.note = 'it has come true: applied now'; }
+    } else if (makeTrue) {
+      if (c.played) { row.applied = moveBar(T, nw); c.applied = row.applied; c.on = true; c.result = 'true'; c.bluff = false; row.note = 'it has come true, for everyone: applied now'; }
+      else row.note = 'not played yet';
+    } else if (pub) {
+      G.facts[k] = 1; row.applied = moveBar(T, nw); row.note = 'everyone knows it now: applied now';
+    } else row.note = k === 'tp' && c.result === 'bluff' ? 'off the table (a bluff)' : 'still hidden: worth this if it comes out';
+    total += row.applied; rows.push(row);
+  }
+  G.patience += NEWS_GIFT;
+  refreshSignable(G);
+  const say = total < 0 ? 'That changes things. Not for me.' : total > 0 ? 'Well. That changes things.' : 'Hm. News.';
+  G.mood = total < 0 ? 'annoyed' : total > 0 ? 'pleased' : 'neutral';
+  G.say = voice(T.person, say, G.rnd, false);
+  G.notes.push('News: ' + ev.head.charAt(0) + ev.head.slice(1).toLowerCase() + '.');
+  G.newsInfo = { ev, rows, total, atPen: !!atPen, gift: NEWS_GIFT };
+  G.log.push('News: ' + ev.id);
+  G.pending = 'news';
+  return G.newsInfo;
+}
+function closeNews(G) { if (G.pending === 'news') G.pending = null; }
+// ---- their boss: answers your first Sign by one habit, the same at both tables ----
+function boss(G) {
+  const T = G.T, c = ci(T, G.idx), wBefore = T.wmin, H = G.habit, B = T.boss;
+  G.bossDone = true;
+  const info = { habit: H, kind: null, line: '', ch: [], yes: false, i: -1, sent: G.idx.slice() };
+  const addLine = (i, op, v) => {
+    const o = { a: i, b: null, op, c0: v, c1: 0, boss: true, why: 'their boss’s line, drawn after your first Sign' };
+    T.obs.push(o); evaluate(T);
+    if (T.nF >= 1 && !T.feas[c]) {
+      G.hits.push(3); G.pts.push({}); info.i = i;
+      info.ch.push(T.issues[i].name + ' can go no ' + (op === 'le' ? 'higher' : 'lower') + ' than ' + T.issues[i].fmt(v) + ' now.');
+      if (G.status[i] === 'agreed') { G.status[i] = 'open'; info.ch.push(T.issues[i].name + ' is open again, free.'); }
+      return true;
+    }
+    T.obs.pop(); evaluate(T); return false;
+  };
+  if (H === 'three') {
+    const sent = T.Wn[c];
+    for (let t = Math.ceil(sent) + 3; t > sent; t--) { T.wmin = t; evaluate(T); if (T.nF >= 1) { info.kind = 'three'; break; } }
+    if (!info.kind) { T.wmin = wBefore; evaluate(T); }
+    else {
+      info.line = sent - wBefore >= 8 ? 'You were ready to give us far more than that. A little more.' : 'A little more for us. Just a little.';
+      info.ch.push('Their bar is higher now: just above the deal you sent.');
+    }
+  } else if (H === 'split') {
+    const off = T.start; let bi = -1, bg = 0;
+    for (let i = 0; i < T.n; i++) { const dir = dirYou(T, i), gap = (G.idx[i] - off[i]) * dir; if (gap > 0 && gap / (T.L[i] - 1) > bg + 1e-9) { bg = gap / (T.L[i] - 1); bi = i; } }
+    if (bi >= 0) {
+      const dir = dirYou(T, bi), gap = (G.idx[bi] - off[bi]) * dir, m = off[bi] + dir * Math.floor(gap / 2), I = T.issues[bi];
+      if (addLine(bi, dir > 0 ? 'le' : 'ge', I.vals[m])) { info.kind = 'split'; info.line = 'You are far apart on ' + I.noun + '. Meet in the middle: ' + I.fmt(I.vals[m]) + ', no further.'; }
+    }
+  } else if (H === 'cap') {
+    const w = T.watch, dir = dirYou(T, w), ns = G.idx[w] - dir, I = T.issues[w];
+    if (ns >= 0 && ns < T.L[w] && addLine(w, dir > 0 ? 'le' : 'ge', I.vals[ns])) { info.kind = 'cap'; info.line = 'Nothing past ' + I.fmt(I.vals[ns]) + ' on ' + I.noun + '.'; }
+  } else if (H === 'bluff') {
+    info.kind = 'bluff'; info.line = pick(G.rnd, ['Not like this.', 'Not good enough. Try again.', 'We can do better than this.']);
+    info.ch.push('Nothing on the table changed.');
+  }
+  if (!info.kind) { // nothing their habit can ask for: they say yes, in their own way
+    info.yes = true;
+    info.line = H === 'split' ? 'That is close enough to our own offer. …Yes.' : H === 'cap' ? 'You left ' + T.issues[T.watch].noun + ' where we like it. …Yes.' : '…yes. Sign it, before anyone changes their mind.';
+    info.face = 'neutral';
+  } else {
+    // the boss's own tell: only the bluffing habit's no is a lie, but the tell can show on an honest no too
+    const lying = H === 'bluff', tell = G.rnd() < (lying ? B.tellRate : B.falseRate), lt = LIE_TELLS[B.lieTell];
+    info.lying = lying; info.tell = tell; info.face = tell && lt.face ? lt.face : 'annoyed';
+    info.line = voice(B, info.line, G.rnd, tell);
+    G.tells.push({ who: 'boss', kind: 'boss', lying, tell });
+    G.patience += BOSS_GIFT; G.lastChance = false; G.lastSignable = false; G.lastFine = G.lastFine.map(() => false);
+    info.ch.push('Patience +' + BOSS_GIFT + ' while they were gone.');
+    G.notes.push('Their boss said no: “' + info.line + '”');
+    G.mood = 'annoyed';
+    G.say = voice(T.person, 'My boss says no.', G.rnd, false) + ' “' + info.line + '”';
+  }
+  G.log.push('Boss: ' + (info.kind || 'yes'));
+  G.bossInfo = info; G.pending = 'boss';
+  return info;
+}
+function closeBoss(G) {
+  if (G.pending !== 'boss') return null;
+  G.pending = null;
+  if (G.bossInfo.yes) return sign2(G, true);
+  return null;
+}
+function sign2(G, atPen) { // past the boss: your council and the news always come before a deal closes (not on a last-chance Sign)
+  if (!G.councilDone && !G.lastChance) return council(G, atPen);
+  if (!G.newsDone && !G.lastChance) return news(G, atPen);
+  return endGame(G, true);
+}
+function bestStart(T) { // the best deal for you that they'd have signed at the start, inside your council's line
+  let b = -1;
+  for (let c = 0; c < T.N; c++) {
+    if (T.W0[c] < T.wmin0 || (T.Q0 && T.Q0[c] < T.qmin0)) continue;
+    const x = T.xs(c);
+    if (!T.obs0.every(o => holds(o, x)) || !T.mine.every(o => holds(o, x))) continue;
+    if (T.Vn[c] > b) b = T.Vn[c];
+  }
+  return b;
+}
+function endGame(G, signed) {
+  const T = G.T, c = ci(T, G.idx);
+  G.over = true; G.pending = null; G.mood = signed ? 'pleased' : 'leaving'; G.gmood = signed ? 'pleased' : 'annoyed';
+  const b = bestStart(T), base = b >= 1 ? b : T.v0;
+  const sc = signed ? Math.max(0, Math.round(100 * T.Vn[c] / base)) : 0;
+  G.result = { signed, score: sc, c: signed ? c : -1, your: signed ? T.Vn[c] : 0, their: signed ? T.Wn[c] : 0, keep: signed && T.Qn ? T.Qn[c] : 0,
+    base, endBest: Math.round(100 * T.Vn[T.opt] / base), offerScore: Math.round(100 * T.Vn[T.offer] / T.v0) };
+  if (!signed && !G.lastChance) G.say = "That's enough. We're done here.";
+  if (signed) { G.say = voice(T.person, pick(G.rnd, ['Signed, then. Safe travels.', 'A fair day. Signed.', 'Signed. You drive a hard bargain.']), G.rnd, false); if (T.Qn) G.gsay = 'Then ' + T.S.third.thing + ' gets built.'; }
+  return G.result;
+}
+function sign(G) {
+  if (!canSign(G)) return null;
+  if (!G.bossDone) return boss(G);
+  return sign2(G, true);
+}
+function walk(G) { if (G.over) return null; G.lastChance = false; endGame(G, false); G.say = 'Then we part here.'; return G.result; }
+// ==CORE END==
+
+// ---------- page ----------
+const $ = id => document.getElementById(id);
+const faceEl = $('face'), whoEl = $('who'), sayEl = $('say'), patEl = $('pat'), factsEl = $('facts'), setEl = $('setting'), issuesEl = $('issues');
+const thirdEl = $('third'), miniEl = $('mini'), ttEl = $('tt');
+const learnedEl = $('learned'), lul = $('lul'), lb = $('lb'), mineEl = $('mine'), goBtn = $('go'), signBtn = $('sign'), subEl = $('sub');
+const helpEl = $('help'), hb = $('hb'), endEl = $('end'), cardEl = $('card'), dlgEl = $('dlg'), dbox = $('dbox'), popEl = $('pop'), pbox = $('pbox');
+let M = null, SIT = 0, T = null, G = null, scores = [], bossSeen = [], guessed = null, popKey = null, dlgClose = null, lastFocus = null;
+const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
+const r0 = v => Math.round(v);
+const store = (() => { const mem = {}; return {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return k in mem ? mem[k] : null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) { mem[k] = v; } } }; })();
+const SQUIG = '<svg class="squig" viewBox="0 0 64 18" aria-hidden="true"><path d="M3 10 q5 -9 10 0 t10 0 t10 0 t10 0 t10 0" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="5" r="3" fill="#ffe45c" stroke="#111" stroke-width="1.5"/></svg>';
+
+function newMatch(seed, force) {
+  M = makeMatch(seed == null ? (Math.random() * 4294967296) >>> 0 : seed, force);
+  scores = []; bossSeen = []; guessed = null;
+  startSitting(0);
+}
+function startSitting(k) {
+  SIT = k; T = M.T[k]; G = newGame(T, k, M.habit);
+  issuesEl.innerHTML = T.issues.map((I, i) => {
+    const eye = i === T.watch ? '<span class="eye" title="their boss watches this">◉</span>' : '';
+    return I.kind === 'scale'
+    ? '<div class="row scale" data-i="' + i + '"><div class="lab"><span class="n">' + esc(I.name) + '</span>' + eye + '<span class="w"></span><span class="u">' + esc(I.unit) + '</span><span class="ml"></span><span class="r"></span></div>' +
+      '<button class="chip" data-a="chip" data-i="' + i + '"></button><div class="track" role="group" aria-label="' + esc(I.name) + '">' +
+      I.labels.map((lab, k2) => '<button class="tk" data-a="set" data-i="' + i + '" data-k="' + k2 + '" aria-label="' + esc(I.name + ': ' + lab) + '"><span class="dot"></span></button>').join('') + '</div></div>'
+    : '<div class="row" data-i="' + i + '"><div class="lab"><span class="n">' + esc(I.name) + '</span>' + eye + '<span class="u">' + esc(I.unit) + '</span><span class="ml"></span><span class="r"></span></div>' +
+      '<button class="st" data-a="dec" data-i="' + i + '" aria-label="Less: ' + esc(I.short) + '">−</button><div class="val"></div>' +
+      '<button class="st" data-a="inc" data-i="' + i + '" aria-label="More: ' + esc(I.short) + '">+</button><button class="chip" data-a="chip" data-i="' + i + '"></button></div>';
+  }).join('');
+  endEl.hidden = true; closeDlgRaw(); closePop();
+  setLearned(false);
+  render();
+}
+function chipFor(i) {
+  const s = G.status[i];
+  if (s === 'waiting') return { t: 'waiting', c: 'wait', on: false };
+  if (s === 'agreed') return canReopen(G, i) ? { t: 'agreed ↺ reopen', c: 're', on: true } : { t: 'agreed', c: 'agreed', on: false };
+  if (isFine(G, i)) return { t: 'agree', c: 'agree', on: true };
+  return { t: 'open', c: '', on: false };
+}
+// what each card tile says: owner, name, its value on their bar, and where it stands
+function cardInfo(k) {
+  const F = T.S.facts, v = G.val[k], c = G.claim, changed = G.newsDone && G.newsInfo.rows.some(r => r.k === k && r.old !== r.nw);
+  const val = 'bar ' + sgn(v);
+  if (k === 'yp' || k === 'yw') return { k, cls: 'you' + (k === 'yw' ? ' down' : ''), glyph: k === 'yp' ? '▲' : '▼', name: F[k][0], text: F[k][1], on: !!G.facts[k], val, changed,
+    state: G.facts[k] ? 'yours · they know' : 'yours · hidden', owner: 'Your card', what: k === 'yp' ? 'Helps you once they know it.' : 'Hurts you once they know it.' };
+  if (k === 'tw') return G.facts.tw ? { k, cls: 'them', glyph: '▼', name: F.tw[0], text: F.tw[1], on: true, val, changed, state: 'theirs · you know', owner: 'Their card', what: 'Hurts them now that you know it.' }
+    : { k, cls: 'them', glyph: '▼', name: '???', text: 'Face down. Something they would rather you did not know.', on: false, val: changed ? val : '', changed, state: 'their secret', owner: 'Their card', what: 'Hurts them once you know it.' };
+  if (!c.played) return { k, cls: 'them', glyph: '▲', name: '???', text: 'Face down. They have not played it yet.', on: false, val: '', changed: false, state: 'not played yet', owner: 'Their card', what: '' };
+  const st = c.result === 'bluff' ? 'a bluff, off the table' : c.result === 'true' ? 'true' : 'claimed · true?';
+  return { k, cls: 'them' + (c.result === 'bluff' ? ' bluff' : ''), glyph: '▲', name: F.tp[0], text: F.tp[1], on: c.result !== 'bluff', val, changed, state: st, owner: 'Their card', what: 'Helps them, if it is true.' };
+}
+function renderFacts() {
+  factsEl.innerHTML = CARD_KEYS.map(k => {
+    const ci2 = cardInfo(k);
+    return '<button class="tile ' + ci2.cls + (ci2.on ? ' on' : '') + (ci2.changed ? ' news' : '') + '" data-card="' + k + '" aria-label="' + esc(ci2.owner + ': ' + ci2.glyph + ' ' + ci2.name + ', ' + ci2.state + (ci2.val ? ', ' + ci2.val : '') + '. Tap to read.') + '">' +
+      '<b>' + ci2.glyph + ' ' + esc(ci2.name) + '</b><span>' + (ci2.val ? esc(ci2.val) + (ci2.changed ? ' <i class="nw">★news</i>' : '') + ' · ' : '') + esc(ci2.state) + '</span></button>';
+  }).join('');
+}
+function render() {
+  const P = T.person;
+  faceEl.innerHTML = faceSVG(P.face, G.mood);
+  faceEl.setAttribute('aria-label', P.name + ': ' + EXPR_WORDS[G.mood]);
+  whoEl.innerHTML = '<b>' + esc(P.name) + '</b>, ' + esc(P.trade) + ' ' + esc(P.from);
+  sayEl.textContent = '“' + G.say + '”';
+  const full = Math.max(G.P, G.patience);
+  patEl.innerHTML = 'PATIENCE <span class="m">' + '█'.repeat(Math.max(0, G.patience)) + '</span>' + '·'.repeat(Math.max(0, full - G.patience)) + (G.round ? ' · RND ' + G.round : '') + ' · ' + (G.checkUsed ? 'check used' : '1 check left');
+  patEl.classList.toggle('low', G.patience <= 3);
+  renderFacts();
+  setEl.innerHTML = '<b>Sitting ' + (SIT + 1) + ' of 2 · ' + esc(T.S.place) + '.</b> ' + esc(T.S.you) + (SIT === 1 ? ' ' + esc(T.boss.name) + ' is back, now on the ' + esc(T.S.other) + ' council.' : '') +
+    (G.newsDone ? ' <span class="nwl">NEWS: ' + esc(G.newsInfo.ev.head) + '.</span>' : '');
+  if (T.Qn) {
+    thirdEl.hidden = false;
+    miniEl.innerHTML = faceSVG(T.keeper.face, G.gmood);
+    ttEl.innerHTML = '<b>' + esc(T.keeper.name) + '</b> (keeper): <i>“' + esc(G.gsay) + '”</i>';
+  } else thirdEl.hidden = true;
+  const rows = issuesEl.children;
+  for (let i = 0; i < T.n; i++) {
+    const I = T.issues[i], row = rows[i], s = G.status[i], ln = G.lines[i];
+    row.classList.toggle('locked', s === 'agreed');
+    row.classList.toggle('waiting', s === 'waiting');
+    const open = s === 'open' && !G.over;
+    if (I.kind === 'scale') {
+      row.querySelector('.w').textContent = I.labels[G.idx[i]];
+      row.querySelectorAll('.tk').forEach((b, k) => { b.classList.toggle('on', k === G.idx[i]); b.disabled = !open || !mineOK(T, i, k); b.setAttribute('aria-pressed', String(k === G.idx[i])); });
+    } else {
+      row.querySelector('.val').textContent = I.d(I.vals[G.idx[i]]);
+      const dec = row.querySelector('[data-a=dec]'), inc = row.querySelector('[data-a=inc]');
+      dec.disabled = !open || G.idx[i] <= 0 || !mineOK(T, i, G.idx[i] - 1); inc.disabled = !open || G.idx[i] >= T.L[i] - 1 || !mineOK(T, i, G.idx[i] + 1);
+    }
+    const ml = T.mine.filter(o => o.a === i).map(o => 'your line: ' + (o.op === 'le' ? '≤ ' : '≥ ') + I.d(o.c0)).join(' ');
+    row.querySelector('.ml').textContent = ml;
+    const r = row.querySelector('.r');
+    let txt = '', cls = '';
+    if (s === 'waiting') { txt = 'waits for ' + T.issues[T.waiting.key].short; cls = 'wait'; }
+    else if (ln) { txt = ln.t; cls = ln.k; if (G.last && G.idx[i] !== G.last[i]) cls += ' stale'; }
+    else if (!G.round) { txt = 'their offer'; cls = 'counter'; }
+    r.textContent = txt; r.className = 'r ' + cls;
+    const ch = chipFor(i), cb = row.querySelector('.chip');
+    cb.textContent = ch.t; cb.className = 'chip ' + ch.c; cb.disabled = !ch.on || G.over;
+  }
+  const c = ci(T, G.idx);
+  mineEl.innerHTML = 'your value <b>' + r0(T.Vn[c]) + '</b> / 100';
+  goBtn.textContent = G.lastChance ? 'Walk away' : 'Propose';
+  goBtn.disabled = G.over;
+  goBtn.classList.toggle('ready', !G.lastChance);
+  signBtn.hidden = !canSign(G);
+  let sub;
+  if (G.over) sub = '';
+  else if (canSign(G)) sub = G.lastChance ? 'Last chance: sign, or they leave.' : !G.bossDone ? 'They would sign this. Sign (it goes to their boss first), or push for more.' : 'They would sign this. Sign, or push for more.';
+  else if (!G.round) sub = 'Their first offer is on the table. It leans their way. Change it, then Propose.';
+  else if (G.last && !same(G.idx, G.last)) sub = 'Changed since your last offer. Propose to hear them out.';
+  else sub = openCount(G) <= 1 && !G.status.includes('waiting') && G.status.includes('agreed') ? 'You can reopen an agreed issue (costs a mark).' : 'Tap agree on fine issues to lock them in.';
+  subEl.innerHTML = sub ? '<span class="rd">READY.</span> ' + esc(sub) + '<span class="cur" aria-hidden="true"></span>' : '';
+  renderLearned();
+  if (!popEl.hidden && popKey) showCard(popKey, true);
+}
+function renderLearned() {
+  const items = [], F = T.S.facts;
+  items.push('<li>◉ Their boss watches ' + esc(T.issues[T.watch].noun) + '.</li>');
+  T.obs.forEach((o, k) => {
+    const h = G.hits[k]; if (!h) return;
+    const A = T.issues[o.a], hi = o.op === 'le';
+    if (o.b == null) { items.push('<li>' + esc(A.name) + ': their boss will not go ' + (hi ? 'above ' : 'below ') + esc(A.fmt(o.c0)) + '.</li>'); return; }
+    const B = T.issues[o.b];
+    let s = h === 1 ? esc(A.name) + ' and ' + esc(B.short) + ' are tied somehow.' : esc(A.too[hi ? 1 : 0]) + ' for ' + esc(B.that) + '.';
+    const pts = Object.keys(G.pts[k]).map(Number).sort((p, q) => p - q);
+    if (pts.length) s += '<br><span class="pt">' + pts.map(xb => { const g = G.pts[k][xb]; return esc(B.at(xb)).replace(/^At /, 'at ').replace(/^With /, 'with ') + ': ' + (g == null ? 'nothing works' : (hi ? 'at most ' : 'at least ') + esc(A.fmt(g))); }).join('; ') + '</span>';
+    items.push('<li>' + s + '</li>');
+  });
+  T.mine.forEach(o => { const I = T.issues[o.a]; items.push('<li>Your council: ' + esc(I.the) + ' no ' + (o.op === 'le' ? 'more' : 'less') + ' than ' + esc(I.fmt(o.c0)) + '.</li>'); });
+  if (G.facts.tw) items.push('<li>Their card ▼ ' + esc(F.tw[0]) + ': “' + esc(F.tw[1]) + '”</li>');
+  G.notes.forEach(nt => items.push('<li>' + esc(nt) + '</li>'));
+  if (G.bestSign) items.push('<li>They would sign a package worth <b>' + r0(G.bestSign.v) + '</b> to you.</li>');
+  if (T.waiting && G.status[T.waiting.w] === 'waiting') items.push('<li>' + esc(T.issues[T.waiting.w].name) + ' waits until you agree on ' + esc(T.issues[T.waiting.key].noun) + '.</li>');
+  if (SIT === 1 && bossSeen[0]) items.push('<li class="pt">At the trade, ' + esc(T.boss.name) + ' said: “' + esc(bossSeen[0].line) + '”</li>');
+  if (!G.bossDone) items.push('<li class="pt">Their boss, ' + esc(T.boss.name) + ', has not seen anything yet.</li>');
+  lul.innerHTML = items.join('');
+  const n = G.hits.filter(Boolean).length + G.notes.length + T.mine.length + G.facts.tw;
+  lb.textContent = "What you've learned" + (n ? ' (' + n + ')' : '');
+}
+function isPhoneSheet() { return !(window.matchMedia && window.matchMedia('(min-width:700px), (orientation:landscape)').matches); }
+function setLearned(open) {
+  const was = learnedEl.classList.contains('open');
+  learnedEl.classList.toggle('open', open); lb.setAttribute('aria-expanded', String(open));
+  if (open && !was) { const x = $('lx'); if (x && isPhoneSheet()) x.focus(); }
+  if (!open && was && document.activeElement && learnedEl.contains(document.activeElement)) lb.focus();
+}
+
+// ---- dialogs: the pause, their card, the boss, your council, the news. Every one has a ✕ at the top, closes with Escape and with a tap on the dim backdrop. ----
+function openDlg(cls, head, xLabel, html, onClose) {
+  if (dlgEl.hidden) lastFocus = document.activeElement;
+  dbox.className = 'dbox ' + cls;
+  dbox.innerHTML = '<div class="dbar"><div class="dhead" id="dhead">' + esc(head) + '</div>' + SQUIG + '<div class="xw">' + (xLabel ? '<span class="xl" aria-hidden="true">' + esc(xLabel) + '</span>' : '') +
+    '<button class="x" id="dx" aria-label="' + esc('Close' + (xLabel ? ': ' + xLabel : '')) + '">✕</button></div></div>' + html;
+  dlgClose = onClose; dlgEl.hidden = false; dbox.scrollTop = 0;
+  const f = dbox.querySelector('.opt button, button.opt, #dback, .ways button') || $('dx'); if (f) f.focus();
+}
+function closeDlgRaw() { dlgEl.hidden = true; dbox.innerHTML = ''; dlgClose = null; }
+function dismissDlg() { if (!dlgEl.hidden && dlgClose) dlgClose(); }
+const faceBox = (P, ex, cls) => '<div class="' + (cls || 'dface') + '" role="img" aria-label="' + esc(P.name + ': ' + EXPR_WORDS[ex]) + '">' + faceSVG(P.face, ex) + '</div>';
+function showInter() {
+  const opts = talkOptions(G), F = T.S.facts;
+  openDlg('', 'A pause · sitting ' + (SIT + 1), 'Say nothing', '<div class="dtop">' + faceBox(T.person, 'neutral') + '<div><p class="dnar">' + esc(T.person.name) + ' pours two cups.</p><p class="dsay">“' + esc(voice(T.person, T.S.ask, G.rnd, false)) + '”</p></div></div>' +
+    '<div class="dnar">Your cards: ▲ ' + esc(F.yp[0]) + ' (bar ' + sgn(G.val.yp) + ' if they know) · ▼ ' + esc(F.yw[0]) + ' (bar ' + sgn(G.val.yw) + ' if they know). They said: “' + esc(MANNERS[T.manner].line) + '”</div>' +
+    opts.map(o => o.topics
+      ? '<div class="opt"><b>' + esc(o.title) + '</b><span class="ol">' + esc(o.line) + '</span><span class="topics">' + o.topics.map(t => '<button data-o="ask" data-t="' + t.i + '">' + esc(t.t) + '</button>').join('') + '</span><span class="tz">' + esc(o.tz) + '</span></div>'
+      : '<button class="opt" data-o="' + o.id + '"><b>' + esc(o.title) + '</b><span class="ol">' + esc(o.line) + '</span><span class="tz">' + esc(o.tz) + '</span></button>').join(''),
+    () => { applyTalk(G, 'quiet'); closeInter(G); finishDlg(); });
+}
+function backHTML(label) { return '<div class="ways"><button id="dback" class="ready">' + esc(label || 'Back to the table') + '</button></div>'; }
+function chgHTML(ch) { return ch && ch.length ? '<div class="dnar">What changed:</div><ul class="chg">' + ch.map(c => '<li>' + esc(c) + '</li>').join('') + '</ul>' : ''; }
+function showInterResult(res) {
+  openDlg('', 'A pause · sitting ' + (SIT + 1), '', '<div class="dtop">' + faceBox(T.person, G.mood) + '<p class="dsay" aria-live="polite">“' + esc(res.reply) + '”</p></div>' + chgHTML(res.ch) + backHTML(), backToTable);
+}
+function showClaim() {
+  const c = G.claim, F = T.S.facts;
+  openDlg('claim', 'They play a card', 'Let it stand',
+    '<div class="dtop">' + faceBox(T.person, c.face) + '<p class="dsay" aria-live="polite">“' + esc(c.line) + '”</p></div>' +
+    '<div class="dnar">Their ▲ card: <b>' + esc(F.tp[0]) + '</b>. If you treat it as true, their bar goes ' + sgn(G.val.tp) + '. It may be a bluff. Read them.</div>' +
+    '<button class="opt" data-c="believe"><b>Let it stand</b><span class="tz">Their bar ' + sgn(G.val.tp) + '. You can still check it later: tap their card.</span></button>' +
+    '<button class="opt" data-c="call"><b>Call it a bluff</b><span class="tz">Free. If it is a bluff, their bar ends ' + sgn(FX.caught) + ' lower than now. If it is true, they are insulted: bar ' + sgn(G.val.tp + FX.insult) + ' and −1 patience.</span></button>' +
+    '<button class="opt" data-c="check"' + (G.checkUsed ? ' disabled' : '') + '><b>Check it</b><span class="tz">' + (G.checkUsed ? 'You have used your one check this sitting.' : 'Costs ' + CHECK_COST + ' patience. You find out for sure. One check per sitting.') + '</span></button>',
+    () => { decideClaim(G, 'believe'); closeClaim(G); finishDlg(); });
+}
+function showClaimResult(res) {
+  openDlg('claim', 'Their card', '', (res.narr ? '<p class="dnar"><b>' + esc(res.narr) + '</b></p>' : '') + '<div class="dtop">' + faceBox(T.person, G.mood) + '<p class="dsay" aria-live="polite">“' + esc(res.reply) + '”</p></div>' + chgHTML(res.ch) + backHTML(), backToTable);
+}
+function showBoss() {
+  const b = G.bossInfo, role = SIT === 1 ? 'for the ' + T.S.other + ' council' : T.S.boss;
+  openDlg('boss', 'Back from the boss', b.yes ? 'Sign it' : '', '<div class="dtop">' + faceBox(T.boss, b.face || 'neutral') + '<div><p class="dnar">' + esc(T.person.name) + ' takes your deal to the boss and comes back.</p><p class="dnar"><b>' + esc(T.boss.name) + '</b>, ' + esc(role) + '</p></div></div>' +
+    '<p class="dsay" aria-live="polite">“' + esc(b.yes ? 'My boss says…' : 'My boss says no.') + ' ' + esc(b.line) + '”</p>' + chgHTML(b.ch) + backHTML(b.yes ? 'Sign it' : 'Back to the table'), backToTable);
+}
+function showCouncil() {
+  const c = G.councilInfo, who = T.S.kind === 'accord' ? 'your own council in ' + T.S.mine : 'your own side';
+  openDlg('council', 'A runner from your side', '', '<p class="dnar">' + (c.atPen ? 'Just as you reach for the pen, a' : 'A') + ' runner from ' + esc(who) + ' slips you a note.</p>' +
+    '<p class="dsay" aria-live="polite">“' + esc(c.line) + '”</p>' + chgHTML(c.ch) +
+    (c.none ? '' : '<p class="dnar">Carry it back to the table without losing the deal.</p>') + backHTML(), backToTable);
+}
+function showNews() {
+  const N = G.newsInfo;
+  const own = k => k === 'yp' || k === 'yw' ? 'yours' : 'theirs';
+  const glyph = k => k === 'yp' || k === 'tp' ? '▲' : '▼';
+  openDlg('news', 'News · sitting ' + (SIT + 1), '', (N.atPen ? '<p class="dnar">Just as you reach for the pen, a shout from the street.</p>' : '') +
+    '<div class="nhead" aria-live="polite">' + esc(N.ev.head) + '</div><p class="dnar">' + esc(N.ev.text) + ' Everyone at the table knows it now.</p>' +
+    '<div class="dnar">Every card about it changes value at once:</div>' +
+    '<table class="ntab"><thead><tr><th>Card</th><th>Bar</th><th>Now</th></tr></thead><tbody>' +
+    N.rows.map(r => '<tr><td>' + glyph(r.k) + ' ' + esc(r.k === 'tw' && !G.facts.tw ? 'their secret ▼' : r.label) + ' (' + own(r.k) + ')</td><td>' + sgn(r.old) + ' → <b>' + sgn(r.nw) + '</b></td><td>' + esc(r.note) + (r.applied ? ' (' + sgn(r.applied) + ')' : '') + '</td></tr>').join('') +
+    '</tbody></table>' + chgHTML([barText(N.total), 'Patience +' + N.gift + ' while the town talks.']) + backHTML(), backToTable);
+}
+function finishDlg() {
+  closeDlgRaw(); after();
+  if (!G.over && !G.pending) { const f = lastFocus && document.contains(lastFocus) && !lastFocus.disabled ? lastFocus : goBtn; try { f.focus(); } catch (e) {} }
+}
+function backToTable() {
+  if (G.pending === 'inter') closeInter(G);
+  else if (G.pending === 'claim') closeClaim(G);
+  else if (G.pending === 'boss') { bossSeen[SIT] = G.bossInfo; closeBoss(G); }
+  else if (G.pending === 'council') closeCouncil(G);
+  else if (G.pending === 'news') closeNews(G);
+  finishDlg();
+}
+dbox.addEventListener('click', ev => {
+  const b = ev.target.closest('button'); if (!b || !G || b.disabled) return;
+  if (b.id === 'dx') { dismissDlg(); return; }
+  if (b.dataset.o) { const res = applyTalk(G, b.dataset.o, b.dataset.t != null ? +b.dataset.t : undefined); if (res) { render(); showInterResult(res); } return; }
+  if (b.dataset.c) { const res = decideClaim(G, b.dataset.c); if (res) { render(); showClaimResult(res); } return; }
+  if (b.id === 'dback') backToTable();
+});
+dlgEl.addEventListener('click', ev => { if (ev.target === dlgEl) dismissDlg(); });
+
+// ---- a card, full size: tap any tile ----
+function showCard(k, refresh) {
+  const c = cardInfo(k), cl = G.claim;
+  if (!refresh) lastFocus = document.activeElement;
+  popKey = k;
+  const canCheck = k === 'tp' && cl.state === 'believed' && !cl.result && !G.checkUsed && !G.over && !G.pending;
+  const face = k === 'tw' || k === 'tp' ? faceBox(T.person, G.mood, 'pface') : '';
+  pbox.innerHTML = '<div class="dbar"><div class="dhead" id="phead">' + esc(c.owner) + '</div><button class="x" id="px" aria-label="Close the card">✕</button></div>' +
+    '<div class="dtop">' + face + '<div><b>' + c.glyph + ' ' + esc(c.name) + '</b><p class="dnar">“' + esc(c.text) + '”</p></div></div>' +
+    '<p class="dnar">' + esc(c.what) + (c.val ? ' Worth: their ' + esc(c.val) + '.' : '') + (c.changed ? ' The news changed its value.' : '') + '</p>' +
+    '<p class="dnar">Where it stands: ' + esc(c.state) + '.</p>' +
+    (k === 'tp' && cl.played && !cl.result ? (canCheck ? '<div class="ways"><button id="pcheck" class="ready">Check it (−' + CHECK_COST + ' patience)</button></div>' : '<p class="dnar">' + (G.checkUsed ? 'You have used your one check this sitting.' : 'You can check it when the table is quiet.') + '</p>') : '') +
+    (refresh && pbox.dataset.res ? pbox.dataset.res : '');
+  popEl.hidden = false;
+  if (!refresh) { pbox.dataset.res = ''; const f = $('pcheck') || $('px'); if (f) f.focus(); }
+}
+function closePop() {
+  if (popEl.hidden) return;
+  const k = popKey;
+  popEl.hidden = true; popKey = null; pbox.innerHTML = ''; pbox.dataset.res = '';
+  const back = lastFocus && document.contains(lastFocus) ? lastFocus : factsEl.querySelector('[data-card="' + k + '"]'); // the tiles are redrawn, so find the same card again
+  if (back) try { back.focus(); } catch (e) {}
+}
+factsEl.addEventListener('click', ev => { const b = ev.target.closest('.tile'); if (!b || !G) return; showCard(b.dataset.card); });
+pbox.addEventListener('click', ev => {
+  const b = ev.target.closest('button'); if (!b) return;
+  if (b.id === 'px') { closePop(); return; }
+  if (b.id === 'pcheck') {
+    const res = checkLater(G); if (!res) return;
+    pbox.dataset.res = '<p class="dnar" aria-live="polite"><b>' + esc(res.narr) + '</b></p>' + chgHTML(res.ch);
+    render(); showCard('tp', true); const x = $('px'); if (x) x.focus();
+  }
+});
+popEl.addEventListener('click', ev => { if (ev.target === popEl) closePop(); });
+
+// ---- end of a sitting ----
+function loadHist(key) { try { const h = JSON.parse(store.get(key) || '[]'); return Array.isArray(h) ? h : []; } catch (e) { return []; } }
+function saveHist(key, h) { store.set(key, JSON.stringify(h.slice(-30))); }
+function expo(I, e) {
+  const f = v => (v < 0 ? '−' + Math.abs(v).toFixed(1) : v.toFixed(1));
+  const p = [];
+  if (e.u) p.push(esc(I.sym) + '<sup>' + f(e.u) + '</sup>');
+  if (e.d) p.push('(8−' + esc(I.sym) + ')<sup>' + f(e.d) + '</sup>');
+  return p.join('·');
+}
+const mono = key => T.issues.map((I, i) => expo(I, T.E[key][i])).filter(Boolean).join(' · ');
+function obsText(o) {
+  const A = T.issues[o.a];
+  if (o.b == null) return esc(A.sym) + (o.op === 'le' ? ' ≤ ' : ' ≥ ') + o.c0 + ' (' + (o.mine ? 'your council’s line' : esc(o.why)) + ')';
+  const B = T.issues[o.b];
+  return esc(A.sym) + (o.op === 'le' ? ' ≤ ' : ' ≥ ') + (o.c0 < 0 ? '−' : '') + Math.abs(o.c0) + (o.c1 < 0 ? ' − ' : ' + ') + Math.abs(o.c1) + ' × ' + esc(B.sym) + ' (' + esc(o.why) + ')';
+}
+function chartSVG() {
+  const X = w => 28 + w / 100 * 284, Y = v => 166 - v / 100 * 152;
+  const seenF = new Set(), seenB = new Set();
+  let dots = '', ghost = '';
+  for (let c = 0; c < T.N; c++) {
+    if (T.Wn[c] < T.wmin) continue;
+    const key = Math.round(T.Wn[c]) + ',' + Math.round(T.Vn[c]);
+    if (T.feas[c]) { if (seenF.has(key)) continue; seenF.add(key); dots += '<rect x="' + (X(T.Wn[c]) - 1.4).toFixed(1) + '" y="' + (Y(T.Vn[c]) - 1.4).toFixed(1) + '" width="2.8" height="2.8" fill="#ffe45c"/>'; }
+    else { if (seenB.has(key) || seenF.has(key)) continue; seenB.add(key); ghost += '<circle cx="' + X(T.Wn[c]).toFixed(1) + '" cy="' + Y(T.Vn[c]).toFixed(1) + '" r="1.4" fill="none" stroke="#9b93ff" stroke-width=".7"/>'; }
+  }
+  const f = frontier(T).map(c => X(T.Wn[c]).toFixed(1) + ',' + Y(T.Vn[c]).toFixed(1)).join(' ');
+  const o = T.opt, o0 = T.opt0, of = T.offer;
+  let s = '<svg class="chart" viewBox="0 0 320 186" role="img" aria-label="Every deal they would sign at the end, by their value and yours, with the best trade-offs joined by a line">';
+  s += '<line x1="28" y1="166" x2="314" y2="166" stroke="#7b71e6"/><line x1="28" y1="10" x2="28" y2="166" stroke="#7b71e6"/>';
+  s += '<line x1="' + X(T.wmin) + '" y1="12" x2="' + X(T.wmin) + '" y2="166" stroke="#ff9fcb" stroke-dasharray="3 3" stroke-width=".9"/><text x="' + (X(T.wmin) + 3) + '" y="20">their walk-away</text>';
+  s += ghost + dots;
+  s += '<polyline points="' + f + '" fill="none" stroke="#ff9fcb" stroke-width="1.5"/>';
+  { const cx = X(T.Wn[of]), cy = Y(T.Vn[of]); s += '<path d="M' + (cx - 4) + ' ' + (cy - 4) + 'L' + (cx + 4) + ' ' + (cy + 4) + 'M' + (cx + 4) + ' ' + (cy - 4) + 'L' + (cx - 4) + ' ' + (cy + 4) + '" stroke="#ffffff" stroke-width="1.4"/>'; }
+  if (o0 !== o) { const cx = X(T.Wn[o0]), cy = Y(T.Vn[o0]); s += '<path d="M' + cx + ' ' + (cy - 5) + 'L' + (cx + 5) + ' ' + cy + 'L' + cx + ' ' + (cy + 5) + 'L' + (cx - 5) + ' ' + cy + 'Z" fill="none" stroke="#cbc6ff" stroke-width="1.1"/>'; }
+  s += '<circle cx="' + X(T.Wn[o]) + '" cy="' + Y(T.Vn[o]) + '" r="5.5" fill="none" stroke="#ffe45c" stroke-width="1.8"/>';
+  if (G.result.signed) { const c = G.result.c; s += '<rect x="' + (X(T.Wn[c]) - 4) + '" y="' + (Y(T.Vn[c]) - 4) + '" width="8" height="8" fill="#8ff0c8" stroke="#111" stroke-width="1"/>'; }
+  s += '<text x="312" y="180" text-anchor="end">their value →</text><text x="4" y="10">yours</text><text x="24" y="169" text-anchor="end">0</text><text x="24" y="19" text-anchor="end">100</text>';
+  return s + '</svg>';
+}
+const habitOf = id => HABITS.filter(h => h.id === id)[0];
+function guessBlock() {
+  return '<div class="guess" id="guess"><b>Their boss, ' + esc(T.boss.name) + ', had one habit at both tables. Which was it?</b><div class="gb">' +
+    HABITS.map(h => '<button data-g="' + h.id + '">' + esc(h.name) + '</button>').join('') + '</div><div class="gres" id="gres" aria-live="polite"></div></div>';
+}
+function bossRecap() {
+  return [0, 1].map(k => bossSeen[k] ? (k === 0 ? 'Trade' : 'Accord') + ': “' + bossSeen[k].line + '”' + (bossSeen[k].kind ? (bossSeen[k].tell ? ' (tell showed)' : ' (no tell)') : '') : null).filter(Boolean).join(' · ');
+}
+function onGuess(id) {
+  if (guessed) return;
+  guessed = id;
+  const right = id === M.habit, H = habitOf(M.habit), B = M.boss;
+  cardEl.querySelectorAll('[data-g]').forEach(b => { b.disabled = true; if (b.dataset.g === M.habit) b.classList.add('right'); else if (b.dataset.g === id) b.classList.add('wrong'); });
+  const hist = loadHist('terms-v4-guesses'); hist.push(right ? 1 : 0); saveHist('terms-v4-guesses', hist);
+  const n = hist.filter(Boolean).length;
+  $('gres').innerHTML = (right ? 'Right: ' : 'Not this time. It was: ') + '<b>' + esc(H.name) + '</b>. ' + esc(H.how) + (bossRecap() ? '<br>What they said: ' + esc(bossRecap()) : '') +
+    '<br>Their tell when lying: <b>' + esc(LIE_TELLS[B.lieTell].name) + '</b> (' + esc(LIE_TELLS[B.lieTell].how) + '). Only the “says no, changes nothing” boss is lying when they say no.' +
+    '<br>Guessed right ' + n + ' of ' + hist.length + ' so far.';
+}
+function tellBlock() { // how they gave themselves away, this sitting
+  const P = T.person, lt = LIE_TELLS[P.lieTell], c = G.claim, F = T.S.facts;
+  const faces = G.faceLog.filter(f => !f.slip), right = faces.filter(f => f.cat === f.shown).length;
+  const items = [];
+  items.push('Speaks: <b>' + esc(STYLES[P.style].name) + '</b> (' + esc(STYLES[P.style].how) + ').');
+  items.push('When lying: <b>' + esc(lt.name) + '</b>, ' + esc(lt.how) + '. About ' + Math.round(100 * P.tellRate) + '% of lies, and ' + Math.round(100 * P.falseRate) + '% of the time when telling the truth.');
+  if (c.played) items.push('Their ▲ card, ' + esc(F.tp[0]) + ', was <b>' + (T.claimBluff ? 'a bluff' : 'true') + '</b>' + (c.result === 'true' && T.claimBluff ? ' (then the news made it true)' : '') + '. The tell ' + (c.tell ? 'showed' : 'did not show') + '.');
+  items.push('Near their limit (just over their bar) they look nervous; with room to spare, pleased; below it, a straight face or annoyed. Their face told the truth ' + right + ' of ' + faces.length + ' times this sitting.');
+  items.push('Their secret was ' + esc(T.S.topics[0][0]) + ' (' + esc(F.tw[0]) + '). ' + (G.slip && G.slip.topic >= 0 ? 'They let slip about ' + esc(T.S.topics[G.slip.topic][0]) + (G.slip.topic === 0 ? ', the real thing.' : ', a false trail.') : 'They kept it in this time.'));
+  return '<div class="etell">' + faceBox(P, G.result.signed ? 'pleased' : 'leaving', 'pface') + '<div><b>How ' + esc(P.first) + ' gave themselves away</b><ul>' + items.map(s => '<li>' + s + '</li>').join('') + '</ul></div></div>';
+}
+function showEnd() {
+  const res = G.result, o = T.opt, ox = valsOf(T, T.dec(o)), last = SIT === 1, F = T.S.facts;
+  scores[SIT] = res.score;
+  closePop(); setLearned(false);
+  let h = '<div class="sign-h"><span class="motel' + (res.signed ? '' : ' no') + '">' + (res.signed ? 'SIGNED' : 'NO DEAL') + '</span><span class="where">Sitting ' + (SIT + 1) + ' of 2 · ' + esc(T.S.place) + '</span></div>';
+  h += '<div class="escore">Score <b>' + res.score + '%</b> <span class="esub">of the best deal they would have signed at the start, inside your council’s line</span></div>';
+  const moved = res.endBest !== 100 ? 'By the end, cards, news and the boss had moved the best deal to ' + res.endBest + '%.' : 'By the end the best deal was still 100%.';
+  h += '<div class="esub">' + (res.signed ? 'Your value ' + r0(res.your) + ' / 100. ' : 'They left the table. ') + 'Their first offer was worth ' + res.offerScore + '% of the best at the start. ' + moved + '</div>';
+  h += chartSVG();
+  h += '<div class="elegend">Squares: deals they would sign at the end · rings: ruled out by a limit' + (T.Qn ? ' or the keeper' : '') + ' · ✕: their first offer · circle: best for you' + (T.opt0 !== o ? ' · diamond: best at the start' : '') + (res.signed ? ' · green: yours' : '') + '</div>';
+  h += tellBlock();
+  if (last) {
+    const tot = Math.round((scores[0] + scores[1]) / 2);
+    const hist = loadHist('terms-v4-scores'); hist.push({ s: tot }); saveHist('terms-v4-scores', hist);
+    const best = Math.max.apply(null, hist.map(x => x.s));
+    h += '<div class="etot">Trade <b>' + scores[0] + '%</b> · Accord <b>' + scores[1] + '%</b> · Overall <b>' + tot + '%</b><br><span class="esub">Best overall so far ' + best + '% · recent ' + hist.slice(-5).map(x => x.s + '%').join(' · ') + '</span></div>';
+    h += guessBlock();
+  } else h += '<div class="esub">The same boss waits at the accord. Their habit is named at the end.</div>';
+  h += '<div class="ways"><button id="edet-b" class="small" aria-expanded="false" aria-controls="edet">What they were hiding</button></div>';
+  h += '<div class="edet" id="edet" hidden>';
+  h += '<div class="elist">How they handle cards: <b>' + esc(MANNERS[T.manner].name) + '</b>, who ' + esc(MANNERS[T.manner].how) + '.<ul>' +
+    '<li>Their ▼ card: ' + esc(F.tw[0]) + ' (“' + esc(F.tw[1]) + '”)' + (G.facts.tw ? '' : ', never told') + '.</li>' +
+    '<li>Their ▲ card: ' + esc(F.tp[0]) + ' (“' + esc(F.tp[1]) + '”), ' + (T.claimBluff ? 'a bluff' : 'true') + '.</li>' +
+    (G.newsDone ? '<li>News: ' + esc(G.newsInfo.ev.head) + '. ' + esc(G.newsInfo.ev.text) + '</li>' : '') + '</ul></div>';
+  h += '<div class="elist">The best for you at the end: ' + T.issues.map((I, i) => esc(I.fmt(ox[i]))).join(', ') + '.<ul>' +
+    '<li>Their value had to reach ' + T.wmin + ' / 100' + (T.wmin !== T.wmin0 ? ' (it started at ' + T.wmin0 + ')' : '') + '.</li>' +
+    (T.Qn ? '<li>The keeper’s value had to reach ' + T.qmin + ' / 100.</li>' : '') +
+    T.obs.concat(T.mine).map(ob => '<li>' + obsText(ob) + '</li>').join('') + '</ul></div>';
+  h += '<div class="eform">You ∝ ' + mono('you') + '<br>Them ∝ ' + mono('them') + (T.Qn ? '<br>Keeper ∝ ' + mono('guild') : '') + '</div>';
+  h += '<div class="esub">Each value is its monomial on a log scale: 0 = worst package on the table, 100 = best. A scale runs 1 to 7; (8−x) counts from the far end.' + (G.notes.length ? ' Along the way: ' + G.notes.map(esc).join(' ') : '') + '</div></div>';
+  h += last ? '<div class="ways"><button id="enew" class="ready">New game</button><button id="esame">Same tables again</button></div>'
+            : '<div class="ways"><button id="enext" class="ready">Next: the accord</button></div>';
+  cardEl.innerHTML = h;
+  endEl.hidden = false; endEl.scrollTop = 0;
+  const db = $('edet-b');
+  db.onclick = () => { const d = $('edet'); d.hidden = !d.hidden; db.setAttribute('aria-expanded', String(!d.hidden)); };
+  if (last) {
+    cardEl.querySelectorAll('[data-g]').forEach(b => { b.onclick = () => onGuess(b.dataset.g); });
+    $('enew').onclick = () => newMatch(); $('esame').onclick = () => newMatch(M.seed); cardEl.querySelector('[data-g]').focus();
+  } else { $('enext').onclick = () => startSitting(1); $('enext').focus(); }
+}
+function after() {
+  render();
+  if (G.pending === 'boss') showBoss();
+  else if (G.pending === 'inter') showInter();
+  else if (G.pending === 'claim') showClaim();
+  else if (G.pending === 'council') showCouncil();
+  else if (G.pending === 'news') showNews();
+  else if (G.over) { closeDlgRaw(); showEnd(); }
+}
+
+issuesEl.addEventListener('click', ev => {
+  const b = ev.target.closest('button'); if (!b || b.disabled || G.over || G.pending) return;
+  const i = +b.dataset.i, a = b.dataset.a;
+  if (a === 'dec') step(G, i, -1);
+  else if (a === 'inc') step(G, i, 1);
+  else if (a === 'set') setTo(G, i, +b.dataset.k);
+  else if (a === 'chip') { if (G.status[i] === 'agreed') reopen(G, i); else agree(G, i); }
+  after();
+});
+issuesEl.addEventListener('keydown', ev => { // arrow keys move along a scale
+  const b = ev.target.closest && ev.target.closest('.tk'); if (!b || G.over || G.pending) return;
+  const d = ev.key === 'ArrowRight' ? 1 : ev.key === 'ArrowLeft' ? -1 : 0; if (!d) return;
+  ev.preventDefault();
+  const i = +b.dataset.i;
+  if (step(G, i, d)) { after(); const nb = issuesEl.querySelector('.tk[data-i="' + i + '"][data-k="' + G.idx[i] + '"]'); if (nb) nb.focus(); }
+});
+goBtn.onclick = () => { if (G.over || G.pending) return; if (G.lastChance) walk(G); else propose(G); after(); };
+signBtn.onclick = () => { if (sign(G)) after(); };
+lb.onclick = () => setLearned(!learnedEl.classList.contains('open'));
+$('lx').onclick = () => setLearned(false);
+$('newt').onclick = () => newMatch();
+function setHelp(open) {
+  helpEl.hidden = !open; hb.setAttribute('aria-expanded', String(open));
+  if (open) $('hx').focus(); else { store.set('terms-v4-seen', '1'); if (helpEl.contains(document.activeElement) || document.activeElement === document.body) hb.focus(); }
+}
+hb.onclick = () => setHelp(helpEl.hidden);
+$('hclose').onclick = () => setHelp(false);
+$('hx').onclick = () => setHelp(false);
+// a tap outside the help or the learned sheet closes it
+document.addEventListener('click', ev => {
+  const t = ev.target;
+  if (!helpEl.hidden && !helpEl.contains(t) && t !== hb && !hb.contains(t)) setHelp(false);
+  if (learnedEl.classList.contains('open') && isPhoneSheet() && !learnedEl.contains(t) && t !== lb && !lb.contains(t)) setLearned(false);
+});
+function trapTab(ev, box) { // keep Tab inside an open dialog
+  const f = [...box.querySelectorAll('button:not([disabled])')]; if (!f.length) return;
+  const i = f.indexOf(document.activeElement);
+  if (ev.shiftKey && (i <= 0)) { ev.preventDefault(); f[f.length - 1].focus(); }
+  else if (!ev.shiftKey && (i === f.length - 1 || i < 0)) { ev.preventDefault(); f[0].focus(); }
+}
+window.addEventListener('keydown', ev => {
+  if (ev.key === 'Escape') {
+    if (!helpEl.hidden) { setHelp(false); return; }
+    if (!popEl.hidden) { closePop(); return; }
+    if (!dlgEl.hidden) { dismissDlg(); return; }
+    if (learnedEl.classList.contains('open')) { setLearned(false); return; }
+    return;
+  }
+  if (ev.key === 'Tab') { if (!popEl.hidden) trapTab(ev, pbox); else if (!dlgEl.hidden) trapTab(ev, dbox); return; }
+  if (ev.key === 'Enter' && G && !G.over && !G.pending && dlgEl.hidden && popEl.hidden && endEl.hidden && helpEl.hidden && ev.target.tagName !== 'BUTTON') { ev.preventDefault(); goBtn.onclick(); }
+});
+newMatch();
+if (!store.get('terms-v4-seen')) setHelp(true);
+window.__terms = { get T() { return T; }, get G() { return G; }, get M() { return M; }, get SIT() { return SIT; }, get scores() { return scores; },
+  makeMatch, makeTable, newGame, propose, step, setTo, agree, reopen, canReopen, sign, walk, canSign, isFine, boss, council, applyTalk, talkOptions, decideClaim, checkLater, news, newMatch, startSitting, render,
+  faceSVG, faceGrid, frontier, ci, valsOf, holds, gridBound, hint, evaluate, mineOK, HABITS, MANNERS, TRADES, ACCORDS, LIE_TELLS, STYLES };
+</script>
+</body>
+</html>

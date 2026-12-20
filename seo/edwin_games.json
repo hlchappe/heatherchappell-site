@@ -149,6 +149,100 @@
    "image_alt": "The Life of the Fields: a pale hex map with meadow, wet and rock tiles, and a naturalist's log beside it",
    "question": "What does a noncompetitive solo 4X look like?",
    "year": 2026
+  },
+  {
+   "slug": "gluedcountry",
+   "category": "Puzzle · bells",
+   "title": "The Glued Country",
+   "title_main": "The Glued Country",
+   "title_sub": "",
+   "card": "A little bird, a folded world, and bells that come out the other hand.",
+   "how": [
+    "Arrow keys, swipe or tap beside the bird to walk.",
+    "Pick up a bell, hang it on a stand of its own hand, and peck to ring.",
+    "Ring the old bell to finish each country."
+   ],
+   "how_short": "Arrow keys, swipe or tap beside the bird to walk. Pick up a bell, hang it on a stand of its own hand, and peck to ring. Ring the old bell to finish each country.",
+   "description": "The Glued Country, a free game by Edwin Galloway: a little bird, a folded world, and bells that come out the other hand.",
+   "intro": [
+    "A small country glued at its edges. Walk off one side and you come back on another, sometimes the wrong way round.",
+    "You are a little bird. You have no hands.",
+    "Every bell is left-handed or right-handed. Carry one through a twisted doorway and it comes out the other hand.",
+    "Hang it, peck it, and let the ringing run from bell to bell until the old bell far away answers."
+   ],
+   "image": "edwingalloway/img/gluedcountry.jpg",
+   "image_alt": "The Glued Country: a little bird on a grid of grassy fields beside a bell on its stand, with water and a signpost nearby",
+   "year": 2026
+  },
+  {
+   "slug": "plumage",
+   "category": "Evolution · calm",
+   "title": "Plumage",
+   "title_main": "Plumage",
+   "title_sub": "",
+   "card": "Two meadows of small birds, and you only change what they find beautiful.",
+   "how": [
+    "Pick a meadow, nudge its tastes with − and +, then press Next season.",
+    "Read what they love from who wins a mate."
+   ],
+   "how_short": "Pick a meadow, nudge its tastes with − and +, then press Next season. Read what they love from who wins a mate.",
+   "description": "Plumage, a free game by Edwin Galloway: two meadows of small birds, and you only change what they find beautiful.",
+   "intro": [
+    "Two meadows of small birds, side by side, each with its own idea of beauty.",
+    "You never touch a bird. You only nudge what the flock admires: a longer tail, a brighter coat, a taller crest, a louder song.",
+    "Every bit of beauty costs food, and the hawk notices the show-offs.",
+    "Twenty seasons on, each meadow shows you its finest bird, and the taste you were chasing all along."
+   ],
+   "image": "edwingalloway/img/plumage.jpg",
+   "image_alt": "Plumage: two meadows of small birds above sliders for tail, color, crest and song",
+   "year": 2026
+  },
+  {
+   "slug": "winterroad",
+   "category": "Journey · choices",
+   "title": "Winter Road",
+   "title_main": "Winter Road",
+   "title_sub": "",
+   "card": "Lead a supply train through winter, one day and one choice at a time.",
+   "how": [
+    "Pick a road, then answer each day as it comes.",
+    "Bargain for bread in town.",
+    "Get as many of your folk as you can to the old city."
+   ],
+   "how_short": "Pick a road, then answer each day as it comes. Bargain for bread in town. Get as many of your folk as you can to the old city.",
+   "description": "Winter Road, a free game by Edwin Galloway: lead a supply train through winter, one day and one choice at a time.",
+   "intro": [
+    "A supply train, a long winter and a road that only goes one way.",
+    "You keep the bread. You keep the count. You keep the names.",
+    "Every day asks something. The straight answer costs you now. The quick one might cost you later, or never.",
+    "People fall in love by the same fire. Towns remember how you paid. And twenty winters on, their grandchildren march again."
+   ],
+   "image": "edwingalloway/img/winterroad.jpg",
+   "image_alt": "Winter Road: a hand-drawn map of towns and roads beside the supply train's folk, bread and wagons, and the day's three choices",
+   "year": 2026
+  },
+  {
+   "slug": "terms",
+   "category": "Negotiation · bluffing",
+   "title": "Terms",
+   "title_main": "Terms",
+   "title_sub": "",
+   "card": "A trade and a peace, two tables of faces that give themselves away.",
+   "how": [
+    "Make offers on each issue and read their faces and words.",
+    "Believe their card, call the bluff or check it, and reach terms before their patience runs out."
+   ],
+   "how_short": "Make offers on each issue and read their faces and words. Believe their card, call the bluff or check it, and reach terms before their patience runs out.",
+   "description": "Terms, a free game by Edwin Galloway: a trade and a peace, two tables of faces that give themselves away.",
+   "intro": [
+    "Two tables. First a trade, then a peace.",
+    "Everyone across from you has a limit they won't say out loud, a secret they would rather keep, and a face that keeps nearly telling you.",
+    "Their cards might be true. Their smile might not be.",
+    "Then the news arrives, and every number on the table changes at once."
+   ],
+   "image": "edwingalloway/img/terms.jpg",
+   "image_alt": "Terms: a pixel-art ferry captain making an offer on a blue screen, with fare, bales, notice and cover to settle",
+   "year": 2026
   }
  ],
  "workshop": []
