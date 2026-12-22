@@ -11,6 +11,8 @@ RedirectMatch 404 ^/(template|story_section)\.html$
 RedirectMatch 404 ^/story\.txt$
 # https + no www
 RewriteEngine On
+# /meetwithme -> Heather's Google Calendar booking page (302 so the target can change)
+RewriteRule ^meetwithme/?$ https://calendar.app.google/Sy1c8TaM9X7D8rc79 [NC,R=302,L]
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://heatherchappell.com%{REQUEST_URI} [L,R=301]
