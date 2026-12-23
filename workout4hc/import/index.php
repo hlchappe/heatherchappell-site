@@ -85,6 +85,6 @@ wk_page('Import',
   . '<section><h2>Workout history</h2><p class="mute">Upload a history export (a .json file in the same format as workout-history-2026-12-23-v2.json). Only new or newer entries are added, so uploading the same file again changes nothing.</p>'
   . '<form method="post" enctype="multipart/form-data"><input type="hidden" name="what" value="history"><input type="hidden" name="csrf" value="' . h($csrf) . '">'
   . '<input type="file" name="file" accept=".json,application/json" required><button type="submit">Import history</button></form></section>'
-  . '<section><h2>Exercise pictures</h2><p class="mute">Upload thumbs.zip. The pictures stay on the server, outside the website, and only show to someone signed in.</p>'
+  . '<section><h2>Exercise pictures</h2><p class="mute">Upload thumbs.zip. The pictures stay on the server, outside the website, and only show inside the two apps.</p>'
   . '<form method="post" enctype="multipart/form-data"><input type="hidden" name="what" value="thumbs"><input type="hidden" name="csrf" value="' . h($csrf) . '">'
   . '<input type="file" name="file" accept=".zip,application/zip" required><button type="submit">Upload pictures</button></form></section>');
