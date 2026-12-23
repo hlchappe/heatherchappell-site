@@ -1,0 +1,576 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Edwin trains</title>
+<meta name="claude:search" content="Edwin's own weekly workout checklist, with an at-work no-bands switch and a picture puzzle that fills as he logs and shows whole on Sundays. A weekly workout checklist with a progress tab and tabs for upper body, lower body and core. Each exercise card shows its picture, a video link and the sets needed this week; tap to log hold time and reps, with a built-in hold timer. Progress bars fill as the week fills.">
+<style>
+/* VOICE: plain, calm, a training log, no games
+   IDEA: a coach's weekly sheet clipped to a board, boxes to tick
+   PICTURE: the filling bars and the exercise photos
+   COLOUR and TYPE: one colour per body area on a clean ground, system sans
+   LAYOUT: sticky tabs, one column, cards with photo left */
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f2,#121314);--card:light-dark(#fff,#1d1f21);--ink:light-dark(#17191c,#eef0f2);--mute:light-dark(#5c6168,#a3a9b0);--line:light-dark(#e2e0db,#30343a);--track:light-dark(#ebe8e2,#2a2d31);
+--u:light-dark(#2566d8,#6ea0ff);--l:light-dark(#d4532a,#ff8a5c);--c:light-dark(#7d45cf,#b98cff);--k:light-dark(#178a66,#4fd1a5);--all:light-dark(#17191c,#eef0f2);--f:light-dark(#0f7d8c,#5fd3e0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+button,input{font:inherit;color:inherit}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(8px + env(safe-area-inset-top,0px)) 12px 0;border-bottom:1px solid var(--line)}
+.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;max-width:720px;margin:0 auto}
+.tabs a{display:block;text-align:center;text-decoration:none;padding:10px 2px 9px;font-weight:600;font-size:14px;color:var(--mute);border-bottom:3px solid transparent}
+.tabs a.on{color:var(--ink);border-color:var(--tc,var(--ink))}
+.pz{position:relative;margin-top:12px;border-radius:14px;overflow:hidden;line-height:0}.pz svg{width:100%;height:auto;display:block}.ptile{fill:var(--track);stroke:var(--bg);stroke-width:1.2}
+.tabs small{display:block;font-weight:500;font-size:12px;color:var(--mute)}
+main{max-width:720px;margin:0 auto;padding:16px 14px}
+h1{font-size:30px;line-height:1.1;margin:6px 0 4px;text-wrap:balance}
+h2{font-size:17px;margin:26px 0 10px}
+.sub{color:var(--mute);margin:0 0 14px}
+.bar{height:12px;border-radius:99px;background:var(--track);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;background:var(--bc,var(--all));transition:width .4s}
+.big{height:26px}
+.bigp{font-size:15px;margin:8px 0 0;color:var(--mute)}.bigp b{color:var(--ink);font-size:22px}
+.rows{display:grid;gap:10px;margin-top:20px}
+.row{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.row .h{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-weight:600}
+.row .h span{font-weight:500;color:var(--mute);white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.cbox{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:600;min-height:44px;cursor:pointer}
+.cbox input{width:28px;height:28px;accent-color:var(--k);flex:none}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:12px}
+.days label{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:13px;color:var(--mute);padding:6px 0;border-radius:10px;cursor:pointer}
+.days label.td{background:var(--track);color:var(--ink);font-weight:600}
+.days input{width:22px;height:22px;accent-color:var(--k)}
+.note{color:var(--mute);font-size:14px;margin:12px 0 0}
+.ftick{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px;font-weight:600;min-height:44px;cursor:pointer}.ftick input{width:26px;height:26px;accent-color:var(--f);flex:none}
+.rules{padding-left:20px;margin:8px 0 0}.rules li{margin:4px 0;font-size:15px}
+.th .nv{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:var(--mute);text-align:center;padding:4px}
+details.past{margin-top:22px}details.past summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.past ul{list-style:none;padding:0;margin:0}.past li{padding:8px 0;border-top:1px solid var(--line);font-size:15px}.past li b{display:block}
+.ex{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--bc);border-radius:14px;padding:12px;margin-bottom:12px}
+.exh{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;align-items:start}
+.th{position:relative;display:block;width:88px;height:88px;border-radius:10px;overflow:hidden;background:var(--track)}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th span{position:absolute;right:5px;bottom:5px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:2px 6px;border-radius:6px}
+.ex h3{font-size:17px;line-height:1.25;margin:0 0 4px}
+.eq{font-size:14px;color:var(--mute);margin:0 0 4px}
+.dose{font-size:14px;margin:0;font-weight:600}
+.sets{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 10px}
+.chip{min-height:40px;padding:6px 10px;border-radius:10px;border:2px dashed var(--line);background:none;font-size:14px;cursor:pointer;color:var(--mute)}
+.chip.done{border:2px solid var(--bc);background:color-mix(in srgb,var(--bc) 14%,transparent);color:var(--ink);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:600;cursor:pointer}
+.btn.pri{background:var(--bc,var(--ink));border-color:transparent;color:var(--card)}
+.btn.del{color:light-dark(#b3261e,#ff8a80)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--bc,var(--u));outline-offset:2px}
+.panel{margin-top:12px;padding:12px;border-radius:12px;background:var(--track)}
+.fields{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.fields label{display:flex;flex-direction:column;font-size:13px;color:var(--mute);gap:4px}
+.fields input{width:110px;font-size:18px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card)}
+.fields .gear{flex:1 1 180px}.fields .gear input{width:100%;box-sizing:border-box}
+.tsecs{font-size:clamp(44px,14vw,64px);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.tside{font-weight:600;margin:4px 0 10px}
+.tbar{height:14px;border-radius:99px;background:var(--card);overflow:hidden;margin-bottom:6px}
+.tbar i{display:block;height:100%;width:0;background:var(--mute)}
+.tbar.zone i{background:var(--k)}.tbar.over i{background:var(--bc)}
+.tnote{font-size:13px;color:var(--mute);margin:0 0 10px}
+details.how{margin-top:10px}details.how summary{cursor:pointer;color:var(--mute);font-size:14px;min-height:36px;display:flex;align-items:center}
+.how p{font-size:15px;margin:6px 0}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:8px 8px 8px 16px;border-radius:12px;display:flex;gap:12px;align-items:center;z-index:9;max-width:92vw}
+.toast button{background:none;border:0;color:inherit;font-weight:700;text-decoration:underline;min-height:40px;padding:0 8px;cursor:pointer}
+.warn{background:light-dark(#fff3cd,#3a3016);border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:12px}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+.worksw{display:flex;align-items:center;gap:.55em;margin:12px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-weight:600}.worksw input{width:20px;height:20px;margin:0}
+.gearbar{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 2px}.gchip{font:inherit;font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer}.gchip.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.ftag{display:inline-block;font-size:12px;font-weight:700;line-height:1.3;padding:2px 9px;border-radius:999px;color:#17191c;margin:2px 0}.flegend{font-size:13px;color:var(--mute);margin:6px 0 0}
+.bpt{font-size:18px;margin:24px 0 2px}.bpn{font-size:14px;color:var(--mute);margin:0 0 8px}.bplist{display:grid;gap:8px}.bprow{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.bph{display:flex;align-items:center;gap:8px;font-weight:700}.bph span{margin-left:auto;color:var(--mute);font-weight:600;font-size:14px}.bpdot{width:12px;height:12px;border-radius:50%;flex:none}.bpbox{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}.bpbox input{width:24px;height:24px;margin:0;accent-color:var(--ink);flex:none}
+.duet{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px 4px;margin:0 0 14px;--hh:light-dark(#8A2F62,#E7A2CB);--ee:light-dark(#3C6534,#A6CF98)}.duet p{margin:0 0 6px;display:flex;gap:8px;align-items:flex-start;font-size:15px;line-height:1.35}.duet p.H{color:var(--hh)}.duet p.E{color:var(--ee)}.duet .av{flex:none;margin-top:1px}.duet .dact{display:flex;justify-content:flex-end}.duet .ghost{background:none;border:0;color:var(--mute);font-size:13px;padding:4px 0 6px;cursor:pointer}
+.bplink{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;display:inline-flex;align-items:center;gap:4px;min-height:44px;padding-right:12px}.bplink b{font-size:20px;line-height:1;color:var(--mute)}.bplink:active{opacity:.6}.bpback{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:inherit;text-decoration:none;margin-bottom:4px}.bpsec{font-size:15px;color:var(--mute);margin:18px 0 8px;font-weight:700}
+</style></head><body>
+<div class="top"><nav class="tabs" id="tabs"><a href="#week" data-t="heather">Week</a><a href="#upper" data-t="upper">Upper</a><a href="#lower" data-t="lower">Lower</a><a href="#core" data-t="core">Core</a><a href="#splits" data-t="splits">Mobility</a><a href="#puzzle" data-t="puzzle">Puzzle</a></nav></div>
+<main id="app"><p class="sub">Loading your week…</p></main>
+<div id="toast"></div>
+<script>
+{
+/* ---------- program ---------- */
+const GRP={U:{n:'Upper body',c:'var(--u)',tab:'upper'},L:{n:'Lower body',c:'var(--l)',tab:'lower'},C:{n:'Core',c:'var(--c)',tab:'core'}};
+/* Her standard moves, every week. A list rotates one step each week (her usual kettlebell and band holds). */
+/* From the week of Dec 14, 2026 (her "Add the extra sets" and "back is priority"): more upper-body sets so chest,
+   shoulders, arms and back each get direct work every week, back to 10+ sets across lats, mid back and lower back,
+   and calves every week (LL1 moves to its own slot; LL rotates the other two). Earlier weeks stay as they were. */
+const ADD0='2026-12-14';
+const ADD={1:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:2,CF:4,PLB:3},2:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:3,CF:5,PLB:3},3:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:3,CF:5,PLB:3}};
+const STD=[
+ {s:'PA',g:'U',l:['PU7:door']},{s:'CH',g:'U',l:['PU8:door'],l2:['PU11:band'],from:ADD0},{s:'PB',g:'U',l:['PU5:band','PU10'],l2:['PU10:band']},{s:'TR',g:'U',l:['PU6:weights','PU5:band'],l2:['PU5:band','PU9:door'],from:ADD0},{s:'SH',g:'U',l:['PU10','PL8:weights'],l2:['PL6:band','PL6:weights'],from:ADD0},
+ {s:'PLA',g:'U',l:['PL12'],l2:['PL12','PL9:door']},{s:'PLB',g:'U',l:['PL11:door']},{s:'LT',g:'U',l:['PL4:weights'],from:ADD0},{s:'BI',g:'U',l:['PL5:band'],from:ADD0},{s:'LB',g:'U',l:['HA4:weights'],from:ADD0},
+ {s:'SQ',g:'L',l:['SQ7:weights']},{s:'HA',g:'L',l:['HA1:weights','HA6:weights','HA7:weights']},{s:'HB',g:'L',l:['HB7:weights','HB2','HB8:weights'],l2:['HB7:weights','HB2','HB7:weights','HB8:weights']},
+ {s:'LU',g:'L',l:['LU1','LU7:band'],l2:['LU4:band','LU1','LU2:weights']},{s:'SD',g:'L',l:['LU5','SD1','LU5','SD2']},{s:'TE',g:'L',l:['SQ4:weights']},{s:'WS',g:'L',l:['WS1']},{s:'SW',g:'L',l:['SW1:weights'],from:ADD0},{s:'CF',g:'L',l:['LL1'],from:ADD0},{s:'LL',g:'L',l:['LL1','LL5','LL2'],l2:['LL5','LL2']},
+ {s:'CA',g:'C',l:['CA1:weights']},{s:'RO',g:'C',l:['RO5:door']},{s:'AR',g:'C',l:['AR6:door'],l2:['AR3:weights','AR2:weights']},{s:'MO',g:'C',l:['MO10']}];
+/* Band moves: two per area, a new pair each week (all holds). Each one takes one set
+   from the standard move of the same pattern (>slot), so the weekly total stays the
+   amount the program set: about 26 main sets plus knee, ankle and mobility work. */
+const BAND={U:[['PU8:door>PB','PU11:band>PB','PU9:door>PB'],['PL10:door>PLB','PL2:band>PLB','PL9:door>PLB','PL5:band>PLB','PL6:band>PLB']],
+ L:[['SQ3:band>SQ','LU4:band>LU','SQ5:band>SQ'],['HB4:door>HB','HA5:door>HA','HB5:door>HB','HB6:door>HB','HA2:band>HA','HB1:band>HB']],
+ C:[['AR7:door>AR'],['AR5:band>MO'],['CA4:weights>CA']]};
+/* Every list steps one place each week, forever. List lengths differ (2 to 6), so the same
+   full week only comes back after 60 weeks, then the cycle keeps going. */
+/* Splits routine, 4 days a week (her two videos: MovementbyDavid's middle split plan, 4 days a week with
+   30 s holds, about 10 sets of 30 s per muscle group a week; Knees Over Toes 7-step mobility routine).
+   Research agrees: range of motion grows with 5+ minutes per muscle group per week, spread over several days.
+   Knee-safe: pigeon swapped for 90/90, no frog or W-sit, pads under knees, split squat with the front foot raised. */
+const FLEX_DAYS=4,FHOLD=30;
+/* Dec 22 ("Butt and legs can be 15", hips down to about 8-10): hip, calf and quad stretches 2 days a week, hamstrings and pigeon 4. */
+const FDAYS={MO4:2,MO5:2,MO6:2,MO7:2,MS:2,MO1:2,MO2:2,MO9:2,LU2:2};const fdays=id=>FDAYS[id]||FLEX_DAYS;
+const FLEX=[
+ {id:'MO1',dose:'30 s',why:'Knees Over Toes step 1: big toes'},
+ {id:'MO2',dose:'30 s',why:'Knees Over Toes step 2: calves'},
+ {id:'MO3',dose:'30 s',why:'Hamstrings (middle split video, stretch 1)'},
+ {id:'MO5',dose:'30 s',why:'Inner thighs and glutes (middle split video, stretch 2)',tip:'Let the knees drop on their own. Don’t push them down with your hands.'},
+ {id:'MO4',dose:'30 s',why:'Pancake (middle split video, stretch 3)'},
+ {id:'MO8',name:'Pigeon pose',setup:'Front shin on the mat, back leg straight behind you, hands on the floor or yoga blocks.',hold:'Sit tall over the front leg for the easier version, or lean the chest down over the shin for the harder one. Breathe out and sink.',dose:'30 s each side',why:'Pigeon: glutes and outer hip (middle split video, stretch 4)',tip:'Tuck the front heel in toward the opposite hip instead of setting the shin straight across, and put a cushion under that hip so the knee never twists. Easy version: lie on your back and cross one ankle over the other knee. Stop if the front knee pinches.'},
+ {id:'MO6',dose:'30 s each side',why:'Knees Over Toes step 3: hips, outward turn'},
+ {id:'MO7',dose:'30 s each side',why:'Knees Over Toes step 4: hips, inward turn',tip:'Go only as far as the knees feel fine. Stop if the inside of the knee pinches.'},
+ {id:'MO9',dose:'30 s each side',why:'Knees Over Toes step 6: couch stretch, for the front split',tip:'Pad under the back knee. Squeeze the glute on and off to sink deeper, then bring the chest back toward the couch. If the kneecap complains, use the half-kneeling hip-flexor stretch instead.'},
+ {id:'FS',name:'Front split practice on yoga blocks',video:'https://www.youtube.com/watch?v=3WTbDKEJT2k',dose:'30 s each side',why:'Front split',
+  setup:'Kneel in a low lunge on a pad, hands on yoga blocks either side of the front foot.',hold:'Slide the front heel forward and straighten the front leg, keeping its knee soft. Lower only as far as you feel strong. Breathe out and sink a little deeper.',watch:'Hips square to the front. Never let a knee take the stretch.'},
+ {id:'MS',name:'Middle split practice, standing straddle',video:'https://youtu.be/hsNvqUmCAAo',dose:'30 s',why:'Middle split (middle split video, stretch 5)',
+  setup:'Stand wide, hands on yoga blocks or the seat of a chair. Socks on a smooth floor help the feet slide.',hold:'As you slide the feet apart, roll the thighs outward so the knees and toes turn out together, as the video shows. Go only as far as you feel strong, then breathe out and sink a little.',watch:'Knees stay straight and always point the same way as the toes. Stop at any knee pain.'}];
+const TGT={1:{SQ:3,HA:3,HB:3,LU:3,PA:2,PB:2,PLA:2,PLB:2,CA:2,RO:2,AR:2},2:{SQ:4,HA:4,HB:3,LU:4,PA:2,PB:3,PLA:3,PLB:2,CA:3,RO:3,AR:3},3:{SQ:4,HA:4,HB:4,LU:4,PA:2,PB:3,PLA:3,PLB:2,CA:3,RO:3,AR:3}};
+const WIN={1:[30,45],2:[40,60],3:[40,60]};
+const SLOTG={CH:'U',TR:'U',SH:'U',LT:'U',BI:'U',LB:'U',CF:'L',PA:'U',PB:'U',PLA:'U',PLB:'U',BU:'U',SQ:'L',HA:'L',HB:'L',LU:'L',SD:'L',TE:'L',WS:'L',LL:'L',BL:'L',CA:'C',RO:'C',AR:'C',MO:'C',BC:'C'};
+const RF=new Set(['HB7']);
+const SIDED=new Set(['SQ4','HA1','LU1','LU2','LU3','LU4','LU5','LU6','PL6','PL8','CA1','RO1','RO5','AR1','AR2','AR6','LL4','TE2','HB4','HB5','HA7','HB8','HB7','SD1','SD2','LL5']);
+const VERN={work:'At work',band:'Band',door:'Door anchor band',trx:'TRX',weights:'Weights',body:'No equipment'};
+const ROT0='2026-12-07';let ME='E';
+
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ls={get(k,d){try{const v=localStorage.getItem('ed_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ed_'+k,JSON.stringify(v))}catch(e){}}};
+const pad=n=>String(n).padStart(2,'0');
+const keyOf=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today=()=>keyOf(new Date(Date.now()-4*3600e3));
+const toD=k=>{const [y,m,d]=k.split('-').map(Number);return new Date(y,m-1,d,12)};
+const addD=(k,n)=>{const d=toD(k);d.setDate(d.getDate()+n);return keyOf(d)};
+const diffD=(a,b)=>Math.round((toD(a)-toD(b))/864e5);
+const wkStart=k=>addD(k,-((toD(k).getDay()+6)%7));
+const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const dow=k=>DOW[toD(k).getDay()];
+const md=k=>{const d=toD(k);return MON[d.getMonth()]+' '+d.getDate()};
+const range=ws=>{const we=addD(ws,6);const a=toD(ws),b=toD(we);return a.getMonth()===b.getMonth()?md(ws)+'–'+b.getDate():md(ws)+' – '+md(we)};
+const uid=()=>(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2)).replace(/[^a-zA-Z0-9-]/g,'');
+const pct=(a,b)=>b?Math.min(100,Math.round(a/b*100)):0;
+const posInt=v=>{if(v==null||String(v).trim()==='')return undefined;const n=parseInt(v,10);return isNaN(n)?undefined:Math.max(0,Math.min(3600,n))};
+
+/* ---------- state ---------- */
+let EXM={};let db=null,ready=false,offline=false,flushing=false,deferred=false;
+const S={ticks:new Map(),days:new Map(),set:{}};
+const queue=ls.get('queue',[]);
+let bpSel=null,stimer=null,ftimer=null,tab='week',form=null,timer=null,undo=null,undoT=0,actx=null,wake=null;
+const canBuzz=!!navigator.vibrate&&!/iPhone|iPad|iPod/.test(navigator.userAgent);
+
+/* ---------- program maths ---------- */
+function season(){const s=S.set.start;if(!s)return '2026-11-23';return toD(s).getDay()===0?addD(s,1):wkStart(s)}
+function info(ws){const w=Math.max(1,Math.floor(diffD(ws,season())/7)+1);const wi=(w-1)%12+1;const block=ws<ADD0?Math.ceil(wi/4):3;return {w,wi,block,retest:wi%4===0&&ws<ADD0}}/* Dec 13 (her words "No revise so we don't have lighter weeks"): every week from Dec 14 is a full week, at block 2 sets
+   through week 8, then block 3 sets and holds for good (the moves keep rotating). */
+const rot=(L,ws)=>{const i=Math.round(diffD(ws,ROT0)/7);return L[((i%L.length)+L.length)%L.length]};
+function verOf(ex,def){const v=(EXM[ex]&&EXM[ex].v)||{};let last=null;for(const t of S.ticks.values())if(t.p===ME&&t.ex===ex&&(!last||t.t>last.t))last=t;
+  for(const c of [last&&last.ver,def,'band','door','weights'])if(c&&c!=='trx'&&v[c])return c;return Object.keys(v).find(k=>k!=='trx')||''}
+const memo=new Map();
+const hrefFor=t=>t==='heather'?'#week':'#'+t;
+const TABS={upper:'upper',lower:'lower',core:'core',splits:'splits',puzzle:'puzzle'};
+function parseHash(){let h=(location.hash||'').slice(1),who=null;
+  /* Edwin's own app (Heather's ask, Dec 13): always Edwin; old #edwin-… links still work */
+  if(h==='edwin'||h.startsWith('edwin-'))h=h==='edwin'?'':h.slice(6);who='E';
+  if(who!==ME){ME=who;memo.clear();form=null;if(typeof timer!=='undefined'&&timer){if(timer.iv)clearInterval(timer.iv);timer=null}if(ftimer)fstop();if(stimer)sclear()}
+  document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('href',hrefFor(a.dataset.t)));
+  if(h.startsWith('bp-')&&BP.includes(decodeURIComponent(h.slice(3)))){bpSel=decodeURIComponent(h.slice(3));return 'bp'}
+  return TABS[h]||'week'}
+/* Dec 13 (her words): "I just want it to be a consistent number of reps per week, with the exercises rotating, but staying with the most productive exercises generally".
+   From Dec 14 every week uses FIX: 25 upper, 33 lower, 14 core, same sets per muscle, holds 40-60 s. Rotation lists (l2, BAND2) lean on moves scored 4-5 in her research. */
+/* Dec 22 (Heather's words): "raise to 8-15 for all IF needed", "We want time efficient target". Each hold counts once, for the muscle
+   it works most; mobility holds count for the area they stretch. Chest, shoulders, biceps and triceps were under 8, so their holds went up
+   (Upper 25 -> 43); Lower and Core unchanged. */
+/* Dec 22 later (Heather's words): "We have way too many of some body parts", "Butt and legs can be 15". Pushes count half a hold for triceps and
+   shoulders, rows and pulldowns half for biceps, so arms and shoulders need fewer of their own. Upper 36, Lower 32, Core 9; the knee tendon and
+   the core hip stretch slots are gone (wall sits and the Mobility tab cover them); side walks left the lunge rotation. */
+/* Dec 22 evening (Heather's words): "How can we lower ours to 54 sets a week? And hit all muscle groups", "The mobility can stay optional, but move
+   strength + mobility to their appropriate strength tab". Counted his way: a move counts fully for each main muscle it works (pushes for chest,
+   shoulders and triceps; rows for back and biceps; squats and lunges for quads and glutes; RDLs for hamstrings and glutes; swings for glutes and
+   hamstrings). Upper 21, Lower 25, Core 8 = 54. The split squat hold moved from Mobility into the lunge rotation. */
+const FIX={PA:6,CH:2,TR:0,PB:0,SH:1,PLA:4,PLB:3,LT:2,BI:2,LB:1,SQ:3,HA:4,HB:3,LU:2,SD:0,TE:0,WS:3,SW:4,CF:3,LL:3,CA:3,RO:2,AR:3,MO:0};
+const BAND2={U:[['PL9:door>PLA','PL12>PLA','PL2:band>PLA']],
+ L:[['SQ3:band>SQ','LU4:band>LU','SQ5:band>SQ'],['HB5:door>HB','HB5:door>HB','HB4:door>HB'],['HB1:band>HA','HB1:band>HA','HB6:door>HA']],
+ C:[['AR2:weights>AR','AR3:weights>AR','AR6:door>AR'],['AR5:band>MO']]};
+/* Dec 22 (Heather's words): swings 6 x 30 s, 4 times a week, Edwin too (was 12 x 30 s twice). Dec 14 (her "Make both changes"): two swing days a week (SW, from the kettlebell review: 12 rounds of 30 s on, 30 s off); the side bend left the core rotation for the suitcase hold (CA). */
+function plan(ws){
+  if(memo.has('p'+ws))return memo.get('p'+ws);
+  const I=info(ws);const add=ws>=ADD0;let t;
+  if(add)t={...FIX};else{t={...TGT[I.block]};if(I.block===3){t.PB++;t.HB++}
+  if(I.retest)for(const s in t)t[s]=Math.ceil(t[s]/2);
+  Object.assign(t,I.retest?{SD:2,TE:1,LL:2,MO:2}:{SD:2,TE:2,LL:4,MO:5},{WS:3});}
+  const items=[],bands=[];
+  const std=STD.filter(d=>!d.from||ws>=d.from).map(d=>[d,rot((add&&d.l2)||d.l,ws).split(':')]);const stdEx=new Set(std.map(x=>x[1][0]));
+  for(const g of ['U','L','C'])for(const pool of (add?BAND2:BAND)[g]){let i=Math.round(diffD(ws,ROT0)/7),e=rot(pool,ws);
+    if(add)for(let k=1;k<pool.length&&stdEx.has(e.split('>')[0].split(':')[0]);k++)e=pool[(((i+k)%pool.length)+pool.length)%pool.length];
+    const [ev,from]=e.split('>');const [ex,v]=ev.split(':');
+    if(EXM[ex]&&!(add&&stdEx.has(ex))&&(t[from]||0)>=2){t[from]--;bands.push({key:'B'+g+'_'+ex,g,slot:'B'+g,from,ex,ver:verOf(ex,v),n:1,band:true})}}
+  for(const [d,[ex,v]] of std)if(EXM[ex]&&t[d.s]>0)items.push({key:d.s,g:d.g,slot:d.s,ex,ver:verOf(ex,v),n:t[d.s],band:false});
+  items.push(...bands);
+  const r={I,items};memo.set('p'+ws,r);return r;
+}
+/* Edwin's "At work" switch (Heather's ask, Dec 13): with it on, his Upper and Lower moves that need a band,
+   the door anchor or weights become bodyweight or drink-crate versions. Moves that land on the same exercise
+   share one card with their sets added, so the weekly totals stay the same. Only Edwin's view; saved per device. */
+const CR='Hold the drink crate by its handles';
+const WK={PU7:['PU1','Push-up bottom hold, hands on the floor (or on a desk to make it easier)'],PU8:['PU11','Halfway push-up hold, no band. Hands on a desk to make it easier'],PU11:['PU11','Halfway push-up hold, no band. Hands on a desk to make it easier'],
+ PU9:['PU6','Hands on the edge of a desk, lean in and bend only the elbows, forehead toward your hands, and hold'],PU5:['PU5','Hold the drink crate overhead with both hands'],PU6:['PU5','Hold the drink crate overhead with both hands'],
+ PU10:['PU10','A full bottle from the crate in each hand'],PL8:['PL8','Bent over, a full bottle in each hand'],PL12:['PL1','Bent over, row the drink crate by its handles'],PL9:['PL1','Bent over, row the drink crate by its handles'],
+ PL11:['PL1','Bent over, row the drink crate by its handles'],PL4:['PL4','Lie on the floor, hold the drink crate over your chest and lower it behind your head'],
+ PL10:['PL7','Bent over, a full bottle in each hand or none'],PL2:['PL7','Bent over, a full bottle in each hand or none'],PL6:['PL6','A full bottle in the hand, elbow on the raised knee'],
+ PL5:['PL5','Curl the drink crate by its side handles'],HA4:['HA4','On the floor, bodyweight'],
+ SQ7:['SQ7','Hold the drink crate at your chest'],SQ3:['SQ3','Hold the drink crate between your legs'],SQ5:['SQ5','Bodyweight, or the crate on your thighs'],
+ HA1:['HA1','A full bottle or the crate in the opposite hand'],HA6:['HA6',CR],HA7:['HA7',CR],HA5:['HA6',CR],HA2:['HA2','Hold the drink crate against your chest'],
+ HB7:['HB7','Drink crate on the working hip, upper back on a chair'],HB8:['HB8','Bodyweight, upper back on a chair'],HB2:['HB2','Bodyweight, heels on a chair'],
+ HB4:['HB8','Bodyweight, upper back on a chair'],HB5:['HB8','Bodyweight, upper back on a chair'],HB6:['HB1','Sit on a chair, dig one heel into the floor and pull it back toward the chair as hard as you can, then switch legs'],HB1:['HB1','Sit on a chair, dig one heel into the floor and pull it back toward the chair as hard as you can, then switch legs'],
+ LU1:['LU1','Rear foot on a chair; hold the drink crate for more'],LU7:['LU4','Hold the drink crate, or bodyweight'],LU4:['LU4','Hold the drink crate, or bodyweight'],
+ LL1:['LL1','On a step or the floor; hold the crate for more'],LL2:['LL2','Back against the wall; feet further out = harder'],SW1:['SW1','No kettlebell at work: hinge at the hips and pick up the drink crate by its handles, stand tall with a hard glute squeeze, lower it back down. Same 6 rounds of 30 s on, 30 s off']};
+const WKN={PU11:'Push-up hold, halfway down',SQ7:'Goblet squat hold',SQ5:'Wall sit',HA6:'RDL hold, two legs',HA7:'Kickstand RDL hold',HB7:'Hip thrust hold, one leg at a time',HB8:'Single-leg hip thrust hold',PL1:'Crate row hold',PL4:'Crate pullover hold',SW1:'Crate deadlift, 6 × 30 s'};
+const isWork=()=>ME==='E'&&!!ls.get('work_E',false);
+/* Dec 22 (Heather's words): "Make it so you can toggle: trx, resistance band, dumbbells, or kettlebells or no equipment for both apps".
+   Saved per device and per person. A move whose gear is off becomes another version of the same move, else the next
+   move for the same muscles in GALT (best first), else it joins a card already there, so weekly totals never change.
+   "I don't like the spanish squat, just remove": SQ2 and TE1 never come back. */
+const GEARS=[['trx','TRX'],['band','Bands'],['db','Dumbbells'],['kb','Kettlebells']];
+const GONE=new Set(['SQ2','TE1']);
+const WREQ={SQ1:'kb',SQ3:'any',SQ5:'kb',SQ6:'any',SQ7:'kb',HA1:'any',HA2:'any',HA3:'db',HA6:'kb',HA7:'kb',HB7:'any',LU1:'db',LU4:'db',
+ PU3:'any',PU5:'any',PU6:'db',PU10:'db',PL1:'any',PL12:'any',PL4:'any',PL5:'any',PL6:'db',PL8:'db',CA1:'any',CA2:'any',CA3:'any',CA4:'kb',RO2:'any',RO3:'any',SW1:'kb'};
+const GALT={PA:['PU7:door','PU1:weights','PU11:band','PU1:trx'],CH:['PU11:band','PU1:weights','PU1:trx'],
+ PB:['PU10:band','PU10:weights','PU3:weights','PU3:band','PU3:trx','PU4:weights'],TR:['PU5:band','PU9:door','PU5:weights','PU6:weights','PU6:trx','PU5:trx','PU6:body'],
+ SH:['PL6:band','PL6:weights','PU3:weights','PU10:weights','PU3:band','PU3:trx','PU4:weights'],PLA:['PL12:band','PL9:door','PL1:band','PL12:weights','PL1:weights','PL1:trx','PL2:band','PL2:trx','PL1:body','PL2:weights'],
+ PLB:['PL11:door','PL3:trx','PL4:weights','PL4:trx','PL1:weights','PL1:body'],LT:['PL4:weights','PL4:trx','PL11:door','PL3:trx','PL2:weights'],
+ BI:['PL5:band','PL5:weights','PL5:trx','PL5:body'],LB:['HA4:weights'],
+ SQ:['SQ7:weights','SQ1:weights','SQ1:band','SQ3:band','SQ6:weights','SQ1:trx','SQ5:weights','SQ5:band','SQ1:body'],
+ HA:['HA1:weights','HA6:weights','HA7:weights','HA6:band','HA2:band','HA5:door','HB1:trx','HB2:weights','HB3:weights','HA1:body','HA3:weights','HA2:weights'],
+ HB:['HB7:weights','HB8:weights','HB4:door','HB5:door','SD2:weights','SD1:weights','HB2:weights','HB1:band','HB1:trx','HB2:trx','HB3:weights'],
+ LU:['LU4:band','LU1:band','LU1:weights','LU4:weights','LU7:band','LU1:trx','LU4:trx','LU1:body','LU2:weights'],
+ SD:['LU5:weights','SD1:weights','SD2:weights'],TE:['SQ4:weights'],WS:['WS1'],SW:['SW1:weights','HA6:band','HA6:weights','HA1:weights','HA7:weights','HA1:body','HB2:weights','HB3:weights'],
+ CF:['LL1:weights'],LL:['LL5:weights','LL2:weights','LL1:weights','LL4:weights'],
+ CA:['CA1:weights','CA3:weights','CA2:weights','CA3:trx','AR2:weights'],RO:['RO5:door','RO1:trx','RO4:weights','RO2:weights','RO3:weights'],
+ AR:['AR3:weights','AR2:weights','AR6:door','AR1:trx','AR7:door','AR4:weights'],MO:['MO10']};
+const VPREF=['band','door','weights','body','trx'];
+function gearOn(){const g=ls.get('gear_'+ME,null);return g&&typeof g==='object'?{trx:!!g.trx,band:!!g.band,db:!!g.db,kb:!!g.kb}:{trx:true,band:true,db:true,kb:true}}
+function needOf(ex,ver){if(ver==='band'||ver==='door')return 'band';if(ver==='trx')return 'trx';if(ver==='weights')return WREQ[ex]||'none';return 'none'}
+function avail(ex,ver,G){if(GONE.has(ex)||!EXM[ex])return false;const v=(EXM[ex].v)||{};if(ver&&ver!=='work'&&!v[ver])return false;const n=needOf(ex,ver);return n==='none'||(n==='any'?(G.db||G.kb):!!G[n])}
+function gplan(ws){const G=gearOn(),P=plan(ws);if(Object.values(G).every(Boolean)&&!P.items.some(i=>GONE.has(i.ex)))return P;
+  const mk='g'+ws+'|'+JSON.stringify(G);if(memo.has(mk))return memo.get(mk);
+  const items=P.items.map(it=>({...it,match:[{slot:it.slot,ex:it.band?it.ex:null}]}));
+  const used={U:new Set(),L:new Set(),C:new Set()};for(const it of items)if(avail(it.ex,it.ver,G))used[it.g].add(it.ex);
+  for(const it of items){if(avail(it.ex,it.ver,G))continue;const old=it.ex,list=GALT[it.band?it.from:it.slot]||[];let pick=null;
+    if(!GONE.has(old))for(const v of VPREF)if(avail(old,v,G)){pick=[old,v];break}
+    if(!pick&&!GONE.has(old)){const sg=x=>bpOf(x,'')+'|'+Object.keys(HELP[x]||{}).sort().join();for(const c of list){const [ex,v=''] =c.split(':');if(avail(ex,v,G)&&!used[it.g].has(ex)&&sg(ex)===sg(old)){pick=[ex,v];break}}}/* Dec 23: prefer a swap that credits the same body parts, so glutes stay at 15 with bands off */if(!pick)for(const c of list){const [ex,v=''] =c.split(':');if(avail(ex,v,G)&&!used[it.g].has(ex)){pick=[ex,v];break}}
+    if(!pick)for(const c of list){const [ex,v=''] =c.split(':');if(avail(ex,v,G)){pick=[ex,v];break}}
+    if(!pick)continue;it.ex=pick[0];it.ver=pick[1];it.swap=old;used[it.g].add(it.ex);if(it.band)it.match.push({slot:it.slot,ex:it.ex})}
+  const out=[],at={};
+  for(const it of items){const k=it.g+'_'+it.ex,t=at[k];if(!t){at[k]=it;out.push(it);continue}
+    t.n+=it.n;t.match.push(...it.match);if(!it.band)for(const o of items)if(o.band&&o.from===it.slot)o.from=t.band?t.from:t.slot}
+  const r={I:P.I,items:out};memo.set(mk,r);return r}
+function gearBar(){const G=gearOn(),none=!Object.values(G).some(Boolean);
+  return `<div class="gearbar" role="group" aria-label="Equipment you have">${GEARS.map(([k,n])=>`<button type="button" class="gchip${G[k]?' on':''}" data-act="gear" data-g="${k}" aria-pressed="${G[k]}">${n}</button>`).join('')}<button type="button" class="gchip${none?' on':''}" data-act="gear" data-g="none" aria-pressed="${none}">No equipment</button></div>`}
+/* Dec 22 (Heather's words): "I want to see the body part that goes to failure in the iso hold highlighted in a color coded tag for each exercise".
+   The muscle that usually gives out first in the hold, judged from each move's mechanics. Mobility moves have none. */
+const FAIL={SQ1:'Quads',SQ3:'Quads',SQ4:'Quads',SQ5:'Quads',SQ6:'Quads',SQ7:'Quads',WS1:'Quads',LU1:'Quads',LU2:'Quads',LU4:'Quads',LU5:'Quads',LU6:'Quads',LL3:'Quads',LL4:'Quads',
+ LU3:'Inner thighs',HA5:'Glutes',HB4:'Glutes',HB5:'Glutes',HB7:'Glutes',HB8:'Glutes',SD1:'Glutes',SD2:'Glutes',LU7:'Glutes',SW1:'Glutes',
+ HA1:'Hamstrings',HA2:'Hamstrings',HA6:'Hamstrings',HA7:'Hamstrings',HB1:'Hamstrings',HB2:'Hamstrings',HB3:'Hamstrings',HB6:'Hamstrings',
+ HA3:'Low back',HA4:'Low back',LL1:'Calves',LL5:'Calves',TE2:'Calves',LL2:'Shins',
+ PU7:'Chest',PU8:'Chest',PU1:'Chest',PU2:'Chest',PU11:'Chest',PU3:'Shoulders',PU4:'Shoulders',PU10:'Shoulders',PU9:'Triceps',PU5:'Triceps',PU6:'Triceps',
+ PL9:'Back',PL1:'Back',PL11:'Back',PL12:'Back',PL3:'Back',PL4:'Back',PL10:'Upper back',PL2:'Upper back',PL7:'Upper back',PL8:'Upper back',PL5:'Biceps',PL6:'Rotator cuff',
+ CA1:'Obliques',CA4:'Obliques',RO5:'Obliques',RO1:'Obliques',RO2:'Obliques',RO3:'Obliques',RO4:'Obliques',AR6:'Obliques',AR1:'Obliques',AR2:'Obliques',
+ CA2:'Grip',CA3:'Grip',AR7:'Abs',AR3:'Abs',AR4:'Abs',AR5:'Hip flexors'};
+const FCOL={Quads:'#FFC09A',Glutes:'#FF9EC7',Hamstrings:'#D9B98C','Inner thighs':'#E9C2FF','Low back':'#F4A6A6',Calves:'#9FD8F5',Shins:'#C8E6A0',
+ Chest:'#FF8F8F',Shoulders:'#FFD36E',Triceps:'#FFF08A',Back:'#8EDDB0','Upper back':'#7FD9D0',Biceps:'#D6F28A','Rotator cuff':'#A9C3FF',
+ Obliques:'#C7B3FF',Abs:'#B3C7E6',Grip:'#D4D4D8','Hip flexors':'#FFB8E0'};
+/* Dec 22 (Heather's words): "List the body parts with holds and tick boxes for the target holds to be checked off as they are completed",
+   "Completed should be for any type of exercise—kb, dumbbell, band, TRX or no equipment", "to just before failure is fine".
+   A hold counts for its tag's body part whatever version was used; a swing session counts as one; Splits and core mobility holds count
+   for the area they stretch. A box ticked here logs one hold on the next unfinished card for that body part (or a Splits hold). */
+const BP=['Chest','Shoulders','Back','Biceps','Triceps','Core','Glutes','Quads','Hamstrings','Calves','Hips'];
+const TAG2BP={Chest:'Chest',Shoulders:'Shoulders','Rotator cuff':'Shoulders',Back:'Back','Upper back':'Back','Low back':'Back',Biceps:'Biceps',Triceps:'Triceps',
+ Abs:'Core',Obliques:'Core',Grip:'Core',Glutes:'Glutes',Quads:'Quads',Hamstrings:'Hamstrings',Calves:'Calves',Shins:'Calves','Inner thighs':'Hips','Hip flexors':'Hips'};
+const MOBP={MO1:'Calves',MO2:'Calves',MO3:'Hamstrings',MO4:'Hips',MO5:'Hips',MO6:'Hips',MO7:'Hips',MO8:'Glutes',MO9:'Quads',MO10:'Hips',MO11:'Hips',MO12:'Hips',
+ MO13:'Core',MO14:'Shoulders',MO15:'Back',MO16:'Quads',LU2:'Quads',FS:'Hamstrings',MS:'Hips'};
+/* Dec 22 evening: a move counts fully for each main muscle it works (Jeremy Ethier's way), so the body-part boxes match the 54. */
+const HELP={PU7:{Triceps:1,Shoulders:1},PU1:{Triceps:1,Shoulders:1},PU11:{Triceps:1,Shoulders:1},PU3:{Triceps:1},PU4:{Triceps:1},
+ PL9:{Biceps:1},PL1:{Biceps:1},PL12:{Biceps:1},PL11:{Biceps:1},PL3:{Biceps:1},
+ SQ1:{Glutes:1},SQ3:{Glutes:1},SQ4:{Glutes:1},SQ5:{Glutes:1},SQ6:{Glutes:1},SQ7:{Glutes:1},LU1:{Glutes:1},LU2:{Glutes:1},LU4:{Glutes:1},
+ HA1:{Glutes:1},HA6:{Glutes:1},HA7:{Glutes:1},HB2:{Glutes:1},SW1:{Hamstrings:1}};
+const bpOf=(ex,slot)=>(slot==='MO'&&MOBP[ex])||TAG2BP[FAIL[ex]]||MOBP[ex]||null;
+function bpWeek(ws){const plan={},done={},mob={};for(const b of BP){plan[b]=0;done[b]=0;mob[b]=0}
+  for(const it of wplan(ws).items){const b=bpOf(it.ex,it.slot);if(!b)continue;plan[b]+=it.n;if(it.slot==='MO')mob[b]+=it.n;for(const [h,c] of Object.entries(HELP[it.ex]||{}))plan[h]+=it.n*c}
+    for(const t of weekTicks(ws)){const b=bpOf(t.ex,t.slot);if(b)done[b]++;for(const [h,c] of Object.entries(HELP[t.ex]||{}))done[h]+=c}
+  return {plan,done,mob}}
+function bpView(ws){const {plan,done}=bpWeek(ws),col=b=>FCOL[{Core:'Obliques',Hips:'Hip flexors'}[b]||b];
+  const rows=BP.filter(b=>plan[b]>=1).map(b=>{const N=Math.min(15,Math.floor(plan[b])),d=Math.min(Math.floor(done[b]),N);
+    const boxes=Array.from({length:N},(_,i)=>`<input type="checkbox" data-act="bpart" data-b="${b}" aria-label="${b}, hold ${i+1} of ${N}"${i<d?' checked':''}>`).join('');
+    return `<div class="bprow"><div class="bph"><i class="bpdot" style="background:${col(b)}"></i><a class="bplink" href="${hrefFor('bp-'+b)}" aria-label="See this week’s ${b.toLowerCase()} exercises">${b}<b aria-hidden="true">›</b></a><span>${d} of ${N}</span></div><div class="bpbox">${boxes}</div></div>`}).join('');
+  return `<h2 class="bpt">Holds per body part</h2><p class="bpn">Tap a body part to see its exercises. Goal: 8–15 holds a week per body part, each to just before failure. Any equipment counts, and a move counts for every main muscle it works. Mobility is optional.</p><div class="bplist">${rows}</div>`}
+function bpTick(b,on){const k=today(),ws=wkStart(k);
+  if(!on){const q=weekTicks(ws).filter(t=>t.q&&bpOf(t.ex,t.slot)===b).pop();if(q)delTick(q);return}
+  const its=wplan(ws).items.filter(i=>bpOf(i.ex,i.slot)===b),it=its.find(i=>itemTicks(i,ws).length<i.n);
+  const f=!it&&FLEX.find(x=>MOBP[x.id]===b&&flexWeek(ws,x.id)<fdays(x.id));
+  if(f){const fx={...(dayDoc(k).flex||{})};fx[f.id]=flexN(k,f.id)+1;putDay(k,{flex:fx});return}
+  const c=it||its[0];if(!c)return;const se=(EXM[c.ex]||{}).session;const t={id:uid(),p:ME,slot:c.slot,ex:c.ex,ver:c.ver,day:k,t:Date.now(),q:1};
+  if(se){t.reps=se.holds;t.secs=se.secs}putTick(t)}
+function ftag(ex){const f=FAIL[ex];return f?`<span class="ftag" style="background:${FCOL[f]}" title="Gives out first in the hold">${esc(f)}</span>`:''}
+function wplan(ws){
+  if(!isWork())return gplan(ws);if(memo.has('w'+ws))return memo.get('w'+ws);
+  const P=gplan(ws),out=[],at={};
+  for(const it of P.items){const m=(it.g==='U'||it.g==='L')&&WK[it.ex];
+    const bm=it.match||[{slot:it.slot,ex:it.band?it.ex:null}];if(!m){const k0=it.g+'_'+it.ex;if(at[k0]){at[k0].n+=it.n;at[k0].match.push(...bm);continue}const o={...it,match:bm};at[k0]=o;out.push(o);continue}
+    const [ex,txt]=m,mt=[...bm,...(it.band?[{slot:it.slot,ex}]:[])],k=it.g+'_'+ex;
+    if(at[k]){at[k].n+=it.n;at[k].match.push(...mt);continue}
+    const n={...it,ex,ver:'work',wtxt:txt,match:mt};at[k]=n;out.push(n)}
+  const r={I:P.I,items:out};memo.set('w'+ws,r);return r;
+}
+function weekTicks(ws){const we=addD(ws,7);const r=[];for(const t of S.ticks.values())if(t.p===ME&&t.day>=ws&&t.day<we)r.push(t);return r.sort((a,b)=>a.t-b.t)}
+function itemTicks(it,ws){return weekTicks(ws).filter(t=>it.match?it.match.some(m=>t.slot===m.slot&&(!m.ex||t.ex===m.ex)):it.band?(t.slot===it.slot&&t.ex===it.ex):t.slot===it.slot)}
+const dayDoc=k=>S.days.get(ME+'_'+k)||{};
+function progress(ws){
+  const {items}=wplan(ws);const r={U:[0,0],L:[0,0],C:[0,0]};
+  for(const it of items){r[it.g][0]+=Math.min(itemTicks(it,ws).length,it.n);r[it.g][1]+=it.n}
+  r.all=Math.round((pct(...r.U)+pct(...r.L)+pct(...r.C))/3);return r;
+}
+function supersets(k){let L=0,UC=0;for(const t of S.ticks.values()){if(t.p!==ME||t.day!==k||t.slot==='MO')continue;const g=SLOTG[t.slot];if(g==='L')L++;else if(g)UC++}return Math.min(3,L,UC)}
+
+/* ---------- saving ---------- */
+function write(path,data,del){queue.push({path,data,del:!!del});ls.set('queue',queue);flush()}
+async function flush(){if(!db||flushing||!queue.length)return;flushing=true;
+  try{while(queue.length){const q=queue[0];const r=db.doc(q.path);if(q.del)await r.delete();else await r.set(q.data);queue.shift();ls.set('queue',queue)}offline=false}catch(e){offline=true}
+  flushing=false;render()}
+function applyQueued(){for(const q of queue){const [c,id]=q.path.split('/');const m=c==='ticks'?S.ticks:c==='days'?S.days:null;if(!m)continue;if(q.del)m.delete(id);else m.set(id,q.data)}}
+function putTick(t){S.ticks.set(t.id,t);write('ticks/'+t.id,t);syncSS(t.day)}
+function delTick(t){S.ticks.delete(t.id);write('ticks/'+t.id,null,true);syncSS(t.day)}
+function putDay(k,patch){const id=ME+'_'+k;const d={...(S.days.get(id)||{}),...patch,p:ME,day:k};S.days.set(id,d);write('days/'+id,d)}
+function syncSS(k){const n=supersets(k);const d=dayDoc(k);if((d.ss||0)!==n&&(n||'ss' in d))putDay(k,{ss:n})}
+
+/* ---------- views ---------- */
+function barH(p,c,big){return `<div class="bar${big?' big':''}" style="--bc:${c}" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>`}
+/* Heather and Edwin banter (Dec 23, her ask): original lines from the pre-Dec 7 app plus 110 new bits. New bit each week (Mon-Thu), an original Fri-Sun; four Monday/midweek originals on set days (BANTER.s: [weekday, week mod 35]); no upkeep. */
+const BANTER={"n": [[["H", "Order, order. This meeting of the Week tab is now in session."], ["E", "Present."], ["H", "That's the whole roll call?"], ["E", "Attendance: two. Quorum: also two."]], [["H", "Wall sit ticked. Does that count as a save point?"], ["E", "Saved. If the day crashes, we reload against the wall."], ["H", "Mid-sit?"], ["E", "Load times are rough."]], [["H", "Wall sit, two minutes. Nothing moved. Was that even exercise?"], ["E", "In physics, no work was done."], ["H", "Then why am I shaking?"], ["E", "Physics doesn't do wall sits."]], [["H", "Wall sit, two minutes. Is \"sit\" even the right verb here?"], ["E", "There's no chair. I'd call it loitering."], ["H", "Against a wall?"], ["E", "Loitering with intent."]], [["E", "Motion to hold the plank for fifty seconds."], ["H", "Seconded. With feeling."], ["E", "Feeling entered in the minutes. Motion carries."]], [["H", "The rotation picked new moves. Feels like rolling dice."], ["E", "Same number of dice every week. Different faces."], ["H", "Rolled a plank."], ["E", "Natural plank. Can't argue with the dice."]], [["E", "Plank held. All forces balanced. Net motion: zero."], ["H", "So you did nothing, beautifully."], ["E", "Statics. Bridges do it all day."]], [["H", "\"Isometric.\" Equal measure. I looked it up."], ["E", "Equal measure of what?"], ["H", "Effort and nothing happening."], ["E", "The Greeks saw us coming."]], [["H", "Six rounds of swings. Edwin wants them in the ledger."], ["E", "Debit: thirty seconds. Credit: thirty seconds. Six rows."], ["H", "Those are the same number."], ["E", "That's how you know the books balance."]], [["H", "My character sheet: resistance bands, door anchor, unshakable optimism."], ["E", "Mine says kettlebell. Margin note: reads the manual."], ["H", "Nobody reads the manual."], ["E", "Which is why I listed it as a skill."]], [["H", "Wall sit done. I was basically holding up the house."], ["E", "The wall helped."], ["H", "The wall is load-bearing. I'm load-bearing."], ["E", "Then you're both on the blueprints."]], [["H", "The kettlebell's been sitting in the corner for days."], ["E", "Steeping."], ["H", "Did you just make a kettle joke?"], ["E", "I've held it for days. Counts as a hold."]], [["H", "The tag says my quads give out first."], ["E", "Every committee has one member who resigns early."], ["H", "And the rest of me?"], ["E", "Still reading the agenda."]], [["E", "Inventory: one band, one door anchor, one kettlebell, one Heather."], ["H", "I'm in your inventory?"], ["E", "Equipped. Can't be dropped."]], [["H", "Hypothesis: I can hold this plank longer than you."], ["E", "We'll need a control group."], ["H", "Who's the control group?"], ["E", "The couch. Very consistent data."]], [["E", "Door anchor's in. The door is officially docked."], ["H", "Edwin."], ["E", "I have moored where that came from."], ["H", "Please don't."]], [["H", "Mobility is optional this week."], ["E", "A non-binding resolution. Very civilized."], ["H", "I'm voting yes on the hamstring stretch."], ["E", "Passed. One abstention, from my calves."]], [["H", "Mobility tab is optional. Basically a side quest."], ["E", "Side quests are where the good stretches hide."], ["H", "And the lore."], ["E", "The lore is mostly hamstrings."]], [["E", "The hold timer is a precision instrument."], ["H", "It's my phone."], ["E", "Every lab starts somewhere."]], [["H", "Forty seconds left on the timer."], ["E", "The longest ellipsis in the language."], ["H", "Dot. Dot. Dot."], ["E", "Dot."]], [["E", "The door anchor has been in that door a long time."], ["H", "It lives there now."], ["E", "Long enough to claim the door. Doors almost never contest it."]], [["H", "Back after a couple of days off."], ["E", "Respawned at the last checkpoint. Everything is where we left it."], ["H", "No penalty?"], ["E", "This game doesn't take anything away."]], [["H", "The hidden picture is coming together. Order from chaos."], ["E", "Entropy will want that back."], ["H", "Not till next Monday."], ["E", "Entropy respects the calendar. Barely."]], [["H", "Upper, lower, and core. With the serial comma."], ["E", "Strong opinions this early in the week."], ["H", "Without it, lower and core become one thing."], ["E", "A comma doing a plank. I respect it."]], [["E", "Footnote to the wall sit: it was long."], ["H", "That's the whole footnote?"], ["E", "There's an ibid."], ["H", "Which also says long."]], [["H", "Patch notes for this week: new moves rotated in."], ["E", "Known issue: the wall still does not move."], ["H", "Will that be fixed?"], ["E", "Working as intended."]], [["H", "An object at rest wants to stay at rest."], ["E", "It's the law. I'm a law-abiding object."], ["H", "One box, Edwin."], ["E", "An outside force. Very well."]], [["H", "Crossword clue. Nine letters: \"holding still on purpose.\""], ["E", "Isometric."], ["H", "Fast."], ["E", "I've done the fieldwork."]], [["H", "Wall sit two of four. My treaty with the wall is holding."], ["E", "Most treaties are two parties agreeing not to move."], ["H", "Two minutes of diplomacy."], ["E", "Generous terms. For the wall."]], [["H", "Wall sit, minute two. This is the boss fight."], ["E", "The wall has no health bar. It just waits."], ["H", "How do we beat it?"], ["E", "We leave. It stays. Everyone gets what they want."]], [["H", "Somewhere in my legs, a million tiny engines are running."], ["E", "No exhaust. Clean energy."], ["H", "Green, even."], ["E", "Fully renewable. They refuel at dinner."]], [["H", "The plan says stop just before failure."], ["E", "I looked it up. Failure comes right after fail-safe."], ["H", "So we stop at fail-safe."], ["E", "Alphabetically, we're covered."]], [["H", "Rest day. I've filled out the paperwork."], ["E", "Rest day forms are fast-tracked."], ["H", "Since when?"], ["E", "Always. One box. Already checked."]], [["H", "Swings, thirty seconds, six rounds. Are we in a time loop?"], ["E", "Round four. I recognize this exact half-minute."], ["H", "How do we break the loop?"], ["E", "We don't. It ends on its own at six."]], [["E", "Holds are measured in seconds."], ["H", "I measure mine in songs."], ["E", "Songs vary. Peer review will have notes."]], [["H", "That timer beep could wake the whole street."], ["E", "It should shush us instead."], ["H", "A librarian timer."], ["E", "Sixty seconds, then a stern look over its glasses."]], [["H", "Same number of holds as last week?"], ["E", "Flat budget. The moves get reallocated."], ["H", "That sounds like a meeting."], ["E", "The good kind. Everybody sits."]], [["H", "If aliens are watching, they think we're statues who blink."], ["E", "They've filed a report. Humans hold still on purpose. Cause unknown."], ["H", "Should we wave?"], ["E", "Not mid-hold. It would confuse the data."]], [["H", "One tick. That's my whole lab report."], ["E", "Methods: held still. Results: held still longer."], ["H", "Conclusion?"], ["E", "Further study recommended."]], [["H", "Why is the heavy band purple?"], ["E", "Royalty. It expects to be obeyed."], ["H", "And the yellow one?"], ["E", "A page. Very easy to turn."]], [["H", "Timer's running. Say something encouraging."], ["E", "The minutes will show you were here."], ["H", "That's encouraging?"], ["E", "Minutes are forever."]], [["H", "Mission log, day three. Crew is holding a plank."], ["E", "Ground control requests status."], ["H", "Status is plank."], ["E", "Ground control is satisfied."]], [["H", "The colored tags look like little test tubes."], ["E", "Each one labeled with what gives out first."], ["H", "Which one's the volatile one?"], ["E", "Quads. Do not shake."]], [["E", "The couch has noticed the hip thrusts."], ["H", "Is it flattered?"], ["E", "It lodged a complaint. Cushioned, but firm."]], [["H", "The red band. Edwin calls it red tape."], ["E", "It slows everything down and builds character."], ["H", "So, the post office."]], [["H", "Edwin does wall sits like a robot in power-saving mode."], ["E", "Low-power mode extends battery life."], ["H", "Do you have a battery?"], ["E", "Two minutes at a time. Three times a week."]], [["H", "Kettlebell swings. Six rounds of thirty seconds."], ["E", "A pendulum with opinions."], ["H", "Whose opinions?"], ["E", "Mostly the kettlebell's. I keep time."]], [["H", "Monday comes from \"moon day.\""], ["E", "Tuesday comes from \"wall sit day.\""], ["H", "It does not."], ["E", "Etymology is a living field."]], [["E", "Interest accrues on every hold."], ["H", "Compound?"], ["E", "Compound. Small deposits, very boring ledger."], ["H", "You say boring like it's a compliment."]], [["H", "Who goes first on the TRX?"], ["E", "Turn order goes to whoever is closest to the door."], ["H", "That's always you."], ["E", "Proximity is a valid house rule."]], [["H", "Resistance bands. I love them."], ["E", "Elastic potential energy. Stored. Waiting."], ["H", "Like me before coffee."], ["E", "Released on contact. Stand clear."]], [["H", "If I edited this week, I wouldn't change a thing."], ["E", "Stet."], ["H", "Proofreading marks? Before lunch?"], ["E", "Let it stand. I'll be by the wall, sitting."]], [["H", "For the record, that side plank was fifty seconds."], ["E", "The record has been amended."], ["H", "There's a record?"], ["E", "In my head. Bound in leather."]], [["H", "The start of every week feels like the tutorial level."], ["E", "Press the box to tick the box."], ["H", "Thank you, Edwin."], ["E", "I'll be in a small box at the bottom of your screen."]], [["H", "I have a hypothesis about the hidden picture."], ["E", "Write it down. Sunday is peer review."], ["H", "And if I'm wrong?"], ["E", "Best kind of result. Something gets learned."]], [["H", "Please hold. Your plank is important to us."], ["E", "Fifty seconds on hold. No music."], ["H", "That's your breathing."], ["E", "Then the music's terrible."]], [["H", "Future historians will study this tick box."], ["E", "They'll argue whether it was a check or a slash."], ["H", "Check. I'm the primary source."]], [["H", "Every tick clears a little more of the hidden picture."], ["E", "Fog of war. We explore the map one plank at a time."], ["H", "What do you think it is?"], ["E", "Territory. Possibly a dragon. Sunday will tell."]], [["E", "TRX on the door. I checked the hinges."], ["H", "What did they say?"], ["E", "Nothing. Hinges are stoic. I like that in a hinge."]], [["H", "Give me a synonym for \"tired.\""], ["E", "Finished."], ["H", "Another."], ["E", "Accomplished. Same feeling, better word."]], [["H", "On Sunday the whole picture puzzle shows."], ["E", "The archive opens to the public."], ["H", "The public is the two of us."], ["E", "Attendance meets projections."]], [["H", "Co-op mode. Same hold, same time."], ["E", "Local co-op. Shared floor, shared timer."], ["H", "Is friendly fire on?"], ["E", "Disabled. Mostly."]], [["H", "Two-minute wall sit. My legs are making actual heat."], ["E", "Thermodynamics. Energy in, warmth out."], ["H", "We could heat the house."], ["E", "Three days a week. Partial coverage."]], [["E", "Kettlebell. It boils nothing and rings for nobody."], ["H", "So the name is a lie."], ["E", "A heavy lie. Comes with a handle."]], [["H", "TRX over the top of the door. Very medieval drawbridge."], ["E", "The door signed the terms. Under protest."], ["H", "Doors protest?"], ["E", "Creaking is a formal objection."]], [["H", "Edwin's been standing by the door anchor like a background character."], ["E", "I have one line of dialogue."], ["H", "Let's hear it."], ["E", "Door's anchored. Safe travels."]], [["H", "Same number of holds every week, different moves."], ["E", "One variable changes. The rest stay put. Good science."], ["H", "Which variable?"], ["E", "Which move gets your dramatic sigh."]], [["E", "I told the door it has a TRX on top."], ["H", "And?"], ["E", "It's hanging in there."], ["H", "Edwin, it's too early for this."]], [["E", "Kettlebell switch off, dumbbells on. A change of currency."], ["H", "Does the exchange rate hold?"], ["E", "One hold buys one hold."], ["H", "That's barely an economy."]], [["H", "A two-minute wall sit is basically suspended animation."], ["E", "Without the pod. Or waking up in the future."], ["H", "We do wake up in the future. Two minutes of it."], ["E", "Arrived on schedule. Ship's log updated."]], [["H", "Gravity's being extra today."], ["E", "Nine point eight, same as yesterday. I checked."], ["H", "How?"], ["E", "Dropped a sock. Usual rate."]], [["H", "Do I lie down for this stretch or lay down?"], ["E", "You lie. Hens lay."], ["H", "Fine. I'll lie here."], ["E", "As long as you like. The dictionary backs you."]], [["H", "No equipment today. Just us and the floor."], ["E", "Austerity measures."], ["H", "Very dramatic for a plank."], ["E", "The floor is absorbing the cost."]], [["H", "The hold timer is a little robot whose one job is counting down."], ["E", "Committed to the job. No side projects."], ["H", "Relatable?"], ["E", "Aspirational."]], [["H", "Rest day. Is that allowed in science?"], ["E", "Every experiment has a waiting period."], ["H", "What are we waiting for?"], ["E", "The muscles to finish their paperwork."]], [["H", "Mistakes were made. The wrong band was clipped."], ["E", "Passive voice."], ["H", "Fine. You clipped the wrong band."], ["E", "Mistakes were made."]], [["E", "Calf raise hold, filed under Lower, subsection Calves."], ["H", "Do you have a subsection for me?"], ["E", "Under H. Cross-referenced everywhere."]], [["H", "The door anchor turns the door into a portal."], ["E", "A portal to the same room. Where we pull on a band."], ["H", "Low-budget sci-fi."], ["E", "The best kind. All the money went to the door."]], [["H", "I push the door frame. The door frame pushes back."], ["E", "Equal and opposite. The frame is following the rules."], ["H", "So it's a tie every time."], ["E", "Best kind of rivalry."]], [["H", "The door anchor just slipped."], ["E", "Noted!"], ["H", "Was that an exclamation point?"], ["E", "It was an emergency. I have two left for the year."]], [["H", "I'd like to propose an amendment to the wall sit."], ["E", "The wall sit has no amendment process."], ["H", "Who wrote that rule?"], ["E", "The wall. Very old-fashioned."]], [["E", "Rest day. I rolled to see if I'd do anything."], ["H", "And?"], ["E", "The die went under the couch. Decision deferred."]], [["H", "That two-minute wall sit lasted roughly a week."], ["E", "Time dilation. Observed at home, no particle accelerator."], ["H", "Should we publish?"], ["E", "The timer won't co-sign."]], [["H", "The timer counts down. It tells the story backwards."], ["E", "Starts at the climax."], ["H", "Ends at zero."], ["E", "Very literary. It'll win something."]], [["H", "Let it be known throughout the land: one plank, held."], ["E", "Proclaimed. The town crier is resting, so I'll nod."], ["H", "A nod? For a proclamation?"], ["E", "A notarized nod. Legally binding."]], [["H", "No-equipment switch on. We're doing the unarmed run."], ["E", "Bare hands and a floor. Classic build."], ["H", "Any tips?"], ["E", "Don't punch the floor. It wins every time."]], [["H", "I need a catalyst to start this set."], ["E", "A catalyst lowers the energy needed to begin."], ["H", "So, coffee."], ["E", "Or me. Decaf."]], [["H", "Mobility's optional today."], ["E", "Like a footnote."], ["H", "I read every footnote."], ["E", "Then stretch in small print."]], [["E", "Last week's summary: moves rotated, totals unchanged, no grievances filed."], ["H", "Is that your love letter?"], ["E", "That's the annual report. The love letter has fewer tables."]], [["H", "Rest day. The whole week is on the pause menu."], ["E", "Pause menu music is the best music in any game."], ["H", "What's ours?"], ["E", "The dishwasher. Very ambient."]], [["H", "My form on that hold was flawless."], ["E", "Pending peer review."], ["H", "You're my peer."], ["E", "Reviewed. Approved with minor notes."]], [["H", "The tag says the shoulders give out first."], ["E", "They should send a memo."], ["H", "What would it say?"], ["E", "Two lines. \"Done. Regards.\""]], [["H", "Edwin watches the countdown like a clerk at closing time."], ["E", "Three seconds. Window closes at zero."], ["H", "Then what?"], ["E", "Next window."]], [["E", "If aliens landed mid wall sit, I'd finish the hold first."], ["H", "First contact, and you make them wait?"], ["E", "They crossed a galaxy. They can wait ninety seconds."]], [["E", "Did the plank twice. Same result both times."], ["H", "What result?"], ["E", "Tired. The finding replicates."]], [["H", "Six rounds of kettlebell swings."], ["E", "A swing suite in six movements."], ["H", "Are you composing now?"], ["E", "Only the ending. Big finish. Soft landing."]], [["H", "Shall we review the minutes so far?"], ["E", "Optimism. Then a plank. Then this."], ["H", "Bit thin."], ["E", "The best minutes are. Nobody reads past line two."]], [["H", "Bug report: the plank gets longer near the end."], ["E", "Confirmed. Reproduced on my machine too."], ["H", "Fix?"], ["E", "Can't reproduce while sitting down."]], [["H", "This band gets harder the farther I pull it."], ["E", "Springs have a law about that."], ["H", "A whole law?"], ["E", "Twice the stretch, twice the argument."]], [["H", "Plank time."], ["E", "A plank is a board. I'm joining the board."], ["H", "Are you chairing it?"], ["E", "No chair. That's the wall sit."]], [["H", "The body-part list gives back ten boxes."], ["E", "Back is the priority. It gets the corner office."], ["H", "With a window?"], ["E", "With a door anchor."]], [["H", "The colored tag tells you which muscle gives out first."], ["E", "A tooltip. Thoughtful game design."], ["H", "Mine says glutes."], ["E", "Mine says shoulders. We'll compare notes at the inn."]], [["H", "You're staring at the checklist like it's under a microscope."], ["E", "Observing changes the experiment."], ["H", "Does it?"], ["E", "The boxes get nervous. One ticked itself."]], [["H", "The hidden picture's starting to show. I think it's a lighthouse."], ["E", "Or a very tall candle."], ["H", "Sunday decides."], ["E", "I've written both in pencil."]], [["H", "The puzzle opened one square. It's just an eyebrow."], ["E", "Context matters. Wait for the rest of the face."], ["H", "What if there is no face?"], ["E", "Then it's a very confident eyebrow."]], [["H", "The rotation gave me the same move as last week."], ["E", "A rerun. The good episodes come back."], ["H", "This one's mostly holding still."], ["E", "Fan favorite."]], [["H", "Dumbbells on today."], ["E", "The smartbells are still in development."], ["H", "What's the holdup?"], ["E", "They keep dropping the project."]], [["H", "Rest day. A semicolon in the week."], ["E", "A pause between two related clauses."], ["H", "That's lovely."], ["E", "Tomorrow starts lowercase."]], [["H", "Swing round four. I've named the kettlebell Gerald."], ["E", "Gerald. Solid. Unshakable."], ["H", "And?"], ["E", "Mostly cast iron."]], [["E", "During a wall sit, you have potential energy."], ["H", "Thank you."], ["E", "That was physics."], ["H", "I'm keeping it as a compliment."]]], "o": [[["H", "Both of us around halfway. Teamwork, or coincidence?"], ["E", "Yes."], ["H", "You can't answer an either-or with yes."], ["E", "I can. Sparingly."]], [["H", "Edwin checked a box. Somewhere, a clerk is filing it."], ["E", "In triplicate. One for me, one for the calendar, one for posterity."]], [["H", "One set down. I'd make a speech, but you'd leave."], ["E", "I'd stay for the part where you stop."], ["H", "That was the whole speech."], ["E", "Then I enjoyed it."]], [["H", "Edwin's here."], ["E", "Seat's warm. Good."]], [["H", "Same exercise, same time. Practically synchronized swimming."], ["E", "Without the water. Or the swimming."], ["H", "Or the team spirit."], ["E", "The spirit is there. It's holding still."]], [["E", "Same exercise, logged within minutes of each other."], ["H", "Romance."], ["E", "Coordinated logistics. Which, past a certain point, is romance."]], [["H", "Rest day."], ["E", "Rest is in the plan. It has its own line item."], ["H", "He loves a line item."], ["E", "I respect a line item."]], [["E", "Rest day. Nothing to check."], ["H", "He's going to check anyway."], ["E", "I'm going to look. Looking is free."]], [["H", "After midnight, training. Very vampire of us."], ["E", "Vampires don't log their sets."], ["H", "That's why they never progress."], ["E", "Forever on the same rung. Tragic, really."]], [["H", "Edwin opens this page the way some people open the fridge. Just to see."], ["E", "The boxes are where I left them. Reassuring."], ["H", "You say that about the fridge."], ["E", "Consistent standards."]], [["H", "Hello. I'd like to formally open today."], ["E", "Seconded."], ["H", "That's the whole ceremony?"], ["E", "The ribbon was over budget."]], [["H", "First tick of the day. That little pen stroke is my favorite sound."], ["E", "It makes no sound."], ["H", "I hear it anyway."], ["E", "Then it's working."]], [["H", "One set in. Edwin's pretending he didn't see."], ["E", "I saw. I'm pacing my reaction across the day."], ["H", "How much is left?"], ["E", "Plenty. Good."]], [["H", "First set done. Stopped a few seconds short of failure, like the plan says."], ["E", "Something left in the tank. Leave the party while it's good."], ["H", "You've never left a party early."], ["E", "I've left mentally."]], [["H", "First tick of the day. Whose box was it?"], ["E", "Mine. You were holding the phone."], ["H", "Teamwork."], ["E", "Delegation."]], [["H", "Row done. Same minute. So who finished first?"], ["E", "We call it a tie. Then one of us writes the book."], ["H", "I'm a writer, Edwin."], ["E", "Then it was a tie."]], [["H", "Row finished, both of us. You know what this calls for?"], ["E", "Water."], ["H", "I was going to say romance."], ["E", "Water, then romance. Order matters."]], [["H", "Welcome back. There's no speech."], ["E", "There's a speech. It's one word."], ["H", "Go on."], ["E", "Pick."]], [["H", "Matching is optional. Different versions are allowed."], ["E", "Matching is optional."], ["H", "You're matching anyway."], ["E", "Optional things are the best ones to pick."]], [["H", "Rest day today."], ["E", "Muscles grow on the days off. This is the growing part."], ["H", "So I'm working right now."], ["E", "Very hard. Don't get up."]], [["E", "Yesterday fit."], ["H", "Like a shoe?"], ["E", "Like a sentence with nothing to cut."], ["H", "That's the nicest thing you've said all week."]], [["H", "Yesterday was brief."], ["E", "The best toasts are short."], ["H", "Nobody's ever complained."], ["E", "Brief gets a refill."]], [["H", "Yesterday the clock had other plans."], ["E", "The clock usually does."], ["H", "Today it's being watched."], ["E", "Closely. It knows what it did."]], [["H", "Yesterday came out as the abridged edition."], ["E", "Some of the best books are."], ["H", "Name one."], ["E", "I'd need more time."]], [["H", "Yesterday has been loved. Officially."], ["E", "It goes in the good-days drawer."], ["H", "We don't have a drawer."], ["E", "We do now."]], [["E", "I enjoyed yesterday."], ["H", "Out loud, in daylight."], ["E", "Don't make it a thing."], ["H", "It's a thing."]]], "s": [[0, 10, [["H", "Monday, Edwin. New week. Nobody's asking you to be excited."], ["E", "Appreciated. I'll be moderately available."], ["H", "That's his excited."], ["E", "Don't spread it around."]]], [0, 20, [["H", "Fresh week for both of us. Zero sets."], ["E", "Zero sets is also a tie. Best moment to call it even."], ["H", "You'd call it even and sit down."], ["E", "I'd call it even and pick a squat."]]], [0, 30, [["H", "First check of the week. Timestamped. Official."], ["E", "The first box is the hard one. The rest are mostly peer pressure."]]], [2, 15, [["H", "Halfway through the week. I'd like to say something wise."], ["E", "Go ahead."], ["H", "Pick the next two."], ["E", "Wiser than most fortune cookies."]]]]};
+const AVSVG="<svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\"><symbol id=\"avH\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#8A2F62\"></circle><circle cx=\"6.2\" cy=\"9\" r=\"2.6\" fill=\"#C2410C\"></circle><circle cx=\"8.4\" cy=\"6.2\" r=\"2.6\" fill=\"#C2410C\"></circle><circle cx=\"11.8\" cy=\"5\" r=\"2.7\" fill=\"#C2410C\"></circle><circle cx=\"15.4\" cy=\"6\" r=\"2.6\" fill=\"#C2410C\"></circle><circle cx=\"17.8\" cy=\"8.8\" r=\"2.6\" fill=\"#C2410C\"></circle><circle cx=\"5.6\" cy=\"12.6\" r=\"2.4\" fill=\"#C2410C\"></circle><circle cx=\"18.4\" cy=\"12.4\" r=\"2.4\" fill=\"#C2410C\"></circle><circle cx=\"6.4\" cy=\"16\" r=\"2.2\" fill=\"#C2410C\"></circle><circle cx=\"17.6\" cy=\"15.8\" r=\"2.2\" fill=\"#C2410C\"></circle><circle cx=\"5.8\" cy=\"19\" r=\"2.3\" fill=\"#C2410C\"></circle><circle cx=\"18.2\" cy=\"19\" r=\"2.3\" fill=\"#C2410C\"></circle><circle cx=\"7.6\" cy=\"21.4\" r=\"2\" fill=\"#C2410C\"></circle><circle cx=\"16.4\" cy=\"21.4\" r=\"2\" fill=\"#C2410C\"></circle><circle cx=\"4.6\" cy=\"15\" r=\"1.8\" fill=\"#C2410C\"></circle><circle cx=\"19.4\" cy=\"15\" r=\"1.8\" fill=\"#C2410C\"></circle><ellipse cx=\"12\" cy=\"13\" rx=\"4.9\" ry=\"5.4\" fill=\"#F6D9C4\"></ellipse><circle cx=\"9.6\" cy=\"6.8\" r=\"1.3\" fill=\"#E0662A\"></circle><circle cx=\"13.8\" cy=\"6.2\" r=\"1.3\" fill=\"#E0662A\"></circle><circle cx=\"16.4\" cy=\"8.4\" r=\"1.1\" fill=\"#E0662A\"></circle><circle cx=\"7.4\" cy=\"9.6\" r=\"1.1\" fill=\"#E0662A\"></circle><circle cx=\"9.8\" cy=\"12.6\" r=\"1.9\" fill=\"none\" stroke=\"#14E0D0\" stroke-width=\".8\"></circle><circle cx=\"14.2\" cy=\"12.6\" r=\"1.9\" fill=\"none\" stroke=\"#14E0D0\" stroke-width=\".8\"></circle><path d=\"M11.7 12.5 L12.3 12.5\" stroke=\"#14E0D0\" stroke-width=\"1\"></path><circle cx=\"9.8\" cy=\"12.7\" r=\".6\" fill=\"#1E2321\"></circle><circle cx=\"14.2\" cy=\"12.7\" r=\".6\" fill=\"#1E2321\"></circle><path d=\"M10.6 15.9 Q12 16.9 13.4 15.9\" fill=\"none\" stroke=\"#9C3B2E\" stroke-width=\".9\" stroke-linecap=\"round\"></path></symbol><symbol id=\"avE\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#3C6534\"></circle><path d=\"M5.4 14.6 C5.2 8 7.8 5.4 12 5.4 C16.2 5.4 18.8 8 18.6 14.6 L16.8 14.6 L16.8 10 L7.2 10 L7.2 14.6 Z\" fill=\"#2B211C\"></path><circle cx=\"5.9\" cy=\"15.2\" r=\"2.2\" fill=\"#2B211C\"></circle><circle cx=\"18.1\" cy=\"15.2\" r=\"2.2\" fill=\"#2B211C\"></circle><ellipse cx=\"12\" cy=\"12.2\" rx=\"4.8\" ry=\"5.2\" fill=\"#EBCDB2\"></ellipse><path d=\"M6.9 10.6 C7.2 7.2 9.2 6.2 12 6.2 C14.8 6.2 16.8 7.2 17.1 10.6 C15.6 9.4 14 9.1 12 9.1 C10 9.1 8.4 9.4 6.9 10.6 Z\" fill=\"#2B211C\"></path><path d=\"M7.3 13.2 L7.3 16.2 Q7.4 20.1 11 20.1 L13 20.1 Q16.6 20.1 16.7 16.2 L16.7 13.2 C15.6 14.5 14.6 15 12 15 C9.4 15 8.4 14.5 7.3 13.2 Z\" fill=\"#8F8C86\"></path><path d=\"M9.4 18 L10 18.4 M13.4 17.6 L14 18.1 M11.2 18.9 L11.8 19.2\" stroke=\"#D6D3CC\" stroke-width=\".5\" stroke-linecap=\"round\"></path><path d=\"M9.4 14.6 Q12 13.4 14.6 14.6 Q12 15.4 9.4 14.6 Z\" fill=\"#5A554F\"></path><circle cx=\"10.1\" cy=\"11.9\" r=\".65\" fill=\"#1E2321\"></circle><circle cx=\"13.9\" cy=\"11.9\" r=\".65\" fill=\"#1E2321\"></circle><path d=\"M8.5 10.7 Q10 9.6 11.4 10.3 L11.3 11 Q10 10.5 8.6 11.3 Z M15.5 10.7 Q14 9.6 12.6 10.3 L12.7 11 Q14 10.5 15.4 11.3 Z\" fill=\"#2B211C\" stroke=\"#2B211C\" stroke-width=\".5\" stroke-linejoin=\"round\"></path><path d=\"M10.9 16.2 L13.1 16.2\" stroke=\"#3A2A24\" stroke-width=\".8\" stroke-linecap=\"round\"></path></symbol></svg>";
+function banterFor(k){const ws=wkStart(k);const wk=Math.floor(diffD(ws,'2026-12-21')/7);const dow=(diffD(k,ws)%7+7)%7;const md=(x,n)=>((x%n)+n)%n;const sp=BANTER.s.find(x=>x[0]===dow&&x[1]===md(wk,35));if(sp)return sp[2];return dow<=3?BANTER.n[md(wk,BANTER.n.length)]:BANTER.o[md(wk,BANTER.o.length)]}
+function banterView(){const k=today();if(ls.get('hideduet_'+k,false))return '';const L=banterFor(k);const av=w=>`<svg class="av" width="22" height="22" role="img" aria-label="${w==='H'?'Heather':'Edwin'}"><use href="#av${w}"/></svg>`;return `<section class="duet" aria-label="Heather and Edwin">${AVSVG}${L.map(([w,t])=>`<p class="${w}">${av(w)}<span>${esc(t)}</span></p>`).join('')}<div class="dact"><button class="ghost" data-act="hideduet">Hide for today</button></div></section>`}
+function weekView(){
+  const k=today(),ws=wkStart(k),{I}=plan(ws),P=progress(ws),[lo,hi]=WIN[I.block];
+  const rows=['U','L','C'].map(g=>`<a class="row" href="${hrefFor(GRP[g].tab)}"><div class="h">${GRP[g].n}<span>${P[g][0]} of ${P[g][1]} sets</span></div>${barH(pct(...P[g]),GRP[g].c)}</a>`).join('')+(()=>{const [d,t]=flexTotals(ws);return `<a class="row" href="${hrefFor('splits')}"><div class="h">Mobility (optional)<span>${d} of ${t} holds</span></div>${barH(pct(d,t),'var(--f)')}</a>`})();
+  const ss=supersets(k);
+  let past='';for(let i=1;i<=4;i++){const w=addD(ws,-7*i);if(w<season())break;const c={U:0,L:0,C:0};for(const t of weekTicks(w)){const g=SLOTG[t.slot];if(g)c[g]++}
+    past+=`<li><b>${esc(range(w))}</b>${c.U} upper, ${c.L} lower, ${c.C} core sets</li>`}
+  return `<h1>Week of ${esc(range(ws))}</h1><p class="sub">Program week ${ws>=ADD0?I.w:I.wi+' of 12'} · holds ${lo}–${hi} s${I.retest?' · lighter week':''}</p>${banterView()}
+  ${barH(P.all,'var(--all)',true)}<p class="bigp"><b>${P.all}%</b> of this week done</p>${gearBar()}
+  <div class="rows">${rows}</div>${bpView(ws)}
+  <p class="note">Supersets today: ${ss} of 3 (a lower set and an upper or core set, back to back).</p>
+  ${past?`<details class="past"><summary>Past weeks</summary><ul>${past}</ul></details>`:''}`;
+}
+const fmtD=s=>s%60===0?s/60+' min':s+' s';const sU=se=>se.unit||'hold',sUs=se=>se.units||'holds',cap=x=>x[0].toUpperCase()+x.slice(1);
+function chipLabel(t){const a=[];const se=(EXM[t.ex]||{}).session;if(se){a.push((t.reps??'?')+' × '+(t.secs!=null?(t.secs%60===0?t.secs/60+' min':t.secs+' s'):'hold'));if(t.gear)a.push(t.gear);a.push(dow(t.day));return '✓ '+a.join(' · ')}if(t.secsL!=null&&t.secsR!=null)a.push(RF.has(t.ex)?'R '+t.secsR+' / L '+t.secsL+' s':'L '+t.secsL+' / R '+t.secsR+' s');else if(t.secs!=null)a.push(t.secs+' s');if(t.reps!=null)a.push(t.reps+' reps');if(t.gear)a.push(t.gear);a.push(dow(t.day));return '✓ '+a.join(' · ')}
+function card(it,ws,I){
+  const e=EXM[it.ex],[lo,hi]=WIN[I.block],tk=itemTicks(it,ws),sided=SIDED.has(it.ex)||((it.ex==='PL1'||it.ex==='PL12')&&it.ver==='weights');
+  const vtxt=it.ver==='work'?it.wtxt:(e.v||{})[it.ver];const eq=it.ver?esc((it.ver==='weights'&&needOf(it.ex,'weights')==='none'?'Bodyweight':VERN[it.ver])||it.ver)+(vtxt?': '+esc(vtxt):''):'';
+  let chips='';tk.forEach((t,i)=>{chips+=`<button class="chip done" data-act="edit" data-k="${esc(it.key)}" data-id="${esc(t.id)}">${esc(chipLabel(t))}</button>`});
+  for(let i=tk.length;i<it.n;i++)chips+=`<button class="chip" data-act="log" data-k="${esc(it.key)}">${e.session?'Day':'Set'} ${i+1}</button>`;
+  let panel='';
+  if(stimer&&stimer.key===it.key){const S2=e.session,left=stLeft();
+    panel=`<div class="panel"><div class="tsecs" id="tsecs">${mmss(left)}</div><div class="tside" id="sside">${stimer.phase==='hold'?`${cap(sU(S2))} ${stimer.i} of ${S2.holds}`:`Rest. ${cap(sU(S2))} ${stimer.i+1} of ${S2.holds} next`}</div><div class="tbar"><i id="tbarv" style="width:${stPct()}%"></i></div><p class="tnote">Buzzes when each ${sU(S2)} ends and when each rest ends.</p><div class="acts"><button class="btn pri" data-act="sstop">Stop and log</button><button class="btn" data-act="scancel">Cancel</button></div></div>`;
+  }else if(timer&&timer.key===it.key){
+    if(timer.run)panel=`<div class="panel"><div class="tsecs" id="tsecs">${timer.secs} s</div><div class="tside">${timer.side==='L'?(RF.has(it.ex)?'Right side':'Left side'):timer.side==='R'?(RF.has(it.ex)?'Left side':'Right side'):'Holding'}</div><div class="tbar" id="tbar"><i id="tbarv"></i></div><p class="tnote">Buzzes at ${lo} s and twice at ${hi} s.</p><div class="acts"><button class="btn pri" data-act="tstop">Stop</button><button class="btn" data-act="tcancel">Cancel</button></div></div>`;
+    else panel=`<div class="panel"><div class="tside">${RF.has(it.ex)?'Right':'Left'} side: ${timer.L} s. Now the ${RF.has(it.ex)?'left':'right'} side.</div><div class="acts"><button class="btn pri" data-act="tright">Start ${RF.has(it.ex)?'left':'right'} side</button><button class="btn" data-act="tcancel">Cancel</button></div></div>`;
+  }else if(form&&form.key===it.key){
+    const v=form.v,two=form.sided;
+    panel=`<div class="panel" data-fk="${esc(form.key+'|'+(form.id||''))}"><div class="fields">${two?(()=>{const fl=`<label>Left (seconds)<input id="f_L" type="number" inputmode="numeric" min="0" value="${esc(v.L??'')}"></label>`,fr=`<label>Right (seconds)<input id="f_R" type="number" inputmode="numeric" min="0" value="${esc(v.R??'')}"></label>`;return RF.has(it.ex)?fr+fl:fl+fr})():e.reps?'':`<label>${e.session?'Seconds per '+sU(e.session):'Seconds'}<input id="f_s" type="number" inputmode="numeric" min="0" value="${esc(v.s??'')}"></label>`}<label>${e.session?cap(sUs(e.session)):e.reps?'Reps each side':'Reps'}<input id="f_r" type="number" inputmode="numeric" min="0" value="${esc(v.r??'')}"></label><label class="gear">${e.session?'Weight, if any':gearLabel(it.ver)}<input id="f_g" type="text" maxlength="40" placeholder="${it.ver==='weights'?'e.g. 25 lb kettlebell':'e.g. green'}" value="${esc(v.g??'')}"></label></div>
+    <div class="acts"><button class="btn pri" data-act="save">${form.id?'Save changes':'Save set'}</button><button class="btn" data-act="cancel">Cancel</button>${form.id?'<button class="btn del" data-act="del">Remove set</button>':''}</div></div>`;
+  }
+  const vid=e.video?esc(e.video):'';
+  return `<article class="ex" style="--bc:${GRP[it.g].c}"><div class="exh">
+   ${vid?`<a class="th" href="${vid}" target="_blank" rel="noopener" aria-label="Watch the video for ${esc(e.name)}">`:'<div class="th">'}${e.thumb?`<img src="${esc(e.thumb)}" alt="" loading="lazy">`:''}${vid?'<span>▶ Video</span></a>':'</div>'}
+   <div><h3>${esc(it.ver==='work'&&WKN[it.ex]||e.name)}</h3>${ftag(it.ex)}${eq?`<p class="eq">${eq}</p>`:''}<p class="dose">${e.session?'':`${it.n} ${it.n===1?'set':'sets'} this week · `}${e.session?`${it.n} days this week · ${e.session.holds} ${sUs(e.session)} of ${fmtD(e.session.secs)}, ${fmtD(e.session.rest)} rest`:e.reps?esc(e.reps):`hold ${lo}–${hi} s${sided?', each side':''}`}</p></div></div>
+   <div class="sets">${chips}</div>
+   <div class="acts">${e.session?`<button class="btn" data-act="sstart" data-k="${esc(it.key)}">Start ${e.session.holds} × ${fmtD(e.session.secs)} timer</button>`:e.reps?'':`<button class="btn" data-act="hold" data-k="${esc(it.key)}">Hold timer</button>`}<button class="btn" data-act="log" data-k="${esc(it.key)}">${e.session?'Log a day':'Log a set'}</button></div>
+   ${panel}
+   <details class="how"><summary>How to do it</summary>${e.setup?`<p><b>Set up.</b> ${esc(e.setup)}</p>`:''}${e.hold?`<p><b>${e.reps?'Move':'Hold'}.</b> ${esc(e.hold)}</p>`:''}${e.watch?`<p><b>Watch for.</b> ${esc(e.watch)}</p>`:''}${vid?`<p><a href="${vid}" target="_blank" rel="noopener">Watch the video</a></p>`:''}</details>
+  </article>`;
+}
+function flexItems(){return FLEX}
+const flexN=(k,id)=>{const v=(dayDoc(k).flex||{})[id];return v===true?1:(+v||0)};
+const flexWeek=(ws,id)=>{let n=0;for(let i=0;i<7;i++)n+=flexN(addD(ws,i),id);return n};
+const flexTotals=ws=>{let d=0,t=0;for(const f of FLEX){d+=Math.min(fdays(f.id),flexWeek(ws,f.id));t+=fdays(f.id)}return [d,t]};
+const fSided=f=>/each side/.test(f.dose);
+function fpanel(f){
+  if(!ftimer||ftimer.id!==f.id)return `<div class="acts"><button class="btn" data-act="fstart" data-id="${esc(f.id)}">30 s timer</button></div>`;
+  if(ftimer.run){const left=Math.max(0,FHOLD-ftimer.secs);return `<div class="panel"><div class="tsecs" id="fsecs">${left} s</div><div class="tside">${ftimer.side==='L'?'Left side':ftimer.side==='R'?'Right side':'Holding'}</div><div class="tbar"><i id="fbarv" style="width:${Math.min(100,ftimer.secs/FHOLD*100)}%"></i></div><p class="tnote">Buzzes at 30 s and ticks a box for you.</p><div class="acts"><button class="btn" data-act="fcancel">Cancel</button></div></div>`}
+  return `<div class="panel"><div class="tside">Left side done. Now the right side.</div><div class="acts"><button class="btn pri" data-act="fright">Start right side</button><button class="btn" data-act="fcancel">Cancel</button></div></div>`}
+function fstart(id,side){try{if(!canBuzz){actx=actx||new (window.AudioContext||window.webkitAudioContext)();actx.resume()}}catch(e){}
+  if(ftimer&&ftimer.iv)clearInterval(ftimer.iv);const f=FLEX.find(x=>x.id===id);if(!f)return;
+  ftimer={id,run:true,start:Date.now(),secs:0,side:side||(fSided(f)?'L':null)};ftimer.iv=setInterval(ftick,200);keepAwake(true);render()}
+function fstop(){if(ftimer&&ftimer.iv)clearInterval(ftimer.iv);keepAwake(false);ftimer=null}
+function ftick(){if(!ftimer)return;const s=Math.floor((Date.now()-ftimer.start)/1000);if(s===ftimer.secs)return;ftimer.secs=s;
+  if(s>=FHOLD){clearInterval(ftimer.iv);cue(2);const t=ftimer;
+    if(t.side==='L'){ftimer={id:t.id,run:false,side:'L'};render();return}
+    fstop();const k=today(),ws=wkStart(k);if(flexWeek(ws,t.id)<fdays(t.id)){const fx={...(dayDoc(k).flex||{})};fx[t.id]=flexN(k,t.id)+1;putDay(k,{flex:fx})}try{canBuzz&&navigator.vibrate(12)}catch(e){}render();return}
+  const e=$('#fsecs');if(e)e.textContent=(FHOLD-s)+' s';const b=$('#fbarv');if(b)b.style.width=Math.min(100,s/FHOLD*100)+'%'}
+const PZ_C=8,PZ_R=6;
+/* Heather (Dec 13): "every Sunday it should be completely shown" so the whole picture shows on Sundays. */
+const isSun=()=>new Date(today()+'T12:00:00').getDay()===0;
+function puzzleOpen(ws){if(isSun()){const n=PZ_C*PZ_R;return [n,n]}const P=progress(ws);const done=P.U[0]+P.L[0]+P.C[0],tot=P.U[1]+P.L[1]+P.C[1],n=PZ_C*PZ_R;
+  const o=tot&&done>=tot?n:Math.min(n-1,Math.floor(done/(tot||1)*n));return [o,n]}
+const PZ_START='2026-12-14',PICS=[{"l1":"TOUCH UR","l2":"TOES? LOL","emoji":"🙃","bg":"#D4F5EE","done":"Reached the knees. Close enough."},{"l1":"BOOTY","l2":"LOADING...","emoji":"🍑","bg":"#E3D4FF","done":"Glutes at 100 percent. Please clap."},{"l1":"A GOOSE HAS A","l2":"KNIFE","emoji":"🔪","bg":"#BDE7FF","done":"Do not ask why. Just finish your sets."},{"l1":"YOU'RE","l2":"KRAKEN ME UP","emoji":"🐙","bg":"#FFCFC4","done":"Eight arms and still couldn't out-lift you."},{"l1":"REST DAY","l2":"IS SACRED","emoji":"😴","bg":"#EADCFF","done":"Couch reps count. Look it up."},{"l1":"GOT","l2":"SKID MARKS?","emoji":"🚗","bg":"#D2F1FF","done":"Laundry day, racer."},{"l1":"AWARD: OKAYEST","l2":"HUMAN","emoji":"🏆","bg":"#FFE58A","done":"Please hold your applause. Or don't."},{"l1":"WHALE","l2":"DONE","emoji":"🐳","bg":"#B8EEFF","done":"You're fin-tastic. Sea you next week."},{"l1":"I ONLY LIFT","l2":"SPIRITS","emoji":"👻","bg":"#E6E0FF","done":"Ghost gains are still gains."},{"l1":"WEDGIE","l2":"DETECTED","emoji":"🩲","bg":"#C9F2C7","done":"Dig it out with dignity."},{"l1":"T-REX CAN'T","l2":"DO PUSHUPS","emoji":"🦖","bg":"#D6F5C9","done":"But you can. Unless you also have tiny arms."},{"l1":"TOTALLY","l2":"KOALAFIED","emoji":"🐨","bg":"#E8E4DA","done":"Not a bear. Still a beast."},{"l1":"YOU DID IT","l2":"SORT OF","emoji":"🏆","bg":"#FFE9A8","done":"Participation trophy unlocked."},{"l1":"EXCUSE ME,","l2":"BRAAAP","emoji":"🎺","bg":"#FFD6C9","done":"That one had a key change."},{"l1":"THIS FROG IS","l2":"PROUD OF U","emoji":"🐸","bg":"#C9F2C7","done":"He won't say it twice. He's a frog."},{"l1":"I TOLD A","l2":"CHEM JOKE","emoji":"🧪","bg":"#D9F0FF","done":"There was no reaction."},{"emoji":"🧙","l1":"U R A","l2":"BAND WIZARD","done":"Snap. Stretch. Abracadabra.","bg":"#DFF5D8"},{"l1":"U R A","l2":"DINGLEBERRY","emoji":"🥇","bg":"#E6F7C2","done":"Hanging on. Respect the grip."},{"l1":"U R NOW","l2":"TINY KING","emoji":"👑","bg":"#FFE7A3","done":"Your kingdom: this couch. Rule wisely."},{"l1":"SHELL","l2":"YEAH","emoji":"🐢","bg":"#C2F0E0","done":"Slow and steady got it done."},{"l1":"JUST ONE","l2":"MORE SET","emoji":"🤥","bg":"#BDE7FF","done":"Famous last words. Again."},{"l1":"PROFESSIONAL","l2":"STINKER","emoji":"🏆","bg":"#FFE0C2","done":"Undefeated in the stink division."},{"l1":"PENGUIN HAS","l2":"A GRUDGE","emoji":"🐧","bg":"#E0F4F4","done":"He won't say what about. He just waddles off."},{"l1":"BEARY","l2":"IMPRESSIVE","emoji":"🐻","bg":"#FFD8B0","done":"Grrr-eat job. Now go hibernate."},{"l1":"WALL SIT?","l2":"WALL QUIT","emoji":"🧱","bg":"#FFD8B0","done":"The wall is undefeated. Respect the wall."},{"l1":"U R A","l2":"WINDBAG","emoji":"🎈","bg":"#FFDDE6","done":"Full of hot air and proud of it."},{"emoji":"🦒","l1":"GIRAFFE SAYS","l2":"HEADS UP","done":"He's been waiting all week to say that.","bg":"#FFF0C2"},{"l1":"I'M ON A","l2":"ROLL","emoji":"🧻","bg":"#BDE7FF","done":"Two-ply tough this week."},{"l1":"HNNNNGGGG","l2":"UGHHHH","emoji":"😤","bg":"#FFE7A0","done":"Sound effects add 10% strength."},{"l1":"LONG LIVE THE","l2":"TOILET KING","emoji":"👑","bg":"#FFF3B0","done":"Your throne awaits. Bring a magazine."},{"l1":"BIGFOOT SEEN","l2":"DOING LUNGES","emoji":"🦶","bg":"#FFD8B0","done":"Blurry photo. Great form."},{"l1":"YOU LITTLE","l2":"BAND-IT","emoji":"🥷","bg":"#D6DBFF","done":"Stole another week back from the couch."},{"l1":"WARM UP?","l2":"I'M HOT NOW","emoji":"🥵","bg":"#FFE3D1","done":"Warmed up. Now I need a nap."},{"l1":"U R A","l2":"PANTS GOBLIN","emoji":"👺","bg":"#C8F0E0","done":"Lurking in the laundry since forever."},{"l1":"LOST SOCK","l2":"FOUND","emoji":"🧦","bg":"#D9F0FF","done":"It was in another dimension. Classic."},{"l1":"THE MANE","l2":"EVENT","emoji":"🦁","bg":"#FFE0A3","done":"I'm not lion, that was roarsome."},{"l1":"8, 9, 9, 9,","l2":"9.5, 10","emoji":"🔢","bg":"#F0F7C4","done":"Math is optional during reps."},{"l1":"KETTLEBELL","l2":"CRACK ATTACK","emoji":"🔔","bg":"#FFF5D1","done":"Swing low. Pull those shorts up."},{"emoji":"🐟","l1":"FISH FORGOT","l2":"WHY HE'S HERE","done":"Same, fish. Same.","bg":"#FFF59D"},{"l1":"YOU","l2":"ROCK","emoji":"🪨","bg":"#E0E7EE","done":"Stone cold finisher."},{"l1":"THE BAND","l2":"SNAPPED","emoji":"💥","bg":"#FFE58A","done":"It was self-defense. The band started it."},{"l1":"PLUNGER","l2":"OF THE YEAR","emoji":"🪠","bg":"#DDF7C9","done":"Someone had to do it. You did."},{"l1":"BEAR SAYS U R","l2":"UNBEARABLE","emoji":"🐻","bg":"#CFF2DD","done":"He's the expert. Respect the bear."},{"l1":"I'M NOT A","l2":"FUNGI","emoji":"🍄","bg":"#FFD1DC","done":"Okay, maybe a little fungi."},{"l1":"THIS IS","l2":"FINE","emoji":"🔥","bg":"#FFDDB8","done":"Everything burns. Totally fine. Very fine."},{"l1":"SQUEEZE","l2":"THOSE CHEEKS","emoji":"😬","bg":"#E8D9FF","done":"Clench it like rent is due."},{"l1":"CRAB RATES U","l2":"7/10","emoji":"🦀","bg":"#FFD1DC","done":"Points off for having only two legs."},{"l1":"LETTUCE","l2":"CELEBRATE","emoji":"🥬","bg":"#E6F9C2","done":"Romaine calm. You did it."},{"emoji":"🦥","l1":"SLOTH SAYS","l2":"TOO FAST","done":"Slow down. Hold it longer.","bg":"#D9F7E8"},{"l1":"BUNS OF","l2":"STEEL-ISH","emoji":"🔩","bg":"#E0E7FF","done":"Rust-proof and wall-sit tested."},{"l1":"HEDGEHOG SAYS","l2":"U R SPIKY","emoji":"🦔","bg":"#FFE4C4","done":"Hedgehog would know. Hedgehog is also spiky."},{"l1":"YOU'RE","l2":"UNSTABLE","emoji":"🐴","bg":"#F3E1FF","done":"In the best way. Neigh worries."},{"l1":"JUST HOLD","l2":"IT. FOREVER","emoji":"🫠","bg":"#CFE8FF","done":"The shaking means it's working. Allegedly."},{"l1":"WHOEVER","l2":"SMELT IT...","emoji":"👃","bg":"#FFE3B3","done":"...dealt it. Science says so."},{"l1":"ATTENTION:","l2":"U EXIST","emoji":"📢","bg":"#FFE0E9","done":"That is all. Carry on."},{"l1":"HOLY","l2":"COW","emoji":"🐄","bg":"#C9F2C7","done":"Udderly impressive week."},{"l1":"WHY ARE U","l2":"WADDLING","emoji":"🐧","bg":"#CDEBFF","done":"Sore legs. Proud penguin."},{"l1":"THAT WAS","l2":"A SQUEAKER","emoji":"🐭","bg":"#FFF0C9","done":"High pitched. Low class."},{"l1":"ALIENS VISITED","l2":"AND LEFT","emoji":"👽","bg":"#D4F5E9","done":"They said you were \"a lot.\""},{"l1":"SOFA","l2":"SO GOOD","emoji":"🛋️","bg":"#F5DCC8","done":"Couch hip thrusts, the cushiest workout."},{"l1":"MY LEGS ARE","l2":"CRYING","emoji":"😭","bg":"#DDF0FF","done":"Leg tears. Completely normal."},{"l1":"U R A","l2":"BUTT NUGGET","emoji":"💩","bg":"#FFE58A","done":"Certified. Laminated. Framed."},{"l1":"RACCOON SAYS","l2":"NICE TRY","emoji":"🦝","bg":"#E3D4FF","done":"He has seen your form. He is unimpressed."},{"l1":"UN-BEE-","l2":"LIEVABLE","emoji":"🐝","bg":"#FFEB99","done":"Buzz off and rest. You earned it."},{"l1":"SKIPPED","l2":"LEG DAY","emoji":"🦵","bg":"#FFD1DC","done":"Your legs have filed a formal complaint."},{"l1":"THIS PUZZLE","l2":"SMELLS FUNNY","emoji":"🧩","bg":"#FFE8F0","done":"Who opened the last square? Phew."},{"l1":"FLAMINGO DID","l2":"1 LEG SQUAT","emoji":"🦩","bg":"#FFD1E8","done":"All day. No complaints. Be the flamingo."},{"l1":"NO PROB-","l2":"LLAMA","emoji":"🦙","bg":"#FFF0C2","done":"Alpaca my bags. Week's done."},{"l1":"TELL MY FAMILY","l2":"I LOVED THEM","emoji":"💀","bg":"#FFE0E9","done":"Survived. Barely. Mostly."},{"l1":"RESISTANCE IS","l2":"FARTILE","emoji":"🤖","bg":"#DCD3FF","done":"Pull the band. Let it rip."},{"emoji":"🦦","l1":"OTTER SAYS","l2":"U OTTER REST","done":"He holds hands when he sleeps. Be the otter.","bg":"#E8F7C8"},{"l1":"THAT WAS","l2":"KNOT BAD","emoji":"🪢","bg":"#FFE58A","done":"Tied up another week. Untie and rest."},{"emoji":"🪑","l1":"THE COUCH","l2":"MISSES U","done":"It left three voicemails.","bg":"#D0E4FF"},{"l1":"PLEASE","l2":"FLUSH","emoji":"🌊","bg":"#C2E9FB","done":"Twice if necessary. You know why."},{"l1":"SNAIL BEAT U","l2":"TO SUNDAY","emoji":"🐌","bg":"#FFF3B0","done":"He was going a steady 0.03 mph."},{"l1":"YOU'RE","l2":"TOADALLY RAD","emoji":"🐸","bg":"#D4F7E8","done":"Hop to it? Nah. You already did."},{"l1":"THIS KETTLE","l2":"MAKES NO TEA","emoji":"☕","bg":"#C9F2C7","done":"Still swinging it. Still no tea."},{"l1":"I'M NOT SAYING","l2":"IT WAS U","emoji":"🐶","bg":"#FFD8B0","done":"But the dog has an alibi."},{"l1":"OCTOPUS DOES","l2":"8X THE REPS","emoji":"🐙","bg":"#FFDCCC","done":"Show-off. Has no bones. Still beat you."},{"l1":"SAVED BY","l2":"THE BELL","emoji":"🔔","bg":"#FFF3A8","done":"Kettlebell, that is. You're free."},{"l1":"U SMELL LIKE","l2":"GYM SOCKS","emoji":"🧦","bg":"#E8FFD1","done":"Take it as a compliment. Or a hint."},{"l1":"SILENT BUT","l2":"DEADLY","emoji":"🦨","bg":"#D6F5F0","done":"Nobody heard it. Everybody knew."},{"l1":"CHICKEN SAYS","l2":"U R CHICKEN","emoji":"🐓","bg":"#FFEBCC","done":"He says it lovingly. Bawk."},{"l1":"CAN'T PUT IT","l2":"DOWN","emoji":"📖","bg":"#EBDDFF","done":"It's a book about anti-gravity."},{"l1":"HIP THRUST","l2":"OR HIP BUST","emoji":"🍑","bg":"#FFD6C9","done":"Glutes: activated. Dignity: gone."},{"l1":"WHO","l2":"FARTED?","emoji":"🤨","bg":"#BDE7FF","done":"It was you. It's always you."},{"l1":"UFO ABDUCTED","l2":"UR EXCUSES","emoji":"🛸","bg":"#D8D4FF","done":"They will not be returned."},{"l1":"SEAL OF","l2":"APPROVAL","emoji":"🦭","bg":"#CFE3FF","done":"Arf arf. That's seal for nailed it."},{"l1":"STRETCHING","l2":"IS NAPPING","emoji":"🧘","bg":"#D6F0FA","done":"Lying on the floor is advanced yoga."},{"l1":"WHY'D THE TP","l2":"ROLL AWAY?","emoji":"🎢","bg":"#D4F5D4","done":"To get to the bottom."},{"l1":"THIS ROCK IS","l2":"UNBOTHERED","emoji":"🗿","bg":"#E6E6FA","done":"Be the rock. Hold the wall sit."},{"l1":"GUESS WHOO","l2":"DID IT","emoji":"🦉","bg":"#E3D4FF","done":"You did. That was a hoot."},{"l1":"NICE","l2":"WORK, NERD","emoji":"🤓","bg":"#FFF0C2","done":"Proud of you. Still a nerd."},{"l1":"THE TP IS","l2":"ON BACKWARDS","emoji":"🧻","bg":"#F7D6FF","done":"It goes over. Fight me."},{"l1":"DUCK SAYS","l2":"QUACK OFF","emoji":"🦆","bg":"#CDEBFF","done":"Rude, but fair."},{"l1":"TOTALLY","l2":"LEG-ENDARY","emoji":"🦵","bg":"#FFDCE8","done":"The stairs will remember this."},{"l1":"THE TIMER IS","l2":"LYING","emoji":"⏰","bg":"#FFF3B8","done":"No way that was only 30 seconds."},{"l1":"WHO PUT","l2":"THE SEAT UP?","emoji":"🚽","bg":"#CDE8FF","done":"Splash zone. Not cool."},{"l1":"BREAKING:","l2":"NOTHING","emoji":"📰","bg":"#DDEBFF","done":"More on this story as it fails to develop."},{"emoji":"🥚","l1":"YOU'RE","l2":"EGG-CELLENT","done":"No yolk. Cracked another week.","bg":"#DDF5D0"},{"l1":"STAIRS R","l2":"MY ENEMY","emoji":"🦀","bg":"#E3D4FF","done":"Going down sideways like a crab."},{"l1":"SQUAT TILL","l2":"IT TOOTS","emoji":"💨","bg":"#FFD1DC","done":"Leg day has side effects."},{"l1":"UNICORNS ARE","l2":"REAL-ISH","emoji":"🦄","bg":"#F0DDFF","done":"Like everyone's motivation on a Monday."},{"l1":"YOU'RE THE","l2":"GOAT","emoji":"🐐","bg":"#EAF2C9","done":"Greatest Of All Thrusts."}];
+function pzIdx(ws){const n=Math.round((new Date(ws+'T12:00:00')-new Date(PZ_START+'T12:00:00'))/6048e5);return n<0?-1:n%PICS.length}
+function pzFit(t,size,max,min){const z=Math.max(min,Math.min(size,Math.floor(max/(t.length*0.8))));return ` font-size="${z}"`+(t.length*z*0.8>max?` textLength="${max}" lengthAdjust="spacingAndGlyphs"`:'')}
+function pzInfo(ws){const i=pzIdx(ws);return i<0?{label:'U R A BUTTHOLE',done:'Done. You know what you are.'}:{label:PICS[i].l1+' '+PICS[i].l2,done:PICS[i].done}}
+function puzzlePic(ws){const i=pzIdx(ws);if(i>=0){const q=PICS[i];
+  return `<rect width="320" height="200" fill="${esc(q.bg)}"/><text x="66" y="132" text-anchor="middle" font-size="92">${esc(q.emoji)}</text>
+  <text x="214" y="88" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" ${pzFit(q.l1,30,190,18)} fill="#17191c">${esc(q.l1)}</text>
+  <text x="214" y="140" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" ${pzFit(q.l2,40,190,22)} fill="#17191c">${esc(q.l2)}</text>`}
+  return puzzlePicOld()}
+function puzzlePicOld(){const rays=[0,45,90,135].map(a=>`<line x1="-17" y1="0" x2="17" y2="0" transform="rotate(${a})"/>`).join('');
+  return `<rect width="320" height="200" fill="#FFE58A"/>
+  <g transform="translate(66 104)"><ellipse cx="-22" cy="0" rx="30" ry="40" fill="#F6B8C8" stroke="#8a4b5c" stroke-width="3"/><ellipse cx="22" cy="0" rx="30" ry="40" fill="#F6B8C8" stroke="#8a4b5c" stroke-width="3"/>
+  <g stroke="#7a3b2a" stroke-width="3.5" stroke-linecap="round">${rays}</g><circle r="5" fill="#7a3b2a"/>
+  <path d="M-44 -46 l-8 -10 M44 -46 l8 -10 M0 -52 l0 -12" stroke="#17191c" stroke-width="3" stroke-linecap="round"/></g>
+  <text x="212" y="88" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="40" fill="#17191c">U R A</text>
+  <text x="212" y="140" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="34" textLength="196" lengthAdjust="spacingAndGlyphs" fill="#17191c">BUTTHOLE</text>`}
+function puzzleView(){const ws=wkStart(today()),[o,n]=puzzleOpen(ws);
+  const ord=[...Array(n).keys()];let h=7919;for(const ch of ws)h=(h*31+ch.charCodeAt(0))&0x7fffffff;for(let i=ord.length-1;i>0;i--){h=(h*1103515245+12345)&0x7fffffff;const j=h%(i+1);[ord[i],ord[j]]=[ord[j],ord[i]]}
+  const shown=new Set(ord.slice(0,o));let tiles='';const tw=320/PZ_C,th=200/PZ_R;
+  for(let i=0;i<n;i++)if(!shown.has(i)){const c=i%PZ_C,r=Math.floor(i/PZ_C);tiles+=`<rect class="ptile" x="${c*tw}" y="${r*th}" width="${tw+.4}" height="${th+.4}" rx="3"/>`}
+  return `<h1>Puzzle</h1><p class="sub">${o} of ${n} squares open · ${esc(range(ws))}</p>
+  <div class="pz"><svg viewBox="0 0 320 200" role="img" aria-label="${o===n?esc(pzInfo(ws).label):'Hidden picture, '+o+' of '+n+' squares open'}">${(puzzleView.pc||{})[ws]||((puzzleView.pc={})[ws]=puzzlePic(ws))}${tiles}</svg></div>
+  <p class="note">${o===n?esc(pzInfo(ws).done):'Squares open as this week’s sets get ticked. Every Sunday the whole picture shows. New puzzle every Monday.'}</p>`}
+function flexView(){
+  const k=today(),ws=wkStart(k),[d,t]=flexTotals(ws);
+  const cards=FLEX.map(f=>{const e=EXM[f.id]||f;const vid=(f.video||e.video)?esc(f.video||e.video):'';const nm=esc(f.name||e.name);const FD=fdays(f.id),n=Math.min(FD,flexWeek(ws,f.id));
+    const boxes=Array.from({length:FD},(_,i)=>`<input type="checkbox" data-act="flex" data-id="${esc(f.id)}" aria-label="${nm}, hold ${i+1} of ${FD}" ${i<n?'checked':''}>`).join('');
+    return `<article class="ex" style="--bc:var(--f)"><div class="exh">
+   ${vid?`<a class="th" href="${vid}" target="_blank" rel="noopener" aria-label="Watch the video for ${nm}">`:'<div class="th">'}${e.thumb?`<img src="${esc(e.thumb)}" alt="" loading="lazy">`:'<span class="nv">Mobility</span>'}${vid?'<span>▶ Video</span></a>':'</div>'}
+   <div><h3>${nm}</h3><p class="eq">${esc(f.why)}</p><p class="dose">${esc(f.dose)}</p></div></div>
+   <div class="ftick">${boxes}<span>${n} of ${FD} this week</span></div>
+   ${fpanel(f)}
+   <details class="how"><summary>How to do it</summary>${f.tip?`<p><b>Knee note.</b> ${esc(f.tip)}</p>`:''}${(f.setup||e.setup)?`<p><b>Set up.</b> ${esc(f.setup||e.setup)}</p>`:''}${(f.hold||e.hold)?`<p><b>Hold.</b> ${esc(f.hold||e.hold)}</p>`:''}${(f.watch||e.watch)?`<p><b>Watch for.</b> ${esc(f.watch||e.watch)}</p>`:''}${vid?`<p><a href="${vid}" target="_blank" rel="noopener">Watch the video</a></p>`:''}</details></article>`}).join('');
+  return `<h1>Mobility</h1><p class="sub">Optional · ${d} of ${t} holds this week · ${esc(range(ws))}</p>${barH(pct(d,t),'var(--f)')}
+  ${cards}`;
+}
+/* Dec 23 (Heather's words): "I should be able click the body part and jump to exercises for that body part".
+   This week's moves that count for the part, from any tab: where it gives out first on top, then moves that also work it. Same cards, so logging counts as on its tab. */
+function bpPartView(b){const ws=wkStart(today()),{I,items}=wplan(ws),{plan,done}=bpWeek(ws);
+  const st=items.filter(i=>i.slot!=='MO'),main=st.filter(i=>bpOf(i.ex,i.slot)===b),help=st.filter(i=>bpOf(i.ex,i.slot)!==b&&(HELP[i.ex]||{})[b]);
+  const N=Math.min(15,Math.floor(plan[b]||0)),d=Math.min(Math.floor(done[b]||0),N);
+  const sw=ME==='E'?`<label class="worksw"><input type="checkbox" data-act="work"${isWork()?' checked':''}> At work: no bands, use the drink crate</label>`:'';
+  const sec=(t,a)=>a.length?`<h2 class="bpsec">${t}</h2>`+a.map(i=>card(i,ws,I)).join(''):'';
+  return `<a class="bpback" href="${hrefFor('heather')}">‹ Back to Week</a><h1>${esc(b)}</h1><p class="sub">${d} of ${N} holds this week · ${esc(range(ws))}</p>${sw}${gearBar()}`+
+   (main.length||help.length?sec('Moves where it gives out first',main)+sec('Moves that also work it',help):`<p class="sub">No ${esc(b.toLowerCase())} moves this week.</p>`)}
+function groupView(g){
+  const ws=wkStart(today()),{I,items}=wplan(ws),P=progress(ws),mine=items.filter(i=>i.g===g);
+  const sw=ME==='E'&&g!=='C'?`<label class="worksw"><input type="checkbox" data-act="work"${isWork()?' checked':''}> At work: no bands, use the drink crate</label>`:'';
+  return `<h1>${GRP[g].n}</h1><p class="sub">${P[g][0]} of ${P[g][1]} sets this week · ${esc(range(ws))}</p>${barH(pct(...P[g]),GRP[g].c)}${sw}${gearBar()}<p class="flegend">The colored tag names the muscle that gives out first in the hold.</p>
+  ${(()=>{const o=mine.filter(i=>!i.band).flatMap(i=>[i,...mine.filter(b=>b.band&&b.from===i.slot)]);return [...o,...mine.filter(b=>!o.includes(b))]})().map(i=>card(i,ws,I)).join('')}`;
+}
+function grabForm(){if(!form)return;const pn=document.querySelector('.panel[data-fk]');if(!pn||pn.dataset.fk!==form.key+'|'+(form.id||''))return;const g=id=>{const e=document.getElementById(id);return e?e.value:undefined};for(const [k,id] of [['s','f_s'],['L','f_L'],['R','f_R'],['r','f_r'],['g','f_g']]){const v=g(id);if(v!==undefined)form.v[k]=v}}
+function render(){
+  const a=document.activeElement;if(a&&a.closest&&a.closest('.panel')&&a.tagName==='INPUT'){deferred=true;return}deferred=false;
+  if(!Object.keys(EXM).length)return;grabForm();
+  const g={upper:'U',lower:'L',core:'C'}[tab];
+  for(const el of document.querySelectorAll('#tabs a')){const t=el.dataset.t;const on=(t==='heather'?'week':t)===tab||(tab==='bp'&&t==='heather');el.classList.toggle('on',on)}
+  const ws=wkStart(today()),P=progress(ws);
+  document.querySelectorAll('#tabs a').forEach(el=>{const t=el.dataset.t;const gg={upper:'U',lower:'L',core:'C'}[t];
+    if(t==='puzzle'){el.style.setProperty('--tc','var(--all)');const [o,n]=puzzleOpen(wkStart(today()));el.innerHTML=`Puzzle<small>${o}/${n}</small>`;return}
+    if(t==='splits'){el.style.setProperty('--tc','var(--f)');const [d,tt]=flexTotals(wkStart(today()));el.innerHTML=`Mobility<small>${pct(d,tt)}%</small>`;return}
+    el.style.setProperty('--tc',gg?GRP[gg].c:'var(--all)');el.innerHTML=(gg?GRP[gg].n.split(' ')[0]:'Week')+`<small>${gg?pct(...P[gg]):P.all}%</small>`});
+  const warn=!db&&ready?'<div class="warn">Your saved workouts can’t be reached right now. Sets you log are kept on this device and saved when the connection is back.</div>':offline&&queue.length?'<div class="warn">Saving… a few sets are waiting for the connection.</div>':'';
+  const y=scrollY;$('#app').innerHTML=warn+(ME==='E'?'<p class="sub" style="margin:0 0 4px;font-weight:600">Edwin’s workouts</p>':'')+(g?groupView(g):tab==='bp'?bpPartView(bpSel):tab==='splits'?flexView():tab==='puzzle'?puzzleView():weekView());scrollTo(0,y);
+  const u=$('#toast');u.innerHTML=undo?`<div class="toast">Set removed<button data-act="undo">Undo</button></div>`:'';
+  if(timer&&timer.run)paintTimer();
+}
+
+/* ---------- timer ---------- */
+function cue(n){try{if(canBuzz){navigator.vibrate(n===1?150:[150,120,150]);return}if(!actx)return;for(let i=0;i<n;i++){const o=actx.createOscillator(),gn=actx.createGain();o.frequency.value=880;gn.gain.value=.15;o.connect(gn).connect(actx.destination);const t0=actx.currentTime+i*.25;o.start(t0);o.stop(t0+.15)}}catch(e){}}
+async function keepAwake(on){try{if(on&&navigator.wakeLock)wake=await navigator.wakeLock.request('screen');else if(!on&&wake){await wake.release();wake=null}}catch(e){wake=null}}
+const winNow=()=>WIN[info(wkStart(today())).block];
+function paintTimer(){const [lo,hi]=winNow(),s=timer.secs;const e=$('#tsecs');if(e)e.textContent=s+' s';const b=$('#tbarv');if(b)b.style.width=Math.min(100,s/hi*100)+'%';const bar=$('#tbar');if(bar){bar.classList.toggle('zone',s>=lo&&s<=hi);bar.classList.toggle('over',s>hi)}}
+function startTimer(key,side,L){try{if(!canBuzz){actx=actx||new (window.AudioContext||window.webkitAudioContext)();actx.resume()}}catch(e){}
+  if(timer&&timer.iv)clearInterval(timer.iv);form=null;
+  const it=itemBy(key);const sd=side||((SIDED.has(it.ex)||((it.ex==='PL1'||it.ex==='PL12')&&it.ver==='weights'))?'L':null);
+  timer={key,run:true,start:Date.now(),secs:0,side:sd,L:L||0,cued:0};timer.iv=setInterval(tickTimer,200);keepAwake(true);render()}
+function tickTimer(){const s=Math.floor((Date.now()-timer.start)/1000);if(s===timer.secs)return;timer.secs=s;const [lo,hi]=winNow();
+  if(s>=lo&&timer.cued<1){timer.cued=1;cue(1)}if(s>=hi&&timer.cued<2){timer.cued=2;cue(2)}paintTimer()}
+function stopTimer(){clearInterval(timer.iv);keepAwake(false);const t=timer;
+  if(t.side==='L'){timer={key:t.key,run:false,side:'L',L:t.secs};render();return}
+  timer=null;const it=itemBy(t.key);form={key:t.key,id:null,sided:t.side==='R',v:{...(t.side==='R'?(it&&RF.has(it.ex)?{R:t.L,L:t.secs}:{L:t.L,R:t.secs}):{s:t.secs}),g:it?lastGear(it.ex,it.ver):''}};render()}
+const gearLabel=v=>v==='work'?'Weight, if any':v==='band'||v==='door'?'Band color':v==='weights'?'Weight':'Band color or weight';
+function lastGear(ex,ver){let b=null;for(const t of S.ticks.values())if(t.p===ME&&t.ex===ex&&(t.ver||'')===(ver||'')&&t.gear&&(!b||t.t>b.t))b=t;return b?b.gear:''}
+const mmss=x=>Math.floor(x/60)+':'+pad(x%60);
+function stDur(){const se=EXM[itemBy(stimer.key).ex].session;return stimer.phase==='hold'?se.secs:se.rest}
+function stLeft(){return Math.max(0,stDur()-Math.floor((Date.now()-stimer.start)/1000))}
+function stPct(){return Math.min(100,(Date.now()-stimer.start)/1000/stDur()*100)}
+function sstart(key){try{if(!canBuzz){actx=actx||new (window.AudioContext||window.webkitAudioContext)();actx.resume()}}catch(e){}
+  if(stimer&&stimer.iv)clearInterval(stimer.iv);form=null;stimer={key,i:1,phase:'hold',start:Date.now(),done:0};stimer.iv=setInterval(stick,200);keepAwake(true);render()}
+function stick(){if(!stimer)return;const it=itemBy(stimer.key);if(!it){sclear();render();return}const se=EXM[it.ex].session;
+  if(stLeft()>0){const a=$('#tsecs');if(a)a.textContent=mmss(stLeft());const b=$('#tbarv');if(b)b.style.width=stPct()+'%';return}
+  if(stimer.phase==='hold'){stimer.done=stimer.i;cue(2);if(stimer.i>=se.holds){sfinish();return}stimer.phase='rest'}
+  else{cue(1);stimer.i++;stimer.phase='hold'}
+  stimer.start=Date.now();render()}
+function sclear(){if(stimer&&stimer.iv)clearInterval(stimer.iv);keepAwake(false);stimer=null}
+function sfinish(){const t=stimer;sclear();const it=itemBy(t.key);if(!it||!t.done){render();return}const se=EXM[it.ex].session;
+  form={key:t.key,id:null,sided:false,v:{s:se.secs,r:t.done,g:''}};render()}
+function itemBy(key){return wplan(wkStart(today())).items.find(i=>i.key===key)}
+
+/* ---------- actions ---------- */
+document.addEventListener('change',ev=>{const el=ev.target;if(el.dataset.act==='bpart'){bpTick(el.dataset.b,el.checked);render();return}if(el.dataset.act==='work'){if(ME==='E'){ls.set('work_E',!!el.checked);form=null;if(timer){if(timer.iv)clearInterval(timer.iv);timer=null}memo.clear();render()}return}if(el.dataset.act!=='flex')return;const id=el.dataset.id,k=today(),ws=wkStart(k);
+  if(el.checked){const f={...(dayDoc(k).flex||{})};f[id]=flexN(k,id)+1;putDay(k,{flex:f})}
+  else{for(let i=6;i>=0;i--){const d=addD(ws,i);if(d>k)continue;const c=flexN(d,id);if(c>0){const f={...(dayDoc(d).flex||{})};if(c>1)f[id]=c-1;else delete f[id];putDay(d,{flex:f});break}}}
+  render()});
+document.addEventListener('click',ev=>{
+  const el=ev.target.closest('[data-act]');if(!el)return;const a=el.dataset.act,key=el.dataset.k;if(a==='hideduet'){ls.set('hideduet_'+today(),true);render();return}
+  if(a==='gear'){const G=gearOn(),g=el.dataset.g;let N;if(g==='none'){const off=!Object.values(G).some(Boolean);N={trx:off,band:off,db:off,kb:off}}else N={...G,[g]:!G[g]};ls.set('gear_'+ME,N);form=null;if(timer&&!timer.run)timer=null;memo.clear();render();return}
+  if(a==='log'){const it=itemBy(key);if(!it)return;if(timer&&timer.run)return;if(stimer)return;timer=null;form={key,id:null,sided:SIDED.has(it.ex)||((it.ex==='PL1'||it.ex==='PL12')&&it.ver==='weights'),v:{g:lastGear(it.ex,it.ver),...(EXM[it.ex].session?{s:EXM[it.ex].session.secs,r:EXM[it.ex].session.holds}:{})}};render();setTimeout(()=>($('#f_s')||$('#f_L')||$('#f_r'))?.focus({preventScroll:true}),30)}
+  else if(a==='edit'){const t=S.ticks.get(el.dataset.id);if(!t||(timer&&timer.run))return;timer=null;const two=t.secsL!=null||t.secsR!=null;form={key,id:t.id,sided:two,v:{...(two?{L:t.secsL,R:t.secsR,r:t.reps}:{s:t.secs,r:t.reps}),g:t.gear||''}};render()}
+  else if(a==='cancel'){form=null;render()}
+  else if(a==='save'){if(!form)return;const it=itemBy(form.key);if(!it)return;const r=posInt($('#f_r')?.value);
+    const base=form.id?{...S.ticks.get(form.id)}:{id:uid(),p:ME,slot:it.slot,ex:it.ex,ver:it.ver,day:today(),t:Date.now()};
+    delete base.secs;delete base.secsL;delete base.secsR;delete base.reps;delete base.rec;delete base.gear;const g=($('#f_g')?.value||'').trim().slice(0,40);if(g)base.gear=g;
+    if(form.sided){const L=posInt($('#f_L')?.value),R=posInt($('#f_R')?.value);if(L!=null)base.secsL=L;if(R!=null)base.secsR=R;const m=[L,R].filter(x=>x!=null);if(m.length)base.secs=Math.min(...m)}
+    else{const s=posInt($('#f_s')?.value);if(s!=null)base.secs=s}
+    if(r!=null)base.reps=r;form=null;document.activeElement?.blur();putTick(base);try{canBuzz&&navigator.vibrate(12)}catch(e){}render()}
+  else if(a==='del'){const t=S.ticks.get(form&&form.id);if(!t)return;form=null;delTick(t);undo=t;clearTimeout(undoT);undoT=setTimeout(()=>{undo=null;render()},7000);render()}
+  else if(a==='undo'&&undo){putTick(undo);undo=null;render()}
+  else if(a==='fstart'){if(timer&&timer.run)return;if(stimer)return;fstart(el.dataset.id)}
+  else if(a==='fright'){if(ftimer)fstart(ftimer.id,'R')}
+  else if(a==='fcancel'){fstop();render()}
+  else if(a==='hold'){if(ftimer&&ftimer.run)return;if(timer&&timer.run)return;if(stimer)return;startTimer(key)}
+  else if(a==='sstart'){if(ftimer&&ftimer.run)return;if(timer&&timer.run)return;if(stimer)return;sstart(key)}
+  else if(a==='sstop'){if(stimer)sfinish()}
+  else if(a==='scancel'){sclear();render()}
+  else if(a==='tstop'){if(timer&&timer.run)stopTimer()}
+  else if(a==='tright'){if(timer)startTimer(timer.key,'R',timer.L)}
+  else if(a==='tcancel'){if(timer&&timer.iv)clearInterval(timer.iv);keepAwake(false);timer=null;render()}
+});
+document.addEventListener('focusout',()=>setTimeout(()=>{const a=document.activeElement;if(deferred&&!(a&&a.tagName==='INPUT'&&a.closest('.panel')))render()},300));
+function route(){const pb=bpSel,nt=parseHash();if(nt!==tab||(nt==='bp'&&bpSel!==pb)){tab=nt;form=null;if(ftimer)fstop();if(stimer)sclear();scrollTo(0,0)}render()}
+addEventListener('hashchange',route);
+addEventListener('online',flush);setInterval(flush,20000);
+let lastDay=today();setInterval(()=>{if(today()!==lastDay){lastDay=today();memo.clear();render()}},60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(today()!==lastDay){lastDay=today();memo.clear()}render()}});
+
+/* ---------- boot ---------- */
+(async()=>{
+  try{const ex=await fetch('data/ex.json').then(r=>r.json());for(const e of ex)EXM[e.id]=e}
+  catch(e){$('#app').innerHTML='<p class="sub">The exercise list didn’t load. Reload the page to try again.</p>';return}
+  applyQueued();tab=parseHash();render();
+  try{db=await window.claude?.use('db')}catch(e){db=null}
+  ready=true;if(!db){render();return}
+  const cut=addD(today(),-70);
+  db.collection('ticks').where('day','>=',cut).onSnapshot(q=>{S.ticks=new Map(q.docs.map(d=>[d.id,{...d.data(),id:d.id}]));applyQueued();memo.clear();render()},()=>{offline=true;render()});
+  db.collection('days').onSnapshot(q=>{S.days=new Map(q.docs.map(d=>[d.id,d.data()]));applyQueued();render()},()=>{});
+  db.doc('settings/main').onSnapshot(d=>{S.set=d.exists?{...d.data()}:{};memo.clear();render()},()=>{});
+  flush();
+})();
+}
+</script></body></html>

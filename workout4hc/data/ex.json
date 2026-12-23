@@ -1,0 +1,1477 @@
+[
+ {
+  "id": "SQ1",
+  "name": "Deep squat hold, heels on the slant board",
+  "star": true,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/u2fpDVTJGvM",
+  "setup": "Heels on the slant board, feet hip-width, weight held at your chest or band handles at your shoulders.",
+  "hold": "Sit down over 5 s as deep as you can stay in control. Hold the bottom with chest up and knees tracking over your toes.",
+  "watch": "Stop above any sharp knee or ankle pain. Go deeper over weeks, not in one day.",
+  "slot": "SQ",
+  "thumb": "thumbs/SQ1.jpg",
+  "v": {
+   "band": "Stand on the band, handles at the shoulders",
+   "trx": "Hold the straps, sit deep",
+   "weights": "Goblet KB 30 → 45, or bag 50",
+   "body": "Bodyweight, arms out in front"
+  }
+ },
+ {
+  "id": "SQ2",
+  "name": "Spanish squat hold (slant board optional)",
+  "star": true,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/ejQxeKkeDqw",
+  "setup": "Loop the TRX straps behind both knees. Step back until they pull firmly.",
+  "hold": "Sit back until shins are vertical and thighs near parallel. Lean into the straps and hold.",
+  "watch": "Shins stay upright, so the knee load stays gentle. Good for cranky knees.",
+  "slot": "SQ",
+  "thumb": "thumbs/SQ2.jpg",
+  "v": {
+   "trx": "Straps behind the knees",
+   "weights": "Hug the med ball or KB at the chest"
+  }
+ },
+ {
+  "id": "SQ3",
+  "name": "Wide sumo squat hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/PFTtwL6pA-A",
+  "setup": "Feet wide, toes turned out. Bag between the legs, or stand on the band.",
+  "hold": "Sit straight down, knees pushed out over the toes. Hold with your back tall.",
+  "watch": "Keep weight in the whole foot, not the toes.",
+  "slot": "SQ",
+  "thumb": "thumbs/SQ3.jpg",
+  "v": {
+   "band": "Stand on the band",
+   "trx": "Hold the straps",
+   "weights": "Bulgarian bag between the legs"
+  }
+ },
+ {
+  "id": "SQ4",
+  "name": "Single-leg squat hold",
+  "star": false,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/4VHSUKGTSzo",
+  "setup": "Hold the TRX straps, or stand in front of the stool. Lift one foot forward.",
+  "hold": "Lower on one leg over 5 s until you touch the stool or reach your deepest controlled depth. Hold.",
+  "watch": "Use the straps as much as you need. Knee stays in line with the middle toes.",
+  "slot": "SQ",
+  "thumb": "thumbs/SQ4.jpg",
+  "v": {
+   "trx": "TRX pistol hold",
+   "weights": "Sit to the stool on one leg"
+  }
+ },
+ {
+  "id": "SQ5",
+  "name": "Wall sit, heels on the slant board",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/VYtHXmW-prM",
+  "setup": "Back flat on the wall, heels on the slant board. Walk the feet out.",
+  "hold": "Slide down until knees are about 90° (or higher if that is your limit). Hold.",
+  "watch": "Mini band at the knees: press out against it.",
+  "slot": "SQ",
+  "thumb": "thumbs/SQ5.jpg",
+  "v": {
+   "band": "Mini band at the knees",
+   "weights": "KB on the thighs"
+  }
+ },
+ {
+  "id": "SQ6",
+  "name": "Counterbalance squat, 5 s pauses",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/vCYFgvG2Pck",
+  "setup": "Feet hip-width. Hold the med ball or a light weight straight out in front.",
+  "hold": "Sit down over 5 s, pause 5 s at the bottom, stand. Repeat for the set time.",
+  "watch": "The weight out front lets you sit deeper with a tall chest.",
+  "slot": "SQ",
+  "thumb": "thumbs/SQ6.jpg",
+  "v": {
+   "weights": "Med ball or DB/KB 15 held out front"
+  }
+ },
+ {
+  "id": "SQ7",
+  "name": "Goblet squat hold, heels on the slant board",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=HzO3hFisjaY",
+  "setup": "Heels on the slant board, feet hip-width. Hold the kettlebell by the horns at your chest, elbows tucked against your ribs. Barre bar beside you for a fingertip touch if you need it.",
+  "hold": "Sit straight down only as far as your knees feel steady, and hold the bottom: 2 sets × 60 s. Arms stay close to the body the whole time.",
+  "watch": "Keep the bell against your chest and the elbows in. Stop above any sharp knee or ankle pain.",
+  "slot": "SQ",
+  "thumb": "thumbs/SQ7.jpg",
+  "v": {
+   "weights": "KB 15 or 30 lb at the chest, elbows in"
+  }
+ },
+ {
+  "id": "HA5",
+  "name": "Door pull-through hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=HpXXqzK_dIY",
+  "setup": "Door anchor at the bottom of the door. Face away, band running between your legs, both hands on the handle. Walk out until it pulls, feet a little wider than hips. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Push the hips back with soft knees until the hamstrings stretch, then drive the hips forward and squeeze the glutes. Hold the top: 2 sets × 60 s.",
+  "watch": "Back flat, arms just hold the handle. The hips do the work, not the knees. Both feet stay flat.",
+  "slot": "HA",
+  "thumb": "thumbs/HA5.jpg",
+  "v": {
+   "door": "Anchor at the bottom of the door, band between the legs"
+  }
+ },
+ {
+  "id": "HA1",
+  "name": "Single-leg RDL hold, back foot on the wall",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/0AqN91xd8M0",
+  "setup": "Stand about two feet in front of a wall, facing away. Kettlebell in the hand opposite your standing leg. Lift the other foot and press its sole flat against the wall behind you.",
+  "hold": "Soft standing knee. Push your hips back and lower the kettlebell along the standing leg until you feel a deep stretch in the back of that thigh. Hold there.",
+  "watch": "Back flat, hips square to the floor, keep pressing the back foot into the wall. One set = one hold on each leg.",
+  "slot": "HA",
+  "thumb": "thumbs/HA1w.jpg",
+  "v": {
+   "weights": "Kettlebell, opposite hand",
+   "body": "Bodyweight, arms reaching forward"
+  }
+ },
+ {
+  "id": "HA2",
+  "name": "Good-morning hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/eYyZ4rPrUUo",
+  "setup": "Band under the feet and behind the neck, or bag across the shoulders.",
+  "hold": "Soft knees, hinge forward at the hips with a flat back until the hamstrings stretch. Hold.",
+  "watch": "Brace the stomach. Stop before the lower back rounds.",
+  "slot": "HA",
+  "thumb": "thumbs/HA2.jpg",
+  "v": {
+   "band": "Band over the neck, standing on it",
+   "weights": "Bag on the shoulders"
+  }
+ },
+ {
+  "id": "HA3",
+  "name": "Seated wide good morning",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/ML6ErvbKWws",
+  "setup": "Sit wide on the mat or the stool, back tall. Hands on hips or a light DB at the chest.",
+  "hold": "Hinge forward from the hips with a flat back as far as you can. Hold, then sit up under control.",
+  "watch": "Lead with the chest, not the head.",
+  "slot": "HA",
+  "thumb": "thumbs/HA3.jpg",
+  "v": {
+   "weights": "Sit wide on the mat or stool, light DBs"
+  }
+ },
+ {
+  "id": "HA4",
+  "name": "Rounded back-extension / Superman hold (round down, squeeze the glutes hard to come up)",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/YucBRsLtgVQ",
+  "setup": "Lie face down on the floor or across the stool.",
+  "hold": "Let the back round down, then squeeze the glutes hard and lift chest and legs into a Superman. Hold.",
+  "watch": "The glutes do the work. No cranking the neck up.",
+  "slot": "HA",
+  "thumb": "thumbs/HA4.jpg",
+  "v": {
+   "weights": "Floor, stool or mat; DB or bag to add load"
+  }
+ },
+ {
+  "id": "HA6",
+  "name": "Kettlebell RDL hold, two legs",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/OpiHtdxk2Hg",
+  "setup": "Feet hip-width, kettlebell in both hands in front of your thighs, soft knees.",
+  "hold": "Push your hips back and slide the kettlebell down your thighs until you feel a strong stretch in the backs of your legs. Hold there.",
+  "watch": "Back flat, neck long, weight in your heels. The hips move back, the knees barely bend.",
+  "slot": "HA",
+  "thumb": "thumbs/HA6.jpg",
+  "v": {
+   "weights": "Kettlebell in both hands (30, then 45)",
+   "band": "Stand on the band, an end in each hand"
+  }
+ },
+ {
+  "id": "HA7",
+  "name": "Kickstand kettlebell RDL hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=o7SDohlDFbY",
+  "setup": "Front foot flat, back foot a half step behind with only the ball of the foot down (the kickstand). Kettlebell in both hands.",
+  "hold": "Keep most of your weight on the front leg, push the hips back and lower the kettlebell along the front shin until the back of that thigh stretches. Hold.",
+  "watch": "Back flat, hips square. The back foot is only for balance. One set = one hold on each side.",
+  "slot": "HA",
+  "thumb": "thumbs/HA7.jpg",
+  "v": {
+   "weights": "Kettlebell in both hands, or one on the front-leg side"
+  }
+ },
+ {
+  "id": "HB1",
+  "name": "Hamstring curl hold, hips bent",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/vI4kpwXIcZ8",
+  "setup": "Seated band: lean forward on the stool, band around one heel. TRX: lie down, heels in the straps.",
+  "hold": "Curl the heel toward you (hips up for TRX) and hold the squeeze.",
+  "watch": "Hips stay level. Cramping means rest and shorten the next hold.",
+  "slot": "HB",
+  "thumb": "thumbs/HB1.jpg",
+  "v": {
+   "band": "Seated on the stool, leaning forward",
+   "trx": "Heels in the straps, hips up"
+  }
+ },
+ {
+  "id": "HB2",
+  "name": "Long-lever bridge hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/h0CZ3xqgBsM",
+  "setup": "Lie on your back, heels on the floor (or stool) far from the hips, legs almost straight.",
+  "hold": "Drive the heels down and lift the hips. Hold with the glutes and hamstrings tight.",
+  "watch": "Further from the hips = harder. Single leg when two is easy.",
+  "slot": "HB",
+  "thumb": "thumbs/HB2.jpg",
+  "v": {
+   "band": "Mini band above the knees, press the knees out",
+   "trx": "Heels in the straps",
+   "weights": "Heels on the stool → single-leg → KB on the hips"
+  }
+ },
+ {
+  "id": "HB4",
+  "name": "Door kickback hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=cCujdptZu3s",
+  "setup": "Door anchor at the bottom of the door, ankle strap on one ankle. Face the door, hands on the wall or barre bar, standing knee soft. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Press the strapped leg straight back from the hip and squeeze that glute. Hold the leg back: 2 sets × 60 s each side.",
+  "watch": "Small range, no arching the low back. Hold on so the standing knee stays steady and never locks or twists.",
+  "slot": "HB",
+  "thumb": "thumbs/HB4.jpg",
+  "v": {
+   "door": "Anchor at the bottom of the door, ankle strap"
+  }
+ },
+ {
+  "id": "HB5",
+  "name": "Door standing hip abduction hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=RcvFLTAJh_c",
+  "setup": "Door anchor at the bottom of the door, ankle strap on the outside ankle. Stand side-on to the door, a step away, one hand on the barre bar. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Lift the strapped leg out to the side away from the door and hold it there: 2 sets × 60 s each side.",
+  "watch": "Body tall, toes forward, don't lean. Hold the bar so the standing knee stays soft and steady.",
+  "slot": "HB",
+  "thumb": "thumbs/HB5.jpg",
+  "v": {
+   "door": "Anchor at the bottom of the door, side-on, hand on the barre bar"
+  }
+ },
+ {
+  "id": "HB6",
+  "name": "Prone door hamstring curl hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=yJp4m0wS3MA",
+  "setup": "Door anchor at the bottom of the door, ankle straps on both ankles. Lie face down on the mat, feet toward the door, three to four feet away. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Curl the heels up toward your seat until the band pulls, then hold: 2 sets × 60 s.",
+  "watch": "Hips stay pressed into the mat. Lying down keeps the knees unloaded. Cramping means rest and shorten the next hold.",
+  "slot": "HB",
+  "thumb": "thumbs/HB6.jpg",
+  "v": {
+   "door": "Anchor at the bottom of the door, lying face down"
+  }
+ },
+ {
+  "id": "HB3",
+  "name": "Nordic lowering, hips raised",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/CBZxusNixlE",
+  "setup": "Kneel on a pad with feet hooked under the couch or held by your partner. Hips bent slightly.",
+  "hold": "Lower your body forward as slowly as you can, catch yourself with your hands, push back up.",
+  "watch": "Start with a small range. Very hard on the hamstrings; build slowly.",
+  "slot": "HB",
+  "thumb": "thumbs/HB3.jpg",
+  "v": {
+   "weights": "Feet under the couch or held by your partner"
+  }
+ },
+ {
+  "id": "HB7",
+  "name": "Couch hip thrust hold, one leg at a time",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/D9Z8GpyNGi0",
+  "setup": "Sit on the floor with your upper back against the edge of the couch seat, both feet flat. Kettlebell or dumbbell on the hip of the working leg, hand holding it steady. Pull the other knee in toward your chest.",
+  "hold": "Drive through the heel of the foot on the floor and lift your hips until you’re flat from shoulder to knee. Squeeze that glute and hold. Then switch legs.",
+  "watch": "Hips stay level, chin tucked, ribs down. Feel it in the glute, not the low back. One set = right leg, then left leg.",
+  "slot": "HB",
+  "thumb": "thumbs/HB8.jpg",
+  "v": {
+   "weights": "KB or DB on the working hip, upper back on the couch"
+  }
+ },
+ {
+  "id": "HB8",
+  "name": "Single-leg couch hip thrust hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/D9Z8GpyNGi0",
+  "setup": "Upper back on the edge of the couch seat like the couch hip thrust, one foot flat, the other knee pulled in toward your chest.",
+  "hold": "Drive through the heel of the foot on the floor and lift your hips until you're flat from shoulder to knee. Squeeze that glute and hold.",
+  "watch": "Hips stay level, ribs down. Feel it in the glute, not the low back. One set = one hold on each side.",
+  "slot": "HB",
+  "thumb": "thumbs/HB8.jpg",
+  "v": {
+   "weights": "Bodyweight first, then a DB on the working hip"
+  }
+ },
+ {
+  "id": "LU1",
+  "name": "Rear-foot-elevated split squat hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/iBywtQOwQp8",
+  "setup": "Back foot on the stool, front foot far enough out to sink straight down.",
+  "hold": "Lower until the back knee nearly touches the floor. Hold with chest up.",
+  "watch": "Front knee over the toes is fine. Hand on the rail or straps for balance.",
+  "slot": "LU",
+  "thumb": "thumbs/LU1.jpg",
+  "v": {
+   "band": "Band under the front foot",
+   "trx": "Rear foot in the strap",
+   "weights": "Rear foot on the stool, DBs or bag",
+   "body": "Rear foot on the stool, bodyweight"
+  }
+ },
+ {
+  "id": "LU2",
+  "name": "ATG split squat, 5 s pauses (front foot raised on the slant board, step or stool; lower it over months)",
+  "star": true,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/LHX34TpJxbQ",
+  "setup": "Front foot raised on the slant board, step or stool. Hand on a rail.",
+  "hold": "Slide the front knee forward over the toes and sink until the hamstring covers the calf. Hold, back knee nearly straight.",
+  "watch": "Go only as low as you can control. Lower the front foot height over months.",
+  "slot": "LU",
+  "thumb": "thumbs/LU2.jpg",
+  "v": {
+   "band": "Band under the front foot",
+   "trx": "Hold the straps",
+   "weights": "Hand on a rail → DBs"
+  }
+ },
+ {
+  "id": "LU3",
+  "name": "Cossack squat hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/DAUb0U2RwPY",
+  "setup": "Very wide stance, toes slightly out. Yoga block under one hand if needed.",
+  "hold": "Shift to one side and sit into that hip; the other leg stays straight, toes up. Hold, then switch.",
+  "watch": "Heel of the bent leg stays down. Hold straps for support.",
+  "slot": "LU",
+  "thumb": "thumbs/LU3.jpg",
+  "v": {
+   "trx": "Hold the straps",
+   "weights": "Yoga block under the hand, KB 15 → 30"
+  }
+ },
+ {
+  "id": "LU4",
+  "name": "Reverse lunge hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/oi5ThpFufuI",
+  "setup": "Stand tall, then step one foot back.",
+  "hold": "Lower until both knees are about 90° and the back knee hovers. Hold.",
+  "watch": "Weight mostly in the front heel. Torso tall.",
+  "slot": "LU",
+  "thumb": "thumbs/LU4.jpg",
+  "v": {
+   "band": "Band under the front foot",
+   "trx": "Hold the straps",
+   "weights": "DBs or bag"
+  }
+ },
+ {
+  "id": "LU5",
+  "name": "Slow step-downs, 3–5 s lowering",
+  "star": true,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/zeaVLglTeME",
+  "setup": "Stand on a low step next to the rail, facing forward.",
+  "hold": "Lower the free heel toward the floor over 3–5 s, bending the standing knee forward. Tap, stand back up.",
+  "watch": "REQUIRED for both of you. Knee tracks over the middle toes. Start very low.",
+  "slot": "SD",
+  "thumb": "thumbs/LU5.jpg",
+  "v": {
+   "weights": "Step + rail; add a DB later"
+  }
+ },
+ {
+  "id": "SD1",
+  "name": "Leg-back hold + one-leg balance at the barre",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/6HeyLbmkwxI",
+  "setup": "Stand facing the barre, fingertips resting on it, feet under your hips.",
+  "hold": "Stand on one leg and press the other leg straight back a few inches. Squeeze that glute and hold, then lower it and balance on the standing leg for the rest of the time.",
+  "watch": "Fingertips only, never lean on or load the barre. Standing knee soft, hips level, no arching the low back. One set = one hold on each side.",
+  "slot": "SD",
+  "thumb": "thumbs/SD1.jpg",
+  "v": {
+   "weights": "Bodyweight, fingertips on the barre"
+  }
+ },
+ {
+  "id": "SD2",
+  "name": "Barre hip airplane",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/bBpI6ZbNhGk",
+  "setup": "Stand side-on or facing the barre, fingertips on it. Stand on one leg, hinge forward a little and let the other leg float back.",
+  "hold": "Slowly turn your hips open toward the ceiling, then back to square. Small, controlled range, then hold square at the end.",
+  "watch": "Fingertips only, never load the barre. Stop well short of any knee twinge; the standing knee stays soft and over the toes. One set = both sides.",
+  "slot": "SD",
+  "thumb": "thumbs/SD2.jpg",
+  "v": {
+   "weights": "Bodyweight, fingertips on the barre"
+  }
+ },
+ {
+  "id": "LU6",
+  "name": "Patrick step-up (low step, heel raised on the slant board, knee drives over the toes)",
+  "star": false,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/ttOBqDAr9ig",
+  "setup": "Front foot on a low step with the heel raised on the slant board. Hold the rail.",
+  "hold": "Drive the knee forward over the toes and stand up on that leg. Lower slowly.",
+  "watch": "Start with the lowest step. Raise it only when pain-free.",
+  "slot": "LU",
+  "thumb": "thumbs/LU6.jpg",
+  "v": {
+   "band": "Band under the front foot",
+   "trx": "Hold the straps",
+   "weights": "Rail first, then a DB in each hand; raise the step over time"
+  }
+ },
+ {
+  "id": "LU7",
+  "name": "Mini-band side walk",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/8beFxlWC0dg",
+  "setup": "Mini band just above the knees, feet hip-width, sit into a quarter squat.",
+  "hold": "Step sideways 10 steps one way and 10 back, staying low and keeping the band tight the whole time.",
+  "watch": "Knees push out over the toes, toes forward, no bouncing. Band around the ankles = harder.",
+  "slot": "LU",
+  "thumb": "thumbs/LU7.jpg",
+  "v": {
+   "band": "Mini band above the knees (ankles = harder)"
+  }
+ },
+ {
+  "id": "PU7",
+  "name": "Door chest press, stretched hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=2lsB9rV2Igg",
+  "setup": "Door anchor at chest height. Face away from the door, a handle in each hand, and take a short staggered step forward until the band pulls. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Hands at the chest, elbows just behind the body, so the band pulls you open and the chest stretches. Hold there: 2 sets × 60 s.",
+  "watch": "Both feet flat, soft knees, ribs tucked. Shoulders down away from the ears. Step forward for more tension, back for less.",
+  "slot": "PA",
+  "thumb": "thumbs/PU7.jpg",
+  "v": {
+   "door": "Anchor at chest height, facing away, short staggered stance"
+  }
+ },
+ {
+  "id": "PU8",
+  "name": "Door fly hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=yzLqvpROY7M",
+  "setup": "Door anchor at chest height (or at the top of the door for a low-chest fly). Face away, a handle in each hand, short staggered stance. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Arms out wide with a soft elbow until the chest stretches. Hold the open position: 2 sets × 60 s.",
+  "watch": "Elbows stay slightly bent. Stop before the shoulders feel pinchy. Feet flat, no lunge needed.",
+  "slot": "PA",
+  "thumb": "thumbs/PU8.jpg",
+  "v": {
+   "door": "Anchor at chest height, facing away, arms open wide"
+  }
+ },
+ {
+  "id": "PU1",
+  "name": "Chest press, stretched hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/DW6QyKt09Gw",
+  "setup": "TRX facing away, or hands on DB handles for push-ups. With a band, use the door chest press.",
+  "hold": "Hands at the chest, elbows back, so the band pulls you open and the chest stretches. Hold there instead of pressing out.",
+  "watch": "Shoulders down, ribs tucked. Push-up: hands on the stairs to make it easier.",
+  "slot": "PA",
+  "thumb": "thumbs/PU1b.jpg",
+  "v": {
+   "trx": "TRX chest press",
+   "weights": "Push-up bottom hold on DB handles (hands on the stairs to make it easier)"
+  }
+ },
+ {
+  "id": "PU2",
+  "name": "Fly hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/hQzgIgsaKfE",
+  "setup": "TRX facing away. Arms out wide with a soft elbow. With a band, use the door fly.",
+  "hold": "Open the arms until the chest stretches. Hold.",
+  "watch": "Keep elbows slightly bent. Stop before the shoulders feel pinchy.",
+  "slot": "PA",
+  "thumb": "thumbs/PU2.jpg",
+  "v": {
+   "trx": "TRX fly"
+  }
+ },
+ {
+  "id": "PU9",
+  "name": "Door triceps hold, high or low anchor",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=EMaJCIivVxo",
+  "setup": "Pushdown: anchor at the top of the door, face the door. Overhead: anchor at the bottom of the door, face away, band over your head. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Pushdown: elbows pinned at your sides, arms straight, hold. Overhead: elbows by your ears, hands behind your head, hold the stretch. 2 sets × 60 s.",
+  "watch": "Upper arms stay still; only the forearms move into position. Stand tall with both feet flat.",
+  "slot": "PB",
+  "thumb": "thumbs/PU9.jpg",
+  "v": {
+   "door": "Top-of-door pushdown, or bottom-of-door overhead extension"
+  }
+ },
+ {
+  "id": "PU3",
+  "name": "Overhead press, bottom hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/1-VfJqjYquQ",
+  "setup": "Stand on the band, or hold DBs at the shoulders.",
+  "hold": "Hold the bottom of the press: hands just above the shoulders, elbows slightly forward.",
+  "watch": "Brace the stomach so the back doesn't arch.",
+  "slot": "PB",
+  "thumb": "thumbs/PU3.jpg",
+  "v": {
+   "band": "Stand on the band",
+   "trx": "TRX pike hold (feet in the straps)",
+   "weights": "DB 15 → 25, or bottoms-up KB 15"
+  }
+ },
+ {
+  "id": "PU4",
+  "name": "Down-dog push hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/eICmvzI8K4M",
+  "setup": "Hands on the couch (easier) or the floor, hips high in an upside-down V.",
+  "hold": "Bend the elbows and lower the head toward the hands a little. Hold.",
+  "watch": "Elbows point back, not out.",
+  "slot": "PB",
+  "thumb": "thumbs/PU4.jpg",
+  "v": {
+   "weights": "Hands on the couch → floor"
+  }
+ },
+ {
+  "id": "PU5",
+  "name": "Overhead triceps extension hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/uXnYNighAIQ",
+  "setup": "Band: stand on one end with your back foot and hold the other end behind your head. Or a DB in both hands. Arms overhead.",
+  "hold": "Let the hands drop behind the head until the triceps stretch. Hold.",
+  "watch": "Elbows point forward and stay close to the head.",
+  "slot": "PB",
+  "thumb": "thumbs/PU5.jpg",
+  "v": {
+   "band": "Stand on one end with your back foot, other end held overhead",
+   "trx": "TRX overhead extension",
+   "weights": "DB or KB, both hands"
+  }
+ },
+ {
+  "id": "PU6",
+  "name": "Skull-crusher hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/YRKjhLPLXho",
+  "setup": "Lie on the mat, DB in both hands.",
+  "hold": "Lower the weight behind the head by bending the elbows. Hold in the stretch.",
+  "watch": "Upper arms stay still. Start light.",
+  "slot": "PB",
+  "thumb": "thumbs/PU6.jpg",
+  "v": {
+   "trx": "TRX triceps press",
+   "weights": "DB on the mat",
+   "body": "Hands on the edge of the stool or a counter, lean in and bend only the elbows, forehead toward your hands, and hold"
+  }
+ },
+ {
+  "id": "PU10",
+  "name": "Lateral raise hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/waolkh7XiHA",
+  "setup": "Stand tall, a light dumbbell in each hand at your sides, palms facing in.",
+  "hold": "Lift both arms out to the sides to shoulder height, elbows soft, and hold.",
+  "watch": "Shoulders down away from your ears. Thumbs level or tipped slightly down is fine. Start light; this gets hard fast.",
+  "slot": "PB",
+  "thumb": "thumbs/PU10.jpg",
+  "v": {
+   "weights": "DB 10 in each hand",
+   "band": "Stand on the middle of the band, an end in each hand"
+  }
+ },
+ {
+  "id": "PU11",
+  "name": "Band push-up hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=fV-G-t8e_1A",
+  "setup": "Put the band across your upper back, just under the shoulder blades, and hold one end in each hand. Get into a push-up position with each hand pinning its end of the band to the floor. To make it easier, put your hands on a stair step instead of the floor.",
+  "hold": "Lower halfway down and hold there, elbows about 45° from your sides.",
+  "watch": "Body in one straight line, stomach braced, hips level. Shoulders stay away from your ears. Use a lighter band, or a higher stair, if your form slips.",
+  "slot": "PB",
+  "thumb": "thumbs/PU11.jpg",
+  "v": {
+   "band": "Band across the upper back, an end under each hand"
+  }
+ },
+ {
+  "id": "PL9",
+  "name": "Door row hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=k7EPhs1i9mU",
+  "setup": "Door anchor at belly-button height. Face the door, a handle in each hand, and step back until the band is tight. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Pull the elbows back past your ribs and squeeze the shoulder blades together. Hold: 2 sets × 60 s.",
+  "watch": "Stand tall, soft knees, don’t lean back. Shoulders down.",
+  "slot": "PLA",
+  "thumb": "thumbs/PL9.jpg",
+  "v": {
+   "door": "Anchor at belly-button height, facing the door"
+  }
+ },
+ {
+  "id": "PL10",
+  "name": "Door face pull hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=YXJjJuDFkVI",
+  "setup": "Door anchor at head height. Face the door, a handle in each hand, palms down, and step back until the band is tight. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Pull the hands toward your forehead with elbows high and out, and hold: 2 sets × 60 s.",
+  "watch": "Elbows stay at shoulder height. Ribs down, no arching. Light band is plenty.",
+  "slot": "PLA",
+  "thumb": "thumbs/PL10.jpg",
+  "v": {
+   "door": "Anchor at head height, pull to the forehead"
+  }
+ },
+ {
+  "id": "PL1",
+  "name": "Row hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/5F54XUJgKPg",
+  "setup": "TRX: lean back, body straight, feet forward. Band: stand on it, hinge forward with a flat back, hands hanging.",
+  "hold": "Pull the chest to the handles and squeeze the shoulder blades. Hold.",
+  "watch": "Walk the feet forward to make TRX harder. No shrugging.",
+  "slot": "PLA",
+  "thumb": "thumbs/PL1.jpg",
+  "v": {
+   "band": "Stand on the band, hinge forward, row",
+   "trx": "TRX inverted row",
+   "weights": "One-arm DB 25 / KB 45, hand on the stool",
+   "body": "Under a sturdy table: hold the edge, body straight, pull your chest halfway up and hold"
+  }
+ },
+ {
+  "id": "PL2",
+  "name": "Reverse fly / pull-apart hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/SuvO4TBwSu4",
+  "setup": "Band held in front at shoulder height, arms straight. TRX: lean back holding the straps.",
+  "hold": "Pull the arms out wide into a T (or Y). Hold with shoulder blades squeezed.",
+  "watch": "Light band. Thumbs up, shoulders down.",
+  "slot": "PLA",
+  "thumb": "thumbs/PL2.jpg",
+  "v": {
+   "band": "Band pull-apart or face pull",
+   "trx": "TRX T or Y hold",
+   "weights": "Prone Y-T on the mat"
+  }
+ },
+ {
+  "id": "PL11",
+  "name": "Door pulldown hold, seated",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=HfufSWpNKO0",
+  "setup": "Door anchor at the top of the door. Sit on the floor or a mat facing the door, legs out, and scoot back until the band is tight. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Pull the elbows down and back to your sides and hold with the lats tight: 2 sets × 60 s.",
+  "watch": "Chest up, ribs down, don’t lean back much. Legs stay relaxed; no load on the knees.",
+  "slot": "PLB",
+  "thumb": "thumbs/PL11.jpg",
+  "v": {
+   "door": "Anchor at the top of the door, seated on the floor"
+  }
+ },
+ {
+  "id": "PL12",
+  "name": "Bent-over band row hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=gQfb_k_2ZwI",
+  "setup": "Stand on the middle of the band, feet hip-width, an end or handle in each hand. Soften the knees and hinge forward with a flat back until your chest faces the floor at about 45°.",
+  "hold": "Pull the elbows back past your ribs and squeeze the shoulder blades together. Hold there.",
+  "watch": "Flat back, neck long, knees soft. Shoulders down away from the ears. Weights version: one arm at a time, other hand on the stool.",
+  "slot": "PLA",
+  "thumb": "thumbs/PL12.jpg",
+  "v": {
+   "band": "Stand on the band, hinge forward, elbows back",
+   "weights": "One-arm DB 25 / KB 45, other hand on the stool"
+  }
+ },
+ {
+  "id": "PL3",
+  "name": "Pulldown hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/KWg1qe85efk",
+  "setup": "TRX: kneel facing the anchor, arms reaching up. With a band, use the seated door pulldown.",
+  "hold": "Pull the elbows down to your sides. Hold with the lats tight.",
+  "watch": "Chest up, ribs down. Don't lean back much.",
+  "slot": "PLB",
+  "thumb": "thumbs/PL3.jpg",
+  "v": {
+   "trx": "TRX kneeling pull-up hold"
+  }
+ },
+ {
+  "id": "PL4",
+  "name": "Pullover hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/Oz_C4Mu_ajc",
+  "setup": "TRX: face the anchor, arms straight out in front. DB/KB: upper back across the long stool, weight overhead.",
+  "hold": "Sweep the straight arms down to the thighs. Hold. (DB version: lie across the stool, weight overhead in the stretch.)",
+  "watch": "Arms stay straight, slight hinge forward.",
+  "slot": "PLB",
+  "thumb": "thumbs/PL4.jpg",
+  "v": {
+   "trx": "TRX I-hold",
+   "weights": "DB/KB, upper back across the long stool"
+  }
+ },
+ {
+  "id": "PL5",
+  "name": "Curl hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=XQny5ExVWaA",
+  "setup": "Stand on the band or hold DBs. Elbows at your sides or slightly behind.",
+  "hold": "Curl to 90° and hold.",
+  "watch": "Wrists straight, no swinging.",
+  "slot": "PLB",
+  "thumb": "thumbs/PL5.jpg",
+  "v": {
+   "band": "Elbows behind the body",
+   "trx": "TRX curl",
+   "weights": "DB or KB",
+   "body": "Towel under one foot: hold both ends, curl up against it and hold halfway"
+  }
+ },
+ {
+  "id": "PL6",
+  "name": "Shoulder external rotation",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/D-qwmfbcxW0",
+  "setup": "Sit or kneel with one foot up, elbow resting on the raised knee at shoulder height. Light DB (10 lb).",
+  "hold": "Lower the forearm forward slowly, then rotate back up. Hold at the top.",
+  "watch": "Very light. Smooth, no pain.",
+  "slot": "PLA",
+  "thumb": "thumbs/PL6.jpg",
+  "v": {
+   "band": "Hold the band in both hands, elbows tucked, pull apart",
+   "weights": "DB 10, elbow on the raised knee at shoulder height; lower slowly"
+  }
+ },
+ {
+  "id": "PL7",
+  "name": "Lower-trap Y raise (hold 5 s, lower over 5 s)",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/Bq6dTsfWSms",
+  "setup": "Lie face down on the stool or mat, arms in a Y.",
+  "hold": "Lift the arms 2–3 inches, hold 5 s, lower over 5 s.",
+  "watch": "Thumbs up. Squeeze between the shoulder blades, not the neck.",
+  "slot": "PLA",
+  "thumb": "thumbs/PL7.jpg",
+  "v": {
+   "trx": "TRX Y hold",
+   "weights": "Face down on the stool, light DBs or none"
+  }
+ },
+ {
+  "id": "PL8",
+  "name": "Side-lying rear-delt raise",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/QfBPHbzfHOc",
+  "setup": "Lie on your side along the stool, light DB in the top hand.",
+  "hold": "Raise the arm up and back toward the ceiling. Hold at the top.",
+  "watch": "Start around 5% of body weight. Slow both ways.",
+  "slot": "PLA",
+  "thumb": "thumbs/PL8.jpg",
+  "v": {
+   "weights": "On the stool, DB 10, building over time"
+  }
+ },
+ {
+  "id": "CA1",
+  "name": "Suitcase carry / hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/T5XLh0rXbxQ",
+  "setup": "One KB in one hand at your side.",
+  "hold": "Stand tall or walk without leaning toward the weight. Hold for time.",
+  "watch": "Switch hands each set. Ribs down.",
+  "slot": "CA",
+  "thumb": "thumbs/CA1.jpg",
+  "v": {
+   "weights": "KB 30 → 45"
+  }
+ },
+ {
+  "id": "CA2",
+  "name": "Bulgarian bag carry",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/cCkTI2isjJk",
+  "setup": "Hug the Bulgarian bag to your chest or rest it on one shoulder.",
+  "hold": "Walk or stand tall for time.",
+  "watch": "Breathe behind the brace. Switch shoulders.",
+  "slot": "CA",
+  "thumb": "thumbs/CA2.jpg",
+  "v": {
+   "weights": "Bear-hug or shoulder carry"
+  }
+ },
+ {
+  "id": "CA3",
+  "name": "Farmer hold / carry",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/WO5Iex8b3Pw",
+  "setup": "A KB in each hand at your sides.",
+  "hold": "Stand or walk tall for time.",
+  "watch": "Shoulders back and down. TRX room only: plank with hand reaches instead.",
+  "slot": "CA",
+  "thumb": "thumbs/CA3.jpg",
+  "v": {
+   "trx": "TRX plank with hand reaches (no carry room)",
+   "weights": "KBs 30 + 45"
+  }
+ },
+ {
+  "id": "CA4",
+  "name": "Kettlebell side bend",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=VB97vIjXpnE",
+  "setup": "Stand tall, feet hip-width, one kettlebell in one hand at your side. Other hand loose at your side or on your hip.",
+  "hold": "Slowly bend sideways toward the kettlebell, sliding it down the outside of the leg, pause for a second, then pull back up past straight using the opposite side. Do all the reps, then switch hands.",
+  "watch": "Hips and shoulders face forward the whole time: no twisting or leaning forward. Move slowly, no swinging. Breathe out on the way up.",
+  "slot": "CA",
+  "thumb": "thumbs/CA4.jpg",
+  "reps": "10–12 reps each side, slow",
+  "v": {
+   "weights": "One KB, 30 → 45"
+  }
+ },
+ {
+  "id": "RO5",
+  "name": "Door woodchop, high to low",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=2AvO-FyLiEY",
+  "setup": "Door anchor at the top of the door. Stand side-on, feet wider than hips, both hands on the handle up by the door-side shoulder. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Pull the handle diagonally down across the body toward the outside hip, turning from the hips and ribs. Hold the end position: 2 sets × 60 s, each side.",
+  "watch": "Arms stay long. Let the back heel lift to turn instead of twisting the knee. Keep the turn small at first.",
+  "slot": "RO",
+  "thumb": "thumbs/RO5.jpg",
+  "v": {
+   "door": "Anchor at the top of the door, chop down and across"
+  }
+ },
+ {
+  "id": "RO1",
+  "name": "Woodchop, high-low or low-high",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/tL8-ScataUo",
+  "setup": "TRX: side-on to the anchor. With a band, use the door woodchop.",
+  "hold": "Pull the band diagonally across the body, turning through the hips. Hold the end position.",
+  "watch": "Pivot the back foot. Arms stay long.",
+  "slot": "RO",
+  "thumb": "thumbs/RO1.jpg",
+  "v": {
+   "trx": "TRX rotational row"
+  }
+ },
+ {
+  "id": "RO2",
+  "name": "Med-ball wall throw",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/mVqHYIzKIY0",
+  "setup": "Stand side-on to a wall with the 8 lb med ball.",
+  "hold": "Load at the back hip, then turn and throw it into the wall. Catch and repeat.",
+  "watch": "Power from the hips. Use a solid wall.",
+  "slot": "RO",
+  "thumb": "thumbs/RO2.jpg",
+  "v": {
+   "weights": "8 lb med ball"
+  }
+ },
+ {
+  "id": "RO3",
+  "name": "Bulgarian bag spin",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/N7pg5uONQ8I",
+  "setup": "Hold the bag by the handles in front of you.",
+  "hold": "Swing it around your head and shoulders in a circle, then reverse.",
+  "watch": "Start light and slow. Clear space around you.",
+  "slot": "RO",
+  "thumb": "thumbs/RO3.jpg",
+  "v": {
+   "weights": "Bag; start light and controlled"
+  }
+ },
+ {
+  "id": "RO4",
+  "name": "Russian twist hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/KmKmztLiqAY",
+  "setup": "Sit with knees bent, lean back slightly, med ball at the chest.",
+  "hold": "Turn the ball to one side and hold, then switch.",
+  "watch": "Long spine. Feet down to make it easier.",
+  "slot": "RO",
+  "thumb": "thumbs/RO4.jpg",
+  "v": {
+   "weights": "Med ball"
+  }
+ },
+ {
+  "id": "AR6",
+  "name": "Door Pallof press hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=8ekfaNZx7I0",
+  "setup": "Door anchor at chest height. Stand side-on to the door, both hands on one handle at the chest, feet hip-width, and step out until the band pulls. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Press the hands straight out from the chest and hold. Don’t let the band turn you: 2 sets × 60 s, each side.",
+  "watch": "Hips and shoulders face forward. Soft knees, weight even on both feet. Step further away for more tension.",
+  "slot": "AR",
+  "thumb": "thumbs/AR6.jpg",
+  "v": {
+   "door": "Anchor at chest height, side-on to the door"
+  }
+ },
+ {
+  "id": "AR1",
+  "name": "Pallof press hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/bnpqMNtaBIA",
+  "setup": "TRX: stand side-on to the anchor, handles together at the chest.",
+  "hold": "Press the hands straight out and hold. Don't let the band turn you.",
+  "watch": "Step further away for more tension. Do both sides.",
+  "slot": "AR",
+  "thumb": "thumbs/AR1.jpg",
+  "v": {
+   "trx": "TRX anti-rotation hold"
+  }
+ },
+ {
+  "id": "AR2",
+  "name": "Side plank → Copenhagen plank",
+  "star": true,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/Rwap0_j5i5A",
+  "setup": "Side plank on the forearm. For Copenhagen, top knee (or foot) on the stool.",
+  "hold": "Lift the hips into a straight line and hold.",
+  "watch": "Start from the knees. Copenhagen only when side plank is easy.",
+  "slot": "AR",
+  "thumb": "thumbs/AR2.jpg",
+  "v": {
+   "trx": "Feet in the straps",
+   "weights": "Knees → feet → top knee on the stool"
+  }
+ },
+ {
+  "id": "AR7",
+  "name": "Door band dead bug hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=eufYDHUtScc",
+  "setup": "Door anchor at the bottom of the door. Lie on your back with your head toward the door, knees and hips at 90°, and hold the band in both hands with straight arms over your chest. Scoot away until it pulls. The demo anchors to a gym rack; a low door anchor works the same way. Anchor on the hinge side of the door, door shut and locked (or opening away from you). Tug once before you lean.",
+  "hold": "Keep the arms still against the band's pull and slowly lower one leg out straight, then switch. Hold each reach: 2 sets × 60 s.",
+  "watch": "Low back stays pressed into the floor; make the reach smaller if it lifts. Ribs down, arms straight.",
+  "slot": "AR",
+  "thumb": "thumbs/AR7.jpg",
+  "v": {
+   "door": "Anchor at the bottom of the door, head toward the door"
+  }
+ },
+ {
+  "id": "AR3",
+  "name": "Front plank / body-saw",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/rVxIwirRwXE",
+  "setup": "Forearm plank. TRX: feet in the straps.",
+  "hold": "Hold a straight plank. Body-saw: rock slowly forward and back.",
+  "watch": "Squeeze the glutes, no sagging. Hands on the stairs to make it easier.",
+  "slot": "AR",
+  "thumb": "thumbs/AR3.jpg",
+  "v": {
+   "trx": "TRX body-saw",
+   "weights": "Forearms; hands on the stairs to make it easier"
+  }
+ },
+ {
+  "id": "AR4",
+  "name": "Dead bug / hollow hold / stool crunch stretch",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/NrLrmvOsNxc",
+  "setup": "Lie on your back, knees and hips at 90°, arms up.",
+  "hold": "Press the low back into the floor and lower the opposite arm and leg. Hold.",
+  "watch": "Back stays flat. Smaller range if it lifts.",
+  "slot": "AR",
+  "thumb": "thumbs/AR4.jpg",
+  "v": {
+   "weights": "Long stool; med ball to add load"
+  }
+ },
+ {
+  "id": "AR5",
+  "name": "Hip-flexor strength holds: standing knee raise, lying leg lift, seated L-sit",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/Z5VZueJKYDk",
+  "setup": "Standing: band looped under the standing foot and over the other foot. Seated L-sit: hands on yoga blocks.",
+  "hold": "Lift the knee high (or the legs off the floor) and hold.",
+  "watch": "Pair with the couch stretch (MO9).",
+  "slot": "AR",
+  "thumb": "thumbs/AR5.jpg",
+  "v": {
+   "band": "Band looped under the standing foot and over the lifting foot",
+   "weights": "Yoga blocks under the hands for the L-sit; pair with MO9"
+  }
+ },
+ {
+  "id": "LL1",
+  "name": "Calf holds: straight-knee and bent-knee (knee over the toes, 5 s pause at the bottom stretch)",
+  "star": true,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/VX1YCdbuHNg",
+  "setup": "Balls of the feet on a step or slant board. Hold the rail or straps.",
+  "hold": "Straight-knee: rise up and hold. Bent-knee: knees forward over the toes, pause 5 s in the bottom stretch, rise.",
+  "watch": "Two legs → one leg → add the KB.",
+  "slot": "LL",
+  "thumb": "thumbs/LL1.jpg",
+  "v": {
+   "band": "Band under the foot",
+   "trx": "Hold the straps for balance",
+   "weights": "Step or slant board; two legs → one leg → KB 45"
+  }
+ },
+ {
+  "id": "LL2",
+  "name": "Tib raise",
+  "star": true,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/PotNJd0qZDM",
+  "setup": "Back against the wall, feet out in front.",
+  "hold": "Lift the toes as high as you can and hold.",
+  "watch": "Feet further from the wall = harder.",
+  "slot": "LL",
+  "thumb": "thumbs/LL2.jpg",
+  "v": {
+   "band": "Band around the forefoot",
+   "weights": "Back against the wall; feet further out = harder"
+  }
+ },
+ {
+  "id": "LL3",
+  "name": "Backward walking",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/1sEUi7QNceA",
+  "setup": "Clear hallway, or a partner holding a band around your waist.",
+  "hold": "Walk backward on the balls of the feet, knees slightly bent.",
+  "watch": "Easy start; build minutes.",
+  "slot": "LL",
+  "thumb": "thumbs/LL3.jpg",
+  "v": {
+   "band": "Partner holds a band around the waist",
+   "weights": "Hallway"
+  }
+ },
+ {
+  "id": "LL4",
+  "name": "Backward step-up",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/tcCKD3pT3P0",
+  "setup": "Low step behind you, rail in reach.",
+  "hold": "Step back up onto the step with one leg, knee forward over the toes. Step down slowly.",
+  "watch": "High reps, then one leg.",
+  "slot": "LL",
+  "thumb": "thumbs/LL4.jpg",
+  "v": {
+   "trx": "Hold the straps",
+   "weights": "Low step + rail; two legs → one leg"
+  }
+ },
+ {
+  "id": "LL5",
+  "name": "Half-kneeling ankle rock hold",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/iEivDmvlkMY",
+  "setup": "Kneel on one knee (pad under it), front foot flat about a foot in front of you, hands on the front knee.",
+  "hold": "Rock the front knee forward over the toes, heel staying down, until you feel a stretch in the calf. Hold there.",
+  "watch": "Stop short of any pinch at the front of the ankle. Knee tracks over the middle toes. One set = one hold on each side.",
+  "slot": "LL",
+  "thumb": "thumbs/LL5.jpg",
+  "v": {
+   "weights": "Bodyweight; a KB on the knee later"
+  }
+ },
+ {
+  "id": "MO1",
+  "name": "Big-toe stretch",
+  "star": false,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/Tun9AzB6O3k",
+  "setup": "Kneel with the toes tucked under.",
+  "hold": "Sit back gradually onto the heels and hold.",
+  "watch": "Light pressure to start. Back off if the foot cramps.",
+  "slot": "MO",
+  "thumb": "thumbs/MO1.jpg",
+  "how": "Kneel with the toes tucked under, lean back gradually",
+  "area": "Foot"
+ },
+ {
+  "id": "MO2",
+  "name": "Slant-board calf stretch → calf raise",
+  "star": true,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/RWD3AiguR34",
+  "setup": "Stand on the slant board, knee straight, hands on the wall.",
+  "hold": "Push the hips forward and hold the calf stretch 60 s, then rise up from the stretch.",
+  "watch": "Ease into it. Stop above sharp ankle pain.",
+  "slot": "MO",
+  "thumb": "thumbs/MO2.jpg",
+  "how": "Knee locked, hips forward, 60 s; then raise up from the stretch",
+  "area": "Calf"
+ },
+ {
+  "id": "MO3",
+  "name": "Slant-board toe touch",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/gEhR7iGlmGk",
+  "setup": "Stand on the slant board, toes up, thighs tight.",
+  "hold": "Reach toward the floor and hold.",
+  "watch": "Bend the knees slightly at first.",
+  "slot": "MO",
+  "thumb": "thumbs/MO3.jpg",
+  "how": "Stand on the slant board with the quads tight, reach to the floor",
+  "area": "Hamstrings / back"
+ },
+ {
+  "id": "MO4",
+  "name": "Standing pancake",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/QGbR3La09Mw",
+  "setup": "Wide stance, legs straight.",
+  "hold": "Fold forward toward the floor with a flat back, then come up using your own strength.",
+  "watch": "Hands to the floor, then elbows over months.",
+  "slot": "MO",
+  "thumb": "thumbs/MO4.jpg",
+  "how": "Wide stance, legs straight, fold down, come back up under your own strength",
+  "area": "Inner thighs"
+ },
+ {
+  "id": "MO5",
+  "name": "Butterfly against the wall",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=8Hp4pWFk5so",
+  "setup": "Lie on your back with the feet up the wall, soles together.",
+  "hold": "Let the knees fall open and gently press them toward the wall.",
+  "watch": "Relax and breathe.",
+  "slot": "MO",
+  "thumb": "thumbs/MO5.jpg",
+  "how": "Back on the wall, press the knees toward the mat with the hands",
+  "area": "Inner thighs"
+ },
+ {
+  "id": "MO6",
+  "name": "90/90 external rotation",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/44-wDMWx-FI",
+  "setup": "Sit with both knees bent to 90°, one in front and one to the side.",
+  "hold": "Lean the chest over the front shin and hold.",
+  "watch": "Hands on the floor for support. Both sides.",
+  "slot": "MO",
+  "thumb": "thumbs/MO6.jpg",
+  "how": "Lean over the front shin, relaxed",
+  "area": "Outer hip"
+ },
+ {
+  "id": "MO7",
+  "name": "90/90 internal rotation",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/xiJoGXjNEV0",
+  "setup": "Same 90/90 seat.",
+  "hold": "Turn toward the back leg and lean the opposite shoulder toward that foot. Hold.",
+  "watch": "Gentle. This one is usually tighter.",
+  "slot": "MO",
+  "thumb": "thumbs/MO7.jpg",
+  "how": "Sit back toward the rear leg, gentle",
+  "area": "Inner hip"
+ },
+ {
+  "id": "MO8",
+  "name": "Pigeon with a press",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=pjmR5Kacu1w",
+  "setup": "Front shin across the mat, back leg straight behind.",
+  "hold": "Press the front knee into the floor and lift yourself with the outer hip. Hold.",
+  "watch": "Use both hands to start. Not just hanging in the stretch.",
+  "slot": "MO",
+  "thumb": "thumbs/MO8.jpg",
+  "how": "Press the front knee into the floor and lift yourself with the outer hip",
+  "area": "Outer hip"
+ },
+ {
+  "id": "MO9",
+  "name": "Couch stretch with glute pulses",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/YVdHTHZDLNU",
+  "setup": "Back knee on a pad against the couch, shin up the couch, front foot forward.",
+  "hold": "Squeeze the back glute 6–10 s, relax 6–10 s. Start leaning forward, later move the chest up.",
+  "watch": "Pad under the knee. TRX version: back foot in the strap.",
+  "slot": "MO",
+  "thumb": "thumbs/MO9.jpg",
+  "how": "Pad under the knee; squeeze the glute 6–10 s on, 6–10 s off. TRX version: suspended couch stretch",
+  "area": "Hip flexors / quads"
+ },
+ {
+  "id": "MO10",
+  "name": "Half-kneeling hip-flexor stretch",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/k9kK6su9F1c",
+  "setup": "Half kneel, one knee down on the mat.",
+  "hold": "Tuck the pelvis and squeeze the back glute until the front of the hip stretches. Hold.",
+  "watch": "Small move; no arching the back.",
+  "slot": "MO",
+  "thumb": "thumbs/MO10.jpg",
+  "how": "Tuck the pelvis, squeeze the back glute",
+  "area": "Hip flexors"
+ },
+ {
+  "id": "MO11",
+  "name": "Deep-squat hang",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/Lu0MJksofBw",
+  "setup": "Hold the TRX straps or stair rail.",
+  "hold": "Sit into a deep squat and let the straps hold you. Relax and breathe.",
+  "watch": "Heels down if you can; slant board if not.",
+  "slot": "MO",
+  "thumb": "thumbs/MO11.jpg",
+  "how": "Hold the TRX straps or the stair rail",
+  "area": "Hips / ankles"
+ },
+ {
+  "id": "MO12",
+  "name": "Z-sit",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/QosvXjKE5lk",
+  "setup": "Sit with both knees bent to the same side.",
+  "hold": "Turn the chest over the front knee and hold.",
+  "watch": "Both sides. Hands on the floor for help.",
+  "slot": "MO",
+  "thumb": "thumbs/MO12.jpg",
+  "how": "Sit with both knees bent to one side, rotate the chest over the front knee",
+  "area": "Hips"
+ },
+ {
+  "id": "MO13",
+  "name": "Crawling",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/UU0cLV31wBI",
+  "setup": "Hands and feet on the floor, knees just off the ground.",
+  "hold": "Crawl forward a few steps, then back.",
+  "watch": "Back flat, slow and quiet.",
+  "slot": "MO",
+  "thumb": "thumbs/MO13.jpg",
+  "how": "Forward and backward on hands and feet, knees just off the floor",
+  "area": "Whole body"
+ },
+ {
+  "id": "MO14",
+  "name": "Crab reach",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/kXWIZZ2MNzU",
+  "setup": "Sit with hands behind you, feet flat.",
+  "hold": "Lift the hips and reach one arm up and over. Return, switch.",
+  "watch": "Push through the feet and squeeze the glutes.",
+  "slot": "MO",
+  "thumb": "thumbs/MO14.jpg",
+  "how": "From a crab position, lift the hips and reach one arm overhead",
+  "area": "Shoulders / hips"
+ },
+ {
+  "id": "MO15",
+  "name": "Pullover stretch",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/kUrKumFJx-E",
+  "setup": "Upper back across the long stool, DB held over the chest.",
+  "hold": "Lower the weight back over the head and sink the hips. Hold the lat stretch.",
+  "watch": "Slight elbow bend. Start light.",
+  "slot": "MO",
+  "thumb": "thumbs/MO15.jpg",
+  "how": "Upper back across the long stool, sink the hips",
+  "area": "Lats / upper back"
+ },
+ {
+  "id": "MO16",
+  "name": "Foam rolling",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/ofaQD-ds2qI",
+  "setup": "Foam roller on the mat.",
+  "hold": "Roll calves, quads, glutes and upper back slowly, 30–60 s each.",
+  "watch": "Pause on tight spots. Skip bones and joints.",
+  "slot": "MO",
+  "thumb": "thumbs/MO16.jpg",
+  "how": "Calves, quads, glutes, upper back; slow, 30–60 s each",
+  "area": "Whole body"
+ },
+ {
+  "id": "TE1",
+  "slot": "TE",
+  "name": "Knee tendon pushes: Spanish squat",
+  "star": true,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/ejQxeKkeDqw",
+  "thumb": "thumbs/SQ2.jpg",
+  "setup": "TRX straps behind both knees, pulling firmly. Sit back into a Spanish squat at a depth that feels steady.",
+  "hold": "Push hard into the floor for 3 s, ease off for 3 s. 4 pushes = one round. 4 rounds, 1–2 min between.",
+  "watch": "Effort, not pain. Week 1 about 70%, week 2 80%, then 90%. Stop if the front of the knee turns sharp.",
+  "v": {
+   "weights": "Wall sit instead of the straps",
+   "trx": "TRX straps behind the knees"
+  }
+ },
+ {
+  "id": "TE2",
+  "slot": "TE",
+  "name": "Achilles pushes: bent-knee calf hold",
+  "star": true,
+  "pt": true,
+  "video": "https://www.youtube.com/shorts/VX1YCdbuHNg",
+  "thumb": "thumbs/LL1.jpg",
+  "setup": "Balls of the feet on the slant board edge or a step, knees bent, a hand on the wall.",
+  "hold": "Rise halfway and push up hard for 3 s, ease for 3 s. 4 pushes = one round. 4 rounds, 1–2 min between.",
+  "watch": "Effort, not pain. Skip it on a day the front of the shin or ankle is sharp.",
+  "v": {
+   "weights": "Hold a KB for more"
+  }
+ },
+ {
+  "id": "WS1",
+  "slot": "WS",
+  "name": "Wall sit, 4 × 2 minutes",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/VYtHXmW-prM",
+  "thumb": "thumbs/SQ5.jpg",
+  "setup": "Back flat against the wall, feet flat on the floor about hip-width, walked out in front of you. Heels on the slant board is fine too, as in the video.",
+  "hold": "Slide down to a depth you can hold for 2 minutes and stay there. Rest 2 minutes, then go again: 4 holds in all. Pick the depth so the first hold feels fairly hard and the 4th ends at about 8 or 9 out of 10.",
+  "watch": "Breathe normally the whole time. Don't hold your breath. Knees over the toes. Slide higher on the wall if a knee complains. Swap: if wall sits bother your knees, do a knee-straightening hold instead. Sit on a chair with your shin against something that won't move and push your foot forward as if straightening the knee, at light to moderate effort, same 4 × 2 minutes.",
+  "session": {
+   "holds": 4,
+   "secs": 120,
+   "rest": 120
+  },
+  "days": 3
+ },
+ {
+  "id": "SW1",
+  "slot": "SW",
+  "name": "Two-hand kettlebell swing, 6 × 30 s",
+  "star": true,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=zSww9F2ZEW8",
+  "thumb": "thumbs/SW1.jpg",
+  "setup": "Clear space all around you. Bell on the floor a foot in front of you, feet a little wider than the hips. Hinge at the hips with a flat back and grip the handle in the middle with both hands.",
+  "hold": "Hike the bell back between your legs, then snap your hips forward so the bell floats to about chest height. Let it fall back and hinge again. Swing for 30 seconds, rest 30 seconds: 6 rounds in all.",
+  "watch": "It's a hip snap, not a squat and not an arm lift: the arms just hold on. Keep the back flat, squeeze the glutes at the top and breathe out. Stop the round if your form slips. Your 30 lb bell is the starting weight; 45 lb is a later step.",
+  "session": {
+   "holds": 6,
+   "secs": 30,
+   "rest": 30,
+   "unit": "round",
+   "units": "rounds"
+  },
+  "days": 4,
+  "v": {
+   "weights": "Your 30 lb kettlebell (45 lb later)"
+  }
+ }
+]
