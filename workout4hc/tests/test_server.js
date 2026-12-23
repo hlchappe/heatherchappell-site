@@ -28,45 +28,17 @@ const metaNoindex = r => /<meta name="robots" content="noindex, nofollow">/.test
   const php = spawn('php', ['-d', 'upload_max_filesize=64M', '-d', 'post_max_size=64M', '-S', `localhost:${PORT}`, '-t', ROOT], { env: { ...process.env, WORKOUT_DATA: DATA }, stdio: 'ignore' });
   await sleep(700);
   try {
-    /* ---------- setup: one-time code from the server's data folder ---------- */
-    const p0 = [];
-    let r = await req('/workout4hc/setup/');
-    const codeFile = path.join(DATA, 'setup-code.txt');
-    if (!fs.existsSync(codeFile)) p0.push('first visit did not create setup-code.txt in the data folder');
-    const code = fs.readFileSync(codeFile, 'utf8').trim();
-    if (r.text.includes(code)) p0.push('the setup page shows the code (it must only be on the server)');
-    const form = o => new URLSearchParams(o).toString();
-    const F = { 'Content-Type': 'application/x-www-form-urlencoded' };
-    r = await req('/workout4hc/setup/', { method: 'POST', headers: F, body: form({ code: 'WRONG-CODE', h1: PASS.H, h2: PASS.H, e1: PASS.E, e2: PASS.E }) });
-    if (!/didn’t match/.test(r.text)) p0.push('a wrong code was not refused');
-    r = await req('/workout4hc/setup/', { method: 'POST', headers: F, body: form({ code: code.toLowerCase(), h1: PASS.H, h2: PASS.H, e1: PASS.E, e2: PASS.E }) });
-    if (!/Passcodes set/.test(r.text)) p0.push('the right code did not set the passcodes');
-    if (fs.existsSync(codeFile)) p0.push('the code file was not deleted after use');
-    r = await req('/workout4hc/setup/');
-    if (!/Setup is locked/.test(r.text)) p0.push('setup page did not lock after use');
-    if (fs.readdirSync(ROOT).some(f => /sqlite|setup-code/.test(f))) p0.push('data written inside the repo');
-    check('Setup: one-time code from the server only, works once, then locks', p0, 'wrong code refused; right code sets both passcodes; code deleted; page locked');
-
-    /* ---------- sign-in ---------- */
+    /* ---------- open without a passcode; each address is its own person ---------- */
     const p1 = [];
-    const signIn = async (app, pass) => { const x = await req(`/workout4${app}/`, { method: 'POST', headers: F, body: form({ passcode: pass }) });
-      const c = x.set.find(s => s.startsWith('wk_' + app + '='));
-      if (c && !/HttpOnly/i.test(c)) p1.push(app + ' cookie not HttpOnly'); if (c && !/Secure/i.test(c)) p1.push(app + ' cookie not Secure');
-      if (c && !/SameSite=Lax/i.test(c)) p1.push(app + ' cookie not SameSite=Lax'); if (c && !new RegExp('path=/workout4' + app + '/', 'i').test(c)) p1.push(app + ' cookie not limited to its address');
-      if (c && !/Max-Age=3[0-9]{7}/i.test(c)) p1.push(app + ' cookie does not last about a year');
-      return c ? c.split(';')[0] : ''; };
-    const H = await signIn('hc', PASS.H), E = await signIn('eg', PASS.E);
-    if (!H || !E) p1.push('sign-in failed');
-    if (await signIn('hc', PASS.E)) p1.push('Edwin’s passcode signed in to Heather’s app');
-    r = await req('/workout4hc/', { cookie: H });
-    if (!/<title>Heather and Edwin train<\/title>/.test(r.text) || !/store\.js/.test(r.text)) p1.push('Heather’s app did not load after sign-in');
-    for (let i = 0; i < 10; i++) await req('/workout4eg/', { method: 'POST', headers: F, body: form({ passcode: 'nope' + i }) });
-    r = await req('/workout4eg/', { method: 'POST', headers: F, body: form({ passcode: PASS.E }) });
-    if (!/Too many tries/.test(r.text)) p1.push('no limit after 10 wrong tries');
-    fs.rmSync(path.join(DATA, 'x'), { force: true });
-    check('Sign-in: own passcode only, year-long HttpOnly/Secure/SameSite cookie per address, 10 tries per 15 min', p1, 'Heather and Edwin signed in; Edwin’s passcode refused on Heather’s app; 11th try blocked');
-    // clear the rate limit for the rest of the run
-    sql(path.join(DATA, 'workout.sqlite'), 'DELETE FROM attempts');
+    const H = '', E = '';
+    const form = o => new URLSearchParams(o).toString();
+    let r = await req('/workout4hc/');
+    if (r.status !== 200 || !/<title>Heather and Edwin train<\/title>/.test(r.text) || !/store\.js/.test(r.text)) p1.push('Heather’s app did not open: ' + r.status);
+    r = await req('/workout4eg/');
+    if (r.status !== 200 || !/<title>Edwin trains<\/title>/.test(r.text)) p1.push('Edwin’s app did not open: ' + r.status);
+    if (/passcode/i.test(r.text)) p1.push('a passcode screen is still showing');
+    r = await req('/workout4hc/setup/'); if (r.status === 200 && /passcode/i.test(r.text)) p1.push('the old passcode setup page still exists');
+    check('Both apps open straight away, no passcode', p1, 'Heather’s and Edwin’s apps load; no setup or sign-in page');
 
     /* ---------- pictures ---------- */
     const p2 = [];
@@ -81,11 +53,10 @@ const metaNoindex = r => /<meta name="robots" content="noindex, nofollow">/.test
     if (r.status !== 200 || r.h.get('content-type') !== 'image/jpeg') p2.push('signed-in picture: ' + r.status);
     if (!noindex(r)) p2.push('picture without X-Robots-Tag');
     r = await req('/workout4eg/api/thumb.php?f=SQ1.jpg', { cookie: E }); if (r.status !== 200) p2.push('Edwin’s picture: ' + r.status);
-    r = await req('/workout4hc/api/thumb.php?f=SQ1.jpg'); if (r.status !== 401) p2.push('signed-out picture: ' + r.status + ', want 401');
     r = await req('/workout4hc/api/thumb.php?f=../workout.sqlite', { cookie: H }); if (r.status !== 404) p2.push('path trick: ' + r.status);
     r = await req('/workout4hc/api/thumb.php?f=NOPE9.jpg', { cookie: H }); if (r.status !== 404) p2.push('unknown name: ' + r.status);
     if (fs.readdirSync(path.join(ROOT, 'workout4hc')).some(f => /\.jpg$/.test(f))) p2.push('pictures inside the repo');
-    check('Pictures: stored outside the site, served only when signed in, names checked against ex.json', p2, `${m ? m[1] : 0} uploaded, ${thumbsIn} on the server`);
+    check('Pictures: stored outside the site, served by the app addresses only, names checked against ex.json', p2, `${m ? m[1] : 0} uploaded, ${thumbsIn} on the server`);
 
     /* ---------- 7. import ---------- */
     const p7 = [];
@@ -101,7 +72,6 @@ const metaNoindex = r => /<meta name="robots" content="noindex, nofollow">/.test
     const c2 = counts();
     if (JSON.stringify(c1) !== JSON.stringify(c2)) p7.push('counts changed on re-import');
     r = await req('/workout4eg/import/', { cookie: E }); if (r.status !== 404) { /* Edwin has no import page */ }
-    r = await req('/workout4hc/import/', { cookie: E.replace('wk_eg', 'wk_hc') }); if (!/Sign in to/.test(r.text)) p7.push('Edwin’s session opened the import page');
     check('7. Import: Heather 77 holds + 21 days, Edwin 6 + 8 after de-dupe; re-import changes nothing', p7,
       `after import: ${Object.entries(c1).map(([k, v]) => k + ' ' + v).join(', ')}; second import: all “already here”`);
 
@@ -111,17 +81,15 @@ const metaNoindex = r => /<meta name="robots" content="noindex, nofollow">/.test
     const ej = JSON.parse(r.text);
     if (ej.person !== 'E' || ej.docs.some(d => d.data && d.data.p && d.data.p !== 'E')) p6.push('Edwin’s sync returned someone else’s docs');
     if (!noindex(r)) p6.push('API without X-Robots-Tag');
-    r = await req('/workout4hc/api/sync.php?since=0', { cookie: E.replace('wk_eg', 'wk_hc') });
-    if (r.status !== 401) p6.push('Edwin’s session read Heather’s API: ' + r.status);
     r = await req('/workout4hc/api/sync.php?since=0');
-    if (r.status !== 401) p6.push('signed-out API: ' + r.status);
+    const hj = JSON.parse(r.text);
+    if (hj.person !== 'H' || hj.docs.some(d => d.data && d.data.p && d.data.p !== 'H')) p6.push('Heather’s sync returned someone else’s docs');
     r = await req('/workout4eg/api/sync.php', { method: 'POST', cookie: E, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ since: 0, docs: [{ coll: 'ticks', id: 'probe-e', data: { p: 'H', day: '2026-12-22' }, u: Date.now() }] }) });
     const leak = sql(path.join(DATA, 'workout.sqlite'), "SELECT person FROM docs WHERE id='probe-e'").trim();
     if (leak !== 'E') p6.push('a doc Edwin wrote landed in ' + leak + '’s data');
 
     const browser = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] });
     const open = async () => { const ctx = await browser.createBrowserContext(); const pg = await ctx.newPage(); await pg.setViewport({ width: 390, height: 844 });
-      await pg.setCookie({ name: 'wk_hc', value: H.split('=')[1], domain: 'localhost', path: '/workout4hc/' });
       const errs = []; pg.on('pageerror', e => errs.push(e.message));
       await pg.goto(BASE + '/workout4hc/', { waitUntil: 'networkidle0' }); await sleep(1200); return { pg, errs }; };
     const A = await open(), B = await open();
@@ -162,16 +130,16 @@ const metaNoindex = r => /<meta name="robots" content="noindex, nofollow">/.test
     await B.pg.evaluate(async () => { location.hash = '#heather'; await new Promise(r => setTimeout(r, 400)); scrollTo(0, 0); });
     await B.pg.screenshot({ path: path.join(os.tmpdir(), 'wk-week.png') });
     await browser.close();
-    check('6. Sync: tick in one browser shows in the other; offline tick waits on the phone and syncs on reconnect; accounts kept apart', p6,
+    check('6. Sync: tick in one browser shows in the other; offline tick waits on the phone and syncs on reconnect; each address sees only its own data', p6,
       `two Chrome sessions as Heather; tabs before: ${tabsB0}; after: ${tabsB1}; ${imgs[1]}/${imgs[0]} pictures loaded`);
 
     /* ---------- noindex on every PHP page and API response ---------- */
     const p8 = [];
-    const pages = [['/workout4hc/', ''], ['/workout4eg/', ''], ['/workout4hc/', H], ['/workout4eg/', E], ['/workout4hc/setup/', ''], ['/workout4hc/import/', H], ['/workout4hc/import/', '']];
+    const pages = [['/workout4hc/', ''], ['/workout4eg/', ''], ['/workout4hc/import/', '']];
     for (const [u, c] of pages) { const x = await req(u, { cookie: c }); if (!noindex(x)) p8.push(u + (c ? ' (signed in)' : '') + ': no X-Robots-Tag'); if (!metaNoindex(x)) p8.push(u + (c ? ' (signed in)' : '') + ': no robots meta tag'); }
-    for (const [u, c] of [['/workout4hc/api/sync.php', H], ['/workout4hc/api/sync.php', ''], ['/workout4eg/api/sync.php', E], ['/workout4hc/api/thumb.php?f=SQ1.jpg', H], ['/workout4hc/api/thumb.php?f=SQ1.jpg', '']]) {
+    for (const [u, c] of [['/workout4hc/api/sync.php', ''], ['/workout4eg/api/sync.php', ''], ['/workout4hc/api/thumb.php?f=SQ1.jpg', ''], ['/workout4eg/api/thumb.php?f=SQ1.jpg', ''], ['/workout4hc/api/thumb.php?f=NOPE.jpg', '']]) {
       const x = await req(u, { cookie: c }); if (!noindex(x)) p8.push(u + ': no X-Robots-Tag (' + x.status + ')'); }
-    check('Noindex from PHP: meta tag on every page, X-Robots-Tag on every page and API/picture response', p8, `${pages.length} pages and 5 API/picture responses, signed in and out (static files get the header from .htaccess on the live server)`);
+    check('Noindex from PHP: meta tag on every page, X-Robots-Tag on every page and API/picture response', p8, `${pages.length} pages and 5 API/picture responses, (static files get the header from .htaccess on the live server)`);
 
     /* ---------- backups ---------- */
     const bk = fs.readdirSync(path.join(DATA, 'backups'));

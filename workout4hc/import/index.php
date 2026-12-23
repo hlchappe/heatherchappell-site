@@ -1,11 +1,8 @@
 <?php
-/* Heather only. Bring in a workout history export (same shape as workout-history-2026-12-23-v2.json) and the
+/* Bring in a workout history export (same shape as workout-history-2026-12-23-v2.json) and the
    exercise pictures (thumbs.zip). Merging is by id with last write wins, so importing the same file twice changes nothing. */
 require_once __DIR__ . '/../_lib/common.php';
 wk_noindex();
-if (wk_person('hc') !== 'H') {
-    wk_page('Import', '<h1>Import</h1><p>Sign in to <a href="/workout4hc/">your app</a> first, then come back to this page.</p>');
-}
 $db = wk_db();
 $msg = '';
 

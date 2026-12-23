@@ -616,8 +616,7 @@ function settingsView(){const ws=wkStart(today());if(!fixDraft)fixDraft=fixNow()
    <section><h2>Backup</h2><p class="sub">Download everything you’ve logged as a file, or restore from one. Restoring adds what’s missing and never deletes anything.</p>
     <div class="sbar"><button type="button" class="sbtn" data-act="bkdl">Download backup</button><label class="sbtn">Restore from a file<input type="file" id="bkfile" accept=".json,application/json" hidden></label></div></section>
    <section><h2>This phone</h2><p class="sub">${st.waiting?`${st.waiting} saved on this phone, waiting to sync.`:'Everything is synced.'}</p>
-    ${ME==='H'&&WK_CONF.person==='H'?'<p><a href="/workout4hc/import/">Import history and pictures</a></p>':''}
-    <form method="post" action="api/signout.php"><button type="submit" class="sbtn ghost">Sign out on this phone</button></form></section></div>`}
+    ${ME==='H'&&WK_CONF.person==='H'?'<p><a href="/workout4hc/import/">Import history and pictures</a></p>':''}</section></div>`}
 document.addEventListener('input',ev=>{const el=ev.target;if(!el.dataset||!el.dataset.fix||!fixDraft)return;const n=parseInt(el.value,10);fixDraft[el.dataset.fix]=isNaN(n)?0:Math.max(0,Math.min(12,n));const s=$('#fixsum');if(s)s.innerHTML=fixSum()});
 document.addEventListener('change',ev=>{const el=ev.target;
   if(el.id==='mvsel'){setMv=el.value;setMsg='';render()}

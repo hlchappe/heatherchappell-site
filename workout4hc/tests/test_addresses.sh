@@ -34,12 +34,11 @@ done <<'EOF'
 /workout4eg/|200|y
 /WORKOUT4EG/|200|y
 /WorkOut4eg|200|y
-/workout4hc/setup/|200|y
-/WORKOUT4HC/setup/|200|y
+/WORKOUT4HC/import/|200|y
 /workout4hc/import/|200|y
-/workout4hc/api/sync.php|401|n
-/workout4eg/api/sync.php|401|n
-/workout4hc/api/thumb.php?f=SQ1.jpg|401|n
+/workout4hc/api/sync.php|200|n
+/workout4eg/api/sync.php|200|n
+/workout4hc/api/thumb.php?f=NOPE.jpg|404|n
 /workout4hc/store.js|200|n
 /workout4hc/data/ex.json|200|n
 /workout4hc/manifest.webmanifest|200|n

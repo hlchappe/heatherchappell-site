@@ -4,8 +4,7 @@
      workout.sqlite   every saved document, both people, kept apart by the person column
      thumbs/          the exercise pictures (uploaded on the import page; never in the repo)
      backups/         a copy of workout.sqlite from the first request each day, last 30 kept
-     setup-code.txt   the one-time code for the passcode setup page (only while setup is open)
-   No passcode, key or log is ever written inside the repo. */
+   No key or log is ever written inside the repo. No passcodes (Heather, Dec 22): each address is its own person. */
 
 declare(strict_types=1);
 
@@ -88,18 +87,9 @@ function wk_rate_fail(): void { wk_db()->prepare('INSERT INTO attempts(ip,t) VAL
 
 function wk_cookie_name(string $app): string { return 'wk_' . $app; }
 
-function wk_person(string $app): ?string {
-    $tok = $_COOKIE[wk_cookie_name($app)] ?? '';
-    if (!is_string($tok) || strlen($tok) < 20) return null;
-    $db = wk_db();
-    $h = hash_hmac('sha256', $tok, wk_secret());
-    $st = $db->prepare('SELECT person, seen FROM sessions WHERE token_hash = ?');
-    $st->execute([$h]);
-    $r = $st->fetch();
-    if (!$r || $r['person'] !== WK_APPS[$app]) return null;
-    if ($r['seen'] < time() - 86400) $db->prepare('UPDATE sessions SET seen = ? WHERE token_hash = ?')->execute([time(), $h]);
-    return $r['person'];
-}
+/* No passcodes (Heather, Dec 22): each address is its person. /workout4hc is Heather (H), /workout4eg is Edwin (E),
+   and each only ever reads and writes its own person's data. */
+function wk_person(string $app): ?string { return WK_APPS[$app] ?? null; }
 
 function wk_sign_in(string $app): void {
     $tok = bin2hex(random_bytes(24));

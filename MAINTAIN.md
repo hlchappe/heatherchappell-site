@@ -39,7 +39,6 @@ If nothing is new, do nothing and finish silently. If something fails and you ca
 
 ## Workout apps (private, unlisted): /workout4hc (Heather) and /workout4eg (Edwin)
 - Never link them from any page, menu, sitemap, llms file or robots.txt. Every response there sends `X-Robots-Tag: noindex, nofollow` (folder `.htaccess` plus PHP) and every page has the robots meta tag. The root `.htaccess` sends any capitalization, with or without the slash, to the lowercase address.
-- Code only lives in the repo. Data lives on the server in `~/workout-data/` (outside the site and the checkout): `workout.sqlite`, `thumbs/` (exercise pictures, uploaded on `/workout4hc/import/`), `backups/` (a copy each day, last 30), and `setup-code.txt` only while passcode setup is open. Never commit the history export or the pictures.
+- Code only lives in the repo. Data lives on the server in `~/workout-data/` (outside the site and the checkout): `workout.sqlite`, `thumbs/` (exercise pictures, uploaded on `/workout4hc/import/`), `backups/` (a copy each day, last 30). No passcodes (Heather's choice): each address is its own person. Never commit the history export or the pictures.
 - The apps are built from the original Claude-hosted files: edit `workout4hc/_src/` then run `python3 workout4hc/_src/build.py`. Don't edit `_app.html` by hand.
 - Tests: `TZ=America/Chicago node workout4hc/tests/test_plan.js [history.json]`, `node workout4hc/tests/test_server.js <history.json> <thumbs.zip>` (needs PHP and Chrome), `bash workout4hc/tests/test_addresses.sh` (live site).
-- To change a passcode: put any code in `~/workout-data/setup-code.txt` on the server, then open `/workout4hc/setup/`.
