@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://heatherchappell.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/cover-vol1.jpg</image:loc>
     </image:image>
@@ -18,11 +18,11 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/2026/11/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/2026/12/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/aba-accreditation-loss/</loc>
@@ -58,71 +58,71 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/bahrain/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/belarus/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/china/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/finland/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/iran/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/israel/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/lebanon/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/palestine/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/russia/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/saudi-arabia/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/south-africa/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/sudan/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/ukraine/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/united-arab-emirates/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/united-kingdom/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/united-states/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/country/yemen/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/epstein-files-gaps/</loc>
@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/weekly/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/deep-dives/xi-shanghai-purge/</loc>
@@ -298,11 +298,11 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/edwingalloway/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <video:video>
       <video:thumbnail_loc>https://heatherchappell.com/assets/ep-emu.jpg</video:thumbnail_loc>
       <video:title>How Rupert Murdoch's dad + Emu Wars changed today's media</video:title>
@@ -378,134 +378,150 @@
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.youtube.com/@SideEyeMag">Side Eye Magazine</video:uploader>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://heatherchappell.com/assets/ep-epstein-texts-3.jpg</video:thumbnail_loc>
+      <video:title>ALL of the Epstein Texts, Pt 3 of 11: Davos, Woody Allen and Trump's Taxes</video:title>
+      <video:description>SIDE EYE EP09: ALL of the Epstein Texts, Pt 3 of 11: Davos, Woody Allen and Trump's Taxes. A history show from Heather Chappell and Edwin for people who suspected the story they were told was incomplete.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/McClOv6bkFg</video:player_loc>
+      <video:publication_date>2026-12-23</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@SideEyeMag">Side Eye Magazine</video:uploader>
+    </video:video>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/emu-war/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/ep-emu.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/epstein-texts-1/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/ep-epstein-texts-1.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/epstein-texts-2/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/ep-epstein-texts-2.jpg</image:loc>
     </image:image>
   </url>
   <url>
+    <loc>https://heatherchappell.com/episodes/epstein-texts-3/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://heatherchappell.com/assets/ep-epstein-texts-3.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://heatherchappell.com/episodes/napoleon/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/ep-napoleon.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/theranos-demos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/ep-theranos-demos.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/theranos-emails/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/ep-theranos-emails.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/theranos-patents/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/ep-theranos.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/theranos-texts/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/ep-theranos-texts.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/topic/corporate-scandals/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/topic/empires-war/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/topic/media-propaganda/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/topic/politics-power/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/topic/science-tech/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/fields/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/games/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/games/allegedly/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/games/buzzword/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/games/caught/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/games/sommelier/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/gluedcountry/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/innercave/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/longhall/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/plumage/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/refraction/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/shadowcount/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/cover-vol1.jpg</image:loc>
     </image:image>
@@ -584,10 +600,19 @@
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.youtube.com/@SideEyeMag">Side Eye Magazine</video:uploader>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://heatherchappell.com/assets/ep-epstein-texts-3.jpg</video:thumbnail_loc>
+      <video:title>ALL of the Epstein Texts, Pt 3 of 11: Davos, Woody Allen and Trump's Taxes</video:title>
+      <video:description>SIDE EYE EP09: ALL of the Epstein Texts, Pt 3 of 11: Davos, Woody Allen and Trump's Taxes. A history show from Heather Chappell and Edwin for people who suspected the story they were told was incomplete.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/McClOv6bkFg</video:player_loc>
+      <video:publication_date>2026-12-23</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@SideEyeMag">Side Eye Magazine</video:uploader>
+    </video:video>
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/cover.jpg</image:loc>
     </image:image>
@@ -597,7 +622,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/apocrypha-index/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p008.jpg</image:loc>
     </image:image>
@@ -616,7 +641,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/armada-report-card/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p103.jpg</image:loc>
     </image:image>
@@ -632,7 +657,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/betamax/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p110.jpg</image:loc>
     </image:image>
@@ -645,7 +670,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/cant-even-win-the-sacko/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p004.jpg</image:loc>
     </image:image>
@@ -655,7 +680,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/dodo-was-framed/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p012.jpg</image:loc>
     </image:image>
@@ -677,7 +702,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/dress-the-hire/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p071.jpg</image:loc>
     </image:image>
@@ -687,7 +712,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/emu-box-score/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p079.jpg</image:loc>
     </image:image>
@@ -697,7 +722,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/emu-war/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p072.jpg</image:loc>
     </image:image>
@@ -728,7 +753,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/final-rose/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p014.jpg</image:loc>
     </image:image>
@@ -753,7 +778,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/find-the-outsider/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p108.jpg</image:loc>
     </image:image>
@@ -763,7 +788,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/hannibal-audit/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p025.jpg</image:loc>
     </image:image>
@@ -803,7 +828,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/hatshepsut/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p044.jpg</image:loc>
     </image:image>
@@ -834,7 +859,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/how-to-lose-like-a-victorian/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p010.jpg</image:loc>
     </image:image>
@@ -847,7 +872,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/letters-to-the-ai-dead/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p005.jpg</image:loc>
     </image:image>
@@ -860,7 +885,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/losers-code/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p109.jpg</image:loc>
     </image:image>
@@ -870,7 +895,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/losers-league/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p098.jpg</image:loc>
     </image:image>
@@ -886,7 +911,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/losers-library/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p060.jpg</image:loc>
     </image:image>
@@ -911,7 +936,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/lost-cause-textbooks/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p034.jpg</image:loc>
     </image:image>
@@ -963,7 +988,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/napoleon/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p064.jpg</image:loc>
     </image:image>
@@ -994,7 +1019,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/perot/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p080.jpg</image:loc>
     </image:image>
@@ -1022,7 +1047,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/queen-of-hawaii/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p049.jpg</image:loc>
     </image:image>
@@ -1059,7 +1084,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/quiz/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p106.jpg</image:loc>
     </image:image>
@@ -1078,7 +1103,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/ranked-defeated-generals/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p007.jpg</image:loc>
     </image:image>
@@ -1091,7 +1116,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/secret-government-plant/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p087.jpg</image:loc>
     </image:image>
@@ -1149,7 +1174,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/stephen-matilda/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p059.jpg</image:loc>
     </image:image>
@@ -1162,7 +1187,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/still-banging/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p100.jpg</image:loc>
     </image:image>
@@ -1193,7 +1218,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/trophy-case/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p111.jpg</image:loc>
     </image:image>
@@ -1203,7 +1228,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/two-generals/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p097.jpg</image:loc>
     </image:image>
@@ -1213,7 +1238,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/side-eye/vol-1/two-libraries/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/issue1/p024.jpg</image:loc>
     </image:image>
@@ -1223,30 +1248,30 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/story/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/switchback/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/terms/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/winterroad/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heatherchappell.com/work/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/headshot.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://heatherchappell.com/work/meaning-at-work/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/work/meaning-at-work-p1.jpg</image:loc>
     </image:image>
