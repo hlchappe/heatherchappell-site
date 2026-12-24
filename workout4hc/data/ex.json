@@ -161,17 +161,18 @@
  },
  {
   "id": "HA3",
-  "name": "Seated wide good morning",
+  "name": "Seated good morning hold",
   "star": false,
   "pt": false,
   "video": "https://www.youtube.com/shorts/ML6ErvbKWws",
-  "setup": "Sit wide on the mat or the stool, back tall. Hands on hips or a light DB at the chest.",
-  "hold": "Hinge forward from the hips with a flat back as far as you can. Hold, then sit up under control.",
-  "watch": "Lead with the chest, not the head.",
+  "setup": "Sit tall on the front edge of the couch, a bench or the stool. Feet flat and wider than your shoulders, toes turned out a little. Hold a kettlebell or dumbbell between your legs, or put your hands on your hips with no weight.",
+  "hold": "Push your hips back and lean forward with a flat back until your glutes stretch. Hold there. To finish, press through your heels and squeeze your glutes to sit back up.",
+  "watch": "Lead with the chest and stop before your lower back rounds. If you feel it in your lower back more than your glutes, use less weight and lean less.",
   "slot": "HA",
   "thumb": "thumbs/HA3.jpg",
   "v": {
-   "weights": "Sit wide on the mat or stool, light DBs"
+   "weights": "Kettlebell or dumbbell held between your legs",
+   "body": "No weight, hands on your hips"
   }
  },
  {

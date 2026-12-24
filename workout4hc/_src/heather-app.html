@@ -199,7 +199,7 @@ function parseHash(){let h=(location.hash||'').slice(1),who=null;
    hamstrings). Upper 21, Lower 25, Core 8 = 54. The split squat hold moved from Mobility into the lunge rotation. */
 const FIX={PA:6,CH:2,TR:0,PB:0,SH:1,PLA:4,PLB:3,LT:2,BI:2,LB:1,SQ:3,HA:4,HB:3,LU:2,SD:0,TE:0,WS:3,SW:4,CF:3,LL:3,CA:3,RO:2,AR:3,MO:0};
 const BAND2={U:[['PL9:door>PLA','PL12>PLA','PL2:band>PLA']],
- L:[['SQ3:band>SQ','LU4:band>LU','SQ5:band>SQ'],['HB5:door>HB','HB5:door>HB','HB4:door>HB'],['HB1:band>HA','HB1:band>HA','HB6:door>HA']],
+ L:[['SQ3:band>SQ','LU4:band>LU','SQ5:band>SQ'],['HB5:door>HB','HA3:weights>HB','HB4:door>HB','HA3:weights>HB']/* Dec 24 (her words): "add the exercise seated good mornings for glutes (with kb or dumbbell or no equipment)": every other week from Dec 28 */,['HB1:band>HA','HB1:band>HA','HB6:door>HA']],
  C:[['AR2:weights>AR','AR3:weights>AR','AR6:door>AR'],['AR5:band>MO']]};
 /* Dec 22 (her words): swings 6 x 30 s, 4 times a week (was 12 x 30 s twice). Dec 14 (her "Make both changes"): two swing days a week (SW, from the kettlebell review: 12 rounds of 30 s on, 30 s off); the side bend left the core rotation for the suitcase hold (CA). */
 function plan(ws){
@@ -229,7 +229,7 @@ const WK={PU7:['PU1','Push-up bottom hold, hands on the floor (or on a desk to m
  PL10:['PL7','Bent over, a full bottle in each hand or none'],PL2:['PL7','Bent over, a full bottle in each hand or none'],PL6:['PL6','A full bottle in the hand, elbow on the raised knee'],
  PL5:['PL5','Curl the drink crate by its side handles'],HA4:['HA4','On the floor, bodyweight'],
  SQ7:['SQ7','Hold the drink crate at your chest'],SQ3:['SQ3','Hold the drink crate between your legs'],SQ5:['SQ5','Bodyweight, or the crate on your thighs'],
- HA1:['HA1','A full bottle or the crate in the opposite hand'],HA6:['HA6',CR],HA7:['HA7',CR],HA5:['HA6',CR],HA2:['HA2','Hold the drink crate against your chest'],
+ HA1:['HA1','A full bottle or the crate in the opposite hand'],HA6:['HA6',CR],HA7:['HA7',CR],HA5:['HA6',CR],HA2:['HA2','Hold the drink crate against your chest'],HA3:['HA3','Sit on the front of a chair, feet wide. Bodyweight, or a full bottle held between your legs'],
  HB7:['HB7','Drink crate on the working hip, upper back on a chair'],HB8:['HB8','Bodyweight, upper back on a chair'],HB2:['HB2','Bodyweight, heels on a chair'],
  HB4:['HB8','Bodyweight, upper back on a chair'],HB5:['HB8','Bodyweight, upper back on a chair'],HB6:['HB1','Sit on a chair, dig one heel into the floor and pull it back toward the chair as hard as you can, then switch legs'],HB1:['HB1','Sit on a chair, dig one heel into the floor and pull it back toward the chair as hard as you can, then switch legs'],
  LU1:['LU1','Rear foot on a chair; hold the drink crate for more'],LU7:['LU4','Hold the drink crate, or bodyweight'],LU4:['LU4','Hold the drink crate, or bodyweight'],
@@ -242,7 +242,7 @@ const isWork=()=>ME==='E'&&!!ls.get('work_E',false);
    "I don't like the spanish squat, just remove": SQ2 and TE1 never come back. */
 const GEARS=[['trx','TRX'],['band','Bands'],['db','Dumbbells'],['kb','Kettlebells']];
 const GONE=new Set(['SQ2','TE1']);
-const WREQ={SQ1:'kb',SQ3:'any',SQ5:'kb',SQ6:'any',SQ7:'kb',HA1:'any',HA2:'any',HA3:'db',HA6:'kb',HA7:'kb',HB7:'any',LU1:'db',LU4:'db',
+const WREQ={SQ1:'kb',SQ3:'any',SQ5:'kb',SQ6:'any',SQ7:'kb',HA1:'any',HA2:'any',HA3:'any',HA6:'kb',HA7:'kb',HB7:'any',LU1:'db',LU4:'db',
  PU3:'any',PU5:'any',PU6:'db',PU10:'db',PL1:'any',PL12:'any',PL4:'any',PL5:'any',PL6:'db',PL8:'db',CA1:'any',CA2:'any',CA3:'any',CA4:'kb',RO2:'any',RO3:'any',SW1:'kb'};
 const GALT={PA:['PU7:door','PU1:weights','PU11:band','PU1:trx'],CH:['PU11:band','PU1:weights','PU1:trx'],
  PB:['PU10:band','PU10:weights','PU3:weights','PU3:band','PU3:trx','PU4:weights'],TR:['PU5:band','PU9:door','PU5:weights','PU6:weights','PU6:trx','PU5:trx','PU6:body'],
@@ -302,7 +302,7 @@ const MOBP={MO1:'Calves',MO2:'Calves',MO3:'Hamstrings',MO4:'Hips',MO5:'Hips',MO6
 const HELP={PU7:{Triceps:1,Shoulders:1},PU1:{Triceps:1,Shoulders:1},PU11:{Triceps:1,Shoulders:1},PU3:{Triceps:1},PU4:{Triceps:1},
  PL9:{Biceps:1},PL1:{Biceps:1},PL12:{Biceps:1},PL11:{Biceps:1},PL3:{Biceps:1},
  SQ1:{Glutes:1},SQ3:{Glutes:1},SQ4:{Glutes:1},SQ5:{Glutes:1},SQ6:{Glutes:1},SQ7:{Glutes:1},LU1:{Glutes:1},LU2:{Glutes:1},LU4:{Glutes:1},
- HA1:{Glutes:1},HA6:{Glutes:1},HA7:{Glutes:1},HB2:{Glutes:1},SW1:{Hamstrings:1}};
+ HA1:{Glutes:1},HA3:{Glutes:1},HA6:{Glutes:1},HA7:{Glutes:1},HB2:{Glutes:1},SW1:{Hamstrings:1}};
 const bpOf=(ex,slot)=>(slot==='MO'&&MOBP[ex])||TAG2BP[FAIL[ex]]||MOBP[ex]||null;
 function bpWeek(ws){const plan={},done={},mob={};for(const b of BP){plan[b]=0;done[b]=0;mob[b]=0}
   for(const it of wplan(ws).items){const b=bpOf(it.ex,it.slot);if(!b)continue;plan[b]+=it.n;if(it.slot==='MO')mob[b]+=it.n;for(const [h,c] of Object.entries(HELP[it.ex]||{}))plan[h]+=it.n*c}
