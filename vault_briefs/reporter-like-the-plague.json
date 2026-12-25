@@ -1,0 +1,60 @@
+{
+ "slug": "reporter-like-the-plague",
+ "headline": "Hoover on a reporter who discussed FBI bugging: “treat him like the plague”",
+ "fact": [
+  "A Los Angeles Times reporter went on a talk program and said the FBI had bugged gamblers’ offices in Kansas City, Miami and Las Vegas. FBI staff wrote up his remarks. At the bottom, someone wrote that they held him “at arm’s length.” FBI Director J. Edgar Hoover added a harsher note by hand and signed it with his usual “H.”"
+ ],
+ "quote": "We should treat him like the plague. He is a Kennedy stooge.",
+ "quote_by": "J. Edgar Hoover, handwritten note on an FBI memo, January 1966",
+ "surprising": [
+  "Parts of the talk were mild. By the FBI’s own summary, the reporter left the impression that he approved of wiretaps in national security cases. His main complaint was about bugs in ordinary crime cases. Hoover’s note answers none of his points and calls him a tool of Robert Kennedy."
+ ],
+ "context": [
+  "Robert Kennedy, then a senator, had been Attorney General until 1964. He and Hoover were at odds over who had approved the FBI’s hidden microphones. The newspaper’s national editor was Kennedy’s former press secretary. A memo from that month shows an FBI official blaming the editor for turning the reporter against the FBI. The Attorney General told him he thought that was wrong.",
+  "A year later, the FBI was much warmer about Robert S. Allen, a newspaper columnist. Allen sent over a column on Kennedy the day before it was due to run. An FBI official called it “well done” and wrote, “As usual, Allen is on our side.”"
+ ],
+ "big_picture": [
+  "Side by side, the two notes show FBI officials sorting writers by loyalty. One was a stooge, and one was on “our side.” Each note judges the writer by where he stood on Kennedy, and neither says whether what he told the public was true."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 10",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2010/view",
+   "page": "90 of 102"
+  },
+  {
+   "file": "Robert F. Kennedy Part 10",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2010/view",
+   "page": "87 of 102"
+  },
+  {
+   "file": "Robert F. Kennedy Part 13",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2013/view",
+   "page": "18 of 63"
+  }
+ ],
+ "newness": "We found no earlier report of either note. Hoover’s grudges against reporters are well known, and these files may have been online for years.",
+ "limits": "The page gives no proof that the reporter was working for Kennedy, and it carries no date of its own; the date comes from nearby papers in the file.",
+ "seo_title": "Hoover on a reporter: “treat him like the plague”",
+ "meta_description": "A Los Angeles Times reporter talked about FBI bugging on the air. J. Edgar Hoover’s handwritten reply called him “a Kennedy stooge.”",
+ "doc_date": "January 1966",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "JFK Library: Fast Facts Robert F Kennedy",
+   "url": "https://www.jfklibrary.org/learn/about-jfk/the-kennedy-family/robert-f-kennedy/fast-facts-robert-f-kennedy"
+  },
+  {
+   "claim": "Time: The Administration Battle of the Bugs",
+   "url": "https://time.com/archive/6634839/the-administration-battle-of-the-bugs/"
+  },
+  {
+   "claim": "Wikipedia: Edwin O. Guthman",
+   "url": "https://en.wikipedia.org/wiki/Edwin_O._Guthman"
+  },
+  {
+   "claim": "Wikipedia: Robert S. Allen",
+   "url": "https://en.wikipedia.org/wiki/Robert_S._Allen"
+  }
+ ]
+}

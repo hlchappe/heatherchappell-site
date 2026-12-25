@@ -1,0 +1,68 @@
+{
+ "slug": "marc-rich-closing-memo",
+ "headline": "The FBI said it had evidence Marc Rich meant to give Clinton's library money for a pardon",
+ "fact": [
+  "FBI agents in New York wrote a memo on December 14, 2004, to close their case on the pardon of Marc Rich. It says they had evidence that Rich made clear he meant to give large sums to the Clinton Presidential Library in exchange for a pardon. The evidence itself is blacked out. No line that can be read in the file says Clinton knew of this or agreed to it."
+ ],
+ "quote": "Despite having evidence that Marc Rich conveyed his clear intention on contributing substantial sums of money to the William J. Clinton Presidential Library in exchange for a Presidential pardon, case agents encountered problematic issues",
+ "quote_by": "FBI New York closing memo, December 14, 2004. The sentence ends \"for a prospective prosecution.\"",
+ "surprising": [
+  "News stories in 2016 said the case had closed with no charges. An Associated Press report on Rich's death in 2013 said federal authorities \"found no evidence of wrongdoing.\" The FBI's own memo reads differently on one point: what Rich himself meant to do."
+ ],
+ "context": [
+  "Rich was a billionaire trader. Charged in 1983 with tax evasion, fraud and trading with Iran, he stayed in Switzerland. President Bill Clinton pardoned him on January 20, 2001, his last day in office. Rich's former wife, Denise Rich, had given $450,000 to the Clinton library.",
+  "The FBI opened its case the next month. In the end, agents wrote that they could not find \"that other piece of evidence\" they needed to go before a jury. Federal prosecutors declined, and no one was charged. Clinton wrote in The New York Times in 2001 that there was \"absolutely no quid pro quo,\" meaning no trade. Denise Rich denied that her gifts to Clinton's campaigns helped buy the pardon."
+ ],
+ "big_picture": [
+  "The memo fills in part of how a famous case ended. Agents said they had evidence of what Rich wanted, and they said a key piece was missing. The lines that may explain the prosecutors' choice are blacked out. No court ever tested the FBI's claim."
+ ],
+ "source": [
+  {
+   "file": "William J. Clinton Foundation Part 05 (Final)",
+   "url": "https://vault.fbi.gov/william-j.-clinton-foundation/william-j.-clinton-foundation-part-05-final/view",
+   "page": "33 of 62"
+  },
+  {
+   "file": "William J. Clinton Foundation Part 05 (Final)",
+   "url": "https://vault.fbi.gov/william-j.-clinton-foundation/william-j.-clinton-foundation-part-05-final/view",
+   "page": "34 and 43 of 62"
+  },
+  {
+   "file": "William J. Clinton Foundation Part 05 (Final)",
+   "url": "https://vault.fbi.gov/william-j.-clinton-foundation/william-j.-clinton-foundation-part-05-final/view",
+   "page": "28 of 62"
+  }
+ ],
+ "newness": "We found no earlier report of this statement by the FBI. The suspicion of a trade has been widely reported since 2001. The memo's first page has a review stamp dated July 9, 2025, so this version was released after that.",
+ "limits": "The memo does not show what the evidence was, and no readable line says that Clinton knew of an offer, agreed to one or was paid.",
+ "seo_title": "FBI memo on Marc Rich, the library and a pardon",
+ "meta_description": "A 2004 FBI closing memo says agents had evidence Marc Rich meant to give money to the Clinton library for a pardon. No one was charged.",
+ "doc_date": "December 14, 2004",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "CBS News: Pardoned Financier Marc Rich Dead at 78",
+   "url": "https://www.cbsnews.com/news/pardoned-financier-marc-rich-dead-at-78"
+  },
+  {
+   "claim": "Salon",
+   "url": "https://www.salon.com/2013/06/26/financier_marc_rich_dead_at_78_ap/"
+  },
+  {
+   "claim": "CBS News: Clinton Defends Rich Pardon",
+   "url": "https://www.cbsnews.com/news/clinton-defends-rich-pardon"
+  },
+  {
+   "claim": "GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/CRPT-107hrpt454/html/CRPT-107hrpt454-vol1.htm"
+  },
+  {
+   "claim": "ABC News",
+   "url": "https://abcnews.com/2020/story?id=124098"
+  },
+  {
+   "claim": "NPR: More Surprises FBI Releases Files on Bill Clinton’s Pardon of Marc Rich",
+   "url": "https://www.npr.org/2016/11/01/500297580/more-surprises-fbi-releases-files-on-bill-clintons-pardon-of-marc-rich"
+  }
+ ]
+}

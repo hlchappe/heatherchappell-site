@@ -1,0 +1,51 @@
+{
+ "slug": "foster-note-rumors",
+ "headline": "The FBI traced two rumors about a Vincent Foster note to a TV show and a guess",
+ "fact": [
+  "White House lawyer Vincent Foster died on July 20, 1993. The next morning, a man in Little Rock reportedly spoke of a suicide note, days before one was found. An FBI memo follows his remark back to people who had watched NBC’s “Today” that day. The show was reviewed, and it matched what they told the FBI."
+ ],
+ "quote": "[redacted] were interviewed and advised that information relating to the possible suicide note had been obtained as a result of a discussion viewed on the 7/21/93 edition of NBC’s “Today Show.”",
+ "quote_by": "FBI memo, J. C. Frier to Mr. Potts, August 9, 1993",
+ "surprising": [
+  "Talk of a note that early could sound like inside knowledge. The viewers said they had talked to no one at the White House and had no first-hand knowledge. The second rumor came from a man who had changed the locks on Foster’s office door. He told the FBI he had only assumed that a note was among items taken from the room."
+ ],
+ "context": [
+  "Foster was deputy White House counsel and a friend of the Clintons. He had been Hillary Clinton’s law partner in Little Rock. Several official inquiries ruled his death a suicide. Two of them were led by independent counsels Robert Fiske and Kenneth Starr.",
+  "On July 26, a White House lawyer found a torn note in Foster’s briefcase. Police got it the next day. The Justice Department then had the FBI look into how it was handled. The man who changed the locks said a guard told him that FBI agents had removed some materials. The two guards interviewed did not recall that talk. Neither saw anyone take anything while on duty at the door."
+ ],
+ "big_picture": [
+  "Foster’s death has drawn rumors for decades, and many turn on who knew what, and when. By the memo’s account, one began with a morning news show and another with one man’s assumption. It settles nothing beyond those two. The White House’s delay in handing over the note is a separate matter that has been widely reported."
+ ],
+ "source": [
+  {
+   "file": "Vincent Foster Part 03",
+   "url": "https://vault.fbi.gov/vincent-foster/Vincent%20Foster%20Part%2003/view",
+   "page": "11"
+  },
+  {
+   "file": "Vincent Foster Part 03",
+   "url": "https://vault.fbi.gov/vincent-foster/Vincent%20Foster%20Part%2003/view",
+   "page": "13"
+  }
+ ],
+ "newness": "We found no earlier report of the “Today” show explanation or the lock changer’s account. The file may have been public for years, and we did not check every page of the Senate hearings and the independent counsel’s report.",
+ "limits": "Names are blacked out, and the pages do not say what was said about a note on the broadcast.",
+ "seo_title": "The FBI traced two Vincent Foster note rumors",
+ "meta_description": "A 1993 FBI memo followed two early rumors of a Vincent Foster note. One led to NBC’s “Today” show, the other to a man’s assumption.",
+ "doc_date": "August 9, 1993",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Wikipedia: Suicide of Vince Foster",
+   "url": "https://en.wikipedia.org/wiki/Suicide_of_Vince_Foster"
+  },
+  {
+   "claim": "GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/CRPT-104srpt280/html/CRPT-104srpt280.htm"
+  },
+  {
+   "claim": "Encyclopedia of Arkansas",
+   "url": "https://encyclopediaofarkansas.net/entries/vincent-walker-5117/"
+  }
+ ]
+}

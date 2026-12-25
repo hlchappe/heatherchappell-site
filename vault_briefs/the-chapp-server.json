@@ -1,0 +1,54 @@
+{
+ "slug": "the-chapp-server",
+ "headline": "In 2011, a Clinton aide wrote that a State tech official heard \"the chapp server is down\"",
+ "fact": [
+  "An email in the FBI's Clinton file describes a phone call on August 30, 2011. An aide to Secretary of State Hillary Clinton sent it to another aide. The aide said the head of the tech office serving the secretary's staff had just called about a new BlackBerry for Clinton. He had heard, the aide wrote, that \"the chapp server is down.\""
+ ],
+ "quote": "He said that he heard that the chapp server is down.",
+ "quote_by": "An aide to Hillary Clinton, in an email to a second aide, August 30, 2011. The writer was describing a call from the tech official.",
+ "surprising": [
+  "Most people first heard of Clinton's private email in March 2015. This message is more than three years older, and it mentions a server in passing, as part of a chat about a phone. \"Chapp\" probably means Chappaqua, the New York town where Clinton had a home and kept the server. That is an inference. The email does not spell it out."
+ ],
+ "context": [
+  "Clinton led the State Department from 2009 to early 2013. She used a private account for work. Another State official also wrote on August 30, 2011, that her \"personal email server is down.\" That email made news in 2016.",
+  "What State's tech staff knew about the server came up in later inquiries. The tech official's lawyer wrote that his client told House investigators in 2015 he had \"no memory or knowledge\" of it. The 2011 email is secondhand, one aide's account of a call. It does not say he knew whose server was down, or that it was a private one. In July 2016 the FBI advised against charges in the case."
+ ],
+ "big_picture": [
+  "The email adds a small, dated detail to the question of who at State had heard about a server problem, and when. It leaves the larger question open. A short note between two aides cannot show what the tech official understood from what he had heard."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "313"
+  }
+ ],
+ "newness": "We found no earlier report of this email. The page itself may have been public for years, and other emails from the same day were widely covered.",
+ "limits": "The page does not say what \"chapp\" stands for, how the tech official heard of the outage, or whether he knew whose server it was.",
+ "seo_title": "A 2011 Clinton aide email: \"the chapp server is down\"",
+ "meta_description": "A 2011 email in the FBI's Clinton file says a State tech official had heard \"the chapp server is down.\" What it shows, and what it leaves open.",
+ "doc_date": "August 30, 2011",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Yahoo News",
+   "url": "https://www.yahoo.com/news/senate-sleuths-focus-ex-state-000000777.html"
+  },
+  {
+   "claim": "FactCheck.org: A Guide to Clinton’s Emails",
+   "url": "https://www.factcheck.org/2016/07/a-guide-to-clintons-emails"
+  },
+  {
+   "claim": "Wikipedia: Emailgate",
+   "url": "https://en.wikipedia.org/wiki/Emailgate"
+  },
+  {
+   "claim": "Fox News: E Mails Reveal Clinton Aides Pushed Back Against Using Government Email Account",
+   "url": "https://www.foxnews.com/politics/e-mails-reveal-clinton-aides-pushed-back-against-using-government-email-account"
+  },
+  {
+   "claim": "NPR: Hillary Clinton Formally Resigns As Secretary of State",
+   "url": "https://www.npr.org/sections/thetwo-way/2013/02/01/170868624/hillary-clinton-formally-resigns-as-secretary-of-state"
+  }
+ ]
+}

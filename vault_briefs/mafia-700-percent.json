@@ -1,0 +1,59 @@
+{
+ "slug": "mafia-700-percent",
+ "headline": "RFK’s 700 percent jump in mob convictions counted any gambling case, the FBI said",
+ "fact": [
+  "At a Georgia college in May 1964, Attorney General Robert Kennedy was asked what was being done about the Mafia. He said convictions were up 700 percent. J. Edgar Hoover asked if the figure was correct. An FBI memo dated June 2 said Kennedy’s Justice Department had lumped in labor cases, any gambling conviction and any conviction of a Teamsters union member."
+ ],
+ "quote": "Nowhere in the report are these convictions identified as being members of La Cosa Nostra.",
+ "quote_by": "C. A. Evans, FBI memo, June 2, 1964",
+ "surprising": [
+  "The jump in mob convictions is often cited in accounts of Kennedy’s time in office. The memo traced it to his own report to the president. That report did not say the people convicted were in the Mafia. Still, the memo said the numbers could “figuratively” be read as a rise of nearly 700 percent."
+ ],
+ "context": [
+  "La Cosa Nostra is the name members used for the American Mafia. The public learned it in 1963, when mobster Joseph Valachi told his story to the Senate. Kennedy had made organized crime a top goal. He also went after Jimmy Hoffa, the head of the Teamsters.",
+  "Hoover worked under Kennedy, and the two did not get along. C. A. Evans, who sent the memo, was the FBI’s link to Kennedy’s office. The memo lists racketeering convictions by year: 45 in 1960, 73 in 1961, 138 in 1962 and 288 in 1963. By simple math, that is a rise of 540 percent."
+ ],
+ "big_picture": [
+  "The rise was large, even at the lower figure. The open question was what it measured. Some of those labor and gambling cases may have had mob ties, but the memo does not sort them. A number for racketeering of many kinds had been given as an answer about one group."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 09",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2009/view",
+   "page": "55 of 96"
+  },
+  {
+   "file": "Robert F. Kennedy Part 09",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2009/view",
+   "page": "56 of 96"
+  }
+ ],
+ "newness": "We found no earlier report of this FBI check, though the rise in convictions itself is widely quoted. The file may have been public for years.",
+ "limits": "The page does not show how many of those convicted were in the Mafia, and it does not say Kennedy meant to mislead anyone.",
+ "seo_title": "The FBI checked RFK’s 700 percent mob conviction claim",
+ "meta_description": "In 1964, Hoover asked if RFK’s 700 percent rise in convictions was right. An FBI memo said the count took in any gambling conviction.",
+ "doc_date": "June 2, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Mob Museum: Robert F Kennedys Crusade Mob Part 3",
+   "url": "https://themobmuseum.org/blog/robert-f-kennedys-crusade-mob-part-3/"
+  },
+  {
+   "claim": "Wikipedia: Robert F. Kennedy",
+   "url": "https://en.wikipedia.org/wiki/Robert_F._Kennedy"
+  },
+  {
+   "claim": "History: Robert Kennedy Started the War on Mafia Gangs",
+   "url": "https://www.history.com/news/robert-kennedy-started-the-war-on-mafia-gangs"
+  },
+  {
+   "claim": "Wikipedia: Valachi hearings",
+   "url": "https://en.wikipedia.org/wiki/Valachi_hearings"
+  },
+  {
+   "claim": "JFK Library: Rfkoh Cae 01",
+   "url": "https://jfklibrary.org/asset-viewer/archives/rfkoh-cae-01"
+  }
+ ]
+}

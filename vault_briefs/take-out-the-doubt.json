@@ -1,0 +1,47 @@
+{
+ "slug": "take-out-the-doubt",
+ "headline": "The FBI ordered a report on a King aide’s contact reworded so no doubt would show",
+ "fact": [
+  "A man named George Meyers had been in touch with C. T. Vivian, an aide to Martin Luther King Jr. The FBI had set out to learn if he was the Communist Party official with the same name. In early 1965, headquarters wrote that this had “obviously been resolved.” It told the Atlanta office to reword its report so that no question showed, and held the report until then."
+ ],
+ "quote": "the LHM should be worded in a manner which would not raise any question as to whether George Meyers who contacted Vivian is the same individual who is a Party functionary",
+ "quote_by": "FBI headquarters to its Atlanta office, early 1965. An LHM was a memo made to be shared outside the FBI.",
+ "surprising": [
+  "You might expect an FBI report to say how sure the bureau was of a name, and why. Here, headquarters wanted no hint that anyone had needed to check. As its reason, the page gives the party official’s home address in Baltimore. The FBI may well have had the right man."
+ ],
+ "context": [
+  "Vivian was a minister who ran King’s ties with local civil rights groups. In February 1965, a sheriff in Selma, Alabama, struck him in front of TV cameras as he led people trying to register to vote.",
+  "The party’s George Meyers was a union leader in Maryland. He had gone to prison in the 1950s under the Smith Act, a law used against party leaders.",
+  "The order sits in an FBI file on Communist influence in “racial matters.” By then the FBI had approval to wiretap King’s home and offices. Its director, J. Edgar Hoover, had called him a liar in public."
+ ],
+ "big_picture": [
+  "Reports like this one were made for readers at other agencies. Under this order, those readers would get no sign that the name had once been in question. The new wording may have been just as true. It would still leave out a step that helps a reader judge the claim."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 36",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view",
+   "page": "125 of 409"
+  }
+ ],
+ "newness": "We found no earlier report of this. The file may have been public for years.",
+ "limits": "The page read is the second half of an order, with no date on it. It does not show the first draft, the final wording, what Meyers and Vivian talked about, or whether Vivian knew of any party tie.",
+ "seo_title": "FBI told agents to cut the doubt from an MLK-era report",
+ "meta_description": "In early 1965, FBI headquarters held a report on a contact of King aide C. T. Vivian and told agents to reword it so that no question showed.",
+ "doc_date": "Early 1965, after January 18",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stanford King Institute: Vivian Cordy Tindell",
+   "url": "https://kinginstitute.stanford.edu/vivian-cordy-tindell"
+  },
+  {
+   "claim": "Frostburg State University",
+   "url": "https://libguides.frostburg.edu/archives/MeyersCollection"
+  },
+  {
+   "claim": "Stanford King Institute: Federal Bureau Investigation FBI",
+   "url": "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi"
+  }
+ ]
+}

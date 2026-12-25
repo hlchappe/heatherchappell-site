@@ -1,0 +1,64 @@
+{
+ "slug": "eighty-seven-mentions",
+ "headline": "A Pentagon spy agency searched for Clinton's email domain and found only news stories",
+ "fact": [
+  "In 2015 the FBI asked the Defense Intelligence Agency to look for records tied to Hillary Clinton's private email domain. The agency searched its three email systems. It answered on October 15, 2015. The first search turned up 87 emails that mentioned the domain. All were news items or links to news stories. A second search, tied to two agency accounts, found no records."
+ ],
+ "quote": "Those emails were comprised of media information, or links to media stories, regarding the email account.",
+ "quote_by": "Defense Intelligence Agency letter to the FBI, October 15, 2015",
+ "surprising": [
+  "A search of military intelligence email sounds like a place where hidden messages might surface. Two of the three systems carry secret and top secret traffic. What came back was press coverage of the Clinton email story itself. The page describes no messages traded with Clinton's domain."
+ ],
+ "context": [
+  "Clinton was secretary of state from 2009 to early 2013 and used a private email account for work. In 2015 the FBI began to check whether classified information had been mishandled. It asked several agencies for help.",
+  "Other replies in the file came up empty too. The State Department's intelligence bureau said it had no records that fit the FBI's requests. Homeland Security checked 48 documents and found none of its own classified information. Some other agencies did find theirs. In July 2016 the FBI said the agencies that owned the information had judged 110 emails to hold material that was classified when sent or received. It advised against charges."
+ ],
+ "big_picture": [
+  "The letter shows how wide the FBI cast its net, and how an empty result gets written down. It covers one agency's email systems. It neither clears nor faults anyone in the larger case. It does show that a raw count of \"mentions\" can mean little until someone opens the emails."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 34",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2034/view",
+   "page": "94"
+  },
+  {
+   "file": "Hillary R. Clinton Part 34",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2034/view",
+   "page": "99 and 100"
+  },
+  {
+   "file": "Hillary R. Clinton Part 47",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2047/view",
+   "page": "2 and 5 of 6"
+  }
+ ],
+ "newness": "We found no earlier report of this search or its result. The page itself may have been public for years.",
+ "limits": "The names of the two agency accounts are blacked out, and the result rests on the agency's own search of its email systems.",
+ "seo_title": "Pentagon spy agency's Clinton search found news stories",
+ "meta_description": "The FBI asked the Defense Intelligence Agency to search for Clinton's private email domain. It found 87 emails, all news items or links to stories.",
+ "doc_date": "October 15, 2015",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Intel.gov",
+   "url": "https://www.intel.gov/how-the-ic-works/our-organizations/dia"
+  },
+  {
+   "claim": "Wikipedia: Classified United States website",
+   "url": "https://en.wikipedia.org/wiki/Classified_United_States_website"
+  },
+  {
+   "claim": "FactCheck.org: A Guide to Clinton’s Emails",
+   "url": "https://www.factcheck.org/2016/07/a-guide-to-clintons-emails"
+  },
+  {
+   "claim": "NPR: Hillary Clinton Formally Resigns As Secretary of State",
+   "url": "https://www.npr.org/sections/thetwo-way/2013/02/01/170868624/hillary-clinton-formally-resigns-as-secretary-of-state"
+  },
+  {
+   "claim": "FBI: Statement by FBI Director James B. Comey on the Investigation of Secretary Hillary Clinton’s Use of a Personal E Mail System",
+   "url": "https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b.-comey-on-the-investigation-of-secretary-hillary-clintons-use-of-a-personal-e-mail-system"
+  }
+ ]
+}

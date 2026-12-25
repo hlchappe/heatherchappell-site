@@ -8,6 +8,8 @@ view already rendered into the DOM and the body class set, so it shows with Java
   /deep-dives/                     archive (all briefings)            page_type dives_index
   /deep-dives/topic/<topic-slug>/  one topic's briefings              page_type topic
   /deep-dives/<slug>/              full briefing text                 page_type dive
+  /fbi-vault-surprises/            AI briefs on FBI Vault files       page_type vault_index
+  /fbi-vault-surprises/<slug>/     one brief (vault_briefs/*.json)    page_type vault_brief
   /story/                          the short story, expanded          page_type story
   /episodes/                       every SIDE EYE episode             page_type episodes
   /side-eye/                       magazine + show sections           page_type side_eye
@@ -1250,7 +1252,7 @@ def _hook(modname, fn):
 
 
 def _call(f, page_type, ctx):
-    if not f or page_type == "work_article":  # built from config here; meta.py/jsonld.py don't know this type
+    if not f or page_type in ("work_article", "vault_index", "vault_brief"):  # built here / in seo/vault.py; meta.py and jsonld.py don't know these types
         return None
     try:
         return f(page_type, ctx)
@@ -1315,6 +1317,10 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
     faq_items = faq.get("items") or []
     faq_title = faq.get("title") or "Quick answers"
     base_doc = fill_home_sections(index_html, cfg, copy, dv, online, epp)
+    from seo import vault
+    vlt = vault.load(site_dir)
+    if vlt:
+        base_doc = fill(base_doc, "vaultcards", vault.frag_home(vlt))
     written, images = [], {}
 
     def ctx_for(page_type, path, **kw):
@@ -1391,6 +1397,18 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
         emit(p, "dive", ctx_for("dive", p, slug=slug, dive=md, topic=md.get("topic")),
              {"title": f"{d.get('title') or md.get('title')} · Heather Chappell", "description": _desc(d.get("bottomLine")), "image": head_abs},
              divepage(render_dive(slug, d, DD, p)), f"dive:{slug}", "dive-on", og_type="article")
+
+    # FBI Vault Surprises: index + one page per brief (vault_briefs/*.json, rendered by seo/vault.py)
+    if vlt:
+        card_abs = _abs("assets/share-card.jpg")
+        emit(vault.ROOT, "vault_index", ctx_for("vault_index", vault.ROOT),
+             {"title": vault.smart(vlt["seo_title"]), "description": vault.smart(vlt["meta_description"]), "image": card_abs},
+             divepage(vault.render_index(vlt)), "vault", "dive-on", head_extra=vault.ld_index(vlt))
+        for b in vlt["all"]:
+            p = vault.path(b)
+            emit(p, "vault_brief", ctx_for("vault_brief", p),
+                 {"title": vault.smart(b["seo_title"]), "description": vault.smart(b["meta_description"]), "image": card_abs},
+                 divepage(vault.render_brief(b, vlt)), f"vault:{b['slug']}", "dive-on", og_type="article", head_extra=vault.ld_brief(b, vlt))
 
     # story
     if 'id="story"' in base_doc:

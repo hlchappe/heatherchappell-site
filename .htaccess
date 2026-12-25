@@ -5,7 +5,7 @@ DirectoryIndex index.html
 RedirectMatch 404 /\.git
 RedirectMatch 404 /\.github
 RedirectMatch 404 \.(py|md|sh)$
-RedirectMatch 404 ^/(seo|data|dives|issue1_articles)/
+RedirectMatch 404 ^/(seo|data|dives|issue1_articles|vault_briefs)/
 RedirectMatch 404 ^/(config|copy)\.json$
 RedirectMatch 404 ^/(template|story_section)\.html$
 RedirectMatch 404 ^/story\.txt$

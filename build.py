@@ -26,6 +26,14 @@ if _wc:
     t = t.replace('<!--__WORKCONTENT__-->', '<section class="ideas band" id="ideas" aria-labelledby="ih"><div class="wrap wcont"><div class="wcont-h"><div><span class="kick">Work · articles &amp; handouts</span><h2 id="ih">Ideas for people who lead people</h2></div>'
                   '<p>Research-backed briefings and handouts on marketing, teams and leadership. Free to use and share.</p></div>'
                   f'<div class="wcards">{_cards}</div></div></section>')
+# FBI Vault Surprises: homepage band (section copy from vault_briefs/_section.json; cards filled in seo/prerender.py)
+if (D/'vault_briefs'/'_section.json').exists():
+    from seo.vault import load as _vload, _lede as _vlede, smart as _vsmart
+    _v = _vload(D)
+    _he = lambda s: html.escape(_vsmart(s))
+    t = t.replace('<!--__VAULT__-->', f'<section class="vault band" id="vault" aria-labelledby="vh"><div class="wrap"><div class="rhead"><div><span class="kick">{_he(_v["kicker"])}</span>'
+                  f'<h2 id="vh">{_he(_v["title"])}</h2></div><p class="lede" style="margin:0">{_vlede(_v)}</p></div><div class="wkd-g" id="vaultcards"></div>'
+                  f'<div class="ddcta"><a class="btn pink big" href="/fbi-vault-surprises/">{_he(_v["home_cta"].replace("{n}", str(len(_v["all"]))))} →</a></div></div></section>')
 # PERF: games are NOT inlined. Each stays at games/<id>.js (upload the games/ folder)
 # and loads only when its cabinet is opened. The page gets just the cabinet
 # title/tagline (read from the module itself via node; fallback below) + a cache-busting src.

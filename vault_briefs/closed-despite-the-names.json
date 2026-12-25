@@ -1,0 +1,61 @@
+{
+ "slug": "closed-despite-the-names",
+ "headline": "Told a child exploitation ring no longer ran in Chicago, the FBI there stopped investigating",
+ "fact": [
+  "In early 1977, the head of the FBI’s Chicago office signed a letter about the Delta Project, a group the FBI said exploited boys and advertised by mail. He wrote that John Norman, one of its leaders, had been convicted and sentenced to four years and a day. An investigator had said the group no longer ran in Chicago. The office, he wrote, was doing no more investigation."
+ ],
+ "quote": "Investigator [redacted] advised that the Delta Project is no longer operating in Chicago. [redacted] In view of the above, our office is conducting no further investigation.",
+ "quote_by": "The Special Agent in Charge, FBI Chicago, in a letter from early 1977",
+ "surprising": [
+  "The group was bigger than one city. Another page in the same file says it also had operations in New Orleans and California. The Chicago case had lost its agent, too. In December 1976, a memo asked that the case be reassigned because the agent had been sent to Tampa, with no return date."
+ ],
+ "context": [
+  "Police had seen signs of a wide network years before. In November 1973, officers in Homewood, Illinois, recorded finding a file drawer with about 2,000 names of boys and young men, ages 14 to 21, from across the country. The suspect was Norman, under a false name. An FBI agent came to help the next morning.",
+  "The FBI was not alone in stopping. County prosecutors closed their own large inquiry after Norman’s conviction. Federal law also had a gap. In May 1977, a police sergeant told a Senate hearing in Chicago that no law covered taking boys across state lines for the sex trade. A law signed in February 1978 covered all minors."
+ ],
+ "big_picture": [
+  "The part of the letter that can be read points to Norman’s sentence and to word that the group was gone from Chicago. His sentence did not end his crimes. By June 1978 he was out on parole, and Chicago police arrested him again. Courts in several states convicted him of more crimes in later years."
+ ],
+ "source": [
+  {
+   "file": "FBI Vault file on a 1970s Chicago case",
+   "url": "",
+   "page": "77 of 96"
+  },
+  {
+   "file": "FBI Vault file on a 1970s Chicago case",
+   "url": "",
+   "page": "75 of 96"
+  },
+  {
+   "file": "FBI Vault file on a 1970s Chicago case",
+   "url": "",
+   "page": "10 of 96"
+  },
+  {
+   "file": "FBI Vault file on a 1970s Chicago case",
+   "url": "",
+   "page": "84–85 of 96"
+  }
+ ],
+ "newness": "We found little reporting on this. Norman’s crimes have been written about, and one website says his conviction ended an FBI inquiry. We found no earlier report that quotes this letter’s decision. The file may have been public for years.",
+ "limits": "One paragraph of the letter is blacked out, so its full reasoning is unknown. The pages cited do not show what was done with the 2,000 names, and one shows the Chicago office still helping on a related case in February 1977.",
+ "seo_title": "FBI Chicago ended a child exploitation ring case in 1977",
+ "meta_description": "In early 1977, the FBI’s Chicago office stopped investigating a child exploitation ring after word that the group no longer ran in that city.",
+ "doc_date": "Early 1977",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Wikipedia: John David Norman",
+   "url": "https://en.wikipedia.org/wiki/John_David_Norman"
+  },
+  {
+   "claim": "Office of Justice Programs",
+   "url": "https://www.ojp.gov/pdffiles1/Digitization/46772NCJRS.pdf"
+  },
+  {
+   "claim": "GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg7.pdf"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "title": "FBI Vault Surprises",
+ "seo_title": "FBI Vault Surprises: Little-Known Facts in FBI Files",
+ "meta_description": "Short, plain-language briefs on little-reported facts in the FBI's public files, from JFK and MLK to Jack Ruby. Written by AI, with a link to each FBI file.",
+ "updated": "2026-12-25",
+ "kicker": "New · AI briefs Claude writes for me",
+ "intro": "The FBI posts scanned case files in an online reading room called the Vault. I have {Claude} read them and write a short brief on each fact that has had little or no news coverage: what the page says, why it's surprising, and what it means.",
+ "home_cta": "Read all {n} briefs",
+ "how_title": "How to read these",
+ "how": "FBI files hold tips, rumors and opinions along with facts, so each brief says who claimed what. Being named in a file is no sign of guilt. “We found no earlier report” means that web searches turned up nothing; older newspapers and books may have more. Claude wrote each brief, and a separate AI check compared it with saved pictures of the FBI pages. A few dates rest on the first reader’s notes.",
+ "correct_cta": "Spot a mistake? Tell me.",
+ "featured": [
+  "jfk-jr-fbi-revolver",
+  "nothing-on-paper-lbj",
+  "lawyers-asked-for-protection",
+  "jack-ruby-film-claim",
+  "senator-reporting-to-fbi",
+  "ray-wanted-king-files"
+ ],
+ "subjects": [
+  {
+   "name": "JFK",
+   "briefs": [
+    "jfk-jr-fbi-revolver",
+    "hoover-connally-target",
+    "hoover-condolence-letter",
+    "sixth-floor-window-film"
+   ]
+  },
+  {
+   "name": "Jack Ruby",
+   "briefs": [
+    "jack-ruby-film-claim",
+    "hoover-helps-a-reporter"
+   ]
+  },
+  {
+   "name": "Robert F. Kennedy",
+   "briefs": [
+    "nothing-on-paper-lbj",
+    "senator-reporting-to-fbi",
+    "indianapolis-the-day-before",
+    "reporter-like-the-plague",
+    "cleared-with-the-white-house",
+    "black-publisher-scolded",
+    "mafia-700-percent"
+   ]
+  },
+  {
+   "name": "Martin Luther King Jr.",
+   "briefs": [
+    "lawyers-asked-for-protection",
+    "ray-wanted-king-files",
+    "hoover-off-the-record-king",
+    "white-house-tip-ray",
+    "a-man-called-al",
+    "the-wrong-m-logan",
+    "picketing-hoover",
+    "nothing-to-report",
+    "using-a-lawyers-past",
+    "take-out-the-doubt",
+    "told-to-keep-looking"
+   ]
+  },
+  {
+   "name": "Crossfire Hurricane",
+   "briefs": [
+    "check-their-calendars"
+   ]
+  },
+  {
+   "name": "The Clintons",
+   "briefs": [
+    "marc-rich-closing-memo",
+    "the-chapp-server",
+    "whats-yours-is-theirs",
+    "eighty-seven-mentions",
+    "fbi-asks-its-own-boss",
+    "foster-note-rumors"
+   ]
+  },
+  {
+   "name": "John Wayne Gacy",
+   "briefs": [
+    "gacy-hannibal"
+   ]
+  },
+  {
+   "name": "1970s abuse rings",
+   "note": "These files are about crimes against children. The briefs leave out graphic detail and say nothing that could point to a victim.",
+   "briefs": [
+    "found-then-shelved",
+    "closed-despite-the-names"
+   ]
+  }
+ ]
+}

@@ -28,6 +28,10 @@ Standing rules: Heather Chappell is a writer (never "novelist"), co-host of SIDE
     `id, slug, ep, title, date, summary` (one plain sentence, under 200 characters), `description` (the YouTube description with any CHAPTERS / timestamp block and hashtags removed), `chapters` ([{t, title}] parsed from the timestamp lines in the description, if any), `topics` (5–8 named people/events/things), `topic_groups` (1–2 of: Corporate Scandals, Science & Tech, Empires & War, Politics & Power, Media & Propaganda), `related_articles` (slugs from `issue1_articles/` that cover the same subject, else []), `related_dives` ([] unless a Deep Dive is clearly the same story), `duration` (ISO 8601, e.g. PT13M54S).
   - If a related magazine article exists, the cross-links are built automatically from `related_articles`.
 
+## FBI Vault Surprises (/fbi-vault-surprises/)
+- One JSON file per brief in `vault_briefs/`; section copy, subject order and the six homepage picks are in `vault_briefs/_section.json`. Pages, homepage cards and search data are built by `seo/vault.py`.
+- To add a brief: copy an existing JSON, set a new slug, add the slug to a subject's `briefs` list, change `updated`, run `python3 build.py`. Every brief is labeled as written by AI and must link its FBI Vault file and page. Only add a brief that a second reader has checked against the FBI page. This section is not part of the twice-daily task.
+
 ## 3. Build, check, publish
 Only if something was added:
 1. `pip install --break-system-packages pillow` if `python3 -c "import PIL"` fails (for .webp images).

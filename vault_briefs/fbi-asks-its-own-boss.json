@@ -1,0 +1,51 @@
+{
+ "slug": "fbi-asks-its-own-boss",
+ "headline": "The FBI asked its own parent agency to search for emails with Clinton's private domain",
+ "fact": [
+  "In September 2015, the FBI asked the Justice Department to save and hand over any email records between Hillary Clinton's private domain and 39 named department accounts. Six days later it asked for a wider search of department systems. The department replied on April 20, 2016. It reported no emails to or from Clinton's domain."
+ ],
+ "quote": "JMD performed a search in the JMD-managed Email Gateway Server log for the @clintonemail.com domain covering the period of 2/3/2014 to 2/3/2016 and found no email to or from the @clintonemail.com domain.",
+ "quote_by": "Justice Department memo to the FBI, April 20, 2016. JMD is the department's Justice Management Division.",
+ "surprising": [
+  "The best-known searches in this case dealt with Clinton's own server and State Department email. Here the FBI turned to the department it belongs to, and that department searched itself. It is also the department that decides whether to bring federal charges."
+ ],
+ "context": [
+  "Clinton was secretary of state from 2009 to early 2013. She used a private email account for work, on a server at her home in New York. In 2015 the FBI began to look at whether classified information had been mishandled. In July 2016 it advised against charges.",
+  "The Justice Department's main email log kept only two years of data. That search ran from February 2014 to February 2016, so it began a year after Clinton left office. Two offices with longer records also searched and found nothing. Staff checked the named people's email and paper files too. Nine documents had the domain name, but they were about public records lawsuits."
+ ],
+ "big_picture": [
+  "The memo shows that agents asked questions of the department above them and got a written answer. It also shows how short record-keeping can narrow a search. The two facts belong together: no emails turned up, and the main log could not reach back to Clinton's time in office."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 41",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2041/view",
+   "page": "6 of 80"
+  },
+  {
+   "file": "Hillary R. Clinton Part 41",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2041/view",
+   "page": "7 and 8 of 80"
+  }
+ ],
+ "newness": "We found no earlier report of this request or its result. The pages themselves appear to have been public for years.",
+ "limits": "The pages do not say whose 39 accounts were on the list or why they were picked, and the main log did not cover the FBI's own email.",
+ "seo_title": "FBI asked its parent agency to look for Clinton emails",
+ "meta_description": "In 2015 the FBI asked the Justice Department to check 39 accounts for emails with Clinton's private domain. The search found none.",
+ "doc_date": "April 20, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FactCheck.org: A Guide to Clinton’s Emails",
+   "url": "https://www.factcheck.org/2016/07/a-guide-to-clintons-emails"
+  },
+  {
+   "claim": "NPR: Hillary Clinton Formally Resigns As Secretary of State",
+   "url": "https://www.npr.org/sections/thetwo-way/2013/02/01/170868624/hillary-clinton-formally-resigns-as-secretary-of-state"
+  },
+  {
+   "claim": "FBI: FBI Recommends No Charges Following Clinton E Mail Investigation",
+   "url": "https://www.fbi.gov/news/stories/fbi-recommends-no-charges-following-clinton-e-mail-investigation"
+  }
+ ]
+}

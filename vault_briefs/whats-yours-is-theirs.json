@@ -1,0 +1,60 @@
+{
+ "slug": "whats-yours-is-theirs",
+ "headline": "Clinton’s aides got a blunt spying warning before Moscow: “what’s yours is theirs”",
+ "fact": [
+  "A State Department official sent the warning to three of Secretary of State Hillary Clinton’s senior aides on October 6, 2009. It passed on advice from a State communications team in Moscow about spying on electronics in Russia. The advice made a “strong recommendation” against using BlackBerrys there. It said the same about computers hooked to the internet at the hotel."
+ ],
+ "quote": "Our Mobile Communications Team sent in an email on electronic surveillance and monitoring in Russia, which I’ve excerpted below. The gist of it is: what’s yours is theirs.",
+ "quote_by": "A State Department official, in an email to three senior Clinton aides, October 6, 2009",
+ "surprising": [
+  "Travelers might expect a hotel room to be a safe place for their gear. The email said a security fob left alone, even while its user went “downstairs for breakfast,” would be compromised. Yet the advice was mixed. It also said the embassy’s security officer allowed BlackBerrys, as long as they were cleaned after the trip."
+ ],
+ "context": [
+  "Clinton was secretary of state from 2009 to 2013. She used a private email account for work, and the FBI later looked into how secret information was handled. This email is in the FBI’s file.",
+  "She was in Russia from October 12 to 14. On October 12, before the plane landed in Moscow, one of the three aides wrote that “those of us in the Russia traveling party will be leaving blackberries on the airplane.” News outlets reported that note in 2016.",
+  "That year, the FBI said it had no direct proof that Clinton’s account was hacked, but that it was possible. It advised against charges, and none were brought."
+ ],
+ "big_picture": [
+  "The email shows how plainly the staff was warned about phones in Russia, and the later note shows a plan to act on it. Warnings about the phones went on. In November 2010, another State Department email listed the dangers of using Bluetooth on a BlackBerry. One was that an attacker could “turn the phone into a listening device.”"
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "205 (also 206 and 207)"
+  },
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "210"
+  }
+ ],
+ "newness": "We found no earlier report of the “what’s yours is theirs” email. Security worries about Clinton’s BlackBerry have been widely reported, and this file may have been public for years.",
+ "limits": "The email says Clinton should be briefed on the secure phones in her suite, but the pages do not show whether she saw the warning, whether everyone followed it, or that any device was broken into.",
+ "seo_title": "Clinton aides’ Moscow warning: “what’s yours is theirs”",
+ "meta_description": "In 2009, Hillary Clinton’s senior aides were warned about spying on phones and laptops in Moscow. The email summed it up: “what’s yours is theirs.”",
+ "doc_date": "October 6, 2009",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "State Department, Office of the Historian",
+   "url": "https://history.state.gov/departmenthistory/travels/secretary/russia"
+  },
+  {
+   "claim": "The Hill",
+   "url": "https://digital-release.thehill.com/?p=293779"
+  },
+  {
+   "claim": "FBI: Statement by FBI Director James B. Comey on the Investigation of Secretary Hillary Clinton’s Use of a Personal E Mail System",
+   "url": "https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b.-comey-on-the-investigation-of-secretary-hillary-clintons-use-of-a-personal-e-mail-system"
+  },
+  {
+   "claim": "Wikipedia: Hillary Clinton's tenure as Secretary of State",
+   "url": "https://en.wikipedia.org/wiki/Hillary_Clinton's_tenure_as_Secretary_of_State"
+  },
+  {
+   "claim": "PBS: Justice Department Closes Clinton Email Investigation With No Charges",
+   "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  }
+ ]
+}

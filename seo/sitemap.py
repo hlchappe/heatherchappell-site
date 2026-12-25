@@ -140,6 +140,11 @@ def write_sitemaps(site_dir, paths, cfg, dives, images=None):
             lastmod = dive_dates.get(slug, today)
         elif p == "/deep-dives/":
             lastmod = newest_dive or today
+        elif p.startswith("/fbi-vault-surprises/"):
+            import json
+            name = p.strip("/").split("/")[1] if p != "/fbi-vault-surprises/" else "_section"
+            v = json.loads((site_dir / "vault_briefs" / f"{name}.json").read_text(encoding="utf-8"))
+            lastmod = v.get("updated") or v.get("published") or today
         elif p in ("/episodes/", "/side-eye/"):
             lastmod = max([x for x in (newest_ep, today if p == "/side-eye/" else None) if x] or [today])
         if p == "/side-eye/vol-1/":

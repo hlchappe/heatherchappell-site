@@ -1,0 +1,52 @@
+{
+ "slug": "jack-ruby-film-claim",
+ "headline": "A tip said Jack Ruby was filmed before his trial. The FBI chose not to check it",
+ "fact": [
+  "In late July 1964, a confidential source passed the FBI a story. A Dallas cameraman was saying he had filmed Jack Ruby's talks with his lawyer, Melvin Belli, before the trial. By his account, Belli seemed to hope Ruby would break down on camera and thought the film would one day be priceless. An FBI headquarters memo said the Dallas office would be told not to investigate."
+ ],
+ "quote": "Dallas will be instructed to conduct no investigation concerning this matter",
+ "quote_by": "FBI headquarters memo, A. Rosen to Mr. Belmont, July 30, 1964",
+ "surprising": [
+  "You would expect agents to at least call a man who said he had filmed Oswald's killer. Dallas had already said it would not. It suggested giving the story to the head of the American Bar Association, who was in a public fight with Belli. Headquarters refused. The FBI, the memo says, \"must not become involved.\""
+ ],
+ "context": [
+  "Ruby ran a Dallas nightclub. On November 24, 1963, he shot Lee Harvey Oswald, the man accused of killing President Kennedy. Belli, a famous San Francisco lawyer, argued that Ruby had blacked out. The jury sentenced Ruby to death in March 1964. An appeals court threw out the verdict in 1966, and Ruby died in January 1967.",
+  "The memo said the film story would go to the Warren Commission, the group studying the assassination, and to no one else outside the FBI. The source also gave a warning: he could not say if the story was true, or if the cameraman had ever worked for Belli."
+ ],
+ "big_picture": [
+  "In May 1965, after Belli attacked FBI Director J. Edgar Hoover in Playboy, another FBI memo brought the story back. It said the Bureau had \"learned\" that Belli filmed the talks. It hedged some details with \"allegedly\" but left out the source's warning. A tip the FBI had chosen not to check was now in its notes on a Hoover critic."
+ ],
+ "source": [
+  {
+   "file": "Melvin Belli Part 04",
+   "url": "https://vault.fbi.gov/Melvin%20Belli/Melvin%20Belli%20Part%2004/view",
+   "page": "21 of 40"
+  },
+  {
+   "file": "Melvin Belli Part 04",
+   "url": "https://vault.fbi.gov/Melvin%20Belli/Melvin%20Belli%20Part%2004/view",
+   "page": "24 of 40 (also 20 and 25)"
+  },
+  {
+   "file": "Melvin Belli Part 04",
+   "url": "https://vault.fbi.gov/Melvin%20Belli/Melvin%20Belli%20Part%2004/view",
+   "page": "40 of 40 (also 39)"
+  }
+ ],
+ "newness": "We found no earlier report of this. The FBI file itself may have been public for years.",
+ "limits": "The pages do not show that any film ever existed, or that Belli did what the cameraman claimed. They give no direct reason for skipping an interview.",
+ "seo_title": "Jack Ruby film claim the FBI did not check",
+ "meta_description": "A 1964 FBI memo said Dallas agents would not look into a claim that Jack Ruby's lawyer had him filmed before trial.",
+ "doc_date": "July 30, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "History",
+   "url": "https://www.history.com/articles/jack-ruby"
+  },
+  {
+   "claim": "National Archives",
+   "url": "https://www.archives.gov/research/jfk/warren-commission-report/intro.html"
+  }
+ ]
+}
