@@ -194,8 +194,9 @@ FILE_NOTES = {"100-HQ-442529": "“Communist Influence in Racial Matters”",
 
 
 def _sources(b):
-    files, seen = [], {}
+    files, seen, why = [], {}, {}
     for s in b["source"]:
+        why[s["file"]] = s.get("note")  # a source we name but don't link says why here
         k = (s["file"], s.get("url") or "")
         if k not in seen:
             seen[k] = []
@@ -206,15 +207,15 @@ def _sources(b):
     for k in files:
         name = esc(k[0])
         link = f'<a href="{_html.escape(k[1], quote=True)}" {EXT}>{name}</a>' if k[1].startswith(("https://vault.fbi.gov/", "https://www.justice.gov/epstein/")) else name
-        note = next((f"<i>{v}</i>" for f_, v in FILE_NOTES.items() if k[0].startswith(f_)), "")
-        out += f'<li><b>{link}{note}</b><span>{_pages(seen[k])}</span></li>'
+        note = next((f"<i>{v}</i>" for f_, v in FILE_NOTES.items() if k[0].startswith(f_)), "") or (f"<i>{esc(why[k[0]])}</i>" if why[k[0]] else "")
+        out += f'<li><b>{link}{note}</b>{f"<span>{_pages(seen[k])}</span>" if any(seen[k]) else ""}</li>'
     return f'<ul class="vlt-src">{out}</ul>'
 
 
 def _where(b):
     if not b["_ep"]:
         return "In the FBI Vault, the bureau’s public reading room:"
-    doj = all("Justice Department" in s["file"] for s in b["source"])
+    doj = all("Justice Department" in s["file"] or not s.get("url") for s in b["source"])
     return "In the Justice Department’s public Epstein Library:" if doj else "In the publicly released Epstein files:"
 
 
@@ -261,13 +262,13 @@ def render_article(a, sec):
             h += f'<h2 id="va-{k}">{esc(s["h"])}</h2>'
         h += "".join(f"<p>{linked(p)}</p>" for p in s["paras"])
     toc.append(("va-list", "The surprises in this story"))
-    h += (f'<h2 id="va-list">The surprises in this story</h2><p>Each one opens a short brief with its {"Justice Department" if a["_ep"] else "FBI"} file and page.</p><ul class="vlt-src vlt-list">'
+    h += (f'<h2 id="va-list">The surprises in this story</h2><p>Each one opens a short brief with its {"source" if a["_ep"] else "FBI file and page"}.</p><ul class="vlt-src vlt-list">'
           + "".join(f'<li><a href="{path(b)}">{hl(b["headline"])}</a></li>' for b in a["_briefs"]) + "</ul>"
           f'<div class="dv-ctx vlt-one"><div><b>What these pages don’t show</b>{esc(a["limits"])}</div></div>')
     if a.get("background"):
         h += ('<details class="dv-src vlt-bg"><summary>' + ("Sources" if a["_ep"] else "Background sources") + ' · show list</summary><p>'
-              + ("Every file and page this article links to:" if a["_ep"] else "The FBI pages are listed on each brief. The rest comes from:") + '</p><ol>'
-              + "".join(f'<li>{esc(x["claim"])} <a href="{_html.escape(x["url"], quote=True)}" {EXT}>{_html.escape(re.sub(r"^www[.]", "", x["url"].split("/")[2]))}</a></li>' for x in a["background"])
+              + ("Every file and page this article cites:" if a["_ep"] else "The FBI pages are listed on each brief. The rest comes from:") + '</p><ol>'
+              + "".join(f'<li>{esc(x["claim"])}' + (f' <a href="{_html.escape(x["url"], quote=True)}" {EXT}>{_html.escape(re.sub(r"^www[.]", "", x["url"].split("/")[2]))}</a>' if x.get("url") else "") + "</li>" for x in a["background"])
               + "</ol></details>")
     nav = ""
     if prev:
