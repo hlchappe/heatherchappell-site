@@ -1,0 +1,61 @@
+{
+ "slug": "democratic-ideals",
+ "headline": "A Cuban senator vouched for Lucky Luciano as a man of “democratic ideals”",
+ "fact": [
+  "Less than five months after the United States shipped him to Italy, someone was already asking Cuba to let Lucky Luciano in. An FBI report from Havana lists what Cuba’s immigration files held. There was a visa request dated July 1, 1946, with a $500 deposit. There was also a letter from Senator Manuel Capestany. It said he knew Luciano and vouched for him."
+ ],
+ "quote": "guaranteed him as a person of democratic ideals, who had sufficient financial resources to prevent him from becoming a public charge",
+ "quote_by": "FBI report from Havana, February 12, 1947, describing the senator’s letter in Cuban immigration files",
+ "surprising": [
+  "Luciano arrived in Cuba under his birth name, Salvatore Lucania. But the visa request, filed months earlier, used the famous name, Charles Luciano. And a sitting senator said he knew the man personally. The $500 was there to pay his way home if he ran out of money."
+ ],
+ "context": [
+  "Luciano was the best-known mob boss in New York. He was found guilty in 1936 in a prostitution case. New York’s governor let him out in 1946 on the condition that he be deported.",
+  "He flew into Cuba on October 29, 1946, on an Italian passport. A source told the FBI that Congressman Indalecio Pertierra was “the moving force” behind the plan. The same source said the man who filed the request ran errands for Pertierra, who was said to control gambling at the Jockey Club and the national casino. Mob friends visited Luciano in Havana that winter. Under US pressure, Cuba arrested him in February 1947 and put him on a ship to Europe in March."
+ ],
+ "big_picture": [
+  "The file shows how a deported crime boss could come back to within reach of Florida: with a form, a deposit and a senator’s good word. It also shows that the plan was in motion by midsummer, months before FBI sources spotted him at a Havana race track."
+ ],
+ "source": [
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "214 of 530",
+   "note": "A page number is left out because that page shows a real home address."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "212 of 530",
+   "note": "A page number is left out because that page shows a real home address."
+  }
+ ],
+ "newness": "The senator’s letter has been reported before: CubaPLUS Magazine quotes the “democratic ideals” line. We found little reporting on the July 1 request and its $500 deposit.",
+ "limits": "The FBI report sums up the letter and does not copy it, and it does not show what the senator knew about Luciano’s record.",
+ "seo_title": "The senator who vouched for Lucky Luciano",
+ "meta_description": "Cuban files held a senator’s letter calling Lucky Luciano a man of “democratic ideals,” and a visa request made under five months after he left the US.",
+ "doc_date": "February 12, 1947",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Luciano flew into Camaguey on 29 October 1946; his passport bore visas for Cuba and South American nations",
+   "url": "https://academic.oup.com/north-carolina-scholarship-online/book/17472/chapter-abstract/175003317?redirectedFrom=fulltext"
+  },
+  {
+   "claim": "Under US pressure, Cuba arrested Luciano in February 1947",
+   "url": "https://en.wikipedia.org/wiki/Havana_Conference"
+  },
+  {
+   "claim": "Arrested in Havana in late February 1947; put aboard a freighter bound for Europe on March 20",
+   "url": "https://themobmuseum.org/?p=17651"
+  },
+  {
+   "claim": "Associates visited Luciano in Havana from December 1946 to February 1947; this historian doubts that one large mob convention took place",
+   "url": "https://mafiahistory.us/a045/f_havanaconvention.html"
+  },
+  {
+   "claim": "A letter by Senator Manuel Capestany Abreu in Luciano's file called him a person of democratic ideals with sufficient financial resources",
+   "url": "https://www.cubaplusmagazine.com/en/culture/heritage-traditions/mafia-cuba-part-2.html"
+  }
+ ]
+}

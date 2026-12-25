@@ -1,0 +1,71 @@
+{
+ "slug": "wrong-man-theory",
+ "headline": "One prisoner claimed Valachi killed on Vito Genovese’s orders and hit the wrong man",
+ "fact": [
+  "In October 1962, the US attorney’s office in Atlanta told Washington that mob boss Vito Genovese might be charged with murder. The letter rested on one prisoner’s story. He claimed Genovese had ordered Joseph Valachi to kill an inmate. In his telling, the target ducked, and Valachi’s blows fell on the man beside him."
+ ],
+ "quote": "orders had been issued by Vito Genovese for Joseph Valachi to kill [redacted]",
+ "quote_by": "US attorney’s office in Atlanta, retelling the prisoner’s story, October 10, 1962",
+ "surprising": [
+  "Valachi told it another way. He said he struck to save himself, because he thought Genovese wanted him dead. Both versions agree on one thing: the man who died was the wrong man. They split on whether Valachi was obeying his boss or running from him."
+ ],
+ "context": [
+  "The killing took place on June 22, 1962, in the federal prison in Atlanta. Genovese and Valachi, a soldier in his crime family, were both serving time there. Valachi pleaded guilty to second degree murder that July and got life.",
+  "The prosecutor’s letter urged that Valachi be questioned at once. On October 24, FBI headquarters noted that Valachi had given agents a detailed statement. In it, he said he had meant to hit a different mob figure, one he thought was out to kill him. The letter also warned of “a very dangerous situation” in the prison. It said something should be done, even if it meant “scattering this mob” across the federal system. The sources checked show no charge against Genovese in the killing. He died in 1969, still a federal prisoner."
+ ],
+ "big_picture": [
+  "Valachi’s own version became the famous one, told to the Senate in 1963. This letter shows that prosecutors were weighing another one in private, before the public knew his name."
+ ],
+ "source": [
+  {
+   "file": "Joseph Valachi Part 01",
+   "url": "https://vault.fbi.gov/joseph-valachi/Joseph%20Valachi%20Part%2001/view",
+   "page": "93 of 108"
+  },
+  {
+   "file": "Joseph Valachi Part 01",
+   "url": "https://vault.fbi.gov/joseph-valachi/Joseph%20Valachi%20Part%2001/view",
+   "page": "92 of 108"
+  },
+  {
+   "file": "Joseph Valachi Part 01",
+   "url": "https://vault.fbi.gov/joseph-valachi/Joseph%20Valachi%20Part%2001/view",
+   "page": "94 of 108"
+  },
+  {
+   "file": "Joseph Valachi Part 01",
+   "url": "https://vault.fbi.gov/joseph-valachi/Joseph%20Valachi%20Part%2001/view",
+   "page": "91 of 108"
+  },
+  {
+   "file": "Joseph Valachi Part 01",
+   "url": "https://vault.fbi.gov/joseph-valachi/Joseph%20Valachi%20Part%2001/view",
+   "page": "95 of 108"
+  },
+  {
+   "file": "Joseph Valachi Part 01",
+   "url": "https://vault.fbi.gov/joseph-valachi/Joseph%20Valachi%20Part%2001/view",
+   "page": "105 of 108"
+  }
+ ],
+ "newness": "A mob history newsletter has already told of an informant with this version. We found little other reporting on it, and no earlier report of the prosecutor’s letter.",
+ "limits": "The prisoner had so far refused to testify, his name and the supposed target’s are blacked out, and the pages do not show that the story was ever proved.",
+ "seo_title": "A second theory of Joseph Valachi’s prison killing",
+ "meta_description": "In 1962 a federal prosecutor weighed charging Vito Genovese after a prisoner claimed Valachi had killed on the boss’s orders and hit the wrong man.",
+ "doc_date": "October 10, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Valachi said he mistook his victim for a mob figure he thought Genovese had hired to kill him; testified to the Senate in October 1963",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Valachi"
+  },
+  {
+   "claim": "Pleaded guilty July 17 to second degree murder and got a life sentence",
+   "url": "https://crimelibrary.org/gangsters_outlaws/mob_bosses/valachi/mafia_2.html"
+  },
+  {
+   "claim": "Genovese died on February 14, 1969 at the federal prison medical center in Missouri",
+   "url": "https://en.wikipedia.org/wiki/Vito_Genovese"
+  }
+ ]
+}

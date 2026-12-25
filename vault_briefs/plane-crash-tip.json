@@ -1,0 +1,51 @@
+{
+ "slug": "plane-crash-tip",
+ "headline": "A day after a president’s fatal crash, an unnamed caller brought up gambler Ted Lewin",
+ "fact": [
+  "Someone phoned an Oakland, California, newspaper on March 18, 1957, a day after Philippine President Ramon Magsaysay died in a plane crash. The caller gave no name. He said the plane had crashed after an explosion, and he told the paper to look for Ted Lewin. The FBI’s San Francisco office sent word to headquarters that night."
+ ],
+ "quote": "LOOK FOR A FELLOW NAMED TED LEWIN, A GAMBLER WHO WAS OSTRACIZED FROM THE PHILIPPINE ISLANDS",
+ "quote_by": "Words of an anonymous caller, as passed to the FBI’s San Francisco office, March 18, 1957",
+ "surprising": [
+  "The caller hung up without blaming Lewin. The FBI message is careful on this point. It says that, according to the paper, the caller “never stated that Lewin had anything to do with the plane crash.” The office checked its files on Lewin and planned no further work."
+ ],
+ "context": [
+  "Lewin was an American who ran clubs and gambling in Manila. TIME reported that Magsaysay had labeled him “an undesirable alien” and kept him out of the country. A 1959 FBI cable said he was “considered most notorious American racketeer in Far East.”",
+  "The crash killed 25 of the 26 people on board. Some suspected a bomb. Five government agencies looked into it together, and their finding went to the Philippine Senate that April. They blamed metal fatigue, meaning a worn part had snapped in the right engine. Investigators found no proof of foul play."
+ ],
+ "big_picture": [
+  "Rumors about Magsaysay’s death have lasted for decades. This page shows how little one early lead had behind it: a single call, no name and no evidence. It gives no reason to tie Lewin to the crash."
+ ],
+ "source": [
+  {
+   "file": "Harry S. Stonehill Part 01",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-01/view",
+   "page": "78 of 300",
+   "note": "A page number is left out because that page shows a private person’s details."
+  }
+ ],
+ "newness": "The crash and the bomb rumors have been widely covered. We found no earlier report of this phone call or of the FBI message about it.",
+ "limits": "The page shows only that the call was reported. Nothing in it supports the caller’s talk of an explosion.",
+ "seo_title": "The anonymous call after Magsaysay’s 1957 crash",
+ "meta_description": "A day after Philippine President Ramon Magsaysay died in a 1957 crash, an anonymous caller named a gambler. The FBI planned no further work.",
+ "doc_date": "March 18, 1957",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "A joint investigation by five agencies, presented to a Senate committee, found metal fatigue in the right engine (Press, Christchurch, April 30, 1957)",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/CHP19570430.2.61"
+  },
+  {
+   "claim": "25 of 26 aboard died on March 17, 1957; a drive shaft in the right engine had snapped from metal fatigue; sabotage was suspected at first but no evidence was found",
+   "url": "https://en.wikipedia.org/wiki/1957_Cebu_Douglas_C-47_crash"
+  },
+  {
+   "claim": "Rumors of a bomb on the plane have persisted",
+   "url": "https://www.gmanetwork.com/news/publicaffairs/content/139635/magsaysay-plane-crash/story/"
+  },
+  {
+   "claim": "Magsaysay labeled Lewin “an undesirable alien” and barred him",
+   "url": "https://time.com/archive/6802741/foreign-news-the-plug-ugly-american/"
+  }
+ ]
+}

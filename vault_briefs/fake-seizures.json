@@ -1,0 +1,44 @@
+{
+ "slug": "fake-seizures",
+ "headline": "Some traffickers believed Escobar’s cartel lied about seizures to steal cocaine, FBI said",
+ "fact": [
+  "Smugglers had a complaint about the Medellín cartel, according to a March 1990 FBI memo. They believed it was robbing its own customers. The cartel would say a load of cocaine had been seized by the law, they thought, and then sell that same load in the United States or Europe. Pablo Escobar was one of the cartel’s leaders."
+ ],
+ "quote": "they believe the Medellin traffickers have “robbed” many of their customer groups by falsely claiming that shipments were intercepted and then selling their client’s cocaine in the U.S. and Europe",
+ "quote_by": "Memo by the FBI’s Miami office, March 1990",
+ "surprising": [
+  "Sharing loads was supposed to protect smugglers. The memo says traffickers pooled their cocaine so that no one would suffer a “single, large loss” if police took a shipment. Now some saw the system as a way to cheat them. A number of groups had reportedly begun to back the rival Cali cartel."
+ ],
+ "context": [
+  "The cartel also collected money from other traffickers for bribes and lawyers. The memo says those near Medellín complained that they were being forced to pay what they once gave freely.",
+  "The claim of false seizures came up again in December 1992. Vanity Fair wrote that Escobar sometimes told smaller traders their loads had been “lost” or “intercepted by the D.E.A.” They suspected he had kept the money but did not dare to argue.",
+  "The memo also passed on an unverified report that Escobar’s shipments had fallen to 200 to 500 kilos a month. That was less than a tenth of what had once been routine."
+ ],
+ "big_picture": [
+  "The memo reports what other traffickers believed. It does not show that any load was stolen. It does suggest that in early 1990 Escobar had trouble on two sides, with the state hunting him and people in his own trade losing trust."
+ ],
+ "source": [
+  {
+   "file": "Pablo Escobar Part 08 (Final)",
+   "url": "https://vault.fbi.gov/pablo-escobar/Pablo%20Escobar%20Part%2008%20%28Final%29/view",
+   "page": "44 of 53"
+  },
+  {
+   "file": "Pablo Escobar Part 08 (Final)",
+   "url": "https://vault.fbi.gov/pablo-escobar/Pablo%20Escobar%20Part%2008%20%28Final%29/view",
+   "page": "45 of 53"
+  }
+ ],
+ "newness": "Vanity Fair told a similar story in 1992. We found no earlier report of this FBI memo’s version, which ties the complaint to groups siding with Cali.",
+ "limits": "The page gives what other trafficking groups were said to believe, with no named case and no proof.",
+ "seo_title": "Traffickers said Escobar’s cartel faked seizures",
+ "meta_description": "A March 1990 FBI memo says other traffickers believed the Medellín cartel lied about seized cocaine loads and then sold the drugs itself.",
+ "doc_date": "March 1, 1990",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Escobar told smaller traders that loads were “lost” or “intercepted by the D.E.A.”; they suspected him but did not argue",
+   "url": "https://vanityfair.azurewebsites.net/article/1992/12/on-the-trail-of-medallins-drug-lord"
+  }
+ ]
+}

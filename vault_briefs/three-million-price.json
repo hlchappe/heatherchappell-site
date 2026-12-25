@@ -1,0 +1,52 @@
+{
+ "slug": "three-million-price",
+ "headline": "Cali’s cartel tentatively agreed to pay $3 million for Escobar’s death, the FBI heard",
+ "fact": [
+  "A September 1990 cable from the FBI’s officer in Bogotá put a price on Pablo Escobar’s life. It said the rival Cali cartel had “reportedly tentatively agreed” to pay $3 million to have him killed. The man offering to do it was linked to a private armed group in central Colombia. His name is blacked out."
+ ],
+ "quote": "THE CALI CARTEL HAS REPORTEDLY TENTATIVELY AGREED TO PAY THREE MILLION DOLLARS FOR THE ELIMINATION OF ESCOBAR.",
+ "quote_by": "Cable from the FBI’s officer in Bogotá, September 1990",
+ "surprising": [
+  "The cable rated this hunter’s chances above the state’s. It said he would have “a decided advantage over the Colombian government.” He knew the region well, and he could get information from old contacts in Escobar’s own cartel. The cable does not say what U.S. officials thought of the plan."
+ ],
+ "context": [
+  "Escobar led the Medellín cartel, which had been at war with Cali since 1988. Days before the cable, gunmen in police uniforms attacked a soccer match on a farm near Cali. The cable counted eighteen dead. It said press and local sources blamed Medellín.",
+  "Cali had tried before. In 1989 it paid foreign gunmen to kill Escobar at his ranch, and that plan failed when their helicopter crashed.",
+  "Escobar gave himself up in June 1991, after Colombia stopped sending its citizens abroad for trial. He fled his prison in July 1992. Colombian police tracked him down in Medellín, and he was killed on December 2, 1993."
+ ],
+ "big_picture": [
+  "No page read shows that the $3 million was paid or that this man went after Escobar. The cable shows that the FBI had word of a possible murder contract between two criminal groups. It passed the word along as something “reportedly” agreed, and promised updates."
+ ],
+ "source": [
+  {
+   "file": "Pablo Escobar Part 08 (Final)",
+   "url": "https://vault.fbi.gov/pablo-escobar/Pablo%20Escobar%20Part%2008%20%28Final%29/view",
+   "page": "16 of 53"
+  },
+  {
+   "file": "Pablo Escobar Part 08 (Final)",
+   "url": "https://vault.fbi.gov/pablo-escobar/Pablo%20Escobar%20Part%2008%20%28Final%29/view",
+   "page": "15 of 53"
+  }
+ ],
+ "newness": "Colombia’s Canal 1 reported the $3 million offer from this same file in 2015. Cali’s 1989 plot is well known, in English too. We found no report in English of this cable.",
+ "limits": "The cable relies on unnamed sources in Colombia and calls the deal tentative.",
+ "seo_title": "FBI cable: Cali’s $3 million price on Escobar",
+ "meta_description": "A 1990 FBI cable from Bogotá said the Cali cartel had tentatively agreed to pay $3 million to have its rival Pablo Escobar killed.",
+ "doc_date": "September 28, 1990",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "In 1989 the Cali cartel hired European mercenaries to kill Escobar; the plan failed",
+   "url": "https://www.noticiascaracol.com/los-informantes/asi-fallo-plan-para-matar-a-pablo-escobar-mercenarios-europeos-y-15-millones-de-dolares-en-juego-pr30"
+  },
+  {
+   "claim": "The Mónaco bombing of January 13, 1988, began the war between the cartels",
+   "url": "https://www.elespectador.com/investigacion/la-guerra-de-carteles-article-369885/"
+  },
+  {
+   "claim": "Escobar surrendered June 19, 1991, to a prison he had largely designed himself, after extradition was banned; fled July 22, 1992; was killed December 2, 1993, when police located a long phone call and he ran over the roof",
+   "url": "https://themobmuseum.org/blog/colombian-drug-lord-pablo-escobar-killed-30-years-ago-this-month/"
+  }
+ ]
+}

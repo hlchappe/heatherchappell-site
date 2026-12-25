@@ -1,0 +1,75 @@
+{
+ "slug": "bought-every-copy",
+ "headline": "The FBI heard a Cuban congressman bought up a magazine that called the casino crooked",
+ "fact": [
+  "On February 9, 1947, a Cuban weekly ran a story called “The Biggest Racket.” It said Lucky Luciano’s crew was cheating tourists at Havana’s national casino and Jockey Club. It said Congressman Indalecio Pertierra ran the games, and it put his picture up front. Three days later, the FBI’s Havana office wrote that Pertierra had reportedly had the copies bought up."
+ ],
+ "quote": "It is reported that Dr. PERTIERRA sent men to buy up all copies of this magazine from the local newsstands.",
+ "quote_by": "FBI report from Havana, February 12, 1947",
+ "surprising": [
+  "If the aim was to keep the story quiet, it did not work on the FBI. The Havana office sent Washington a summary. A week later, the Miami office mailed its own translation to a top aide of J. Edgar Hoover. The two versions differ. One says 14 men worked the tables. The other says 40."
+ ],
+ "context": [
+  "Luciano, a New York mob boss, had been deported to Italy in 1946. He flew into Cuba that October.",
+  "The magazine, Tiempo en Cuba, told of American visitors who were due $442 at roulette and got $342. When they complained, bouncers told them to leave. In the Miami translation, the players were the mayor of Miami, his city manager and two others. In the Havana summary, the players only told those men about it. These are the magazine’s claims. The FBI report adds that Cuba’s tourist police had heard complaints of fixed tables, and that witnesses said they saw dice being palmed. Later that month, Cuba arrested Luciano. It put him on a ship to Europe in March."
+ ],
+ "big_picture": [
+  "Luciano’s months in Havana are usually told through mob meetings. These pages show the local side: a Cuban magazine naming names in print, and a report that the man it named had it cleared from the stands."
+ ],
+ "source": [
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "215 of 530",
+   "note": "A page number is left out because that page shows a real home address."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "214 of 530",
+   "note": "A page number is left out because that page shows a real home address."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "223 of 530",
+   "note": "A page number is left out because that page shows a real home address."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "222 of 530",
+   "note": "A page number is left out because that page shows a real home address."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "221 of 530",
+   "note": "A page number is left out because that page shows a real home address."
+  }
+ ],
+ "newness": "Luciano’s stay in Cuba is well covered, and CubaPLUS Magazine has retold the magazine’s roulette story. We found no earlier report of the claim that copies were bought up. The full text of some books on the period could not be checked.",
+ "limits": "The report does not say who told the FBI about the copies. It passes on complaints and witness claims about the tables, but nothing on these pages shows a finding that the games were fixed.",
+ "seo_title": "FBI: Congressman bought up a casino exposé",
+ "meta_description": "In 1947 a Cuban magazine called Havana’s casino crooked. An FBI report says a congressman reportedly sent men to buy every copy off the stands.",
+ "doc_date": "February 12, 1947",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Tiempo en Cuba was a weekly published by Rolando Masferrer",
+   "url": "https://en.wikipedia.org/wiki/Rolando_Masferrer"
+  },
+  {
+   "claim": "Cuba arrested Luciano in late February 1947 and put him on a freighter bound for Europe on March 20",
+   "url": "https://themobmuseum.org/?p=17651"
+  },
+  {
+   "claim": "Perrine Palmer Jr. was mayor of Miami from 1945 to 1947",
+   "url": "https://en.wikipedia.org/wiki/Perrine_Palmer_Jr."
+  },
+  {
+   "claim": "Luciano flew into Cuba on 29 October 1946",
+   "url": "https://academic.oup.com/north-carolina-scholarship-online/book/17472/chapter-abstract/175003317?redirectedFrom=fulltext"
+  }
+ ]
+}

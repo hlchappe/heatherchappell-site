@@ -1,0 +1,55 @@
+{
+ "slug": "friends-phones",
+ "headline": "To find Escobar, an FBI officer suggested tracing a trusted associate’s calls in Miami",
+ "fact": [
+  "In early 1993 Pablo Escobar was on the run, and the FBI’s officer in Bogotá had an idea. People close to the drug boss might go to the United States for safety. The officer thought Escobar would trust their safety only to someone still close to him. If agents in Miami could learn who that was, the phone at that home or business might lead to him."
+ ],
+ "quote": "IN AN EFFORT TO OBTAIN COLOMBIAN TELEPHONE NUMBERS WHICH MAY DISCLOSE THE CURRENT WHEREABOUTS OF PABLO ESCOBAR",
+ "quote_by": "Cable from the FBI’s officer in Bogotá to Miami, February 1993",
+ "surprising": [
+  "The plan did not call for listening in. The cable named two tools, a pen register and a phone trap. The first notes each number a phone dials. The second notes each number that calls it. Neither one records what people say. A single number in Colombia could have been enough."
+ ],
+ "context": [
+  "Escobar had led the Medellín cartel, a group of cocaine traffickers. He gave himself up in 1991 and fled his prison in July 1992. By early 1993 a group of vigilantes called Los Pepes was attacking his property.",
+  "The cable says the group took credit for burning a country house and a warehouse that held Escobar’s old cars and paintings. All of the cars were lost. The Christian Science Monitor later valued the collection at $5 million."
+ ],
+ "big_picture": [
+  "The cable only asked Miami to consider the idea, and no page read shows what Miami did. Phone calls did give Escobar away in the end. On December 2, 1993, police in Medellín traced a long call to the house where he was hiding, and he was killed. Nothing seen here ties that search to this plan."
+ ],
+ "source": [
+  {
+   "file": "Pablo Escobar Part 08 (Final)",
+   "url": "https://vault.fbi.gov/pablo-escobar/Pablo%20Escobar%20Part%2008%20%28Final%29/view",
+   "page": "50 of 53"
+  },
+  {
+   "file": "Pablo Escobar Part 08 (Final)",
+   "url": "https://vault.fbi.gov/pablo-escobar/Pablo%20Escobar%20Part%2008%20%28Final%29/view",
+   "page": "51 of 53"
+  }
+ ],
+ "newness": "The use of phone tracing to find Escobar in Medellín is well known, and the fire was reported in 1993. We found no earlier report of this plan to trace calls in Miami.",
+ "limits": "The pages do not show whether Miami found such a person or traced any calls.",
+ "seo_title": "An FBI idea to find Escobar through Miami phones",
+ "meta_description": "A February 1993 cable shows an FBI officer in Bogotá suggesting that a trusted associate’s phone records in Miami could lead to Pablo Escobar.",
+ "doc_date": "February 1993",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Los Pepes, “People Persecuted by Pablo Escobar,” destroyed a “prized $5 million collection of antique luxury cars”",
+   "url": "https://www.csmonitor.com/1993/0305/05071.html"
+  },
+  {
+   "claim": "Escobar surrendered June 19, 1991, to a prison he had largely designed himself, after extradition was banned; fled July 22, 1992; was killed December 2, 1993, when police located a long phone call and he ran over the roof",
+   "url": "https://themobmuseum.org/blog/colombian-drug-lord-pablo-escobar-killed-30-years-ago-this-month/"
+  },
+  {
+   "claim": "Los Pepes attacked people and property linked to Escobar",
+   "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB243/"
+  },
+  {
+   "claim": "A pen register logs outgoing dialing and a trap and trace device logs incoming numbers; neither may include the contents of a call",
+   "url": "https://www.law.cornell.edu/uscode/text/18/3127"
+  }
+ ]
+}

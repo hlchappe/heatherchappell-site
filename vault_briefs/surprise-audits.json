@@ -1,0 +1,47 @@
+{
+ "slug": "surprise-audits",
+ "headline": "Escobar’s group sent lawyers and accountants on surprise checks in the U.S., the FBI said",
+ "fact": [
+  "Pablo Escobar’s cocaine group ran its American side much like a company, the FBI said in a March 1990 memo. It sent “managers” to U.S. cities for a year or two. They were given $200,000 to $300,000 to set up stash houses, buy vehicles and hire guards. Then, at odd times, came the auditors."
+ ],
+ "quote": "trusted representatives (sometimes attorneys or professional accountants) who unexpectedly appear in the U.S. to check on each manager’s performance and inventory",
+ "quote_by": "Memo by the FBI’s Miami office, March 1990",
+ "surprising": [
+  "The rules sound like those of a careful firm. Stash houses belonged in “quiet suburban neighborhoods,” best of all with an attached garage. A manager who got in trouble in one city could expect a short trip home to Medellín to “cool off.” After that came a new post in another U.S. city."
+ ],
+ "context": [
+  "Escobar led the Medellín cartel, a group of cocaine traffickers in Colombia. Others also compared it to big business. A former member of a U.S. anti-drug task force told the TV program Frontline that he had made the trade “an equal of some of our leading legitimate corporations.” A 1991 California police guide said he once became “extremely agitated” over a count that was off by one kilo.",
+  "By the time of the memo, business was bad. The FBI said Colombia’s crackdown had cut cocaine output, slowed the group’s growth and left its members restless."
+ ],
+ "big_picture": [
+  "The memo states these details as fact and does not say who supplied them. If they are right, the group had a common business problem. Its bosses were far from the goods, so they sent people they trusted to check the stock and the staff."
+ ],
+ "source": [
+  {
+   "file": "Pablo Escobar Part 08 (Final)",
+   "url": "https://vault.fbi.gov/pablo-escobar/Pablo%20Escobar%20Part%2008%20%28Final%29/view",
+   "page": "47 of 53"
+  },
+  {
+   "file": "Pablo Escobar Part 08 (Final)",
+   "url": "https://vault.fbi.gov/pablo-escobar/Pablo%20Escobar%20Part%2008%20%28Final%29/view",
+   "page": "48 of 53"
+  }
+ ],
+ "newness": "Colombia’s Canal 1 reported on the U.S. “managers” and stash houses from this file in 2015. We found no earlier report of the surprise audits or the “cool off” trips.",
+ "limits": "The memo gives no example of an audit and does not say how the FBI learned of them.",
+ "seo_title": "Escobar’s surprise auditors, according to the FBI",
+ "meta_description": "A March 1990 FBI memo says Pablo Escobar’s group sent lawyers and accountants on surprise visits to check on its managers in U.S. cities.",
+ "doc_date": "March 1, 1990",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Richard Gregorie, of the anti-drug task force, on Escobar's trade as “an equal of some of our leading legitimate corporations”",
+   "url": "https://www.pbs.org/wgbh/pages/frontline/shows/drugs/archive/godfathercocaine.html"
+  },
+  {
+   "claim": "Escobar “became extremely agitated about an inventory discrepancy of a single kilo” (Glendale, California, police guide, 1991, p. 11)",
+   "url": "https://www.ojp.gov/pdffiles1/Digitization/129253NCJRS.pdf"
+  }
+ ]
+}

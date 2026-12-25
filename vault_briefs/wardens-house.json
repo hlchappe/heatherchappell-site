@@ -1,0 +1,53 @@
+{
+ "slug": "wardens-house",
+ "headline": "A prison official told the FBI that Luciano met evening visitors at the warden’s home",
+ "fact": [
+  "A New York prison official told the FBI that while Lucky Luciano was locked up in northern New York, he was sometimes taken to the warden’s own house to meet people. Now and then in the evening, the official said, “several visitors would arrive” at the house, and Luciano would be brought over. An FBI memo dated January 1953 repeats this account, given some years earlier."
+ ],
+ "quote": "assisting Luciano in having unofficial visits with individuals who probably would not have been admitted as visitors under the ordinary rules",
+ "quote_by": "FBI memo, January 5, 1953, on what prison workers thought the warden was doing",
+ "surprising": [
+  "Luciano was serving 30 to 50 years at Dannemora, a prison near the Canadian border and far from his New York City friends. According to the memo, the prison’s staff thought the warden was helping him get around the visiting rules there."
+ ],
+ "context": [
+  "Luciano, a New York mob boss, was sent there in 1936. In May 1942 he was moved to Great Meadow, a prison closer to the city, so Navy officers could seek his help in the war.",
+  "The same official passed on a rumor about Great Meadow, too. Special steps, he said, kept some visits out of the prison’s files. That part has strong support. A 1954 state report says New York’s prison chief asked the warden there not to put the visits in the usual records, and to send a separate memo on each one. Nothing like that has turned up to back the story about the house at Dannemora."
+ ],
+ "big_picture": [
+  "Historians use prison visitor lists to work out whom Luciano saw and when. If this account is right, the lists for Dannemora may leave some meetings out."
+ ],
+ "source": [
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "",
+   "note": "Page numbers are left out because those pages name a person who spoke to the FBI in confidence."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "",
+   "note": "Page numbers are left out because those pages name a person who spoke to the FBI in confidence."
+  }
+ ],
+ "newness": "The unrecorded visits at Great Meadow have been written about, based on the 1954 state report. We found no earlier report of the claim about the warden’s house.",
+ "limits": "This is one man’s word. The memo names no visitor, gives no dates and has no reply from the warden, and it does not say whether the official saw the meetings himself.",
+ "seo_title": "Claim: Luciano met visitors at the warden’s home",
+ "meta_description": "A prison official told the FBI that Lucky Luciano was sometimes taken to the warden’s home in the evening to meet visitors. No proof was given.",
+ "doc_date": "January 5, 1953",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "At Clinton prison in Dannemora from July 2, 1936 to May 12, 1942, then Great Meadow; the state corrections commissioner asked the Great Meadow warden not to record the visits in the usual records but to send a separate memo (citing the Herlands report, 1954)",
+   "url": "https://mafiahistory.us/a004/f_prisonlucky.html"
+  },
+  {
+   "claim": "Luciano's sentence was 30 to 50 years",
+   "url": "https://themobmuseum.org/blog/the-mystery-of-lucky-lucianos-invaluable-service-to-the-country/"
+  },
+  {
+   "claim": "Moved to Great Meadow, closer to New York City, to ease talks with the Navy; Dannemora was far from the city",
+   "url": "https://en.wikipedia.org/wiki/Lucky_Luciano"
+  }
+ ]
+}

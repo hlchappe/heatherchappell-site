@@ -1,0 +1,47 @@
+{
+ "slug": "press-fixer",
+ "headline": "A gambling figure pushed for good press for a visiting president, the FBI was told",
+ "fact": [
+  "The president of the Philippines had an unlikely helper on his 1958 trip to the United States, the FBI was told. Ted Lewin, an American gambling figure, wanted to know if Carlos Garcia had been “well received and taken care of” in Honolulu. He also wanted Garcia to get “proper newspaper coverage” there on his way home."
+ ],
+ "quote": "GARCIA IS GIVEN PROPER NEWSPAPER COVERAGE IN HONOLULU WHEN HE STOPS OVER ON HIS RETURN TO THE PHILIPPINES",
+ "quote_by": "Radio message from the FBI’s Honolulu office, June 19, 1958, on what Lewin wanted",
+ "surprising": [
+  "The message from the FBI’s Honolulu office went past asking for kind coverage. It also spoke of questions to give to newspaper men. These were to be ones that Garcia “would like to be asked.”"
+ ],
+ "context": [
+  "Lewin had run clubs and gambling in Manila. The president before Garcia, Ramon Magsaysay, had kept him out of the country. After Magsaysay died in a 1957 plane crash, Garcia’s government let Lewin back in on short-term visas. TIME reported that Garcia himself approved one of them.",
+  "Garcia was then on a state visit, with a speech to Congress on June 18. The next year Lewin’s luck turned. Philippine agents arrested him, and their chief accused him of illegal gambling and corrupting officials. Lewin said he was “just the little guy being persecuted.” In 1960 the country’s Supreme Court reversed a ruling that had let him stay for good."
+ ],
+ "big_picture": [
+  "No page read shows that Garcia asked for this help or knew of it. If the report was right, Lewin took a keen interest in the image of a leader whose government controlled his visa. No page links the two."
+ ],
+ "source": [
+  {
+   "file": "Harry S. Stonehill Part 01",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-01/view",
+   "page": "70 of 300",
+   "note": "Two page numbers are left out: one page shows details about a person who spoke to the FBI, and one shows a private family matter."
+  }
+ ],
+ "newness": "TIME wrote about Lewin’s ties to Garcia’s government in 1959. We found no earlier report of his interest in the president’s press coverage.",
+ "limits": "This is what the FBI was told, and the page does not show that any questions were sent or used.",
+ "seo_title": "A gambling figure and a president’s good press",
+ "meta_description": "In June 1958 the FBI was told that gambling figure Ted Lewin wanted good press in Honolulu for Philippine President Carlos Garcia.",
+ "doc_date": "June 19, 1958",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Garcia's state visit was June 17 to 20, 1958, with an address to Congress on June 18; he was in the U.S. until July 1",
+   "url": "https://history.state.gov/departmenthistory/visits/1958"
+  },
+  {
+   "claim": "Magsaysay barred Lewin; Garcia's government gave him temporary visas, the fourth renewal by the President personally; the arrest, the charges and the “little guy” quote",
+   "url": "https://time.com/archive/6802741/foreign-news-the-plug-ugly-american/"
+  },
+  {
+   "claim": "The Philippine Supreme Court on October 31, 1960, reversed a ruling that Lewin was a permanent resident",
+   "url": "https://lawphil.net/judjuris/juri1960/oct1960/gr_l-15253_1960.html"
+  }
+ ]
+}
