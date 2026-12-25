@@ -1,0 +1,59 @@
+{
+ "slug": "five-signed-forms",
+ "headline": "State's security office found only five signed secrecy forms in a search for an FBI case",
+ "fact": [
+  "In October 2015, State Department security officers were asked for records on 35 people, to help an FBI inquiry. They found records for 16. Their memo also says they were “only able to find five signed SF-312 forms from the October 6, 2015 addition.” That form is a promise to protect classified information. A form that was not found may still have been signed. All the names are blacked out."
+ ],
+ "quote": "DS/ICI/CI was only able to find five signed SF-312 forms from the October 6, 2015 addition",
+ "quote_by": "State Department Diplomatic Security counterintelligence office, memo of October 2015. “DS/ICI/CI” is that office's short name.",
+ "surprising": [
+  "Federal rules say a person must sign this form before seeing classified information. Agencies must keep signed copies for 50 years, in files where they can be found quickly. So most should be easy to find. The rules also let agencies keep the forms in personnel folders, and the pages checked do not say where the officers looked."
+ ],
+ "context": [
+  "The FBI opened its Clinton email case in July 2015 after a notice from the watchdog office for the U.S. spy agencies. The memo gives such a notice as the reason for the search. These Section 811 referrals report that secrets may have been exposed. They do not accuse anyone of a crime.",
+  "The memo does not explain the “October 6, 2015 addition.” The request for the 35 came that same day, so it may mean all of them or a smaller group. The file also holds a second version with blank approval lines. It gives no number. It says no signed forms were found “for everyone” in the group “except for” some blacked-out names."
+ ],
+ "big_picture": [
+  "Other forms could have been kept elsewhere, misfiled or never signed. The memo gives no reason and accuses no one. It does show how few that office could find when the FBI's case called for them. The case closed in July 2016 with no charges. A second look that fall did not change that."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "411 of 428"
+  },
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "416 of 428"
+  }
+ ],
+ "newness": "We found no earlier report of this search. News stories in 2015 did argue over secrecy and exit forms for State officials, and these pages may have been public for years.",
+ "limits": "The names are hidden, and the pages checked do not show who was on the list, how many people the five forms were measured against, or whether the others had signed.",
+ "seo_title": "State found five signed secrecy forms in FBI check",
+ "meta_description": "In 2015, State's security office could find only five signed secrecy forms in a search for an FBI case. A form not found may still have been signed.",
+ "doc_date": "October 2015",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Federal rule on secrecy agreements, 32 CFR 2001.80",
+   "url": "https://www.law.cornell.edu/cfr/text/32/2001.80"
+  },
+  {
+   "claim": "Vice News: the Section 811 referral",
+   "url": "https://news.vice.com/article/hillary-clinton-emails-fbi-investigation-section-811"
+  },
+  {
+   "claim": "CNN: key dates in the FBI’s Clinton email case",
+   "url": "https://amp.cnn.com/cnn/2018/06/14/politics/key-dates-fbi-hillary-clinton-emails"
+  },
+  {
+   "claim": "PBS NewsHour: case closed with no charges",
+   "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  },
+  {
+   "claim": "CBS News, 2015: State on exit forms",
+   "url": "https://www.cbsnews.com/amp/newyork/news/state-department-no-record-of-hillary-clinton-signing-form-about-turning-over-documents"
+  }
+ ]
+}

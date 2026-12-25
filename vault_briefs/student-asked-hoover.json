@@ -1,0 +1,60 @@
+{
+ "slug": "student-asked-hoover",
+ "headline": "A student's letter for a school project went into the FBI's Communist influence file",
+ "fact": [
+  "A high school student wrote to the FBI on November 9, 1964. For a project, the student asked about “any Communist influence” in the civil rights movement. A reply over J. Edgar Hoover's name went out on November 17. It came with five items, starting with Hoover's own testimony to Congress. The student's letter was marked “CIRM,” short for “Communist Influence in Racial Matters,” and given that file's number."
+ ],
+ "quote": "I am enclosing a copy of my testimony before the House Subcommittee on Appropriations and starting on page 40 you will find a discussion regarding the communist interest in Negro activities.",
+ "quote_by": "J. Edgar Hoover, FBI director, letter to a high school student, November 17, 1964",
+ "surprising": [
+  "A request for help with a school project is an odd thing to find in a security file. The reply was three sentences long and sent the student to page 40 of Hoover's testimony. Two of the other items had titles aimed at the young: “Young People Can Help Defeat Communism” and “What Young People Should Know About Communism.”"
+ ],
+ "context": [
+  "Hoover was the FBI's director. The testimony appears to be what he told a House panel in January 1964. In it he said that “Communist influence does exist in the Negro movement.” John Lewis, who led the civil rights group SNCC, replied that Hoover was “merely seeking appropriations.”",
+  "Inside the FBI, field offices were being asked much the same question. On October 30, one Florida office said its files showed no such influence. In a letter dated November 10, headquarters told it to check again. That letter claimed some officials of Martin Luther King Jr.'s group had “a communist background.”"
+ ],
+ "big_picture": [
+  "These pages show how the FBI answered the public on a tense subject: in the director's own words. The student's letter, the order to the Florida office and the reply are dated within nine days of each other. The package also held a report on riots. It has the same date as the FBI report President Johnson made public that September, which found no sign that the riots were organized nationwide."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "221 of 300"
+  },
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "223 of 300"
+  },
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "124 of 300"
+  }
+ ],
+ "newness": "We found no earlier report of this exchange. The pages may have been public for years.",
+ "limits": "The two letters do not show that the FBI looked into the student or say why the request was placed in this file, and the page between them was not checked.",
+ "seo_title": "A student's 1964 letter in an FBI security file",
+ "meta_description": "In 1964 a high school student asked the FBI about Communists in civil rights. J. Edgar Hoover sent his testimony, and the letter went into a file.",
+ "doc_date": "November 9 to 17, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Michigan State News, April 22, 1964",
+   "url": "https://sanweb.lib.msu.edu/DMC/state_news/1964/state_news_19640422.pdf"
+  },
+  {
+   "claim": "Congressional Record, 1964: Hoover’s testimony",
+   "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt7/pdf/GPO-CRECB-1964-pt7-6-2.pdf"
+  },
+  {
+   "claim": "Civil Rights Movement Archive",
+   "url": "https://www.crmvet.org/docs/pr/640430_sncc_pr_2.pdf"
+  },
+  {
+   "claim": "American Presidency Project: Johnson on the FBI riot report, 1964",
+   "url": "https://presidency.ucsb.edu/documents/statement-the-president-upon-making-public-fbi-report-the-recent-urban-riots"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "king-job-rumor",
+ "headline": "King said he'd think about a rumored role under LBJ, an FBI source reported in 1964",
+ "fact": [
+  "Right after the 1964 election, a man whose name is blacked out told Martin Luther King Jr. about a rumor. Democrats in New York, he said, were saying that King might be offered “an official role in the Administration.” King replied that he would think about it, weighing “the movement and my personal goal.” An FBI source reported the exchange. The FBI director’s memo is dated November 6, three days after the vote."
+ ],
+ "quote": "he had heard rumors from responsible Democratic people in New York that King may be offered an official role in the Administration.",
+ "quote_by": "FBI Director, memo to the acting attorney general, November 6, 1964, giving a confidential source’s account of what the man told King",
+ "surprising": [
+  "King is remembered for pressing presidents from the outside. This memo has him willing to think about a place on the inside. As the memo tells it, the man urged him on, saying King “must translate his moral influence into political power.” By this account, King did not say yes or no."
+ ],
+ "context": [
+  "President Lyndon Johnson had just beaten Barry Goldwater in a landslide. King had campaigned for him. On November 5, Johnson phoned King to thank him and asked for his help with the poverty program. The Johnson library’s summary of the call mentions no job. In a January 1965 call, King told Johnson that a Black cabinet member would be “a great step forward for the nation.” He named other men as examples.",
+  "The memo sits in “Communist Influence in Racial Matters,” a file the FBI kept alongside its King inquiry. On November 18, 12 days after the memo, FBI Director J. Edgar Hoover called King the “most notorious liar” in the country."
+ ],
+ "big_picture": [
+  "The rumor did not stay between the two men. The memo says “this information is also being furnished” to a special assistant to the president, whose name is blacked out. Three other Justice Department officials were listed for copies. So a rumor about King’s future, and his response to it, was on its way to the White House."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "258 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "259 of 445"
+  }
+ ],
+ "newness": "We found no earlier report of this rumor, but we could not search every King biography. The page is stamped as declassified in 2015, so it may have been public for years.",
+ "limits": "This is a rumor passed along by one man; neither page shows that anyone offered King a role or planned to, or says what the role would have been.",
+ "seo_title": "The 1964 rumor of a role for King under LBJ",
+ "meta_description": "A 1964 FBI memo says King was told of a rumor that he might be offered a role under President Johnson, and that he said he would think about it.",
+ "doc_date": "November 6, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "UPI",
+   "url": "https://www.upi.com/Archives/1964/11/04/Its-Johnson-by-more-than-14-million-votes/7144074855328/?otda=1"
+  },
+  {
+   "claim": "Stanford King Institute: Lyndon Johnson",
+   "url": "https://kinginstitute.stanford.edu/johnson-lyndon-baines"
+  },
+  {
+   "claim": "LBJ Library: November 5, 1964, phone call",
+   "url": "https://www.discoverlbj.org/item/tel-06239"
+  },
+  {
+   "claim": "University of Virginia, Presidential Recordings",
+   "url": "https://prde.upress.virginia.edu/conversations/4005068"
+  },
+  {
+   "claim": "Today in Civil Liberties History",
+   "url": "https://todayinclh.com/?p=5048"
+  },
+  {
+   "claim": "Stanford King Institute: Federal Bureau of Investigation",
+   "url": "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi"
+  }
+ ]
+}

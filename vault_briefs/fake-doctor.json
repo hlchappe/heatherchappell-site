@@ -1,0 +1,48 @@
+{
+ "slug": "fake-doctor",
+ "headline": "An FBI agent posed as a doctor to learn about a Los Angeles civil rights group",
+ "fact": [
+  "The phone rang at a civil rights office in Los Angeles on January 21, 1965. The caller claimed to be a doctor with an interest in the group, the United Civil Rights Committee. The caller was an FBI agent. The bureau's Los Angeles office described the call on the cover page of a report dated February 3. Inside, the page with the results credits “a suitable pretext” by an agent and does not mention a doctor."
+ ],
+ "quote": "made telephonic contact with the UCRC Office posing as a doctor with an interest in the organization.",
+ "quote_by": "FBI Los Angeles office, cover page of a report dated February 3, 1965",
+ "surprising": [
+  "The disguise brought in routine office news. The group had met in December to reorganize. It kept its officers and elected about 30 people to its board. It had asked the state to make it a corporation, and the papers had not arrived yet. Some names follow."
+ ],
+ "context": [
+  "Los Angeles activists formed the committee in 1963, after Martin Luther King Jr. spoke at the city's Wrigley Field. It brought together local branches of groups such as the NAACP and CORE. Its Freedom March that June drew at least 1,000 people and ended at the school board. It also fought job and housing bias.",
+  "The FBI report was called “Communist Influence in Racial Matters.” On the same page as the results of the call, one informant knew of no Communist Party orders to sway the committee. Another said a few people linked to the group had party backgrounds but had “not been able to influence the UCRC in any way.”"
+ ],
+ "big_picture": [
+  "Both informant entries are dated January 19, two days before the call. Neither source reported that the party held any sway there. An agent still used a false identity to phone the office. The report listed copies for the Secret Service and for military intelligence offices, so news of a local group's board could travel beyond the FBI."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 37",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-37/view",
+   "page": "255 of 296"
+  },
+  {
+   "file": "100-HQ-442529 Part 37",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-37/view",
+   "page": "278 of 296"
+  },
+  {
+   "file": "100-HQ-442529 Part 37",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-37/view",
+   "page": "261 of 296"
+  }
+ ],
+ "newness": "We found no earlier report of this call. FBI trick calls are well known in general, and these pages may have been public for years.",
+ "limits": "The pages do not say why the agent posed as a doctor, who answered the phone, or whether the group ever learned who had called.",
+ "seo_title": "FBI agent posed as a doctor in 1965 call",
+ "meta_description": "In January 1965 an FBI agent phoned a Los Angeles civil rights office, posing as a doctor, and learned about its officers, board and paperwork.",
+ "doc_date": "February 3, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "BlackPast: United Civil Rights Committee",
+   "url": "https://blackpast.org/aaw/united-civil-rights-committee-los-angeles-1963-1966"
+  }
+ ]
+}

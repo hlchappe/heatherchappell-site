@@ -1,0 +1,67 @@
+{
+ "slug": "fine-with-the-meeting",
+ "headline": "A 2010 email to Clinton said Karzai was \"fine with the US meeting a Taliban leader\"",
+ "fact": [
+  "Secretary of State Hillary Clinton wrote from her private address to General David Petraeus on September 9, 2010. He was the top commander in Afghanistan. She asked for a visit or \"a secure call.\" The reply, sent from Islamabad, Pakistan, is signed \"Dave.\" It says Afghan President Hamid Karzai \"was fine with the US meeting a Taliban leader.\""
+ ],
+ "quote": "(Pres Karzai said he was fine with the US meeting a Taliban leader.)",
+ "quote_by": "A reply signed “Dave” to Hillary Clinton's email to General David Petraeus, September 2010",
+ "surprising": [
+  "American troops were fighting the Taliban at the time. In public that month, Petraeus spoke of Afghan leaders pursuing talks. This line is about the United States itself meeting a Taliban leader. It takes up one sentence, in parentheses, just before two blacked-out lines."
+ ],
+ "context": [
+  "The writer was looking forward to a meeting \"tomorrow\" between Karzai and General Ashfaq Kayani, the head of Pakistan's army. News reports put that meeting on September 16, with Petraeus in the room. Peace with the Taliban was a main topic. So the reply was likely written on September 15. That is an inference, since no date shows on the part checked here.",
+  "On September 27, Petraeus told reporters that senior Taliban leaders had reached out to the top of Karzai's government. He said the United States had helped with some of those contacts. The email does not say who the Taliban leader was or if any meeting took place."
+ ],
+ "big_picture": [
+  "The United States and the Taliban did not sign a deal until 2020. This email puts in writing that a direct meeting had come up with Karzai nearly ten years before. The FBI asked the Pentagon in June 2016 to check if the email held classified information. No secrecy mark shows on the part checked here. The case closed the next month with no charges."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 46",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2046/view",
+   "page": "5 and 6 of 6"
+  },
+  {
+   "file": "Hillary R. Clinton Part 46",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2046/view",
+   "page": "2 and 3 of 6"
+  }
+ ],
+ "newness": "We found no earlier report of this email. Taliban contacts with Karzai's government were in the news that same month, and the FBI's cover letter was stamped unclassified in May 2022, so the pages may have been public for years.",
+ "limits": "This is the writer's account of what Karzai said; the part checked does not show the reply's date or address line, the pages do not give the Pentagon's answer, and two lines are hidden under a code used for internal government advice.",
+ "seo_title": "Email said Karzai was \"fine\" with US-Taliban meeting",
+ "meta_description": "A September 2010 email reply to Hillary Clinton said Afghan President Karzai was fine with the U.S. meeting a Taliban leader. What the page shows.",
+ "doc_date": "September 2010",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "U.S. military news, September 2010",
+   "url": "https://www.dvidshub.net/news/printable/52370"
+  },
+  {
+   "claim": "Critical Threats: September 16, 2010 brief",
+   "url": "https://criticalthreats.org/print/brf_576a9d371ca92"
+  },
+  {
+   "claim": "The Express Tribune, September 2010",
+   "url": "https://tribune.com.pk/story/51096/entertainment"
+  },
+  {
+   "claim": "The Washington Times, September 27, 2010",
+   "url": "https://m.washingtontimes.com/news/2010/sep/27/petraeus-taliban-have-reached-out-reconcile/"
+  },
+  {
+   "claim": "NPR, 2020: U.S. and Taliban sign agreement",
+   "url": "https://www.npr.org/2020/02/29/810786800/u-s-and-the-taliban-sign-historic-agreement"
+  },
+  {
+   "claim": "Justice Department: guide to exemption 5",
+   "url": "https://www.justice.gov/oip/foia-guide-2004-edition-exemption-5"
+  },
+  {
+   "claim": "PBS NewsHour: case closed with no charges",
+   "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  }
+ ]
+}

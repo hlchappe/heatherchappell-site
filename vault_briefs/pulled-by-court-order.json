@@ -1,0 +1,67 @@
+{
+ "slug": "pulled-by-court-order",
+ "headline": "An FBI slip marks the spot where a document was pulled under a judge's order",
+ "fact": [
+  "One page in an FBI file on “Communist Influence in Racial Matters” holds only a short typed slip. It names two lawsuits against the FBI. It says a numbered document was “pulled from this file” under an order of U.S. District Judge John Lewis Smith Jr. and sent to the National Archives. The number, written by hand, looks like 662. The slip has no date."
+ ],
+ "quote": "pulled from this file under court order of U.S. District Judge John Lewis Smith, Jr., and sent to National Archives.",
+ "quote_by": "FBI file slip, undated",
+ "surprising": [
+  "Many people know that a court sealed the FBI's tapes of Martin Luther King Jr. Here a reader can see one gap left in the paper files. It sits in a file on the wider civil rights movement, among papers from early 1965. The slip does not say what the document held."
+ ],
+ "context": [
+  "The two lawsuits were filed in 1976. One came from Bernard Lee, a close aide to King. The other came from the Southern Christian Leadership Conference, the group King had led. They said the FBI had spied on them illegally.",
+  "On January 31, 1977, Judge Smith threw out both suits because they were filed too late. He also told the FBI to gather its tapes, transcripts, and logs from bugs and wiretaps on King between 1963 and 1968. They went to the National Archives, under seal for 50 years. The Archives cannot share them unless a court says so."
+ ],
+ "big_picture": [
+  "The government says the seal ends on January 31, 2027. In 2025 lawyers for the Southern Christian Leadership Conference argued for October 26, 2027, which is 50 years after the last files arrived. The government asked to open the files early, and Judge Richard Leon said no in November 2025. Reports on his ruling do not settle the date. News coverage in November 2026 still described the files as sealed."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 37",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-37/view",
+   "page": "106 of 296"
+  },
+  {
+   "file": "100-HQ-442529 Part 37",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-37/view",
+   "page": "107 of 296"
+  }
+ ],
+ "newness": "We found no earlier report of this slip. The 1977 seal is well known, a published guide to the FBI's main King file describes similar sheets there, and this page may have been public for years.",
+ "limits": "The slip does not say what the document was, who wrote it, when it was pulled, or whether it was about King.",
+ "seo_title": "FBI slip marks a document pulled by court order",
+ "meta_description": "A typed slip in an FBI civil rights file marks where a document was pulled under a judge's order and sent to the National Archives.",
+ "doc_date": "Undated",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Washington Post",
+   "url": "https://www.washingtonpost.com/archive/politics/1977/02/01/fbi-tap-data-on-king-to-go-to-archives/c9b33a16-3730-40f1-9585-f7b05a56aefa/"
+  },
+  {
+   "claim": "National Archives: 1977 sealing order",
+   "url": "https://www.archives.gov/files/foia/lee-sclc-v.-kelley-1977-sealing-order-re-fbi-tapes-of-martin-luther-king-mlk.pdf"
+  },
+  {
+   "claim": "CourtListener: 2025 government motion",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.278183/gov.uscourts.dcd.278183.2.0.pdf"
+  },
+  {
+   "claim": "Lawyers’ Committee for Civil Rights: 2025 court filing",
+   "url": "https://www.lawyerscommittee.org/wp-content/uploads/2025/04/Doc.-8-Resp.-in-Opp.-to-Mot.-to-Seal.pdf"
+  },
+  {
+   "claim": "New Journal and Guide: Court rejects early release of King files",
+   "url": "https://thenewjournalandguide.com/sclc-victory-court-rejects-trump-order-on-mlk-files/"
+  },
+  {
+   "claim": "New York Amsterdam News: Judge blocks early release of King files",
+   "url": "https://amsterdamnews.com/news/2025/12/04/judge-blocks-early-release-fbi-surveillance-files-martin-luther-king-jr/"
+  },
+  {
+   "claim": "Wikipedia: Bernard Lee (activist)",
+   "url": "https://en.wikipedia.org/wiki/Bernard_Lee_(activist)"
+  }
+ ]
+}

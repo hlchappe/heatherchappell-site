@@ -1,0 +1,82 @@
+{
+ "slug": "king-article",
+ "headline": "The FBI tried to learn what a King article would say, then wrote the White House about it",
+ "fact": [
+  "In September 1964, the FBI heard that Martin Luther King Jr. was preparing an article for The Saturday Evening Post. On the 15th, headquarters told two offices to learn “what its contents will be.” A note said the White House would be told once the FBI knew his line. A later, undated FBI letter told White House aide Bill Moyers that the article had not come out before the election."
+ ],
+ "quote": "Although it was originally expected that the King article would be published before the November 3, 1964, election, this was not accomplished.",
+ "quote_by": "FBI letter to Bill Moyers, an aide to President Johnson, page 2, undated",
+ "surprising": [
+  "Many people would expect an FBI order like this to involve a crime or a threat. This one names neither. It was after a magazine article not yet in print, and it lists the likely topics as the poverty bill, elections, riots and the “so-called ‘backlash.’” The FBI filed the order under “Communist Influence in Racial Matters.”"
+ ],
+ "context": [
+  "President Lyndon Johnson faced Barry Goldwater at the polls that fall. Harlem had seen riots in July, and Johnson feared a backlash from white voters. The FBI had heard that King wanted his article in print before the vote.",
+  "Page 2 of the Moyers letter, the only page seen, says the Post’s October 31 issue listed the piece as “Coming Soon.” It does not say why it was late. Another memo in the file shows a dispute on King’s side. In October, someone acting for him told the magazine not to print the piece unless it used a corrected text. It ran in the issue dated November 7, four days after Johnson won, as “Negroes Are Not Moving Too Fast.”"
+ ],
+ "big_picture": [
+  "In September the FBI planned to send the White House news of King’s views. The one letter page seen gives an aide a magazine’s publishing plans. A note on it says military intelligence and the Secret Service were being told too."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "13 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "14 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "197 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "248 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "250 of 445"
+  }
+ ],
+ "newness": "We found no earlier report of the order, the plan in its note, or this letter to Moyers. That the FBI sent the White House reports on King has been public since the 1970s, and these pages may have been public for years: the letter is stamped as declassified in 2015.",
+ "limits": "Only page 2 of the file copy of the Moyers letter was seen, with no date or signature, and the pages do not show that agents got the article’s text, that the White House asked for news of it, or that the FBI had any part in the delay.",
+ "seo_title": "The FBI, a King article and the 1964 White House",
+ "meta_description": "In 1964 the FBI told agents to learn what a Martin Luther King Jr. article would say. A later letter told a White House aide it had missed the election.",
+ "doc_date": "September 15, 1964, and about November 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stanford King Institute: catalog entry for the article",
+   "url": "https://okra.stanford.edu/link/document641107-001"
+  },
+  {
+   "claim": "The Saturday Evening Post: The Pace of Change",
+   "url": "https://www.saturdayeveningpost.com/2018/04/the-pace-of-change/"
+  },
+  {
+   "claim": "Miller Center: Bill Moyers",
+   "url": "https://millercenter.org/conversations/conversants/bill-moyers-bio-page"
+  },
+  {
+   "claim": "History: Johnson Defeats Goldwater for Presidency",
+   "url": "https://www.history.com/this-day-in-history/November-3/johnson-defeats-goldwater-for-presidency"
+  },
+  {
+   "claim": "National Archives: LBJ and White Backlash",
+   "url": "https://www.archives.gov/publications/prologue/2001/spring/lbj-and-white-backlash-1"
+  },
+  {
+   "claim": "Stanford King Institute: Federal Bureau of Investigation",
+   "url": "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi"
+  },
+  {
+   "claim": "Senate Church Committee report, Book II",
+   "url": "https://www.aarclibrary.org/publib/church/reports/book2/pdf/ChurchB2_3E_Abuse.pdf"
+  }
+ ]
+}

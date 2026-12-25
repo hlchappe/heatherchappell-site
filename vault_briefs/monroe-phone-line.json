@@ -1,0 +1,58 @@
+{
+ "slug": "monroe-phone-line",
+ "headline": "In 1964, a Bay Area phone line played an unproven rumor about RFK and Marilyn Monroe",
+ "fact": [
+  "People near San Francisco could dial a local number in August 1964 and hear a tape about Robert Kennedy and Marilyn Monroe. The tape said a new book had “revealed a secret romance” between them. That claim is unproven gossip from a booklet by Frank Capell, a right-wing writer. The FBI’s San Francisco office described the tape to headquarters on August 7, 1964."
+ ],
+ "quote": "states that a recently-published book by one FRANK A. CAPPELL (ph) entitled, “The Strange Death of Marilyn Monroe” revealed a secret romance between Attorney General ROBERT F. KENNEDY and MARILYN MONROE",
+ "quote_by": "FBI San Francisco office, describing the tape in a message to FBI headquarters, August 7, 1964 (“ph” marks a name spelled by sound)",
+ "surprising": [
+  "A rumor that spreads by phone sounds like a problem of our own time. This one had its own number more than 60 years ago. The San Francisco Chronicle called the line “a right-wing telephone recording gimmick.” The FBI’s message to Washington, with the news item enclosed, has the same date as the paper."
+ ],
+ "context": [
+  "Kennedy was attorney general, which made him the boss of FBI Director J. Edgar Hoover. Monroe, the film star, had died in 1962. Capell’s booklet came out in July 1964, and Hoover sent Kennedy a copy that month. FBI memos called the romance claim “utterly false,” according to a 2017 news report.",
+  "The phone line was called “Let Freedom Ring.” A national network used the same name in the 1960s. A Florida doctor, William Douglass, wrote its scripts. Dozens of local groups paid him $24 a year and read the scripts onto their own tapes. The FBI message does not say if the Bay Area line used his scripts."
+ ],
+ "big_picture": [
+  "The tape tied the rumor to that summer’s news. It said the claimed affair was why President Lyndon Johnson had passed over Kennedy for vice president. In public, Johnson had ruled out every member of his cabinet on July 30. A small booklet could reach new ears for the price of a local call."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 09",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2009/view",
+   "page": "88 of 96 (also 89)"
+  }
+ ],
+ "newness": "The San Francisco Chronicle ran a short item on the tape in 1964, and the FBI enclosed it. We found no later report of the tape or of the FBI’s message. Capell’s booklet is widely covered, and the FBI file may have been public for years.",
+ "limits": "The pages do not show that the romance happened, who wrote the tape or how many people called.",
+ "seo_title": "1964 phone line played a rumor about RFK and Monroe",
+ "meta_description": "In 1964, Bay Area callers could dial a number and hear an unproven rumor about Robert Kennedy and Marilyn Monroe. The FBI took note.",
+ "doc_date": "August 7, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Fast Company: Before social media, hate speech spread by phone",
+   "url": "https://www.fastcompany.com/40541251/before-social-media-hate-speech-and-propaganda-spread-by-phone"
+  },
+  {
+   "claim": "AOL",
+   "url": "https://www.aol.com/article/news/2017/10/30/the-fbi-warned-bobby-kennedy-a-book-was-coming-out-revealing-his-affair-with-marilyn-monroe-and-blaming-him-for-her-death/23261035/"
+  },
+  {
+   "claim": "Mental Floss: Marilyn Monroe",
+   "url": "https://www.mentalfloss.com/posts/marilyn-monroe-conspiracy-theories"
+  },
+  {
+   "claim": "Wikipedia: Frank A. Capell",
+   "url": "https://en.wikipedia.org/wiki/Frank_A._Capell"
+  },
+  {
+   "claim": "NPR",
+   "url": "https://www.npr.org/sections/politicaljunkie/2010/07/27/128809159/flashback-friday-on-this-day-in-1964-lbj-rules-out-rfk-for-v-p"
+  },
+  {
+   "claim": "American Presidency Project: Johnson on choosing a vice president, 1964",
+   "url": "https://www.presidency.ucsb.edu/documents/statement-the-president-relating-the-selection-vice-presidential-candidate"
+  }
+ ]
+}

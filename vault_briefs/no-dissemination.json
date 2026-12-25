@@ -1,0 +1,60 @@
+{
+ "slug": "no-dissemination",
+ "headline": "An FBI report on criticism of LBJ and Hoover was marked “No Dissemination”",
+ "fact": [
+  "Bayard Rustin, an adviser to Martin Luther King Jr., had harsh words for President Lyndon Johnson and FBI Director J. Edgar Hoover. An FBI source passed them on, and the New York office wired them to headquarters on November 29, 1964. At the end of the wire, someone wrote “No Dissemination” by hand. In plain words: do not pass this around."
+ ],
+ "quote": "I do not see how Mr. Hoover is in any position now to investigate material, because he feels that the people who present it are liars.",
+ "quote_by": "Bayard Rustin, as given in an FBI New York wire, November 29, 1964 (typed in capitals)",
+ "surprising": [
+  "The FBI did share other private talk from King’s circle. Three weeks earlier, it had written to a White House aide with a source’s account of a talk King had about his future. This wire got the opposite note. The pages give no reason, and nothing on them ties the note to what Rustin said about Johnson or Hoover."
+ ],
+ "context": [
+  "Hoover had called King the “most notorious liar” in the country on November 18. Ten days later, a reporter asked Johnson if such remarks had hurt Hoover’s usefulness. Johnson called Hoover’s civil rights work “diligent and rather effective.” He hoped the matter would not become “a battle of personalities.”",
+  "The next day, a person whose name is blacked out read Johnson’s answers to Rustin from The New York Times. Rustin called them “double talk.” King was bringing the FBI reports of brutality against Black people, he said. A director who thought King was a liar would feel no duty to look into them. So Hoover’s “usefulness is finished,” Rustin said."
+ ],
+ "big_picture": [
+  "The wire did not stay with one office. It also went to the FBI in Atlanta. Below the handwritten words are initials that appear to be WCS. Those would fit William C. Sullivan, the FBI’s domestic intelligence chief, and the page is stamped for a copy to him. It does not say whether Johnson ever learned what Rustin had said."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 33",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-33/view",
+   "page": "103 of 236"
+  },
+  {
+   "file": "100-HQ-442529 Part 33",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-33/view",
+   "page": "104 of 236"
+  },
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "187 of 300"
+  }
+ ],
+ "newness": "We found no earlier report of Rustin’s remarks or the handwritten note. The wire carries declassification stamps from 1979 and 2015, so it may have been public for years.",
+ "limits": "These are Rustin’s words as an FBI source reported them, and the pages do not show who wrote “No Dissemination,” why, or whether the order was followed.",
+ "seo_title": "The FBI wire marked “No Dissemination,” 1964",
+ "meta_description": "In 1964 an FBI source reported Bayard Rustin’s sharp criticism of President Johnson and J. Edgar Hoover. Someone wrote “No Dissemination” on it.",
+ "doc_date": "November 29, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "American Presidency Project: Johnson, November 28, 1964",
+   "url": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-the-lbj-ranch-1"
+  },
+  {
+   "claim": "Today in Civil Liberties History",
+   "url": "https://todayinclh.com/?p=5048"
+  },
+  {
+   "claim": "Stanford King Institute: Federal Bureau of Investigation",
+   "url": "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi"
+  },
+  {
+   "claim": "Stanford King Institute: Bayard Rustin",
+   "url": "https://kinginstitute.stanford.edu/rustin-bayard"
+  }
+ ]
+}

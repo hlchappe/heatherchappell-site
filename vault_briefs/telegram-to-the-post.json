@@ -1,0 +1,65 @@
+{
+ "slug": "telegram-to-the-post",
+ "headline": "The FBI got the text of a telegram telling a magazine it could not print King’s article",
+ "fact": [
+  "An FBI memo dated October 28, 1964 gives the text of a telegram sent “in behalf of” Martin Luther King Jr. It told The Saturday Evening Post it had “no authority” to publish anything under his name. A follow-up letter from the same person set the terms: stop, unless the magazine would “strictly follow” a text delivered to it. The FBI learned of both from a confidential source."
+ ],
+ "quote": "you have no authority to publish and distribute any materials or articles under the authorship of King.",
+ "quote_by": "Telegram of October 20, 1964, sender’s name blacked out, as given in an FBI New York memo",
+ "surprising": [
+  "A byline usually suggests that the writer and the magazine agree on the words. Here, someone acting for King warned that the Post would be “accountable and responsible for all consequences.” The telegram went out six days after King was named the Nobel Peace Prize winner."
+ ],
+ "context": [
+  "The fight was over the middle of the article. The letter said the Post had agreed by phone to hold the piece and take a new middle section, then broke that deal. This is one side’s account.",
+  "The pages suggest the sender was Harry Wachtel, King’s lawyer, or someone working with him. A second source told the FBI that Wachtel called most of the article correct. He said he and Bayard Rustin, another King adviser, had fixed the errors. The source also said Rustin warned that a line about “irresponsible leaders” in the first version would cause “serious trouble.”",
+  "The memo expected the article in an issue dated November 3. It ran in the issue dated November 7, as “Negroes Are Not Moving Too Fast.”"
+ ],
+ "big_picture": [
+  "The memo shows how closely FBI sources followed King’s work with his own advisers, down to the edits. Its heading is “Communist Influence in Racial Matters,” the name of a wider FBI file. The dispute itself is about wording and who had the last say on King’s article."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "248 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "249 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "250 of 445"
+  }
+ ],
+ "newness": "We found no earlier report of this telegram or the dispute. The article itself is well documented, and these pages may have been public for years.",
+ "limits": "The pages do not show who sent the telegram, whether King knew of it, or whether the magazine used the text it was asked to use.",
+ "seo_title": "The 1964 telegram over a King magazine article",
+ "meta_description": "In October 1964 a telegram sent for Martin Luther King Jr. told The Saturday Evening Post not to run an article under his name. The FBI had the text.",
+ "doc_date": "October 28, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stanford King Institute: catalog entry for the article",
+   "url": "https://okra.stanford.edu/link/document641107-001"
+  },
+  {
+   "claim": "The Saturday Evening Post: The Pace of Change",
+   "url": "https://www.saturdayeveningpost.com/2018/04/the-pace-of-change/"
+  },
+  {
+   "claim": "Stanford King Institute: Harry Wachtel",
+   "url": "https://kinginstitute.stanford.edu/wachtel-harry-h"
+  },
+  {
+   "claim": "Stanford King Institute: Bayard Rustin",
+   "url": "https://kinginstitute.stanford.edu/rustin-bayard"
+  },
+  {
+   "claim": "Stanford King Institute: Nobel Peace Prize",
+   "url": "https://kinginstitute.stanford.edu/nobel-peace-prize"
+  }
+ ]
+}

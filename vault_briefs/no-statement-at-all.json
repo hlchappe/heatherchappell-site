@@ -1,0 +1,59 @@
+{
+ "slug": "no-statement-at-all",
+ "headline": "To guard a source, FBI left out claim that SNCC would not let Communist leaders take over",
+ "fact": [
+  "In early 1964, an FBI source passed on what a leader of SNCC, a student civil rights group, reportedly told a Communist Party official. Communists could join, but no “Communist big shots” could come in and control it. The FBI's Atlanta office kept this out of the body of a January 1965 report. A cover page says why: the “sensitive source” and the conditions under which the information was obtained."
+ ],
+ "quote": "Due to this, no statement at all pertaining to the policy of SNCC as it pertains to working with Communists is being set forth in the report as requested in Bureau instructions.",
+ "quote_by": "FBI Atlanta office, cover page of its January 1965 report. “This” is the need to protect the source.",
+ "surprising": [
+  "The report was for a file called “Communist Influence in Racial Matters,” and headquarters had asked for a statement on this very policy. The claim cut both ways. The source also said “lesser Communists” could join SNCC and “work their way into responsible positions.” Atlanta left out both halves."
+ ],
+ "context": [
+  "SNCC, the Student Nonviolent Coordinating Committee, grew out of the 1960 sit-ins. It signed up Black voters in Mississippi and helped run Freedom Summer in 1964. The page calls James Forman its head. He was executive secretary; John Lewis was chairman. The FBI kept this file alongside its inquiry into Martin Luther King Jr., who had hoped SNCC would become his group's youth wing.",
+  "The page gives the source only as a code, NY 694-S*. Historian David Garrow wrote in 1981 that the code stood for Jack Childs. He and his brother worked for the FBI from inside the party's upper ranks. They handled its secret money from Moscow."
+ ],
+ "big_picture": [
+  "The FBI had a strong reason to hide this source, and the cover page states it plainly. The choice still left a gap. Someone who read only the body of the report would find no statement of SNCC's policy on Communists. What was missing was one secondhand account, and it could be read either way."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "55 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "54 of 421"
+  }
+ ],
+ "newness": "We found no earlier report of this omission, though the pages may have been public for years. SNCC's willingness to work with people on the left is well covered in its histories.",
+ "limits": "The pages do not show that Forman said it in these words, that Atlanta meant to mislead anyone, how the source learned of the talk, or whether headquarters accepted the gap.",
+ "seo_title": "What an FBI report left out about SNCC, 1965",
+ "meta_description": "In 1965 an FBI office kept a source's claim about SNCC and Communists out of its report. A cover page says it was done to protect the source.",
+ "doc_date": "January 8, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stanford King Institute: SNCC",
+   "url": "https://kinginstitute.stanford.edu/student-nonviolent-coordinating-committee-sncc"
+  },
+  {
+   "claim": "SNCC Digital Gateway: James Forman",
+   "url": "https://snccdigital.org/people/james-forman/"
+  },
+  {
+   "claim": "Stanford King Institute: John Lewis",
+   "url": "https://kinginstitute.stanford.edu/lewis-john"
+  },
+  {
+   "claim": "Senate report scans, AARC Library: Select FBI Cryptonyms",
+   "url": "https://aarclibrary.org/select-fbi-cryptonyms/"
+  },
+  {
+   "claim": "SNCC Digital Gateway: red-baiting",
+   "url": "https://snccdigital.org/inside-sncc/international-connections/red-baiting/"
+  }
+ ]
+}

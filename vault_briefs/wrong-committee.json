@@ -1,0 +1,59 @@
+{
+ "slug": "wrong-committee",
+ "headline": "An informant's mix-up sent the FBI looking for a Jewish group that did not exist",
+ "fact": [
+  "In September 1964, the FBI's New York office passed on an informant's report about Stanley Levison, an adviser to Martin Luther King Jr., and a “National Jewish Committee.” On October 7, headquarters told New York to look into the group and his role in it. On October 29, New York wrote back that, according to a source, no such group existed. It concluded that Levison was tied to the American Jewish Congress instead, and it ended the search."
+ ],
+ "quote": "advised that there was no such organization as the National Jewish Committee (NJC)",
+ "quote_by": "A source whose name is blacked out, as set down in an FBI New York memo to the Director, October 29, 1964",
+ "surprising": [
+  "The American Jewish Congress was a mainstream civil rights and advocacy group, founded in 1918. Levison's link to it was no secret. He had helped arrange for King to speak at its 1958 convention. Yet the question took five weeks to settle. New York searched its files, heard from a source, and checked an address in the phone book."
+ ],
+ "context": [
+  "Levison was a New York lawyer who raised money and drafted speeches for King. The FBI called him a secret Communist, largely on informants' word. This memo sits in its file on “Communist Influence in Racial Matters.” Levison swore in 1962 that he had never been a party member. Historian David Garrow wrote that FBI records show he helped with party money until about 1957.",
+  "The clue came from photographs of papers in Levison's office. A coded source gave them to the FBI in January 1964. They showed him helping lead the finance committee of the Interracial Council for Business Opportunity. The American Jewish Congress and the Urban League set it up to help Black-owned businesses."
+ ],
+ "big_picture": [
+  "New York had held the photographs for nine months. The memo shows how one wrong name could send agents looking for a group that was not there. It does not show that the informant's other claims about Levison were wrong."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "73 of 300"
+  },
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "72 of 300"
+  }
+ ],
+ "newness": "We found no earlier report of this mix-up or of these photographed papers. Historian David Garrow wrote in 1981 that agents had broken into Levison's office in 1962 to plant a microphone. The first page carries a 2015 declassification stamp, so it may have been public for years.",
+ "limits": "The pages do not say how the photographs were taken or whether the wrong name changed anything in the FBI's case. They note an FBI file on the American Jewish Congress, from its search for Communist influence in groups, and report no evidence of any there.",
+ "seo_title": "FBI searched for a Jewish group that did not exist",
+ "meta_description": "In 1964 the FBI looked for a “National Jewish Committee” linked to King's adviser Stanley Levison. Its informant had the name wrong.",
+ "doc_date": "October 29, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stanford King Institute: Stanley Levison",
+   "url": "https://kinginstitute.stanford.edu/levison-stanley-david"
+  },
+  {
+   "claim": "Stanford King Institute: American Jewish Congress",
+   "url": "https://kinginstitute.stanford.edu/american-jewish-congress-ajc"
+  },
+  {
+   "claim": "David Garrow, The Atlantic, 2002",
+   "url": "https://www.davidgarrow.com/File/DJG%202002%20Atlantic%20SoloMLK%20Article.pdf"
+  },
+  {
+   "claim": "The New York Review of Books: The Campaign to Destroy Martin Luther King",
+   "url": "https://www.nybooks.com/articles/1976/11/11/the-campaign-to-destroy-martin-luther-king/"
+  },
+  {
+   "claim": "Jewish Telegraphic Agency: Jewish Congress joins plan for Black-owned businesses",
+   "url": "https://www.jta.org/archive/jewish-congress-joins-in-plan-to-develop-negro-owned-business"
+  }
+ ]
+}

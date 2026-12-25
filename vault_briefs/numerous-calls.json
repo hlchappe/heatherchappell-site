@@ -1,0 +1,56 @@
+{
+ "slug": "numerous-calls",
+ "headline": "A civil rights worker's calls to the FBI were noted in its report on Communist influence",
+ "fact": [
+  "The FBI's Memphis office got “numerous calls” in early July 1964 from a man in Greenwood, Mississippi. He was making complaints in civil rights cases. He said he was on the communications staff of SNCC, a student civil rights group. Six months later, the calls opened his own entry in an FBI report titled “Communist Influence in Racial Matters.”"
+ ],
+ "quote": "numerous calls were received by the Memphis Office of the FBI from subject at Greenwood, Mississippi, making complaints in Civil Rights and related cases.",
+ "quote_by": "FBI Jackson, Mississippi, report, January 8, 1965",
+ "surprising": [
+  "A person who reports a problem to the FBI might expect the notes to be about the problem. This entry is about the caller, and it calls him “subject.” It does not say what his complaints were or what the FBI did with them. The calls may be there simply to show that he was in Mississippi."
+ ],
+ "context": [
+  "SNCC moved its national office to Greenwood for Freedom Summer, the 1964 voting drive. Its staff kept phone lines open around the clock to gather news of attacks and to alert reporters and the Justice Department.",
+  "The FBI had no main office in Mississippi when that summer began, and Memphis handled the northern part of the state. On July 10, the FBI opened an office in Jackson, the state capital. It did so after three civil rights workers disappeared. That new office wrote the report that lists these calls.",
+  "The caller's entry also covers a sit-in arrest and a rent payment. It says he paid for the apartment of someone whom sources linked to the Communist Party. One source said the party had thrown that person out. The page does not say the caller was ever a member."
+ ],
+ "big_picture": [
+  "The FBI had two jobs in Mississippi that summer. It took civil rights complaints, and it looked for Communists in the civil rights movement. On this page, both jobs meet in one man's entry."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "286 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "204 of 421"
+  }
+ ],
+ "newness": "We found no earlier report of this entry, though the page may have been public for years.",
+ "limits": "The page does not say why the calls were noted, what they were about, or whether the FBI acted on them.",
+ "seo_title": "Calls to the FBI, noted in a report on Communists",
+ "meta_description": "In July 1964 a SNCC staff member in Mississippi made “numerous calls” to the FBI with civil rights complaints. They opened his entry in an FBI report.",
+ "doc_date": "January 8, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Civil Rights Movement Archive",
+   "url": "https://www.crmvet.org/info/fs64_sm.pdf"
+  },
+  {
+   "claim": "Civil Rights Movement Archive",
+   "url": "https://www.crmvet.org/docs/wats/watshome.htm"
+  },
+  {
+   "claim": "FBI: field office history",
+   "url": "https://www.fbi.gov/history/field-office-histories/memphis"
+  },
+  {
+   "claim": "FBI: Jackson office history",
+   "url": "https://www.fbi.gov/contact-us/field-offices/jackson/news/stories/fbi-jackson-division-celebrates-50th-anniversary"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "schwerner-family",
+ "headline": "As the FBI sought Michael Schwerner's killers, it also wrote up his mother's private talk",
+ "fact": [
+  "On August 4, 1964, the body of civil rights worker Michael Schwerner was found in Mississippi. On August 28, the FBI's New York office wrote a memo headed “Communist Influence in Racial Matters.” It described a talk that day between his mother and a magazine editor. A confidential source had reported it. The editor planned an article on civil rights, and she said she could help him learn what her son had been doing."
+ ],
+ "quote": "She also said that there has been red-baiting of the whole Civil Rights Movement, and she does not want the movement hurt.",
+ "quote_by": "The FBI's summary of what Schwerner's mother told the editor, August 28, 1964. Red-baiting means attacking people by calling them Communists.",
+ "surprising": [
+  "The FBI is remembered for solving this case. This memo also lists what it already held on Schwerner's father, Nathan. One item was a credit record obtained in 1957. Next is a source's 1944 claim that a “Nat Schwerne,” a different spelling, belonged to a Communist Party club in the Bronx. The memo does not say he was Schwerner's father."
+ ],
+ "context": [
+  "Schwerner worked in Mississippi for the Congress of Racial Equality, a civil rights group. Klansmen killed him, James Chaney, and Andrew Goodman on June 21, 1964. The FBI led the search for them and then for the killers, and the case was still open that August. In 1967, a federal jury convicted seven men of a civil rights conspiracy. In 2005, a state jury convicted Edgar Ray Killen of manslaughter.",
+  "This memo went into a file the FBI kept on its search for Communists around Martin Luther King Jr. and the wider movement. It cites a staff member of a Communist newspaper, name blacked out. That may be why the talk drew notice."
+ ],
+ "big_picture": [
+  "The two efforts met on paper. A cover note marks one copy for “MIBURN,” the FBI's name for the murder case. It also marks the memo for two Justice Department offices, one for internal security and one for civil rights. The text we can see accuses neither parent of a crime."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "47 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "48 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "45 of 445"
+  }
+ ],
+ "newness": "We found no earlier report of this memo. The murder case is widely known, and so is the FBI's hunt for Communists in the movement. The memo was declassified in 2014, so the pages may have been public for years.",
+ "limits": "The mother's name is blacked out, though the pages make clear who she is; they do not say how the source learned of the talk, or state that the man named in 1944 was Schwerner's father.",
+ "seo_title": "The FBI's 1964 memo on Michael Schwerner's mother",
+ "meta_description": "In August 1964, as the FBI worked to solve Michael Schwerner's murder, it filed a memo on his mother's talk with an editor.",
+ "doc_date": "August 28, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FBI: Mississippi Burning",
+   "url": "https://www.fbi.gov/history/famous-cases/mississippi-burning"
+  },
+  {
+   "claim": "Justice Department: Schwerner, Chaney and Goodman case notice",
+   "url": "https://www.justice.gov/crt/case-document/micheal-schwerner-james-chaney-andrew-goodman"
+  },
+  {
+   "claim": "PBS",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/freedomsummer-murder/"
+  },
+  {
+   "claim": "LBJ Tapes",
+   "url": "https://lbjtapes.org/person/anne-schwerner"
+  },
+  {
+   "claim": "Stanford King Institute: Federal Bureau of Investigation",
+   "url": "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi"
+  },
+  {
+   "claim": "Senate Church Committee report, Book III",
+   "url": "https://aarclibrary.org/publib/church/reports/book3/contents.htm"
+  }
+ ]
+}

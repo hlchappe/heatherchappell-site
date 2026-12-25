@@ -1,0 +1,61 @@
+{
+ "slug": "trick-call-source",
+ "headline": "In an FBI memo on King, “a confidential source” appears to be an agent's trick phone call",
+ "fact": [
+  "The FBI's New York office sent headquarters a memo with a cover letter on January 4, 1965. The letter lists the memo's sources. Number one is an agent's “pretext telephone call,” a call under a false story. The agent phoned a professional fundraiser's office and claimed to be interested in civil rights groups, above all Martin Luther King Jr.'s. The memo's first page mentions no such call. It credits “a confidential source, who has furnished reliable information in the past.”"
+ ],
+ "quote": "the pretext telephone call is being reported in this fashion in this particular instance in order to more appropriately report this information, which, if obtained from other sources, could have created a delicate situation.",
+ "quote_by": "FBI New York office, cover letter to headquarters, January 4, 1965",
+ "surprising": [
+  "That wording suggests a trusted informant. Yet the memo's first source appears to be the agent's own call. The first source in the letter and the first in the memo both concern the same fundraiser. The pages never say outright that they match."
+ ],
+ "context": [
+  "King won the Nobel Peace Prize in 1964. On December 17, Harlem held a “Community Salute” for him at an armory. Vice President-elect Hubert Humphrey and Governor Nelson Rockefeller spoke. The memo says the fundraiser helped raise money for that day's receptions and plan the salute.",
+  "The letter says the same facts from other sources “could have created a delicate situation.” That can be read two ways. Agents may have made the call so they would not need a touchy source. Or the call may have covered for one they had already used."
+ ],
+ "big_picture": [
+  "If the two match, the FBI named the trick in its own letter but gave the memo a vaguer label. The memo was made to be “loaned to your agency.” Headquarters held it back over a different problem: an informant did not seem to know a claim about the fundraiser “first hand.” A stamp on the letter has what looks like a January 1965 forwarding date, with lines drawn across it. These pages do not settle what went out, or to whom."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "154 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "155 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "156 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "165 of 421"
+  }
+ ],
+ "newness": "We found no earlier report of this letter or its note about a “delicate situation.” David Garrow's 1981 book describes earlier trick calls to King's New York office, and these pages may have been public for years.",
+ "limits": "The pages do not say what the delicate situation was, do not state that the call and the “confidential source” are the same, and do not show that any other agency relied on this memo.",
+ "seo_title": "FBI memo on King: a source that seems a trick call",
+ "meta_description": "A 1965 FBI letter lists an agent's trick phone call as source one. The memo sent with it credits “a confidential source.”",
+ "doc_date": "January 4, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "WNYC: Community Salute to King, 1964",
+   "url": "https://wnyc.org/story/community-salute-to-dr-martin-luther-king-jr/"
+  },
+  {
+   "claim": "New York City Municipal Archives",
+   "url": "https://www.archives.nyc/blog/tag/MLK"
+  },
+  {
+   "claim": "Mary Ferrell Foundation: how to read an FBI file",
+   "url": "https://maryferrell.org/pages/How_to_Read_an_FBI_File.html"
+  }
+ ]
+}

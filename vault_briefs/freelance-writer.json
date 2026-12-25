@@ -1,0 +1,51 @@
+{
+ "slug": "freelance-writer",
+ "headline": "Posing as a freelance writer on “race problems,” an FBI agent phoned a man's office",
+ "fact": [
+  "An FBI agent phoned a man at his office and pretended to be a freelance writer. The cover story was “an article on race problems.” The bureau's Los Angeles office noted the ruse in a November 1964 report titled “Communist Influence in Racial Matters.” It labeled the call a “pretext interview.” The man's name is blacked out, along with a word or two about his office."
+ ],
+ "quote": "the pretext used being a telephone call to [redacted] at his [redacted] office, posing as a free lance writer doing an article on race problems.",
+ "quote_by": "FBI Los Angeles report, stamped November 9, 1964",
+ "surprising": [
+  "A well-known case of an FBI agent posing as the press came 43 years later. In 2007, an agent claimed to be an Associated Press editor to track down the sender of bomb threats at a high school in Washington State. The 1964 page shows a similar cover used in a file on civil rights."
+ ],
+ "context": [
+  "The FBI began this file in 1963 to track what it saw as Communist influence on the civil rights movement. The Los Angeles report also hid many of its sources behind codes. One page lists more than 80 codes to be kept private, numbered as high as T-113. A code could stand for a person, a wiretap or something else, so the list is no head count.",
+  "False identities were an old FBI tool. By May 1956 the bureau had its own handbook, “Pretexts and Cover Techniques.” It told agents to plan a fake phone call as carefully as a ruse in person."
+ ],
+ "big_picture": [
+  "In 2016, the Justice Department's inspector general said the 2007 pose broke none of the FBI's undercover rules at the time. The FBI had just tightened its rules, so agents now needed special approval to pose as journalists. This page adds a much earlier example. It gives the call one sentence and mentions no approval."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "261 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "262 of 445"
+  }
+ ],
+ "newness": "We found no earlier report of this call. That FBI agents have posed as the press is well known from later cases, and this page may have been public for years.",
+ "limits": "The page does not say when the call took place, who or what it was about, what the man said, whether he learned who was calling, or how often agents used this cover.",
+ "seo_title": "FBI agent posed as a freelance writer in 1964 file",
+ "meta_description": "A 1964 FBI report says an agent phoned a man's office posing as a freelance writer doing an article on race problems.",
+ "doc_date": "November 1964 (stamped November 9)",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Justice Department inspector general: 2016 report on an agent posing as a journalist",
+   "url": "https://oig.justice.gov/news/doj-oig-releases-report-fbis-impersonation-journalist-criminal-investigation"
+  },
+  {
+   "claim": "NPR: FBI agent who posed as a news editor didn’t break policy, inspector general says",
+   "url": "https://www.npr.org/sections/thetwo-way/2016/09/15/494101914/fbi-agent-who-posed-as-news-editor-didnt-break-policy-inspector-general-says"
+  },
+  {
+   "claim": "FBI handbook, “Pretexts and Cover Techniques,” 1956",
+   "url": "https://www.governmentattic.org/docs/FBI_Pretexts_and_Cover_Techniques_May-1956.pdf"
+  }
+ ]
+}

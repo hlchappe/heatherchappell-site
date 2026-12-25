@@ -1,0 +1,58 @@
+{
+ "slug": "show-world-search",
+ "headline": "The FBI searched Show World's Times Square offices for old bullet holes and found none",
+ "fact": [
+  "In 1985 the FBI used a search warrant on the 11th-floor offices of Show World, an adult entertainment center in Times Square. Agents were looking for bloodstains and bullet holes that were said to have been covered over long before. They found none. The account comes from a sworn statement by an FBI agent whose name is blacked out."
+ ],
+ "quote": "in 1985, the FBI executed a search warrant at the offices on the 11th Floor of Show World, looking for bloodstains and bulletholes long since covered over. None were found.",
+ "quote_by": "FBI special agent, name blacked out, in a sworn statement for a deportation case; the page has no date",
+ "surprising": [
+  "A search for blood usually comes soon after a crime. This one came in 1985, and the man blamed for the killing had died in January 1983. The statement says witnesses had placed the killing in an office on that floor, but the page does not name them. It then reports plainly that the search turned up nothing."
+ ],
+ "context": [
+  "The man those witnesses blamed was Roy DeMeo. He ran a crew for the Gambino family, one of New York's Mafia groups, and the crew was known for car theft and murder. DeMeo was shot dead in January 1983. Police found his body in the trunk of his car.",
+  "The case went on without him. In 1984 a federal indictment charged 24 people, and in June 1985 a judge let most of the charges go forward. The agent's statement says 18 crew members were convicted between 1986 and 1989. It was written later, for a deportation case, and it mentions mob boss John Gotti's murder conviction. It gives the year as 1991, but the verdict came in April 1992."
+ ],
+ "big_picture": [
+  "The page reads as if agents were testing a story from witnesses, years after the fact. The search did not back up the claim, and finding nothing after so long could not rule it out either. The agent put the empty result in the sworn statement all the same."
+ ],
+ "source": [
+  {
+   "file": "Roy Albert Demeo Part 03 (Final)",
+   "url": "https://vault.fbi.gov/roy-albert-demeo/Roy%20Albert%20Demeo%20Part%2003%20%28Final%29/view",
+   "page": "253 of 599 (also 245, 247, 248 and 249)"
+  }
+ ],
+ "newness": "We found no earlier report of this search. An account of a killing in an eleventh-floor Times Square office has been published before, though the one we saw does not name Show World. Books on the DeMeo crew, such as Murder Machine, may mention the search, and we could not check them.",
+ "limits": "The page does not prove that anyone was killed at Show World, say which case the search was for, or show that anyone was charged with or convicted of that killing.",
+ "seo_title": "FBI searched Show World for bullet holes, found none",
+ "meta_description": "A sworn FBI statement says agents searched Show World's 11th-floor offices in Times Square in 1985 for old bloodstains and bullet holes. They found none.",
+ "doc_date": "Undated; after April 1992",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Untapped New York: history of Show World Center",
+   "url": "https://www.untappedcities.com/gritty-old-times-square-the-history-of-show-world-center-the-mcdonalds-of-sex/"
+  },
+  {
+   "claim": "The Mob Museum: Roy DeMeo",
+   "url": "https://themobmuseum.org/blog/roy-demeo-no-3-on-list-of-top-5-most-notorious-mob-hitmen/"
+  },
+  {
+   "claim": "Wikipedia: Roy DeMeo",
+   "url": "https://en.wikipedia.org/wiki/Roy_DeMeo"
+  },
+  {
+   "claim": "Justia: 1985 federal court ruling",
+   "url": "https://law.justia.com/cases/federal/district-courts/FSupp/610/1359/1469411/"
+  },
+  {
+   "claim": "Wikipedia: John Gotti",
+   "url": "https://en.wikipedia.org/wiki/John_Gotti"
+  },
+  {
+   "claim": "UN Office on Drugs and Crime",
+   "url": "https://sherloc.unodc.org/cld/fr/case-law-doc/justiceobstructioncrimetype/usa/1993/us_v_frank_locascio_and_john_gotti.html"
+  }
+ ]
+}

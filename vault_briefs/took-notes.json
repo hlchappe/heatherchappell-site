@@ -1,0 +1,59 @@
+{
+ "slug": "took-notes",
+ "headline": "A student said people were beaten “while the FBI took notes.” The FBI copied it down",
+ "fact": [
+  "An FBI report dated January 8, 1965, has an entry for Lewis Hyde, a sophomore at the University of Minnesota. It copies a quote from him in the student newspaper, the Minnesota Daily, dated October 2, 1964. He was quoted as saying that people in Mississippi were dragged off the steps of federal buildings and beaten while the FBI took notes. The page adds no reply."
+ ],
+ "quote": "People were literally dragged off the steps of the Federal buildings and beaten while the FBI took notes.",
+ "quote_by": "Lewis Hyde in the Minnesota Daily, October 2, 1964, as copied in an FBI report of January 8, 1965",
+ "surprising": [
+  "The remark took aim at the FBI itself. An agency might be expected to answer such a charge or leave it out. Here it went into the student's own entry in a report titled “Communist Influence in Racial Matters.” The same page logs an informant's word that he was back in Minnesota."
+ ],
+ "context": [
+  "Hyde grew up to be a well-known writer. His 1983 book “The Gift,” about art as a gift in a world of buying and selling, has never gone out of print. Duke University holds his papers. Its guide says he went to Laurel, Mississippi, in 1964, after his first year of college, to help Black residents register to vote.",
+  "He was part of Freedom Summer, a voting drive that also ran schools. Other people in the movement made the same complaint. A history by civil rights veterans says FBI agents took notes but would not step in at a January 1964 voting protest in Hattiesburg, Mississippi. The same history says the FBI claimed in those years to be “only an investigative agency.”"
+ ],
+ "big_picture": [
+  "The FBI's office in Jackson, Mississippi, wrote the report. Its cover says no information had developed of Communist strategy in the summer project. It also says some people in the project had “subversive affiliations,” which was the FBI's claim. This page does not call Hyde a Communist. It gives no reason for copying his public criticism of the government."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "239 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "204 of 421"
+  }
+ ],
+ "newness": "We found no earlier report of this FBI entry. Hyde's summer in Laurel was already public, and he has written about it. The page may have been public for years.",
+ "limits": "The page does not say that Hyde saw a beating himself, where or when the beatings took place, or whether the FBI looked into what he said.",
+ "seo_title": "Lewis Hyde's FBI entry: “while the FBI took notes”",
+ "meta_description": "In 1964 student Lewis Hyde, later author of The Gift, said people were beaten while the FBI took notes. The FBI put his words in a 1965 report.",
+ "doc_date": "January 8, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Duke University: Lewis Hyde papers",
+   "url": "https://archives.lib.duke.edu/catalog/hydelewis"
+  },
+  {
+   "claim": "Lewis Hyde’s own site",
+   "url": "https://lewishyde.com/bio/"
+  },
+  {
+   "claim": "The Paris Review: Lewis Hyde’s The Gift",
+   "url": "https://www.theparisreview.org/blog/2019/09/16/the-gift-of-lewis-hydes-the-gift/"
+  },
+  {
+   "claim": "Lewis Hyde: “Forgetting Mississippi”",
+   "url": "https://lewishyde.com/wp-content/uploads/2021/11/2Forgetting-Mississippi.pdf"
+  },
+  {
+   "claim": "Civil Rights Movement Archive",
+   "url": "https://www.crmvet.org/tim/fs.htm"
+  }
+ ]
+}

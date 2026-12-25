@@ -1,0 +1,66 @@
+{
+ "slug": "comey-misstatement",
+ "headline": "The day Comey testified on Clinton emails, an FBI worker flagged a possible misstatement",
+ "fact": [
+  "A worker in the FBI's legal office sent a short note on May 3, 2017. FBI Director James Comey testified to senators that day. The note said he spoke of Hillary Clinton's emails going to \"Anthony Weiner\" and \"did not say Weiner's computer.\" The writer called this \"peculiar.\" The note was passed on in a chat to Lisa Page, an FBI lawyer who advised the deputy director."
+ ],
+ "quote": "Just wanted to highlight in case that was a misstatement by the Director (something i know he almost never makes) - again just in case",
+ "quote_by": "A worker in the FBI's legal office, name hidden, in a message passed on to Lisa Page, May 3, 2017",
+ "surprising": [
+  "The mistake became public on May 8, when the news site ProPublica reported it. The story said FBI officials had already admitted it in private. This page shows that someone inside the FBI had raised a doubt about the same testimony five days before that story, on the day Comey spoke."
+ ],
+ "context": [
+  "Weiner is a former congressman. His wife at the time was a Clinton aide. In 2016, the FBI found Clinton emails on his laptop during a separate case. Comey told senators that the aide had forwarded \"hundreds and thousands\" of emails to Weiner.",
+  "On May 9, six days after he spoke, the FBI sent the Senate Judiciary Committee a letter. It said most of the emails likely got there through backups of personal devices. Only \"a small number\" had been forwarded by hand. The FBI had already looked at the laptop emails and kept its view that no one should be charged in the Clinton case."
+ ],
+ "big_picture": [
+  "The writer was unsure, called this \"well outside the scope of my work\" and claimed no knowledge of the case. The doubt was about where the emails went. The letter also fixed how many were forwarded. Still, the note shows how a small gap in wording stood out to a listener, who saw that the press was already \"off and running with it.\""
+ ],
+ "source": [
+  {
+   "file": "Crossfire Hurricane Part 01",
+   "url": "https://vault.fbi.gov/crossfire-hurricane-part-01/Crossfire%20Hurricane%20Part%2001/view",
+   "page": "293 of 343"
+  }
+ ],
+ "newness": "We found no earlier report of this same-day note. The messages themselves are not new: they have been public since April 2025, when the news site Just the News posted raw scans of the copies the FBI gave to Congress.",
+ "limits": "The page does not show that the writer was a lawyer, that Comey was told, or what Page did with the note, and it says nothing about why Comey was fired on May 9.",
+ "seo_title": "FBI worker flagged Comey testimony the same day",
+ "meta_description": "On May 3, 2017, an unsure FBI worker flagged a possible misstatement in James Comey's testimony on Clinton emails. The FBI corrected it on May 9.",
+ "doc_date": "May 3, 2017",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "ProPublica: Comey’s testimony was inaccurate",
+   "url": "https://www.propublica.org/article/comeys-testimony-on-huma-abedin-forwarding-emails-was-inaccurate"
+  },
+  {
+   "claim": "CNN: FBI letter on Comey’s testimony, May 2017",
+   "url": "https://amp.cnn.com/cnn/2017/05/09/politics/james-comey-huma-abedin-anthony-weiner-emails"
+  },
+  {
+   "claim": "Washington Times: FBI corrects testimony",
+   "url": "https://www.washingtontimes.com/news/2017/may/9/the-latest-fbi-corrects-comey-testimony-on-clinton/"
+  },
+  {
+   "claim": "CBS News: FBI acknowledges error",
+   "url": "https://cbsnews.com/news/fbi-acknowledges-comey-erred-in-number-of-clinton-emails-weiner-could-access"
+  },
+  {
+   "claim": "Snopes: FBI says Clinton email investigation is over",
+   "url": "https://www.snopes.com/2016/11/07/fbi-says-clinton-e-mail-investigation-over/"
+  },
+  {
+   "claim": "WTVR: Lisa Page and James Baker resign",
+   "url": "https://www.wtvr.com/2018/05/05/fbi-officials-lisa-page-and-james-baker-resign"
+  },
+  {
+   "claim": "Just the News: Crossfire Hurricane documents, April 2025",
+   "url": "https://justthenews.com/accountability/russia-and-ukraine-scandals/read-declassified-russia-collusion-documents-turned-over"
+  },
+  {
+   "claim": "Senate Judiciary Committee: FBI letter, May 9, 2017",
+   "url": "https://www.judiciary.senate.gov/press/rep/releases/fbi-supplements-record-following-director-comeys-testimony"
+  }
+ ]
+}

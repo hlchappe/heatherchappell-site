@@ -1,0 +1,43 @@
+{
+ "slug": "no-interviews-allowed",
+ "headline": "To avoid harassment suits, Justice barred FBI interviews with a porn dealer’s people",
+ "fact": [
+  "Michael Thevis of Atlanta sold adult books and films, and he fought back in court. An FBI report from early 1971 says the Justice Department had told Atlanta agents not to interview people connected with his businesses. The order applied while federal charges against Thevis were pending. The report gives the reason: “to avoid accusation of harassment and further harassment suits.”"
+ ],
+ "quote": "Atlanta Division agents were under instructions from the Department of Justice, prohibiting interviews of persons connected with businesses operated by subject THEVIS, pending outcome of cases pending in Federal Court against THEVIS.",
+ "quote_by": "FBI report from Atlanta, early 1971; the writer is not named on the page",
+ "surprising": [
+  "Talking to workers and partners is a basic way to learn how a business runs. Here the government told its own agents to hold off, because the target might sue again. In June 1970 Thevis had asked a federal judge to stop J. Edgar Hoover, the attorney general and others from “harrasing and intimidating” him, as the FBI typed it."
+ ],
+ "context": [
+  "One person tied to those businesses was Roger Underhill, who went to work for Thevis in 1967. Underhill was no bystander. A federal appeals court’s account of the case says he helped Thevis hide the killing of Kenneth Hanna, who owned adult bookstores, in November 1970. The two men moved Hanna’s car, and Underhill got rid of the gun.",
+  "Underhill went to prison in 1974. After he was paroled in January 1977, he got immunity, a legal shield from charges, and gave the FBI long recorded statements. He was shot dead in October 1978. A jury convicted Thevis of racketeering and of a plot against Underhill’s rights. The appeals court upheld the verdicts in 1982."
+ ],
+ "big_picture": [
+  "The page shows that a target’s lawsuits could shape how agents worked. It also shows the other side of that choice: people under charges have rights, and Justice wanted no fresh claim that agents had leaned on Thevis’s staff. The limit was tied to the open court cases, and the report speaks of it in the past tense."
+ ],
+ "source": [
+  {
+   "file": "Michael Thevis Part 01",
+   "url": "https://vault.fbi.gov/michael-thevis/Michael%20Thevis%20Part%2001/view",
+   "page": "153 of 666"
+  },
+  {
+   "file": "Michael Thevis Part 01",
+   "url": "https://vault.fbi.gov/michael-thevis/Michael%20Thevis%20Part%2001/view",
+   "page": "124 of 666"
+  }
+ ],
+ "newness": "We found no earlier report of this order. Thevis’s crimes and Underhill’s murder have been widely covered. The file may have been public for years.",
+ "limits": "The page shows no date (nearby pages place it in early 1971), and it does not name Underhill, say when the order began or ended, or show that an interview would have changed anything.",
+ "seo_title": "Justice barred FBI interviews in the Thevis case",
+ "meta_description": "An early 1971 FBI report says Justice told Atlanta agents not to interview people tied to Michael Thevis’s adult book business, to avoid harassment suits.",
+ "doc_date": "Early 1971, about an order in force while charges were pending",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Justia: United States v. Thevis, 1982",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F2/665/616/408580/"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "credit-check",
+ "headline": "FBI logged a credit check on a speaker a day after a prayer march for three missing men",
+ "fact": [
+  "Rudy Lombard, a national leader of the civil rights group CORE, spoke at a prayer march in Syracuse, New York, on June 28, 1964. The march was for three civil rights workers missing in Mississippi. The next day, the FBI recorded checks on him with the city police and the local credit bureau. The police had him among seven pickets arrested, then released, at a 1962 CORE protest over alleged housing bias. The credit bureau had no record of him."
+ ],
+ "quote": "her files contained no record identifiable with Rudolph Joseph Lombard.",
+ "quote_by": "FBI memo, Albany, New York, June 30, 1964, on what a Syracuse Credit Bureau employee said the day before",
+ "surprising": [
+  "That same week, agents were searching Mississippi for the missing men. Far to the north, the FBI was also checking for credit records on a man who had just spoken at a march for them. The memo gives no reason for the checks. It does not accuse Lombard of being a Communist."
+ ],
+ "context": [
+  "The missing men were James Chaney, Andrew Goodman, and Michael Schwerner. Klansmen had killed them on June 21. The FBI found their bodies under an earthen dam on August 4.",
+  "Lombard was a graduate student at Syracuse University. He had led a 1960 lunch counter sit-in in New Orleans. In 1963 the Supreme Court threw out his conviction in a case that bears his name, Lombard v. Louisiana. The memo says he was due to leave for Mississippi on June 29, the day of the checks, to help sign up Black voters. He died in 2014."
+ ],
+ "big_picture": [
+  "The memo began under the heading “Mississippi Summer Project.” In January 1965, the FBI's Albany office sent it to headquarters for another file, “Communist Influence in Racial Matters.” The FBI kept that file alongside its inquiry into Martin Luther King Jr. So a memo on one speaker at a local march was still being passed along more than six months later."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 36",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view",
+   "page": "157 of 409"
+  },
+  {
+   "file": "100-HQ-442529 Part 36",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view",
+   "page": "156 of 409"
+  },
+  {
+   "file": "100-HQ-442529 Part 36",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view",
+   "page": "153 of 409"
+  }
+ ],
+ "newness": "We found no earlier report of these checks. The Syracuse paper covered the march in 1964, and the FBI's memo may have been open to readers for years.",
+ "limits": "The pages do not say why the FBI made the checks, and they do not mention King.",
+ "seo_title": "FBI credit check on a CORE leader, June 1964",
+ "meta_description": "A day after Rudy Lombard spoke at a 1964 march for three men missing in Mississippi, the FBI logged checks on him with police and a credit bureau.",
+ "doc_date": "June 30, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FBI: Mississippi Burning",
+   "url": "https://www.fbi.gov/history/famous-cases/mississippi-burning"
+  },
+  {
+   "claim": "PBS",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/freedomsummer-murder/"
+  },
+  {
+   "claim": "Verite News: Rudy Lombard",
+   "url": "https://veritenews.org/2023/12/13/this-week-history-rudy-lombard/"
+  },
+  {
+   "claim": "Cornell Law School",
+   "url": "https://www.law.cornell.edu/supremecourt/text/373/267"
+  },
+  {
+   "claim": "WWNO: Civil Rights Activist Rudy Lombard Dies",
+   "url": "https://www.wwno.org/post/civil-rights-activist-rudy-lombard-dies"
+  },
+  {
+   "claim": "Senate Church Committee report, Book III",
+   "url": "https://aarclibrary.org/publib/church/reports/book3/contents.htm"
+  }
+ ]
+}

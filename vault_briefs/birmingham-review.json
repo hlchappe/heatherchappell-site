@@ -1,0 +1,63 @@
+{
+ "slug": "birmingham-review",
+ "headline": "Birmingham's FBI checked back to 1963 and found no information showing Communist influence",
+ "fact": [
+  "The FBI office in Birmingham, Alabama, wrote to headquarters on November 2, 1964. Its whole answer was one sentence. The office cited a “comprehensive review of closed and pending files.” It said it had no information that showed “any communist influence in racial matters” in its area since January 1, 1963. Headquarters had asked its offices for such reports that August."
+ ],
+ "quote": "No information has been developed by the Birmingham Field Division, or located through a comprehensive review of closed and pending files, indicating any communist influence in racial matters within its territory",
+ "quote_by": "Head of the FBI's Birmingham office, memo to the FBI Director, November 2, 1964. The sentence ends “in the period beginning 1/1/63.”",
+ "surprising": [
+  "Those 22 months take in King's Birmingham campaign and the children's marches. They also take in the church bombing that killed four girls. The memo mentions none of these. But all of them took place in the office's own city, inside the dates it gave."
+ ],
+ "context": [
+  "Alabama's governor had told a different story. In July 1963, George Wallace spoke to a Senate committee against a civil rights bill. He attacked “Martin Luther King and his pro-Communist friends and associates.” He also called a group headed by Fred Shuttlesworth, the minister who drew King to Birmingham, a “Communist organization.”",
+  "Mississippi's governor told the same senators that Communists had inspired the protests. The FBI's Mississippi office wrote on November 2 too. “There is no Communist Party within the State of Mississippi,” it said. The same sentence said everyone then in the state with a past in the party or a “splinter group” had come from elsewhere for the Summer Project, the 1964 voter drive. Its review was not finished."
+ ],
+ "big_picture": [
+  "In July 1963, Attorney General Robert Kennedy wrote to the committee. He said there was no evidence that top leaders of the major civil rights groups were Communists or under Communist control. His answer was about national figures. The Birmingham memo adds a local view. It comes from the FBI office in the city at the center of the spring 1963 protests, and it covers that office's whole area."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "2 of 300"
+  },
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "123 of 300"
+  }
+ ],
+ "newness": "We found no earlier report of either memo, though the pages may have been public for years. That the FBI's wider case on Communist influence was weak has been known since the 1970s.",
+ "limits": "The Birmingham memo shows what that office said it had on file for its own area; it does not prove that no one in the movement had Communist ties, and the Mississippi memo gives no names, numbers, or proof.",
+ "seo_title": "Birmingham FBI said files showed no Communist influence",
+ "meta_description": "In November 1964, the FBI's Birmingham office said a review of its files since January 1963 found nothing showing Communist influence in racial matters.",
+ "doc_date": "November 2, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stanford King Institute: Birmingham Campaign",
+   "url": "https://kinginstitute.stanford.edu/birmingham-campaign"
+  },
+  {
+   "claim": "Georgia Tech: George Wallace statement, July 15, 1963",
+   "url": "https://ivanallen.iac.gatech.edu/mayoral-records/traditional/items/show/7505"
+  },
+  {
+   "claim": "UPI photo caption, July 1963, Chapman University",
+   "url": "https://digitalcommons.chapman.edu/upi_african_american/101/"
+  },
+  {
+   "claim": "Stanford King Institute: Fred Shuttlesworth",
+   "url": "https://kinginstitute.stanford.edu/shuttlesworth-fred-lee"
+  },
+  {
+   "claim": "Stanford King Institute: Freedom Summer",
+   "url": "https://kinginstitute.stanford.edu/freedom-summer"
+  },
+  {
+   "claim": "FBI: field office history",
+   "url": "https://www.fbi.gov/history/field-office-histories/birmingham"
+  }
+ ]
+}

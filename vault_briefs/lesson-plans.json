@@ -1,0 +1,63 @@
+{
+ "slug": "lesson-plans",
+ "headline": "A historian's teaching guides for Freedom Schools drew an FBI “Internal Security” memo",
+ "fact": [
+  "John Henrik Clarke, a historian in New York, wrote a letter on October 13, 1964. He offered three teaching guides on African and African American history to Mississippi's Freedom Schools. He said they could be copied. Five days later, a source gave the FBI photographs of papers kept at Freedomways, a magazine he helped edit. This letter was among them. The FBI's New York office wrote it up in a memo headed “Communist Influence in Racial Matters” and “Internal Security.”"
+ ],
+ "quote": "[redacted] also said that he was sending to her three curriculum guides that he had prepared for courses in African and Afro-American History which he had been teaching in the New York area.",
+ "quote_by": "FBI New York memo, November 3, 1964, describing Clarke's letter",
+ "surprising": [
+  "The guides came from courses Clarke had been teaching. The memo's main page does not call them Communist or say that sharing them broke any law. A photograph of the letter went to the FBI's office in Jackson, Mississippi. A stamp shows the memo was also sent to military intelligence offices."
+ ],
+ "context": [
+  "Civil rights groups ran at least 41 Freedom Schools in Mississippi in summer 1964. Some 2,500 to 3,000 people came. Many Black public schools there were closely watched, to limit what teachers said about Black history or civil rights. Freedom Schools taught both, and organizers planned to go on that winter.",
+  "Freedomways covered the Black freedom movement. The scholar W.E.B. Du Bois helped start it in 1961. Communists and others on the left wrote for it, but it had no formal tie to a party. An FBI source claimed it was set up for the Communist Party. Another called Clarke an “associate” of a Marxist study institute. Such ties were legal."
+ ],
+ "big_picture": [
+  "This memo tracked an offer of history lessons from New York to Mississippi. The FBI already kept a file on Clarke, and the memo lists a copy for it. In 1969 he joined a new Black and Puerto Rican studies department at Hunter College. He created most of its courses on African and African American history."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "134 of 300"
+  },
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "132 of 300"
+  }
+ ],
+ "newness": "We found no earlier report of this memo. Clarke's own FBI file has been online for years, and a search of its rough scanned text did not turn up this letter. The pages here are stamped as declassified in 2015.",
+ "limits": "The pages do not say how the source got the photographs or whether the guides were ever used, and the memo's appendix was not checked.",
+ "seo_title": "Freedom School history lessons in an FBI file",
+ "meta_description": "In 1964 John Henrik Clarke offered history teaching guides to Mississippi's Freedom Schools. The FBI got a photo of his letter and filed a memo on it.",
+ "doc_date": "November 3, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Mississippi History Now",
+   "url": "https://mshistorynow.mdah.ms.gov/issue/The-1964-Mississippi-Freedom-Schools"
+  },
+  {
+   "claim": "Civil Rights Movement Archive",
+   "url": "https://www.crmvet.org/docs/64-65_cofo_program.pdf"
+  },
+  {
+   "claim": "JSTOR Daily: Freedomways",
+   "url": "https://daily.jstor.org/a-new-civil-rights-movement-a-new-journal"
+  },
+  {
+   "claim": "FBI file on John Henrik Clarke, Internet Archive",
+   "url": "https://archive.org/stream/fbeyesclarkejohnhenrik11436/clarkejohnhenrik-pdfs_djvu.txt"
+  },
+  {
+   "claim": "New York Public Library: John Henrik Clarke papers",
+   "url": "https://www.nypl.org/sites/default/files/clarkejh.pdf"
+  },
+  {
+   "claim": "Cornell University Library: John Henrik Clarke",
+   "url": "https://africana.library.cornell.edu/john-henrik-clarke"
+  }
+ ]
+}

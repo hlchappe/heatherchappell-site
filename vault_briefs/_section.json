@@ -26,14 +26,18 @@
     "hoover-condolence-letter",
     "jack-kennedy-business-card",
     "sixth-floor-window-film",
-    "hoover-against-secrecy"
+    "hoover-against-secrecy",
+    "tampa-fair-play",
+    "lynd-on-kennedy"
    ]
   },
   {
    "name": "Jack Ruby",
    "briefs": [
     "jack-ruby-film-claim",
-    "hoover-helps-a-reporter"
+    "hoover-helps-a-reporter",
+    "belli-publicity",
+    "belli-lane-debate"
    ]
   },
   {
@@ -46,31 +50,101 @@
     "cleared-with-the-white-house",
     "black-publisher-scolded",
     "mafia-700-percent",
-    "hoover-gold-badge"
+    "hoover-gold-badge",
+    "unknown-man",
+    "hoffa-microphone",
+    "one-word-in-a-footnote",
+    "all-illegal",
+    "no-information-on-kennedy",
+    "monroe-phone-line",
+    "not-guarded",
+    "own-office-fingerprints",
+    "limits-for-the-boss",
+    "rash-request"
    ]
   },
   {
    "name": "Martin Luther King Jr.",
    "briefs": [
-    "lawyers-asked-for-protection",
     "ray-wanted-king-files",
     "hoover-off-the-record-king",
     "white-house-tip-ray",
     "a-man-called-al",
     "the-wrong-m-logan",
     "picketing-hoover",
-    "nothing-to-report",
-    "using-a-lawyers-past",
     "take-out-the-doubt",
-    "told-to-keep-looking",
-    "twenty-three-minutes",
     "king-avoiding-the-press",
     "ray-letter-to-webster",
     "ride-to-ohare",
     "griffin-bell-instruction",
     "governors-staff-probe",
     "ray-escape-warning",
-    "develop-fully"
+    "exploited-by-bureau",
+    "king-article",
+    "telegram-to-the-post",
+    "king-job-rumor",
+    "plea-for-three-men",
+    "wrong-committee",
+    "archbishop",
+    "pulled-by-court-order",
+    "brezhnev-hug",
+    "write-in-hoax",
+    "brazil-invitation",
+    "nobel-five-minutes",
+    "airport-watch",
+    "horrified-at-the-proposal",
+    "no-dissemination",
+    "for-use-of-president",
+    "another-ruby"
+   ]
+  },
+  {
+   "name": "Civil rights files",
+   "note": "These pages come from an FBI file titled “Communist Influence in Racial Matters.” The title was the FBI’s. Being named or described in the file is no sign of wrongdoing.",
+   "briefs": [
+    "one-word-changed",
+    "birmingham-review",
+    "lawyers-asked-for-protection",
+    "testimony-schedule",
+    "moscone-mississippi",
+    "look-again",
+    "later-leaders",
+    "listed-anyway",
+    "student-asked-hoover",
+    "agents-as-sources",
+    "trick-call-source",
+    "fake-doctor",
+    "voter-class",
+    "kept-off-the-stage",
+    "lesson-plans",
+    "ten-in-1941",
+    "bond-entry",
+    "humphrey-name-cut",
+    "tip-to-montgomery-police",
+    "numerous-calls",
+    "judge-kept-names",
+    "schwerner-family",
+    "took-notes",
+    "one-dollar-letter",
+    "memorial-service",
+    "using-a-lawyers-past",
+    "freelance-writer",
+    "credit-check",
+    "petition-to-white-house",
+    "freedom-summer-list",
+    "one-man-in-montgomery",
+    "no-growth",
+    "told-to-keep-looking",
+    "no-statement-at-all",
+    "twenty-three-minutes",
+    "left-out-of-the-list",
+    "jack-starr",
+    "develop-fully",
+    "no-informer",
+    "carfare",
+    "rustin-tips",
+    "rustin-passport",
+    "nothing-to-report"
    ]
   },
   {
@@ -93,7 +167,16 @@
     "celebrity-hacker-claim",
     "cia-help-sought",
     "nothing-more-to-do-2018",
-    "cia-objected"
+    "cia-objected",
+    "first-day-notes",
+    "comey-misstatement",
+    "one-missing-word",
+    "king-abdullahs-request",
+    "fine-with-the-meeting",
+    "haiti-airport",
+    "thirty-one-of-sixty-five",
+    "five-signed-forms",
+    "told-to-me"
    ]
   },
   {
@@ -113,7 +196,8 @@
     "consulate-wrote-to-fugitive",
     "wrong-birth-year",
     "girl-scouts-said-no",
-    "closed-despite-the-names"
+    "closed-despite-the-names",
+    "seize-two-million"
    ]
   },
   {
@@ -121,7 +205,11 @@
    "briefs": [
     "mi5-source",
     "blame-shifted",
-    "films-back"
+    "films-back",
+    "show-world-search",
+    "one-quarter-lie",
+    "home-movie",
+    "no-interviews-allowed"
    ]
   }
  ]

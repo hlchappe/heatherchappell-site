@@ -1,0 +1,63 @@
+{
+ "slug": "lynd-on-kennedy",
+ "headline": "The FBI put a historian’s reported JFK doubts in a report on Communist influence",
+ "fact": [
+  "Staughton Lynd directed the Freedom Schools in Mississippi in 1964. An FBI report dated January 8, 1965, passes on what an informant said about him. By that account, Lynd called news coverage of President Kennedy’s murder “managed news.” The informant said Lynd “suggested there was a governmental conspiracy” and ended with these words: “in my judgment, we are lying about the assassination.” The report is titled “Communist Influence in Racial Matters.”"
+ ],
+ "quote": "We lied about the U-2 incident, the Bay of Pigs, and in my judgment, we are lying about the assassination.",
+ "quote_by": "Staughton Lynd, as told by an unnamed FBI informant, in an FBI report dated January 8, 1965",
+ "surprising": [
+  "The remark is about Kennedy’s death, but it sits in a report on a Mississippi voting drive. Lynd had also raised questions in the open. In December 1963 he co-wrote an article in The New Republic about the shots, the rifle and Oswald’s movements that day. This page does not mention it."
+ ],
+ "context": [
+  "Lynd taught history at Spelman College in Atlanta before he ran the schools, which were part of Freedom Summer. The page does not call him a Communist. It says a peace activist stayed at his home, and that this activist was reported to be in contact with a Communist Party leader. It also lists a panel he joined at a young Socialists’ meeting.",
+  "The informant said Lynd pointed to a late autopsy report, the speed of the shots and a bullet he said came from the front. Those were his claims. The FBI found that Lee Harvey Oswald acted alone. The Warren Commission, the official inquiry, agreed in September 1964. It said the shots came from behind."
+ ],
+ "big_picture": [
+  "Lynd’s first example was real. In 1960, U.S. officials said a lost U-2 spy plane had been on a weather flight, then had to admit the truth. That does not show he was right about Kennedy. The page adds something smaller: one early doubter’s words, as an informant told them, kept in an FBI file about race and Communism."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "356 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "204 of 421"
+  }
+ ],
+ "newness": "We found no earlier report of this FBI entry. Lynd’s early doubts were already public through his 1963 article, and the page may have been public for years.",
+ "limits": "This is an informant’s version of Lynd’s words, and page 356 does not say when or where he spoke; the entry starts on the page before, which was not checked for this brief.",
+ "seo_title": "Staughton Lynd’s JFK doubts in a 1965 FBI report",
+ "meta_description": "An FBI informant said Freedom Schools director Staughton Lynd doubted the official story of JFK’s murder. It went into a report on Communist influence.",
+ "doc_date": "January 8, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "American Historical Association: Staughton Lynd",
+   "url": "https://www.historians.org/perspectives-article/staughton-lynd-1929-2022-activist-historian-and-lawyer-may-2023/"
+  },
+  {
+   "claim": "The New Republic: “Seeds of Doubt,” December 1963",
+   "url": "https://newrepublic.com/article/115659/original-jfk-assassination-conspiracy-theories-1963"
+  },
+  {
+   "claim": "FBI",
+   "url": "https://www.fbi.gov/history/famous-cases/jfk-assassination"
+  },
+  {
+   "claim": "History.com: Warren report delivered, September 24, 1964",
+   "url": "https://www.history.com/this-day-in-history/September-24/warren-commission-report-delivered-to-president-johnson"
+  },
+  {
+   "claim": "National Archives: Warren Report, chapter 1",
+   "url": "https://www.archives.gov/research/jfk/warren-commission-report/chapter-1"
+  },
+  {
+   "claim": "State Department, Office of the Historian",
+   "url": "https://history.state.gov/milestones/1953-1960/u2-incident"
+  }
+ ]
+}

@@ -28,7 +28,7 @@
    "page": "73 and 74"
   }
  ],
- "newness": "We found no earlier report of these two answers. The file may have been public for years, and the 2016 contacts themselves have been widely reported.",
+ "newness": "We found no earlier report of these two answers. The news site Just the News posted about 700 pages from the declassified binder in April 2025, and we did not check whether these pages were among them. The 2016 contacts themselves have been widely reported.",
  "limits": "The pages do not say who made the requests, and they do not prove that the August 2016 meeting took place.",
  "seo_title": "FBI on a 2016 meeting: check the calendars",
  "meta_description": "FBI pages in the Crossfire Hurricane file say it could not search for a 2016 meeting or a law firm without names, and point to calendars.",
@@ -54,6 +54,10 @@
   {
    "claim": "Wikipedia: Crossfire Hurricane (FBI investigation)",
    "url": "https://en.wikipedia.org/wiki/Crossfire_Hurricane_(FBI_investigation)"
+  },
+  {
+   "claim": "Just the News: Crossfire Hurricane documents, April 2025",
+   "url": "https://justthenews.com/government/federal-agencies/declassified-crossfire-hurricane-docs-shine-light-steele-clinton-and"
   }
  ]
 }

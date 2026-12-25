@@ -1,0 +1,81 @@
+{
+ "slug": "petition-to-white-house",
+ "headline": "A 1962 petition to the White House ended up in an FBI report on Communist influence",
+ "fact": [
+  "In January 1965, the FBI's office in Jackson, Mississippi, reported on people tied to Freedom Summer. One entry covers a voter registration worker whom local police had stopped. Under her name, the FBI listed a petition against a national security law. The White House had received it on July 12, 1962. The entry treats her as one of the signers."
+ ],
+ "quote": "JN T-6, another Governmental Agency, furnished a petition sent to the White House which was received on July 12, 1962.",
+ "quote_by": "FBI report from Jackson, Mississippi, January 8, 1965. JN T-6 is a code for a source.",
+ "surprising": [
+  "The First Amendment protects the right to petition the government. The report said only that “another Governmental Agency” had passed this one along. The FBI's list of sources names the person: J. Walter Yeagley, a senior Justice Department official. He ran the division that enforced the law the petition opposed."
+ ],
+ "context": [
+  "That law was the Internal Security Act of 1950, or McCarran Act. It told Communist groups to register with the Justice Department. The party itself also had to name its members. President Harry Truman vetoed it, partly as a danger to free speech, but Congress overrode him. By spring 1962, the government had charged party leaders who did not sign up.",
+  "A San Francisco group's petition said enforcing the law would “endanger American democracy.” It asked the president to keep it from being enforced and help get it repealed.",
+  "Freedom Summer was the 1964 drive to sign up Black voters in Mississippi. The report's summary says no information had turned up on “Communist strategy and tactics” in the project. It says Communists took part, citing people with “past or present subversive affiliations.”"
+ ],
+ "big_picture": [
+  "In November 1965, the Supreme Court ruled that party members could not be forced to register themselves. These pages show a small part of that fight. A plea to the president went from a Justice Department official to the FBI. More than two years later, it was part of an FBI entry on a voter registration worker."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "210 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "180 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "204 of 421"
+  }
+ ],
+ "newness": "We found no earlier report of this petition or of how the FBI got it. The pages may have been public for years.",
+ "limits": "The pages do not prove that the signer and the worker were the same person or show how the petition got from the White House to the Justice Department, and the report describes the group behind it, the Committee for Constitutional Liberties, in an appendix not checked here.",
+ "seo_title": "White House petition landed in FBI civil rights file",
+ "meta_description": "A 1962 petition to the White House turned up in a 1965 FBI report on Freedom Summer. The FBI's source list names a Justice Department official.",
+ "doc_date": "January 8, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Justice Department manual, 1961",
+   "url": "https://justice.gov/archive/usao/usam/1961/title1organization.pdf"
+  },
+  {
+   "claim": "JFK Library: J. Walter Yeagley oral history",
+   "url": "https://www.jfklibrary.org/Asset-Viewer/Archives/RFKOH-JWY-04.aspx"
+  },
+  {
+   "claim": "First Amendment Encyclopedia",
+   "url": "https://firstamendment.mtsu.edu/article/mccarran-act-of-1950/"
+  },
+  {
+   "claim": "First Amendment Encyclopedia: Communist Party v. Subversive Activities Control Board",
+   "url": "https://firstamendment.mtsu.edu/article/communist-party-of-the-united-states-v-subversive-activities-control-board/"
+  },
+  {
+   "claim": "Truman’s veto of the Internal Security Act",
+   "url": "https://teachingamericanhistory.org/document/veto-of-the-internal-security-act/"
+  },
+  {
+   "claim": "The Harvard Crimson, April 1962",
+   "url": "https://thecrimson.com/article/1962/4/19/davis-calls-mccarran-smith-acts-american"
+  },
+  {
+   "claim": "Stanford King Institute: Freedom Summer",
+   "url": "https://kinginstitute.stanford.edu/freedom-summer"
+  },
+  {
+   "claim": "National Archives: Bill of Rights Transcript",
+   "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+  },
+  {
+   "claim": "Cornell Law School: Albertson v. Subversive Activities Control Board, 1965",
+   "url": "https://www.law.cornell.edu/supremecourt/text/382/70"
+  }
+ ]
+}

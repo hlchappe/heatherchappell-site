@@ -1,0 +1,56 @@
+{
+ "slug": "not-guarded",
+ "headline": "After a caller’s warning, the FBI noted the Secret Service was not covering Robert Kennedy",
+ "fact": [
+  "On July 26, 1962, an unknown caller warned that gangsters in Canada had talked of killing Attorney General Robert Kennedy. Nothing in these pages backs up the tip or links it to his death in 1968 or his brother’s in 1963. The FBI checked with the Secret Service. A note dated July 31 says that agency was guarding only the president’s wife and children among his family."
+ ],
+ "quote": "they have not been exercising such responsibility except for the President's wife and children.",
+ "quote_by": "FBI note on its own copy of a letter to Robert Kennedy, July 31, 1962",
+ "surprising": [
+  "Kennedy was the president’s brother as well as attorney general. The note says the Secret Service was responsible for “the immediate family of the President,” yet brothers and sisters were not covered in practice. It adds that the president could ask for them to be protected, and that the Secret Service “would certainly assign agents.”"
+ ],
+ "context": [
+  "The caller sounded like a young male, said the federal prosecutor in Los Angeles who took the call. The report gives no names. The caller said the men wanted it to look like an accident, and might hire a killer from Italy. If Kennedy went to the mountains of Washington State, he would be “signing his death warrant.”",
+  "The FBI told the Secret Service that day and wrote to Kennedy on July 31. Kennedy kept to his plans. He reached Seattle on August 6 with his wife and four children, then left for a camping trip in the Olympic Mountains. An FBI official, Courtney Evans, was with him in Seattle, a local history says."
+ ],
+ "big_picture": [
+  "The note puts in writing who was guarded in 1962 and who was not. It also names a simple fix. No page read shows that the president was asked, or that Kennedy was told of the gap. A 2007 book says Kennedy disliked tight security and said, “Kennedys don’t need bodyguards.”"
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 06",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2006/view",
+   "page": "70 of 76"
+  },
+  {
+   "file": "Robert F. Kennedy Part 06",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2006/view",
+   "page": "68 of 76"
+  },
+  {
+   "file": "Robert F. Kennedy Part 06",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2006/view",
+   "page": "72 of 76"
+  }
+ ],
+ "newness": "We found no earlier report of this note or of the caller’s warning. The camping trip was public at the time, and the file may have been public for years.",
+ "limits": "The pages do not say who the caller was, whether any plot existed, whether other guards were with Kennedy, or whether the note’s point about the Secret Service ever reached Kennedy.",
+ "seo_title": "FBI note: no Secret Service guard for RFK in 1962",
+ "meta_description": "After a caller warned of a plot on Robert Kennedy in 1962, the FBI noted the Secret Service covered only the president’s wife and children.",
+ "doc_date": "July 31, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Congressional Research Service: Secret Service history",
+   "url": "https://www.everycrsreport.com/reports/R48138.html"
+  },
+  {
+   "claim": "HistoryLink: Robert Kennedy in Seattle, 1962",
+   "url": "https://www.historylink.org/File/10022"
+  },
+  {
+   "claim": "Salon",
+   "url": "https://www.salon.com/2007/05/02/brothers_5/"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "one-word-changed",
+ "headline": "The FBI changed its claim of Communist “influence” in Freedom Summer to “participation”",
+ "fact": [
+  "“No information has developed of Communist strategy and tactics,” the FBI's January 1965 report on Freedom Summer began. Lower on the page, it claimed “Communist influence” in the project. FBI headquarters left the first line alone and ordered the second one rewritten. Now it claimed “Communist participation,” shown by “individuals known to have past or present subversive affiliations.” Those were the FBI's words for some of the people who took part."
+ ],
+ "quote": "should be rephrased as \"Communist participation in MSP is revealed through identification of individuals known to have past or present subversive affiliations.\"",
+ "quote_by": "FBI headquarters, list of corrections sent to its Jackson, Mississippi, office in January 1965. MSP is the Mississippi Summer Project, or Freedom Summer.",
+ "surprising": [
+  "“Influence” was J. Edgar Hoover's own word. In testimony made public in April 1964, the FBI director told a House panel that “Communist influence does exist in the Negro movement.” The report's title was “Communist Influence in Racial Matters.” The title stayed, but his headquarters took the word out of the summary."
+ ],
+ "context": [
+  "Freedom Summer was the 1964 drive to sign up Black voters in Mississippi. The report put the volunteers at about 700. That July, Senator James Eastland of Mississippi charged in the Senate that Communists were behind the drive.",
+  "Headquarters gave no reason. It may be a step back, since joining a project is less than steering it. Or it may be a firmer charge. The old line rested on “communist and subversive references.” The new one spoke of people “known to have” such ties.",
+  "The same list cut details about one person. It noted that an informant had given “no basis for these allegations.” It also told the office to write “No information developed” once instead of under several headings. The finding stayed in the report's first line."
+ ],
+ "big_picture": [
+  "The file still holds the old page, the order, and the new page. On the old one, “influence” is circled and struck out by hand. The final version kept two things side by side: no information on a Communist strategy, and a claim about some of the people involved."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "419 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "415 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "204 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "420 of 421"
+  }
+ ],
+ "newness": "We found no earlier report of this change. That the FBI's wider case on Communist influence was weak has been known since the 1970s, and these pages may have been public for years.",
+ "limits": "The pages do not say why the wording changed, who marked up the old page, or whether the claims about individuals were true; the corrected page still carries the first version's date, January 8, 1965, though the order came later that month.",
+ "seo_title": "FBI changed “influence” in its Freedom Summer report",
+ "meta_description": "In January 1965, FBI headquarters had a line on Freedom Summer rewritten: Communist “influence” became “participation.” All three pages are on file.",
+ "doc_date": "January 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Michigan State News, April 22, 1964",
+   "url": "https://sanweb.lib.msu.edu/DMC/state_news/1964/state_news_19640422.pdf"
+  },
+  {
+   "claim": "Congressional Record, 1964: Hoover’s testimony",
+   "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt7/pdf/GPO-CRECB-1964-pt7-6-2.pdf"
+  },
+  {
+   "claim": "July 1964 news report on Eastland’s speech",
+   "url": "https://www.realtime1960s.com/post/sen-eastland-civil-rights-drive-backed-by-communists"
+  },
+  {
+   "claim": "Stanford King Institute: Freedom Summer",
+   "url": "https://kinginstitute.stanford.edu/freedom-summer"
+  }
+ ]
+}

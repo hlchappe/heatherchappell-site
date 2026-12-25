@@ -1,0 +1,42 @@
+{
+ "slug": "nobel-five-minutes",
+ "headline": "16 days before Oslo, King had yet to start his Nobel acceptance speech, FBI source said",
+ "fact": [
+  "A confidential source told the FBI about a talk Martin Luther King Jr. had on November 24, 1964. King was getting ready to accept the Nobel Peace Prize in Oslo, Norway, on December 10. He said he had been working on his long Nobel lecture but had not begun the five-minute acceptance speech. He was thinking of asking three people to write down what he should say."
+ ],
+ "quote": "King said he had been working on the forty five minute speech but had done nothing on the five minute speech",
+ "quote_by": "FBI New York memo of November 30, 1964, giving a confidential source's account of November 24",
+ "surprising": [
+  "The short speech is the one that holds the line “unarmed truth and unconditional love will have the final word in reality.” A little over two weeks before he gave it, by this account, King had been working on the long lecture and had not begun it. He knew the short one would matter. He expected those remarks to be “quoted in full.”"
+ ],
+ "context": [
+  "Prize winners usually give two talks, as King explained. One is a brief speech when the prize is handed over. The other is a 45-minute lecture the next night. King was asking for ideas on the first one only.",
+  "He told the other person, whose name is blacked out, to think it through with “our friend.” This page does not say who that was. King wanted the text at his house by Saturday, November 28, and the person agreed. Asking trusted people for ideas or drafts was a normal part of how King worked, as it is for many public figures."
+ ],
+ "big_picture": [
+  "King was right about the attention. The New York Times printed the acceptance speech in full and only parts of the longer lecture. The memo catches a famous speech at its very start, in a file on “Communist Influence in Racial Matters.” The FBI stamped it “Secret.” Nothing King says on this page is about Communism."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 33",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-33/view",
+   "page": "159 of 236"
+  }
+ ],
+ "newness": "We found no earlier report of this conversation, though we could not search every King biography. A stamp shows the page was declassified in 2015. Handwritten notes and dates from 1977 to 1991 show it was reviewed several times before that, so researchers may have seen a version.",
+ "limits": "This page does not show who sent ideas, how much of them King used, or who “our friend” was.",
+ "seo_title": "King's Nobel acceptance speech, 16 days before Oslo",
+ "meta_description": "An FBI memo says King was busy with his long Nobel lecture and had yet to start his acceptance speech 16 days before the ceremony.",
+ "doc_date": "November 30, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Nobel Prize: King’s acceptance speech",
+   "url": "https://www.nobelprize.org/prizes/peace/1964/king/acceptance-speech/"
+  },
+  {
+   "claim": "Nobel Prize: King’s Nobel lecture",
+   "url": "https://www.nobelprize.org/prizes/peace/1964/king/lecture/"
+  }
+ ]
+}

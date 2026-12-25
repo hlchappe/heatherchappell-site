@@ -1,0 +1,74 @@
+{
+ "slug": "thirty-one-of-sixty-five",
+ "headline": "State's security chief rated 65 “Secret” Clinton emails: 34 classified when sent, 31 not",
+ "fact": [
+  "Gregory Starr ran security for the State Department. On June 24, 2016, Starr sent the FBI ratings of 65 Clinton emails. State's public release had marked all 65 Secret. Starr rated 24 Secret and 10 Confidential when sent. The other 31 were rated not classified, both when sent and in 2016. These totals come from counting the chart lines."
+ ],
+ "quote": "I reviewed certain documents and have assessed the documents' contemporaneous classification and current classification, the results of which are recorded in the attached charts.",
+ "quote_by": "Gregory B. Starr, head of Diplomatic Security at the State Department, memo to the FBI's Peter Strzok, June 24, 2016",
+ "surprising": [
+  "The count of Secret emails was big news in 2016. Few people would guess that one department had two sets of ratings for the same emails. Of the 31, Starr called 20 Unclassified and 11 “Sensitive But Unclassified.” That second label means handle with care. It is not a level of secrecy."
+ ],
+ "context": [
+  "Hillary Clinton used a private email account while she was secretary of state. State later released her emails with parts blacked out. It said its markings did not judge how sensitive an email was when sent. The FBI's case turned in part on that question.",
+  "Starr was one judge among several. For the FBI's count, the agencies that owned the information had the last word. FBI Director James Comey said they had determined that 110 emails in 52 chains held classified information when sent or received. Another chart from Starr's bureau covers emails held back from the public. It rated 18 of the 21 marked Top Secret as Top Secret when sent."
+ ],
+ "big_picture": [
+  "The charts cut both ways. They rate just over half of the 65 as classified when sent, and just under half as not classified then or later. They give no reasons, and the memo does not say State's markings were wrong. They show that offices in one department can rate the same email in different ways. The case closed in July 2016 with no charges. A second look that fall did not change that."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 55",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2055/view",
+   "page": "130 of 146"
+  },
+  {
+   "file": "Hillary R. Clinton Part 55",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2055/view",
+   "page": "132 of 146"
+  },
+  {
+   "file": "Hillary R. Clinton Part 55",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2055/view",
+   "page": "133 of 146"
+  },
+  {
+   "file": "Hillary R. Clinton Part 55",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2055/view",
+   "page": "134 of 146"
+  },
+  {
+   "file": "Hillary R. Clinton Part 55",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2055/view",
+   "page": "138 of 146"
+  }
+ ],
+ "newness": "We found no earlier report of these ratings. A stamp on the charts is dated January 2017, so the pages may have been public for years.",
+ "limits": "All totals are counts of chart lines, the charts explain no rating, some lines come from the same email chain, and the two State reviews were done for different purposes.",
+ "seo_title": "State security chief's ratings of Clinton emails",
+ "meta_description": "Of 65 Clinton emails State marked Secret at release, its security chief rated 34 classified when sent and 31 not, a June 2016 memo to the FBI shows.",
+ "doc_date": "June 24, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "State Department, Office of the Historian: Gregory B. Starr",
+   "url": "https://history.state.gov/departmenthistory/people/starr-gregory-b"
+  },
+  {
+   "claim": "The Boston Globe: last Clinton emails released, February 2016",
+   "url": "https://www.bostonglobe.com/news/nation/2016/02/29/last-batch-hillary-clinton-emails-released/x00JNgg8rZMELoQvx66eHJ/story.html"
+  },
+  {
+   "claim": "FBI: Statement by Director James B. Comey, July 5, 2016",
+   "url": "https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b.-comey-on-the-investigation-of-secretary-hillary-clintons-use-of-a-personal-e-mail-system"
+  },
+  {
+   "claim": "PBS NewsHour: case closed with no charges",
+   "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  },
+  {
+   "claim": "CNN: key dates in the FBI’s Clinton email case",
+   "url": "https://amp.cnn.com/cnn/2018/06/14/politics/key-dates-fbi-hillary-clinton-emails"
+  }
+ ]
+}

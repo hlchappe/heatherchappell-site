@@ -1,0 +1,67 @@
+{
+ "slug": "agents-as-sources",
+ "headline": "An FBI report on civil rights groups listed its own agents among its coded sources",
+ "fact": [
+  "The FBI's San Francisco office wrote a report in January 1965 called “Communist Influence in Racial Matters.” It hid its sources behind codes, from SF T-1 to SF T-53. A key on the FBI's inside cover pages says who they were. On three of those pages, at least five codes stand for FBI special agents. The names behind the other codes there are blacked out."
+ ],
+ "quote": "data reported from SF T-1 through SF T-53 could result in identification of confidential informants and sources of continuing value",
+ "quote_by": "FBI San Francisco report, January 29, 1965, on why it was classified",
+ "surprising": [
+  "A code like SF T-12 calls to mind an informant inside a group, or a wiretap. The report's first page says it was classified to protect “confidential informants and sources” behind the codes. Yet SF T-12, by the FBI's own key, was a special agent. So were SF T-13 and SF T-14."
+ ],
+ "context": [
+  "The FBI kept this file to look for Communist influence in the civil rights movement. In 1963 it had won approval to wiretap Martin Luther King Jr. In Oakland, California, the Ad Hoc Committee to End Discrimination was picketing the Oakland Tribune. It said the newspaper hired too few Black workers.",
+  "The report cites the three agents, by code only, for leaflets passed out at the group's rally on December 5, 1964. One of those codes also backs a list of 13 people at a Tribune protest a week later. A stamp shows the report went to Army, Navy and Air Force intelligence, the Secret Service and the Justice Department."
+ ],
+ "big_picture": [
+  "The stamp does not say if the key went too. As a rule, the FBI kept its inside pages on informants to itself, an analyst for a federal records board wrote in 1997. From the code alone, a reader could not tell that SF T-12 was an agent. The pages give no reason. Such codes could stand for many kinds of sources, so this may have been normal practice."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 36",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view",
+   "page": "341 of 409"
+  },
+  {
+   "file": "100-HQ-442529 Part 36",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view",
+   "page": "343 of 409"
+  },
+  {
+   "file": "100-HQ-442529 Part 36",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view",
+   "page": "345 of 409"
+  },
+  {
+   "file": "100-HQ-442529 Part 36",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view",
+   "page": "338 of 409"
+  },
+  {
+   "file": "100-HQ-442529 Part 36",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view",
+   "page": "361 of 409"
+  },
+  {
+   "file": "100-HQ-442529 Part 36",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view",
+   "page": "377 of 409"
+  }
+ ],
+ "newness": "We found no earlier report of agents behind the codes in this file. Writers on FBI files have long noted that such codes can stand for many kinds of sources, and the pages may have been public for years.",
+ "limits": "The count covers 24 of the 53 codes, on the three key pages checked, and nothing there shows that the FBI meant to mislead anyone.",
+ "seo_title": "FBI agents listed as coded sources in a 1965 report",
+ "meta_description": "A 1965 FBI report on civil rights groups used codes for its sources. The FBI's own inside key shows at least five of them were FBI special agents.",
+ "doc_date": "January 29, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Justice Department: abbreviations used in FBI reports",
+   "url": "https://www.justice.gov/jm/organization-and-functions-manual-12-abbreviations-used-fbi-reports"
+  },
+  {
+   "claim": "Stanford King Institute: Federal Bureau of Investigation",
+   "url": "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi"
+  }
+ ]
+}

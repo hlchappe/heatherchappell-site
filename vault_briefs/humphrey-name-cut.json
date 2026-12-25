@@ -1,0 +1,51 @@
+{
+ "slug": "humphrey-name-cut",
+ "headline": "FBI ordered Humphrey mention cut from Communist influence report as not significant enough",
+ "fact": [
+  "Vice President-elect Hubert Humphrey was named in an FBI report from Savannah, Georgia. The report was for a file called “Communist Influence in Racial Matters.” Headquarters told the Savannah office to take his name out. It did not see enough “significance” in the mention to keep it. The letter dates from December 1964, weeks after the election."
+ ],
+ "quote": "The Bureau does not believe that there is sufficient significance to the reference to Humphrey to merit inclusion of his name in rerep. References should be deleted.",
+ "quote_by": "FBI headquarters, letter to the head of the Savannah office, December 1964. “Rerep” is FBI shorthand for the report under discussion.",
+ "surprising": [
+  "The next vice president is an unlikely name to meet in this file. The words that say how he came up are blacked out. Nothing that can be read here says he was suspected of anything. The order on his name was the last of 15 numbered points about the report."
+ ],
+ "context": [
+  "Humphrey, a senator from Minnesota, had led the Civil Rights Act of 1964 through the Senate. That November, he and President Lyndon Johnson won in a landslide.",
+  "The Savannah report touched on Martin Luther King Jr. and his group, the Southern Christian Leadership Conference. The group met in Savannah that fall. Headquarters told the office to drop long lists of hotel guests from one of the group's conventions. Guests should be named only if the FBI had “subversive” information on them. The report “left much to be desired,” the letter said. It had to be rewritten by December 25, and an agent and a supervisor were to be marked down for errors."
+ ],
+ "big_picture": [
+  "The letter shows headquarters weighing who should be named in a security report, down to hotel guests. The bureau also sent Humphrey papers on King. Historian David Garrow wrote in 1981 that two went to him on December 21, 1964. One was about King's private conduct. The other was a study called “Communism and the Negro Movement.” No page cited here ties that mailing to the Savannah order."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 33",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-33/view",
+   "page": "122 of 236"
+  },
+  {
+   "file": "100-HQ-442529 Part 33",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-33/view",
+   "page": "121 of 236"
+  }
+ ],
+ "newness": "We found no earlier report of this order, though the page may have been public for years. The December 21 mailing to Humphrey is known from Garrow's 1981 book.",
+ "limits": "The pages do not show what the report said about Humphrey or whether Savannah made the cut. They carry a December 25, 1964 deadline; the letter's own date, logged as December 7, is on its first page, which is not cited here.",
+ "seo_title": "FBI ordered Humphrey's name cut from a 1964 report",
+ "meta_description": "In December 1964 FBI headquarters told its Savannah office to take Hubert Humphrey's name out of a report, saying the mention lacked significance.",
+ "doc_date": "December 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "U.S. Senate: Hubert Humphrey",
+   "url": "https://www.senate.gov/senators/FeaturedBios/Featured_Bio_HumphreyHubert.htm"
+  },
+  {
+   "claim": "LBJ Library: Hubert Humphrey",
+   "url": "https://www.lbjlibrary.org/life-and-legacy/lbjs-administration/hubert-humphrey"
+  },
+  {
+   "claim": "Stanford King Institute: 1964 convention in Savannah",
+   "url": "https://okra.stanford.edu/link/document640930-009"
+  }
+ ]
+}

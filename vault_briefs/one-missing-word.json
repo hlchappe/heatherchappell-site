@@ -1,0 +1,69 @@
+{
+ "slug": "one-missing-word",
+ "headline": "A typed FBI report on Huma Abedin appears to be missing one word: “not”",
+ "fact": [
+  "Two FBI records of one interview disagree. Agents spoke with Huma Abedin, a longtime aide to Hillary Clinton, on January 6, 2017. The typed report says she “did have the credentials or passcode” to Clinton's BlackBerry or email account. The handwritten notes say she “did not have credentials.” Both also have her never logging in to Clinton's account: “from any device” in the typed report, “from laptop” in the notes."
+ ],
+ "quote": "Did not have credentials, but HRC would sometimes hand BB to her.",
+ "quote_by": "Handwritten FBI notes of the interview with Huma Abedin, January 6, 2017. “HRC” is Clinton and “BB” is her BlackBerry.",
+ "surprising": [
+  "Many people would expect the typed report to be the more exact record. Here the rough notes make better sense. They say Abedin lacked the login but was sometimes handed the phone. The typed report also says Clinton handed it over so Abedin could reply for her. The likeliest reason for the mismatch is a dropped “not.” That is an inference."
+ ],
+ "context": [
+  "Clinton used a private email account while she was secretary of state. Abedin was her deputy chief of staff. The FBI looked into whether sensitive information had been mishandled. In July 2016 it advised against charges. That fall it checked more emails, from a laptop used by Abedin's husband, and kept the same view.",
+  "The January 2017 interview came after that. Abedin said she had no idea how her emails had ended up on the laptop. Agents also showed her some old emails. One of those led to the lines about Clinton's BlackBerry. The case ended with no one charged."
+ ],
+ "big_picture": [
+  "FBI agents have long taken notes in an interview and typed up a summary later. When there is no recording, that summary can be the main account of what a person said. The mismatch had no known effect here, and it does not suggest that Abedin did anything wrong. It shows why it helps to keep the notes with the report."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 48",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2048/view",
+   "page": "47 of 66"
+  },
+  {
+   "file": "Hillary R. Clinton Part 48",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2048/view",
+   "page": "52 of 66"
+  },
+  {
+   "file": "Hillary R. Clinton Part 48",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2048/view",
+   "page": "46 of 66"
+  },
+  {
+   "file": "Hillary R. Clinton Part 48",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2048/view",
+   "page": "51 of 66"
+  }
+ ],
+ "newness": "We found no earlier report of this mismatch. News outlets reported in 2018 that the FBI had interviewed Abedin again, and these pages may have been public for years.",
+ "limits": "The pages do not say which record is right, and we did not check whether the FBI later corrected the typed report.",
+ "seo_title": "FBI report on Huma Abedin seems to drop a “not”",
+ "meta_description": "Handwritten FBI notes say Huma Abedin did not have Clinton's login. The typed report seems to drop the “not.” Both say she never logged in.",
+ "doc_date": "January 6, 2017",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "AP, 2018: Clinton aide interviewed again",
+   "url": "https://www.ksl.com/article/news/us/ap-source-clinton-aide-interviewed-in-email-investigation/39654026"
+  },
+  {
+   "claim": "FactCheck.org: Clinton emails on the laptop",
+   "url": "https://factcheck.org/2018/08/clintons-emails-weiners-laptop-and-a-falsehood"
+  },
+  {
+   "claim": "PBS NewsHour: case closed with no charges",
+   "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  },
+  {
+   "claim": "Harvard Law Review: recording FBI interviews",
+   "url": "https://harvardlawreview.org/print/vol-128/dept-of-justice-new-department-policy-concerning-electronic-recording-of-statements/"
+  },
+  {
+   "claim": "Daily Caller, 2018: FBI interviewed Abedin",
+   "url": "https://dailycaller.com/2018/03/02/fbi-interviewed-huma-abedin-email-investigation-closed/"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "jack-starr",
+ "headline": "For a Freedom Summer report, FBI agents posed as reporters and made up a “Jack Starr”",
+ "fact": [
+  "Jack Starr of Elmira, New York, did not exist. An FBI report on Freedom Summer calls him “a fictitious person.” An agent used him as a cover story in a check on someone in Wisconsin. In Chicago, two other agents claimed to be reporters for a local newspaper. One phoned a secretary. The other was looking into a person's part in the summer project. The report came from Jackson, Mississippi, on January 8, 1965."
+ ],
+ "quote": "a fictitious person named \"JACK STARR\" of Elmira, New York, who spent part of the 1964 summer in Greenville",
+ "quote_by": "FBI Jackson, Mississippi, report, January 8, 1965, inside cover page",
+ "surprising": [
+  "Many people picture an FBI agent holding up a badge before asking questions. These agents hid who they were. The invented man even came with a hometown and a Mississippi past. He had supposedly spent part of that summer in Greenville, a city where the project had workers."
+ ],
+ "context": [
+  "Freedom Summer ran from June 14 to August 20, 1964. Volunteers, most of them college students from the North, came to Mississippi to help Black residents sign up to vote. They also taught at 41 Freedom Schools, which drew more than 3,000 young people.",
+  "The FBI put this report in a file called “Communist Influence in Racial Matters.” So many papers came in from other offices, the Jackson office said, that the report ran late. Its opening page says no information had turned up on “Communist strategy and tactics” for the project. It also claims Communists took part, pointing to people with “past or present subversive affiliations.”"
+ ],
+ "big_picture": [
+  "The FBI's own 1956 handbook called such cover stories lawful. It told agents to note the full details in the case file, so the next agent would not be caught off guard. That may be why Jack Starr was written down. The page shows three ruses behind one report on a voter drive. Two of them borrowed the role of the press."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "202 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "204 of 421"
+  }
+ ],
+ "newness": "We found no earlier report of Jack Starr or of these two Chicago cases. Trick calls by the FBI are well known in general, and these pages may have been public for years.",
+ "limits": "The page does not show what the agents asked, what they were told, whether the agent played Starr or only spoke of him, or how often such tricks were used.",
+ "seo_title": "Jack Starr of Elmira, the man the FBI made up",
+ "meta_description": "A 1965 FBI report on Freedom Summer lists three tricks: two agents posing as reporters and a made-up man, Jack Starr of Elmira, New York.",
+ "doc_date": "January 8, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stanford King Institute: Freedom Summer",
+   "url": "https://kinginstitute.stanford.edu/freedom-summer"
+  },
+  {
+   "claim": "FBI handbook, “Pretexts and Cover Techniques,” 1956",
+   "url": "https://www.governmentattic.org/docs/FBI_Pretexts_and_Cover_Techniques_May-1956.pdf"
+  },
+  {
+   "claim": "Civil Rights Movement Archive",
+   "url": "https://www.crmvet.org/docs/640629_cofo_personnel.pdf"
+  }
+ ]
+}

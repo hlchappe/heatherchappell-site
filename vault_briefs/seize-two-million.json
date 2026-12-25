@@ -1,0 +1,60 @@
+{
+ "slug": "seize-two-million",
+ "headline": "The FBI weighed seizing a fugitive’s $2 million to force him home. A prosecutor said no",
+ "fact": [
+  "By the summer of 1980, the FBI was looking at the money of fugitive Francis Shelden. An agent met with federal prosecutors about a possible racketeering case, a memo says. It would look at the Trust Company of the Virgin Islands and another party, whose name is blacked out. The aim was to seize $2,000,000 that belonged to Shelden. In a letter dated August 1, a prosecutor said the racketeering law did not apply."
+ ],
+ "quote": "to seize $2,000,000 belonging to FRANCIS DUFFIELD SHELDEN. This could possibly force his return to the United States and thereby his arrest could be effected.",
+ "quote_by": "FBI memo in the Shelden case file, about events in 1980 (this sheet shows no author or memo date)",
+ "surprising": [
+  "The racketeering law, passed in 1970, is best known for cases against the mob. Here the hope was that it could “possibly force” one wanted man to come back from overseas. The memo names the company and the blacked-out party as the ones to look at. It does not list Shelden as a target."
+ ],
+ "context": [
+  "Shelden was a wealthy Michigan man and an owner of North Fox Island. He was charged in 1976 with a sex crime under state law, after a ring that abused boys was exposed. He had already left the state, and he settled in the Netherlands.",
+  "In September 1976, he put stock he valued at about $2 million in a trust, with the company in charge. He removed the company in April 1978, and that July he and an ally sued it. A September 1978 memo shows another plan to draw him back. Detroit agents were trying to build cases against former associates, and possibly family. It shows no one charged."
+ ],
+ "big_picture": [
+  "The page shows an idea that was raised and turned down. It shows no charge and no finding against the company. The lawsuit was a separate, civil matter. In 1985, a judge ruled that the company, which had defaulted in court, had failed in its duty as trustee. Shelden died in the Netherlands in 1996, never tried."
+ ],
+ "source": [
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "47 of 343"
+  },
+  {
+   "file": "Francis Shelden Part 03",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-03/view",
+   "page": "344 of 411"
+  },
+  {
+   "file": "Francis Shelden Part 03",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-03/view",
+   "page": "10 of 411"
+  }
+ ],
+ "newness": "We found no earlier report of the racketeering idea or the prosecutor’s answer. The trust and the lawsuits over it are known from published court rulings. Part 04 of the file appears to have been posted in fall 2026, and its pages carry a 2025 court case number.",
+ "limits": "The page does not say whose idea it was, when the agent met the prosecutors, why the law did not apply, what the company was thought to have done, or whether the $2,000,000 was the money in Shelden’s trust.",
+ "seo_title": "FBI weighed seizing Francis Shelden’s $2 million",
+ "meta_description": "A 1980 FBI memo describes an idea to seize $2 million from fugitive Francis Shelden and force him home. A prosecutor said the law did not apply.",
+ "doc_date": "1980",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Cornell Law School",
+   "url": "https://www.law.cornell.edu/uscode/text/18/1961"
+  },
+  {
+   "claim": "Law.Resource.Org: 1984 appeals ruling on the Shelden trust",
+   "url": "https://law.resource.org/pub/us/case/reporter/F2/730/730.F2d.421.82-1905.82-1737.html"
+  },
+  {
+   "claim": "Justia: 1985 ruling on the Shelden trust",
+   "url": "https://law.justia.com/cases/federal/district-courts/FSupp/644/444/1559036/"
+  },
+  {
+   "claim": "Wikipedia: Brother Paul's Children's Mission",
+   "url": "https://en.wikipedia.org/wiki/Brother_Paul%27s_Children%27s_Mission"
+  }
+ ]
+}

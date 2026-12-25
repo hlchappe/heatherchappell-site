@@ -1,0 +1,80 @@
+{
+ "slug": "hoffa-microphone",
+ "headline": "An FBI official said Robert Kennedy asked for a microphone on one of Jimmy Hoffa’s lawyers",
+ "fact": [
+  "An FBI official told Attorney General Ramsey Clark in 1968 that Robert Kennedy had asked the FBI to put a microphone on one of Jimmy Hoffa’s attorneys at a local hotel. The official dated it to 1961, Kennedy’s first year as attorney general. An October 1967 memo tells a similar story. It says Kennedy asked for a microphone, agents placed it in August 1961, and it turned up nothing of substance."
+ ],
+ "quote": "The AG asked me if it was true that Bobby Kennedy had on one occasion requested the FBI to place a microphone on one of Jimmy Hoffa's attorneys, at one of the local hotels. I told him this was a correct fact.",
+ "quote_by": "FBI official (not named on the page), in a memo dated by hand May 24, 1968",
+ "surprising": [
+  "In December 1966, Kennedy said he had not been aware of the FBI’s “bugging” practices when he was attorney general. These pages claim that he asked for one himself, and the 1968 page says the target was a lawyer. The pages do not settle whose account is right."
+ ],
+ "context": [
+  "Hoffa ran the Teamsters union, and Kennedy’s Justice Department spent years trying to convict him. A bug is a hidden microphone that picks up talk in a room. A wiretap listens in on a phone line, and by rule it needed the attorney general’s written approval. FBI Director J. Edgar Hoover and Kennedy fought in public over who knew about the bugs. Kennedy said there was no sign that Hoover ever asked him to approve one.",
+  "The 1967 memo came a day after a newspaper reported Kennedy’s testimony that he had not authorized wiretaps in the Hoffa case. The memo does not dispute that. It says he was “skirting the truth” by leaving out microphones."
+ ],
+ "big_picture": [
+  "Talks between a lawyer and a client are meant to be private, so a bug on a lawyer is a serious claim. The next page, likely from the same memo, has the official saying Clark checked the record and found that Kennedy had approved it. No account by Clark or request from Kennedy is shown. All of it comes from Hoover’s side of the feud."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 14 (Final)",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2014%20%28Final%29/view",
+   "page": "22 of 61"
+  },
+  {
+   "file": "Robert F. Kennedy Part 14 (Final)",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2014%20%28Final%29/view",
+   "page": "23 of 61"
+  },
+  {
+   "file": "Robert F. Kennedy Part 13",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2013/view",
+   "page": "41 of 63"
+  }
+ ],
+ "newness": "We found no earlier report of these memos or of this microphone. The Kennedy and Hoover fight over bugging is well covered, and writers still disagree on what Kennedy knew. Some books on it could not be searched, and the files may have been public for years.",
+ "limits": "The pages show no document from Kennedy, do not name the lawyer, and do not say what the microphone picked up or whether any case was discussed; that the papers describe the same microphone is likely but not stated.",
+ "seo_title": "FBI on RFK and a bug on Hoffa’s lawyer, 1961",
+ "meta_description": "FBI papers from 1967 and 1968 claim Robert Kennedy asked for a microphone in the Jimmy Hoffa case. One says the target was a Hoffa lawyer.",
+ "doc_date": "May 24, 1968",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Hood College, Weisberg Collection: 1966 news clippings on bugging",
+   "url": "http://jfk.hood.edu/Collection/Weisberg%20Subject%20Index%20Files/B%20Disk/Bugging%20to%2011-1969/Item%20011.pdf"
+  },
+  {
+   "claim": "Senate Church Committee report, 1976",
+   "url": "https://loveman.sdsu.edu/docs/1976Churchcommittee.pdf"
+  },
+  {
+   "claim": "Time: The Battle of the Bugs, 1966",
+   "url": "https://time.com/archive/6634839/the-administration-battle-of-the-bugs/"
+  },
+  {
+   "claim": "Wikipedia: Jimmy Hoffa",
+   "url": "https://en.wikipedia.org/wiki/Jimmy_Hoffa"
+  },
+  {
+   "claim": "PBS: RFK and Jimmy Hoffa",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/rfk-james-r-jimmy-hoffa"
+  },
+  {
+   "claim": "Justia: U.S. Supreme Court ruling, 1966",
+   "url": "https://supreme.justia.com/cases/federal/us/383/169/"
+  },
+  {
+   "claim": "FBI: Deke DeLoach dies at 92",
+   "url": "https://www.fbi.gov/news/stories/deke-deloach-adviser-to-j-edgar-hoover-dies-at-92"
+  },
+  {
+   "claim": "Justice Department: Ramsey Clark",
+   "url": "https://www.justice.gov/ag/bio/clark-william-ramsey"
+  },
+  {
+   "claim": "The New York Review of Books: Reconsidering RFK, 1972",
+   "url": "https://www.nybooks.com/articles/1972/06/29/reconsidering-rfk/"
+  }
+ ]
+}

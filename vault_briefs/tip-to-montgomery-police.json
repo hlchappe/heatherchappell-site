@@ -1,0 +1,81 @@
+{
+ "slug": "tip-to-montgomery-police",
+ "headline": "FBI gave Alabama police word of a voting protest the day before the 1964 election",
+ "fact": [
+  "A source told the FBI's Mobile office on November 2, 1964, that a small group would picket the Alabama capitol in Montgomery over voting rights. The source expected it on Election Day, November 3, but said it could come sooner. By 12:30 p.m., the FBI had passed the information to Montgomery's police chief and a state police major. The marchers came about an hour later."
+ ],
+ "quote": "to protest alleged unfair methods of preventing Negroes from registering and voting in Alabama as well as protesting inability of Alabama citizens to vote for President Johnson.",
+ "quote_by": "FBI Mobile office, passing on what its source said, teletype to the FBI Director, November 2, 1964 (typed in capital letters)",
+ "surprising": [
+  "A march for the vote might bring adults to mind. Yet of about 40 people arrested that day, 31 were children or teenagers. Most of them, charged with truancy, or skipping school, had been sent home to their parents by the next morning. The adults, charged with parading without a permit, were still in jail on Election Day. The source had said the marchers would refuse to post bond."
+ ],
+ "context": [
+  "The source said Alabama branches of Martin Luther King Jr.'s group, the Southern Christian Leadership Conference, sponsored the protest. The marchers set out from the Montgomery Improvement Association, which King had once led. One sign read, “We demand the right to vote.”",
+  "They had two complaints. The first was how Alabama signed up voters. Only about 23 percent of eligible Black residents were registered in 1964. The second was the ballot. President Lyndon Johnson's name was missing from it, and the Democratic electors listed there were not pledged to him. He won the national election without Alabama."
+ ],
+ "big_picture": [
+  "This little-known protest came four months before the Selma to Montgomery marches, which ended at the same capitol. The FBI kept these messages in a file called “Communist Influence in Racial Matters.” Apart from that label, their readable text does not mention Communists. They show the FBI sharing word of a voting protest with police before it began."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "195 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "196 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "238 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "187 of 445"
+  }
+ ],
+ "newness": "We found no earlier report of this tip or these arrests. We could not search local newspapers from 1964, which may have covered the march, and the pages may have been public for years.",
+ "limits": "The pages do not say that the FBI's information led to the arrests, or whether police already knew of the plan.",
+ "seo_title": "FBI told Alabama police of a 1964 voting protest",
+ "meta_description": "The day before the 1964 election, the FBI told Montgomery police of a planned voting protest at the Alabama capitol. About 40 were arrested that day.",
+ "doc_date": "November 2 and 3, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "AL.com: presidential candidates kept off Alabama’s ballot",
+   "url": "https://www.al.com/news/2024/04/will-alabama-moon-the-nation-by-booting-presidential-candidate-from-ballot-wouldnt-be-first-time.html"
+  },
+  {
+   "claim": "Fordham Law Review",
+   "url": "https://fordhamlawreview.org/wp-content/uploads/2021/11/10_Feerick-395-422-Nov.-2021.pdf"
+  },
+  {
+   "claim": "Encyclopedia of Alabama: Democratic Party in Alabama",
+   "url": "https://encyclopediaofalabama.org/article/democratic-party-in-alabama/"
+  },
+  {
+   "claim": "Encyclopedia of Alabama",
+   "url": "https://encyclopediaofalabama.org/article/voting-rights-act-of-1965-in-alabama/"
+  },
+  {
+   "claim": "National Park Service",
+   "url": "https://www.nps.gov/subjects/civilrights/sclc.htm"
+  },
+  {
+   "claim": "Stanford King Institute: Montgomery Improvement Association",
+   "url": "https://kinginstitute.stanford.edu/montgomery-improvement-association-mia"
+  },
+  {
+   "claim": "National Park Service",
+   "url": "https://www.nps.gov/articles/selmatomontgomery.htm"
+  },
+  {
+   "claim": "Civil Rights Movement Archive",
+   "url": "https://www.crmvet.org/tim/timhis65.htm"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "slug": "first-day-notes",
+ "headline": "Day-one FBI notes in the Clinton email case asked about pausing the public release",
+ "fact": [
+  "Handwritten FBI notes from July 10, 2015, list questions for the watchdog office of the U.S. spy agencies. One asks if public records requests would \"still be processed and reviewed.\" Right under it is a short follow-up: \"Can we put on hold?\" The next line asks when the next batch would come out. No answer to the hold question is written there."
+ ],
+ "quote": "Can we put on hold?",
+ "quote_by": "Handwritten FBI notes of a meeting with the Intelligence Community Inspector General's office, July 10, 2015. The writer is not named.",
+ "surprising": [
+  "The emails came out month by month. The notes show a pause was at least raised on the day the FBI opened its case. They also call for a \"Bigot list.\" That is an old secrecy term from World War II. It means a short list of people allowed to know a secret, and it has nothing to do with prejudice."
+ ],
+ "context": [
+  "Hillary Clinton used private email for work while she was secretary of state. In 2015, a reporter sued for the emails under the Freedom of Information Act, the law that lets the public ask for government records. A judge ordered the State Department to release them every 30 days.",
+  "That July, the watchdog office told the FBI that some emails might hold classified information. Lower on the page, the notes say a State Department official had said he would not ask the judge to change the release order. The next batch came out on July 31. The last one under the order came out on February 29, 2016."
+ ],
+ "big_picture": [
+  "The notes show two duties pulling against each other. State had to obey a court and give the public its records. The FBI had to look after information that might be secret. The question is no sign that anyone did wrong. The case closed in July 2016 with no one charged. The FBI looked at more emails that fall and did not change its view."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 59",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2059/view",
+   "page": "94 of 105"
+  },
+  {
+   "file": "Hillary R. Clinton Part 59",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2059/view",
+   "page": "93 of 105"
+  }
+ ],
+ "newness": "We found no earlier report of these two lines. The page was marked unclassified in May 2017, so it may have been public for years.",
+ "limits": "The page does not say who raised the idea of a hold, who \"we\" means, or whether the FBI ever formally asked for one.",
+ "seo_title": "FBI notes asked about pausing Clinton email release",
+ "meta_description": "FBI notes from July 10, 2015, asked if the release of Hillary Clinton's emails could be put on hold. The releases went on. No one was charged.",
+ "doc_date": "July 10, 2015",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "CNN: key dates in the FBI’s Clinton email case",
+   "url": "https://amp.cnn.com/cnn/2018/06/14/politics/key-dates-fbi-hillary-clinton-emails"
+  },
+  {
+   "claim": "Justice Department inspector general: 2018 report",
+   "url": "https://live-doj.oversight.gov/sites/default/files/2019-12/2018-06-14.pdf"
+  },
+  {
+   "claim": "ABC News",
+   "url": "https://www.goodmorningamerica.com/news/story/hillary-clinton-email-igs-urge-probe-private-account-32660377"
+  },
+  {
+   "claim": "ABC News",
+   "url": "https://www.goodmorningamerica.com/news/story/clinton-emails-judge-orders-phased-rollout-starting-june-31342675"
+  },
+  {
+   "claim": "The Washington Times: Clinton emails released",
+   "url": "https://m.washingtontimes.com/news/2015/jul/31/hillary-clinton-emails-released-by-state-departmen/"
+  },
+  {
+   "claim": "WJLA: last batch of Clinton’s emails",
+   "url": "https://wjla.com/news/election/state-department-releases-last-batch-of-hillary-clintons-emails"
+  },
+  {
+   "claim": "Wikipedia: BIGOT list",
+   "url": "https://en.wikipedia.org/wiki/BIGOT_list"
+  },
+  {
+   "claim": "Eisenhower Foundation",
+   "url": "https://eisenhowerfoundation.net/sites/default/files/2025-04/File%208%2C%20Overview_.pdf"
+  },
+  {
+   "claim": "PBS NewsHour: case closed with no charges",
+   "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  },
+  {
+   "claim": "Vice: the Clinton email FOIA case",
+   "url": "https://www.vice.com/en/article/clinton-email-scandal-foia/"
+  },
+  {
+   "claim": "Snopes: FBI says Clinton email investigation is over",
+   "url": "https://www.snopes.com/2016/11/07/fbi-says-clinton-e-mail-investigation-over/"
+  }
+ ]
+}

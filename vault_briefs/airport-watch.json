@@ -1,0 +1,63 @@
+{
+ "slug": "airport-watch",
+ "headline": "The FBI timed King’s private airport talk, then traced the Cadillac he left in",
+ "fact": [
+  "Martin Luther King Jr. and civil rights leader James Farmer shut themselves in the “Admiral” room at Kennedy Airport on November 30, 1964. An FBI wire says they stayed about forty minutes. At about 7:55 p.m., it says, King left in a black Cadillac limousine. The FBI then traced the plate to Pitney-Bowes, a maker of postage meters."
+ ],
+ "quote": "King and Farmer closeted themselves in the “Admiral” room and remained for about forty minutes.",
+ "quote_by": "FBI New York wire about the evening of November 30, 1964, page three (typed in capitals)",
+ "surprising": [
+  "By Farmer’s own account, the talk in that room was about the FBI. He had heard from reporters that the bureau was peddling a damaging story about King, and he came to warn him. King denied the story, Farmer said, and asked him to help stop it. The page of the FBI wire cited here does not say what the two men discussed."
+ ],
+ "context": [
+  "Farmer led the Congress of Racial Equality, known as CORE. King had said the FBI did too little to protect Black people in the South. That same month, FBI Director J. Edgar Hoover had called him the “most notorious liar” in the country. King met with Hoover in Washington the day after the airport talk.",
+  "King was only passing through New York that night. He was due to speak at a high school in Stamford, Connecticut, at 8 p.m. Police there looked into a bomb threat as the crowd came in, the Stamford Advocate later recalled. The FBI pages cited here do not mention the threat."
+ ],
+ "big_picture": [
+  "By December 3, the FBI had learned who was sent to meet King: a Stamford police commissioner and a man from Pitney-Bowes, whose name is blacked out. It then stopped trying to identify the people who rode with him. The room, the times and the car all went into “Communist Influence in Racial Matters,” a file kept alongside the FBI’s King inquiry."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 33",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-33/view",
+   "page": "114 of 236"
+  },
+  {
+   "file": "100-HQ-442529 Part 33",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-33/view",
+   "page": "223 of 236"
+  }
+ ],
+ "newness": "We found no earlier report of the car trace or of the “Admiral” room. The rest is known. Farmer described the talk in 1971. Historian David Garrow wrote about it in 1981 and cited an FBI wire showing that agents watched King arrive.",
+ "limits": "The pages cited do not say who was watching, where they stood or what was said in the room, and they do not explain why the FBI wanted to know about the car.",
+ "seo_title": "The FBI log of King’s 1964 airport talk",
+ "meta_description": "In 1964 the FBI timed Martin Luther King Jr.’s private airport talk with James Farmer, then traced the black Cadillac that drove him away.",
+ "doc_date": "November 30 to December 3, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "LBJ Library: James Farmer oral history, 1971",
+   "url": "https://lbj-discoverlbj-live.s3.amazonaws.com/2025-08/27500879-oh-farmerj-19710720-2-74-58-b.pdf"
+  },
+  {
+   "claim": "Stanford King Institute: Federal Bureau of Investigation",
+   "url": "https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi"
+  },
+  {
+   "claim": "Stamford Advocate: King’s visit to Stamford",
+   "url": "https://www.stamfordadvocate.com/local/article/Remembering-MLK-s-visit-to-Stamford-10860119.php"
+  },
+  {
+   "claim": "Stamford Advocate: King through history’s lens",
+   "url": "https://www.stamfordadvocate.com/news/article/John-Breunig-MLK-through-history-s-lens-10857869.php"
+  },
+  {
+   "claim": "Wikipedia: James Farmer",
+   "url": "https://en.wikipedia.org/wiki/James_Farmer"
+  },
+  {
+   "claim": "Wikipedia: Pitney Bowes",
+   "url": "https://en.wikipedia.org/wiki/Pitney_Bowes"
+  }
+ ]
+}

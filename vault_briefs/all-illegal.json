@@ -1,0 +1,69 @@
+{
+ "slug": "all-illegal",
+ "headline": "The FBI gathered sworn claims that RFK said of hidden mikes, “They are all illegal”",
+ "fact": [
+  "In 1966, the FBI took sworn statements from its own staff to use against Robert Kennedy, who denied knowing that it planted bugs. A June 28 memo by the FBI’s J. H. Gale sums them up. It says agents played Kennedy a tape from a hidden microphone in Chicago on March 19, 1963. An aide, William Hundley, asked if the microphone was legal. Kennedy cut in: “They are all illegal.”"
+ ],
+ "quote": "Another question directed by Mr. Hundley concerned whether or not this was a legal or an illegal microphone and before the question was answered the Attorney General commented, \"They are all illegal.\"",
+ "quote_by": "J. H. Gale, FBI, summing up staff affidavits in a memo to Cartha DeLoach, June 28, 1966",
+ "surprising": [
+  "Kennedy was attorney general in 1963. By the staff’s account, he was told that the FBI’s Chicago office had made the tape, and he called such microphones illegal. When Hundley asked where this one was, the memo says, Kennedy “did not feel he wanted to be in a position to know this information.”"
+ ],
+ "context": [
+  "Hundley led the Justice Department’s fight against organized crime. A bug planted by trespassing was against the law. In 1966, Gale wrote, the FBI heard that Kennedy, by then a senator, might say he took the tapes for police tapes. So it got statements from fourteen employees “to refute such a statement.” That December, Kennedy said just that.",
+  "The Chicago office cabled headquarters on the evening of the 1963 briefing. The cable says it ran about four hours and Kennedy asked many questions. It mentions no tape and no such remark, which proves nothing either way.",
+  "In 1971, Courtney Evans, the FBI’s link to Kennedy, was told that Hundley and two other aides saw no hint that the tape was illegal or the FBI’s. Evans agreed. He said he could not testify that any of them was there the whole time."
+ ],
+ "big_picture": [
+  "The page adds a direct quote to an old dispute. The words come from employees of one side, three years after the fact. Hundley believed Kennedy’s denial, according to an early 1970s book."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 11",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2011/view",
+   "page": "21 of 70"
+  },
+  {
+   "file": "Robert F. Kennedy Part 11",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2011/view",
+   "page": "20 of 70"
+  },
+  {
+   "file": "Robert F. Kennedy Part 07",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2007/view",
+   "page": "95 to 96 of 168"
+  }
+ ],
+ "newness": "We found no earlier report of the words “They are all illegal.” The Chicago tape session is known, and a historian wrote about the Chicago sworn statements in 1979. This file may have been public for years.",
+ "limits": "The 1966 memo only sums up the sworn statements, made three years after the meeting; the pages do not show the statements themselves, who recalled the remark, or any 1963 record of it.",
+ "seo_title": "RFK on bugs: “They are all illegal,” FBI staff swore",
+ "meta_description": "In 1966 the FBI gathered sworn claims that Robert Kennedy called bugs illegal in 1963. He said he did not know the FBI used them.",
+ "doc_date": "June 28, 1966",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Hood College, Weisberg Collection: 1966 news clippings on bugging",
+   "url": "http://jfk.hood.edu/Collection/Weisberg%20Subject%20Index%20Files/B%20Disk/Bugging%20to%2011-1969/Item%20011.pdf"
+  },
+  {
+   "claim": "Time: The Battle of the Bugs, 1966",
+   "url": "https://time.com/archive/6634839/the-administration-battle-of-the-bugs/"
+  },
+  {
+   "claim": "JFK Library: Courtney Evans oral history, 1971",
+   "url": "https://static.jfklibrary.org/ce72mgls2t82sv07t4u22y3y1y0f55mf.pdf?odc=20231115175523-0500"
+  },
+  {
+   "claim": "The New York Review of Books: RFK’s Record, 1972",
+   "url": "https://www.nybooks.com/articles/1972/08/31/rfks-record/"
+  },
+  {
+   "claim": "The New York Review of Books: Reconsidering RFK, 1972",
+   "url": "https://www.nybooks.com/articles/1972/06/29/reconsidering-rfk/"
+  },
+  {
+   "claim": "Hood College, Weisberg Collection: Athan Theoharis, 1979",
+   "url": "http://jfk.hood.edu/Collection/Weisberg%20Subject%20Index%20Files/T%20Disk/Theoharis%20Athan%20G/Item%2023.pdf"
+  }
+ ]
+}

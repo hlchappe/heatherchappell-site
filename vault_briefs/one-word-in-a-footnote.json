@@ -1,0 +1,64 @@
+{
+ "slug": "one-word-in-a-footnote",
+ "headline": "The FBI told the attorney general it might name Robert Kennedy in public over a footnote",
+ "fact": [
+  "In May 1966, the FBI objected to a footnote. The Justice Department planned to put it in a filing to the Supreme Court about a hidden FBI microphone. FBI official J. H. Gale told Attorney General Nicholas Katzenbach that if the footnote misled the public, the FBI would “very definitely” say that Robert Kennedy had approved its use of microphones. Kennedy later said he had not known about the bugs."
+ ],
+ "quote": "the Bureau would very definitely make it known publicly that Former Attorney General Robert Kennedy had given general authorization for the use of microphones if this became necessary …",
+ "quote_by": "J. H. Gale, FBI, in a memo to Cartha DeLoach on his meeting with Katzenbach, May 23, 1966",
+ "surprising": [
+  "The Justice Department is the FBI’s boss, yet here the FBI helped edit its words to the Court. Katzenbach refused to drop the footnote but agreed to change it. That evening, the Department read Gale a version that spoke of “the broader authorization” of past years. Gale objected, and the Department agreed to say “the broader Departmental authorization.” A handwritten note signed “H” says, “Gale has handled this masterfully.”"
+ ],
+ "context": [
+  "The case was Fred Black’s. He was convicted of tax crimes in 1964. The year before, FBI agents had bugged his Washington hotel suite in a separate inquiry, and the microphone picked up talks with his lawyer. The Supreme Court later threw out the conviction and ordered a new trial.",
+  "Kennedy was attorney general when the bug went in. Gale’s memo says the Department was told that the FBI had Kennedy’s approval for such devices. Then it adds, in brackets: “General authority in organized crime cases. No specific authority in this case.” The memo does not say if the Department was told that part."
+ ],
+ "big_picture": [
+  "That December, FBI Director J. Edgar Hoover did say in public that Kennedy knew. This memo shows the FBI had raised that step in private more than six months earlier, while the wording was still being settled. The added word pointed to the whole Department, without saying who had approved the bugs."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 11",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2011/view",
+   "page": "15 of 70"
+  },
+  {
+   "file": "Robert F. Kennedy Part 11",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2011/view",
+   "page": "17 of 70"
+  },
+  {
+   "file": "Robert F. Kennedy Part 11",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2011/view",
+   "page": "14 of 70"
+  }
+ ],
+ "newness": "We found no earlier report of this warning or of the added word. The public fight between Hoover and Kennedy over bugging is well covered, and this file may have been public for years.",
+ "limits": "This is the FBI official’s own account, and the final filing was not checked, so the pages show only that the Department agreed to add the word.",
+ "seo_title": "The FBI, Robert Kennedy and one word in a footnote",
+ "meta_description": "In 1966 the FBI objected to a Justice Department footnote on its bugs and said it might have to name Robert Kennedy in public.",
+ "doc_date": "May 23, 1966",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Black v. United States, 385 U.S. 26 (1966)",
+   "url": "https://chanrobles.com/usa/us_supremecourt/385/26/case.php"
+  },
+  {
+   "claim": "Hood College, Weisberg Collection: 1966 news clippings on bugging",
+   "url": "http://jfk.hood.edu/Collection/Weisberg%20Subject%20Index%20Files/B%20Disk/Bugging%20to%2011-1969/Item%20011.pdf"
+  },
+  {
+   "claim": "Time: The Battle of the Bugs, 1966",
+   "url": "https://time.com/archive/6634839/the-administration-battle-of-the-bugs/"
+  },
+  {
+   "claim": "Justice Department: Nicholas Katzenbach",
+   "url": "https://www.justice.gov/ag/bio/katzenbach-nicholas-debelleville"
+  },
+  {
+   "claim": "JFK Library: Robert F. Kennedy",
+   "url": "https://www.jfklibrary.org/learn/about-jfk/the-kennedy-family/robert-f-kennedy/fast-facts-robert-f-kennedy"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "testimony-schedule",
+ "headline": "FBI said it couldn't guard Mississippi voting testimony but would tell police the schedule",
+ "fact": [
+  "Lawyers were in Mississippi in January 1965 to take sworn statements on race and voting. Morton Stavis, one of their leaders, asked the FBI for protection. The FBI's Jackson office planned to tell him no, saying the bureau had no legal power to protect people. A headquarters note of January 27 agreed. It also says Jackson was being told to give state and local law officers the times and places of the sessions."
+ ],
+ "quote": "Bureau jurisdiction does not authorize the affording of protection of individuals and no protection will be afforded in connection with his request.",
+ "quote_by": "FBI office in Jackson, Mississippi, on what it would tell Stavis, teletype of January 27, 1965 (typed in capital letters)",
+ "surprising": [
+  "The FBI would not send guards, and the schedule was to go to state and local officers. The note gives no reason for that step. A Justice Department civil rights lawyer agreed that there would be no protection. The lawyer also said he would not ask agents to watch or photograph the sessions."
+ ],
+ "context": [
+  "The Mississippi Freedom Democratic Party wanted Congress to remove the state's five House members. It said they owed their seats to elections that kept Black people from voting, and it needed proof. Its volunteer lawyers questioned 500 to 600 witnesses in 30 counties. A federal commission later called sheriffs and police “ineffective” in controlling racial violence in three Mississippi counties in 1963 and 1964. In another county, the sheriff told the lawyers his deputies would patrol where witnesses lived, The Nation reported.",
+  "The Jackson office also told headquarters that Stavis was “an SI subject of the Newark office.” SI most likely stands for Security Index, a list of people the FBI might round up in a national emergency. The message does not link that label to the refusal."
+ ],
+ "big_picture": [
+  "The two pages show how the FBI drew its line that day. It said guarding people was outside its powers. It also planned to share the schedule with state and local officers. One Justice Department lawyer was consulted and went along with the refusal."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 37",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-37/view",
+   "page": "147 of 296"
+  },
+  {
+   "file": "100-HQ-442529 Part 37",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-37/view",
+   "page": "149 of 296"
+  }
+ ],
+ "newness": "We found no earlier report of this refusal or of the plan to tell local officers. The pages may have been public for years.",
+ "limits": "The two pages do not include the request itself or say whom it was meant to protect. They do not show whether local officers were in fact told, and they do not say that anyone was harmed. The right edge of page 147 is cut off, so a few words are filled in from context.",
+ "seo_title": "FBI declined to guard Mississippi voting testimony",
+ "meta_description": "In 1965 the FBI said it had no power to protect lawyers' voting testimony in Mississippi, and planned to give state and local police the schedule.",
+ "doc_date": "January 27, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Nation: The Mississippi Challenge",
+   "url": "https://www.thenation.com/article/archive/mississippi-challenge/"
+  },
+  {
+   "claim": "Wisconsin Historical Society: the Mississippi challenge",
+   "url": "https://www.wisconsinhistory.org/Records/Article/CS3985"
+  },
+  {
+   "claim": "U.S. Commission on Civil Rights: Law Enforcement, 1965",
+   "url": "https://www.crmvet.org/docs/ccr_policing_south_6511.pdf"
+  },
+  {
+   "claim": "Asia-Pacific Journal: the Security Index and detention plans",
+   "url": "https://www.cambridge.org/core/journals/asia-pacific-journal/article/americas-unchecked-security-state-part-ii-the-continuity-of-cog-detention-planning-19482001/005680705AD1BCBE3D0FF76758967561"
+  },
+  {
+   "claim": "Senate Church Committee report, 1976",
+   "url": "https://loveman.sdsu.edu/docs/1976Churchcommittee.pdf"
+  }
+ ]
+}

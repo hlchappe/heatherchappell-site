@@ -1,0 +1,47 @@
+{
+ "slug": "own-office-fingerprints",
+ "headline": "The FBI checked about 150 of its own staff’s fingerprints over one anonymous letter",
+ "fact": [
+  "Someone mailed an unsigned letter from Seattle to Attorney General Robert Kennedy in April 1962. The FBI’s lab tested it for fingerprints. On April 26, the fingerprint section was asked to compare the prints with those of everyone then working in the FBI’s Seattle office. A handwritten note says the prints of 150 people were compared. It appears to say that none matched."
+ ],
+ "quote": "Compare latent prints in this case with all Bureau Personnel, currently assigned to the FBI Seattle, Division.",
+ "quote_by": "FBI Latent Fingerprint Section work sheet, April 26, 1962",
+ "surprising": [
+  "Fingerprint checks are best known as a tool for solving crimes. The two work sheets name no crime. They show the FBI using its lab, and a staff list from its own payroll unit, to try to trace a letter to the attorney general. That was the official the FBI answered to."
+ ],
+ "context": [
+  "The FBI is part of the Justice Department, which Kennedy ran. J. Edgar Hoover had led the FBI since 1924 and was known for strict rules. The letter was typed and four pages long. Page three began with the words “Bureau Discipline and Fear.” Page four began with “Overtime.”",
+  "Six days before the Seattle check, the lab had compared the prints with those of four current or former agents. That note also seems to say no match."
+ ],
+ "big_picture": [
+  "The headings suggest a complaint about life inside the FBI, but the writer was never shown to be an FBI employee. The work sheets add a small, concrete example of how the FBI treated an unsigned letter to its boss. It checked four people by name, then widened the search to a whole office’s staff list."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 06",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2006/view",
+   "page": "50 of 76"
+  },
+  {
+   "file": "Robert F. Kennedy Part 06",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2006/view",
+   "page": "49 of 76"
+  }
+ ],
+ "newness": "We found no earlier report of this letter or of the fingerprint check. The file may have been public for years.",
+ "limits": "The handwriting is hard to read in places, and a second, smaller number above the line may be the full staff count, so some people may not have been checked. The two pages do not include the letter’s text beyond a few opening words, and they do not say who wrote it, how it reached the lab, or whether Kennedy or the Seattle staff knew of the check.",
+ "seo_title": "FBI checked its own staff’s prints over a letter",
+ "meta_description": "In 1962 the FBI compared prints from an anonymous letter to Robert Kennedy with those of about 150 people in its own Seattle office.",
+ "doc_date": "April 26, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Time: From Times Archives the Truth About J Edgar Hoover",
+   "url": "https://time.com/archive/6598317/from-times-archives-the-truth-about-j-edgar-hoover/"
+  },
+  {
+   "claim": "Wikipedia: J. Edgar Hoover",
+   "url": "https://en.wikipedia.org/wiki/J._Edgar_Hoover"
+  }
+ ]
+}

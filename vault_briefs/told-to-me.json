@@ -1,0 +1,78 @@
+{
+ "slug": "told-to-me",
+ "headline": "“It was told to me,” a researcher said of a claimed 2009 break-in at Clinton's server",
+ "fact": [
+  "A private report said someone got into Hillary Clinton's email server on May 22, 2009. In June 2016, the FBI spoke with a man who worked on it. An agent's handwritten notes say he was “not sure about where this came from, but prob. an open source.” In the margin is a quote: “It was told to me.” Later the notes say he “might pull” the claim from the final report."
+ ],
+ "quote": "May 22, 2009 penetration of Clinton server – Not sure about where this came from, but prob. an open source. [Margin:] “It was told to me” – probably from [redacted]",
+ "quote_by": "FBI agent's handwritten notes of an interview with a man who worked on the private report, June 2016. The notes sum up what he said and are no word-for-word record.",
+ "surprising": [
+  "A claim with an exact date sounds as if it rests on a log or a file. Here the man was not sure of the source. “Open source” means material that anyone can find. The note names no website or file, and the name of the person who probably told him is blacked out."
+ ],
+ "context": [
+  "Clinton used a private email server while she was secretary of state. The FBI looked into whether it put secrets at risk. Judicial Watch, a conservative group in a court fight with the State Department over email records, paid $32,000 for the private search. News outlets reported on the project in October 2016.",
+  "The search also said it found about 200 files from Clinton's friend Sidney Blumenthal on a computer in Romania. That is a separate claim from the 2009 one. In July 2016, FBI Director James Comey said the FBI did not find direct evidence that Clinton's email domain was hacked. He added that a break-in was possible and that proof would be hard to find."
+ ],
+ "big_picture": [
+  "The notes do not settle whether the server was ever broken into. They show that one dated claim had no firm source when the FBI asked about it. The case closed in July 2016 with no charges. A second look that fall did not change that."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "332 of 428"
+  },
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "334 of 428"
+  },
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "329 of 428"
+  },
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "343 of 428"
+  },
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "335 of 428"
+  }
+ ],
+ "newness": "We found no earlier report of the May 22, 2009 claim or the doubt about it. The private search itself was in the news in October 2016, and these pages may have been public for years.",
+ "limits": "These are an agent's notes. The pages checked do not show the report's own wording of the claim, whether it was taken out, or what the unnamed person based it on.",
+ "seo_title": "FBI notes: doubt over a 2009 Clinton server claim",
+ "meta_description": "A private report said someone got into Clinton's server on May 22, 2009. FBI notes say a man who worked on it was not sure where that came from.",
+ "doc_date": "June 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Hill: the private search for Clinton emails, October 2016",
+   "url": "https://thehill.com/policy/national-security/301349-gingrich-played-previously-undisclosed-role-in-testing-clinton/"
+  },
+  {
+   "claim": "Atlanta Journal-Constitution: Judicial Watch’s Clinton email effort",
+   "url": "https://www.ajc.com/blog/jamie-dupree/gingrich-directed-gop-staffer-judicial-watch-clinton-email-effort/gjfG6GswscDwXvxHdwK3WM"
+  },
+  {
+   "claim": "FBI: Statement by Director James B. Comey, July 5, 2016",
+   "url": "https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b.-comey-on-the-investigation-of-secretary-hillary-clintons-use-of-a-personal-e-mail-system"
+  },
+  {
+   "claim": "PBS NewsHour: case closed with no charges",
+   "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  },
+  {
+   "claim": "NPR: Judicial Watch’s Clinton email lawsuit, 2016",
+   "url": "https://www.npr.org/2016/02/23/467842675/federal-judge-greenlights-conservative-group-to-look-into-clinton-emails"
+  },
+  {
+   "claim": "CNN: key dates in the FBI’s Clinton email case",
+   "url": "https://amp.cnn.com/cnn/2018/06/14/politics/key-dates-fbi-hillary-clinton-emails"
+  }
+ ]
+}

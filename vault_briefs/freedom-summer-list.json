@@ -1,0 +1,61 @@
+{
+ "slug": "freedom-summer-list",
+ "headline": "After Freedom Summer, the FBI ordered memos on people it believed had trained for it",
+ "fact": [
+  "FBI headquarters told “numerous offices” in October 1964 that it had a list of names. It believed the list held people it had not known about who trained in Ohio for Freedom Summer. The offices were told to prepare memos on them. Copies would go to headquarters and to the FBI office in Jackson, Mississippi. The Cincinnati office described the order in a report dated October 30."
+ ],
+ "quote": "a list of names was obtained by the Bureau believed to include names not previously known of individuals who attended the COFO training at Western College for Women, Oxford, Ohio.",
+ "quote_by": "FBI Cincinnati report, October 30, 1964, describing a headquarters message of October 19",
+ "surprising": [
+  "The FBI's best-known part in that summer is the search for three missing civil rights workers. This order went out more than two months after agents found their bodies. The same report cites a source who said the training covered signing up Black voters and “freedom schools.” It also lists license tags from cars parked at the college as a source."
+ ],
+ "context": [
+  "Freedom Summer brought about 1,000 volunteers to Mississippi, most of them white college students from the North. COFO, a group of civil rights organizations, ran it. That summer about 17,000 Black residents tried to register to vote. Local officials accepted only 1,600.",
+  "The training took place in June at a women's college in Oxford, Ohio. James Chaney, Andrew Goodman, and Michael Schwerner took part. Klansmen killed them in Mississippi on June 21. The FBI put the Cincinnati report in “Communist Influence in Racial Matters,” a file it kept alongside its inquiry into Martin Luther King Jr."
+ ],
+ "big_picture": [
+  "Some offices had already sent in memos on trainees. Cincinnati noted that those on several people held “subversive derogatory information” but were “not fully documented.” It left the claims out for now. It said it would ask for full documentation and use the information in its next report. So headquarters was ordering more memos while one office was still asking for proof behind some earlier ones."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "11 of 300"
+  },
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "10 of 300"
+  },
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "15 of 300"
+  },
+  {
+   "file": "100-HQ-442529 Part 32",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view",
+   "page": "37 of 300"
+  }
+ ],
+ "newness": "We found no earlier report of this list or this order. Mississippi's own spy agency is known to have gathered names and license plate numbers of COFO workers. The FBI pages may have been public for years.",
+ "limits": "The pages do not say how the FBI got the list, how many names it held, or whether the undocumented claims were true or false.",
+ "seo_title": "The FBI's 1964 list of Freedom Summer names",
+ "meta_description": "In October 1964 the FBI told offices to write memos on people it believed had trained in Ohio for Freedom Summer, the Mississippi voting drive.",
+ "doc_date": "October 30, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stanford King Institute: Freedom Summer",
+   "url": "https://kinginstitute.stanford.edu/freedom-summer"
+  },
+  {
+   "claim": "Miami University",
+   "url": "https://miamioh.edu/about/history/freedom-summer-64/"
+  },
+  {
+   "claim": "PBS",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/freedomsummer-murder/"
+  }
+ ]
+}

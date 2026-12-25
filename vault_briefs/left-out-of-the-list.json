@@ -1,0 +1,56 @@
+{
+ "slug": "left-out-of-the-list",
+ "headline": "One FBI office's list of protests had only those with Communists or “subversive” people",
+ "fact": [
+  "The FBI's Milwaukee office wrote down how it chose protests for one part of a report dated October 31, 1964. Part II listed only demonstrations where the FBI had information “definitely showing” that Communists, or people with “some subversive background,” took part. The office put this note on the report's cover pages. The report's title was “Communist Influence in Racial Matters.”"
+ ],
+ "quote": "Under Part II of this report, the only demonstrations reported are those in which info was developed definitely showing Communists or individuals with some subversive background were participants.",
+ "quote_by": "FBI Milwaukee office, cover pages of its report dated October 31, 1964",
+ "surprising": [
+  "A report with that title might be expected to weigh how much influence there was. This list could not do that alone. A protest with no such person known to be there did not belong on it. So the list could not show what share of all local protests drew such people."
+ ],
+ "context": [
+  "Milwaukee activists were fighting segregated schools that year. In May 1964, a group led by lawyer Lloyd Barbee called a one-day school boycott. About 11,000 students, Black and white, stayed out. The FBI's cover pages mention informants asked about a protest at a school board meeting on September 1.",
+  "The report's summary covers two rival parties, the Communist Party of Wisconsin and the Socialist Workers Party. Both had urged members to join civil rights groups. No Communist Party members had joined, it says, though some Socialist Workers had. Members of both had gone to protests as individuals. The summary says they had not helped plan protests and “exert no control in civil rights organizations.”"
+ ],
+ "big_picture": [
+  "The bureau kept this file alongside its inquiry into Martin Luther King Jr. The Milwaukee note shows how one list in it was built. Read alone, the list could make such people seem to be at every protest. The note, and the “no control” finding on the next page, give a fuller view."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "125 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "126 of 445"
+  },
+  {
+   "file": "100-HQ-442529 Part 31",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view",
+   "page": "127 of 445"
+  }
+ ],
+ "newness": "We found no earlier report of this note. The wider point is old: a Senate inquiry said in 1976 that the FBI had exaggerated Communist influence on civil rights. The pages may have been public for years.",
+ "limits": "This is one section of one office's report; these pages do not say how many protests were left off, if any, or why the office chose this rule.",
+ "seo_title": "How one FBI office chose protests to list, 1964",
+ "meta_description": "In 1964 the FBI's Milwaukee office noted that one list of protests held only those with Communists or people of “subversive background” in them.",
+ "doc_date": "October 31, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "March on Milwaukee, UW–Milwaukee",
+   "url": "https://uwm.edu/marchonmilwaukee/keyterms/freedom-day/"
+  },
+  {
+   "claim": "March on Milwaukee, UW–Milwaukee",
+   "url": "https://uwm.edu/marchonmilwaukee/keyterms/music/"
+  },
+  {
+   "claim": "Senate Church Committee report, Book II",
+   "url": "https://www.aarclibrary.org/publib/church/reports/book2/pdf/ChurchB2_3E_Abuse.pdf"
+  }
+ ]
+}
