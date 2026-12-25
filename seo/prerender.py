@@ -9,6 +9,7 @@ view already rendered into the DOM and the body class set, so it shows with Java
   /deep-dives/topic/<topic-slug>/  one topic's briefings              page_type topic
   /deep-dives/<slug>/              full briefing text                 page_type dive
   /fbi-vault-surprises/            FBI articles and briefs            page_type vault_index
+  /fbi-vault-surprises/topic-<x>/  one topic, every article and brief  page_type vault_index
   /epstein-files/                  Epstein texts by date, then topics  page_type vault_index
   /fbi-vault-surprises/<slug>/     one brief (vault_briefs/*.json)    page_type vault_brief
                                    or article (vault_articles/*.json)  page_type vault_article
@@ -270,29 +271,19 @@ def episodes(cfg):
 
 
 def frag_watch(cfg, epp=None):
-    eps = episodes(cfg)
+    """Homepage: only the episodes picked in config youtube.homepage, in that order. New episodes go to /episodes/."""
+    byid = {e["id"]: e for e in episodes(cfg)}
+    eps = [byid[i] for i in cfg["youtube"]["homepage"]]
     epp = epp or {}
     href = lambda e: epp.get(e["id"]) or wurl(e)
     attrs = lambda e: "" if e["id"] in epp else f'{EXT} data-id="{esc(e["id"])}"'
     out = {}
-    if eps:
-        f = eps[0]
-        out["wfeat"] = (f'<a class="wbig" href="{esc(wurl(f))}" {EXT} data-id="{esc(f["id"])}"><img src="{esc(thumb(f))}" alt="{esc(f["title"])}" '
-                        f'onerror="this.src=\'https://i.ytimg.com/vi/{esc(f["id"])}/hqdefault.jpg\'">{PLAY}</a>'
-                        f'<div class="wtx"><span class="kick" style="color:var(--yel)">Newest episode · {esc(f.get("ep", ""))}'
-                        f'{" · " + esc(ep_date(f)) if f.get("date") else ""}</span>'
-                        + (f'<h3><a href="{esc(epp[f["id"]])}" style="color:inherit;text-decoration:none">{esc(f["title"])}</a></h3>'
-                           f'<a class="btn pink" href="{esc(epp[f["id"]])}" style="margin:0 10px 10px 0">Episode page →</a>' if f["id"] in epp else f'<h3>{esc(f["title"])}</h3>')
-                        + f'<a class="btn" href="{esc(wurl(f))}" {EXT} data-id="{esc(f["id"])}">Watch it →</a></div>')
     out["eps"] = "".join(
         f'<a class="ep" href="{esc(href(e))}" {attrs(e)}><span class="th"><img src="{esc(thumb(e))}" alt="" loading="lazy" '
         f'onerror="this.src=\'https://i.ytimg.com/vi/{esc(e["id"])}/hqdefault.jpg\'">{PLAY}'
         f'{"<i>" + esc(e["runtime"]) + "</i>" if e.get("runtime") else ""}</span>'
         f'<span class="tx"><span>{esc(e.get("ep", ""))}{" · " + esc(ep_date(e)) if e.get("date") else ""}</span><b>{esc(e["title"])}</b></span></a>'
         for e in eps)
-    out["eplinks"] = "".join(
-        f'<li><a href="{esc(href(e))}" {attrs(e)}><span>{esc(e.get("ep", ""))}'
-        f'{" · " + esc(ep_date(e)) if e.get("date") else ""}</span>{esc(e["title"])}</a></li>' for e in eps[1:3])
     return out
 
 
@@ -1415,6 +1406,10 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
         emit(vault.ROOT, "vault_index", ctx_for("vault_index", vault.ROOT),
              {"title": vault.smart(vlt["seo_title"]), "description": vault.smart(vlt["meta_description"]), "image": card_abs},
              divepage(vault.render_index(vlt)), "vault", "dive-on", head_extra=vault.ld_index(vlt))
+        for t_ in vlt["ftopics"]:
+            emit(t_["path"], "vault_index", ctx_for("vault_index", t_["path"]),
+                 {"title": vault.smart(f'{t_["name"]}: The FBI Vault · Heather Chappell'), "description": vault.topic_desc(t_), "image": card_abs},
+                 divepage(vault.render_topic(t_, vlt)), f"vault:topic-{t_['id']}", "dive-on", head_extra=vault.ld_topic(t_, vlt))
         ec = vlt["epstein"]
         emit(vault.EROOT, "vault_index", ctx_for("vault_index", vault.EROOT),
              {"title": vault.smart(ec["seo_title"]), "description": vault.smart(ec["meta_description"]), "image": card_abs},

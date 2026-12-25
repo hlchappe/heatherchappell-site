@@ -1,0 +1,532 @@
+{
+ "groups": [
+  {
+   "name": "The 1960s",
+   "topics": [
+    {
+     "subject": "JFK",
+     "name": "John F. Kennedy",
+     "nav": "JFK",
+     "kicker": "The president shot in Dallas in 1963",
+     "summary": [
+      "John F. Kennedy was the 35th president of the United States. On November 22, 1963, he was shot and killed while riding in an open car through Dallas, Texas. Police arrested Lee Harvey Oswald, a former Marine, who was himself shot dead two days later.",
+      "The official investigation, called the Warren Commission, found that Oswald acted alone. In 1979 a House committee said there was probably a conspiracy, based largely on a sound recording that other experts later disputed. People still argue about it."
+     ],
+     "bullets": [
+      [
+       "jfk-jr-fbi-revolver",
+       "Three months after the murder, the president’s 3-year-old son fired a revolver at the FBI’s own range, a memo says."
+      ],
+      [
+       "hoover-connally-target",
+       "FBI Director J. Edgar Hoover told an author it was “entirely possible” that Oswald wanted to kill the governor of Texas, who was riding in the same car."
+      ],
+      [
+       "libel-the-critics",
+       "In 1967 an FBI memo looked for a legal way to “discourage and stop” a critic’s attacks on its work. Suing him was one idea. The pages show no lawsuit."
+      ],
+      [
+       "hoover-against-secrecy",
+       "In private, Hoover said that talk of information being held back was feeding rumors about the murder."
+      ],
+      [
+       "sixth-floor-window-film",
+       "A 1967 FBI memo said no one seemed to have film of the sniper’s window as the president passed. It didn’t mention a film made just before, which the FBI had studied."
+      ]
+     ],
+     "articles": [
+      "kennedy-doubts"
+     ]
+    },
+    {
+     "subject": "Jack Ruby",
+     "name": "Jack Ruby",
+     "nav": "Jack Ruby",
+     "kicker": "The man who killed the accused killer",
+     "summary": [
+      "Jack Ruby ran a nightclub in Dallas. On November 24, 1963, two days after President Kennedy was murdered, he shot and killed Lee Harvey Oswald, the man accused of the crime. It happened inside police headquarters and was shown live on TV.",
+      "Ruby was found guilty in 1964, but a higher court threw out the verdict. He was ill with cancer and died in January 1967, before a new trial could start. Because of him, Oswald never faced a jury."
+     ],
+     "bullets": [
+      [
+       "jack-ruby-film-claim",
+       "The FBI got a tip that Ruby’s lawyer had him filmed before his trial. It chose not to look into it."
+      ],
+      [
+       "hoover-helps-a-reporter",
+       "In 1968 FBI Director J. Edgar Hoover offered help to a reporter who wanted to hit back at Melvin Belli, Ruby’s former lawyer and a loud critic of Hoover."
+      ],
+      [
+       "belli-lane-debate",
+       "Belli defended the official report on the president’s murder at a public debate in 1964, and an FBI agent was in the crowd."
+      ]
+     ],
+     "articles": [
+      "kennedy-doubts"
+     ]
+    },
+    {
+     "subject": "Robert F. Kennedy",
+     "name": "Robert F. Kennedy",
+     "nav": "RFK",
+     "kicker": "The president’s brother, and the FBI’s boss",
+     "summary": [
+      "Robert F. Kennedy was President Kennedy’s younger brother. As attorney general from 1961 to 1964 he ran the Justice Department, which made him the boss of FBI Director J. Edgar Hoover. The two men did not get along.",
+      "He later became a U.S. senator from New York and ran for president. On June 5, 1968, he was shot at a hotel in Los Angeles, and he died the next day. Sirhan Sirhan was convicted of the murder. Some people, including Kennedy’s son Robert Jr., doubt that he fired the fatal shot. The family is split on this."
+     ],
+     "bullets": [
+      [
+       "unknown-man",
+       "In 1954 FBI agents on a secret watch noted an “unknown man.” It was Robert Kennedy. Hoover asked, “Just what is this all about?”"
+      ],
+      [
+       "nothing-on-paper-lbj",
+       "President Johnson asked the FBI about Kennedy’s campaign workers in 1964. A memo shows the plan to answer with nothing in writing."
+      ],
+      [
+       "hoover-gold-badge",
+       "When Kennedy left the Justice Department, Hoover sent him a gold FBI agent’s badge and a kind letter."
+      ],
+      [
+       "senator-reporting-to-fbi",
+       "A senator leading a probe of the government’s hidden microphones phoned the FBI to “confidentially report” on a private meeting, a 1966 memo says. He also insulted Kennedy."
+      ],
+      [
+       "indianapolis-the-day-before",
+       "The day before Martin Luther King Jr. was killed, a Kennedy aide told the FBI that police feared violence at Kennedy’s rallies in Indianapolis."
+      ]
+     ],
+     "articles": [
+      "bugging-feud",
+      "file-on-the-boss"
+     ]
+    },
+    {
+     "subject": "Martin Luther King Jr.",
+     "name": "Martin Luther King Jr.",
+     "nav": "King",
+     "kicker": "The civil rights leader, and the man convicted of killing him",
+     "summary": [
+      "Martin Luther King Jr. was a Baptist minister who led peaceful protests against laws that treated Black Americans as second-class citizens. He won the Nobel Peace Prize in 1964. The FBI watched him for years and tried to ruin his name, a Senate committee found in 1976.",
+      "He was shot and killed in Memphis, Tennessee, on April 4, 1968. James Earl Ray pleaded guilty in 1969, then took it back and said he was innocent until he died in 1998. King’s family came to believe him. In 1979 a House committee said Ray fired the shot but probably had help. In 2000 the Justice Department found no reliable proof that others killed King and framed Ray."
+     ],
+     "bullets": [
+      [
+       "exploited-by-bureau",
+       "In November 1964 the FBI told agents to find King’s hotel on a trip. A note said it might be a trip that could be “exploited by Bureau,” meaning the FBI."
+      ],
+      [
+       "ray-letter-to-webster",
+       "From prison, James Earl Ray wrote to the head of the FBI and joked about Barney Fife, the bumbling TV deputy."
+      ],
+      [
+       "write-in-hoax",
+       "In 1964 a hoax told Black voters to write in King for president, though he wasn’t running. One FBI office saw no election crime."
+      ],
+      [
+       "king-article",
+       "The FBI told agents to find out what a King magazine article would say before it came out. Later it told the White House the article had missed the election."
+      ],
+      [
+       "ride-to-ohare",
+       "In 1977 Ray broke out of prison, and the FBI watched his brother. When the brother’s car broke down, an FBI car drove him to the airport."
+      ]
+     ],
+     "articles": [
+      "kings-1964",
+      "ray-after-the-plea"
+     ]
+    },
+    {
+     "subject": "Civil rights files",
+     "name": "The civil rights movement",
+     "nav": "Civil rights",
+     "kicker": "An FBI file called “Communist Influence in Racial Matters”",
+     "summary": [
+      "In the 1950s and 1960s, much of the South kept most Black Americans from voting and forced them to use separate schools, buses and lunch counters. The civil rights movement fought back with marches, lawsuits and voter drives. It helped win the Civil Rights Act of 1964 and the Voting Rights Act of 1965.",
+      "This was also the Cold War, when many Americans feared Communists. The FBI kept a file on whether Communists were steering the movement, and these pages come from it. In 1979 a House committee said there was little basis for that fear. Being named in it is no sign of wrongdoing."
+     ],
+     "bullets": [
+      [
+       "look-again",
+       "An FBI office in Florida said its files showed no Communist influence in civil rights. Headquarters told it to look again."
+      ],
+      [
+       "fake-doctor",
+       "An FBI agent posed as a doctor on the phone to learn about a civil rights group in Los Angeles."
+      ],
+      [
+       "student-asked-hoover",
+       "A high school student asked the FBI about Communists in civil rights for a school project. The letter went into the FBI’s file on Communist influence."
+      ],
+      [
+       "lawyers-asked-for-protection",
+       "In 1965 the FBI told two volunteer lawyers in Mississippi it could not protect them. Two days later it ordered a check on the politics of volunteer lawyers there."
+      ],
+      [
+       "one-word-changed",
+       "Headquarters had one line rewritten in a report on a Mississippi voter drive. Communist “influence” became “participation.”"
+      ]
+     ],
+     "articles": [
+      "still-looking",
+      "who-got-logged",
+      "cover-stories",
+      "no-protection"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Presidents and politics",
+   "topics": [
+    {
+     "subject": "Watergate",
+     "name": "Watergate",
+     "nav": "Watergate",
+     "kicker": "The break-in that ended a presidency",
+     "summary": [
+      "On June 17, 1972, five men were caught breaking into the Democratic Party’s offices in the Watergate building in Washington. They had ties to President Richard Nixon’s campaign. Nixon and his aides tried to hide the link, and tapes he had secretly made in the White House helped prove it.",
+      "Nixon resigned on August 9, 1974. He is the only U.S. president ever to do so. Several of his top aides went to prison, and the next president, Gerald Ford, pardoned him. People still argue about who ordered the break-in and what the burglars were after."
+     ],
+     "bullets": [
+      [
+       "thought-it-was-a-bomb",
+       "The FBI’s first word on the break-in was that five men seemed to be planting a bomb. The device was a hidden microphone."
+      ],
+      [
+       "felt-stops-the-leaks",
+       "In 1973 Mark Felt passed on new FBI rules to stop Watergate leaks: sign for each paper. Felt was himself the secret news source known as Deep Throat."
+      ],
+      [
+       "mi5-source",
+       "Britain’s security service, MI5, was a coded FBI source on Frank Sturgis, one of the five Watergate burglars, years before the break-in."
+      ],
+      [
+       "letter-to-george-bush",
+       "In 1973 a letter asked George H. W. Bush, a future president, to pay for silence about Watergate. Bush, who had no part in the break-in, had it sent to the FBI."
+      ],
+      [
+       "cash-with-postage-due",
+       "Money for the burglars’ families came by mail in plain envelopes, two of them with postage due, a go-between told the FBI."
+      ]
+     ],
+     "articles": [
+      "what-the-fbi-knew-about-watergate"
+     ]
+    },
+    {
+     "subject": "The Clintons",
+     "name": "The Clintons",
+     "nav": "The Clintons",
+     "kicker": "A private email server and a last-day pardon",
+     "summary": [
+      "Bill Clinton was president from 1993 to 2001. Hillary Clinton, his wife, was secretary of state from 2009 to 2013 and ran for president in 2016. Most of these pages come from the FBI’s look at the private email server she used for government work.",
+      "In July 2016 the FBI director said she and her staff were “extremely careless” with secret information. He also said there was no clear proof they meant to break the law, and he advised against charges. The FBI looked again just before the election and did not change its mind. Other pages cover Bill Clinton’s pardon of Marc Rich, a businessman on the run from tax and other charges. No one was charged over the emails or the pardon."
+     ],
+     "bullets": [
+      [
+       "thirty-one-of-sixty-five",
+       "Of 65 Hillary Clinton emails marked “Secret” at release, the State Department’s security chief said 34 were classified, or officially secret, when sent and 31 were not."
+      ],
+      [
+       "marc-rich-closing-memo",
+       "In 2004 FBI agents wrote that they had evidence Rich meant to give money to Bill Clinton’s library for his pardon. No one was charged, and no line that can be read says Clinton knew."
+      ],
+      [
+       "eighty-seven-mentions",
+       "A Pentagon spy agency searched its own email for mentions of Hillary Clinton’s private email system. All it found was news stories."
+      ],
+      [
+       "cia-objected",
+       "The CIA objected when the FBI planned to use emails with CIA information in interviews before the CIA had checked them."
+      ],
+      [
+       "told-to-me",
+       "A private report said someone broke into the server in 2009. A man who worked on the report told the FBI he was not sure where that came from."
+      ]
+     ],
+     "articles": [
+      "email-case",
+      "clinton-pages"
+     ]
+    },
+    {
+     "subject": "Crossfire Hurricane",
+     "name": "Crossfire Hurricane",
+     "nav": "Crossfire Hurricane",
+     "kicker": "The FBI’s Trump and Russia investigation",
+     "summary": [
+      "Crossfire Hurricane was the FBI’s code name for a case it opened in July 2016. It asked whether anyone in Donald Trump’s campaign was working with Russia, which was trying to sway that year’s election.",
+      "Special Counsel Robert Mueller took the case over. In 2019 he reported many Russian efforts and said he did not establish that the campaign conspired with Russia. Two later reviews found serious FBI mistakes. They disagreed on whether the FBI had enough reason to open a full investigation."
+     ],
+     "bullets": [
+      [
+       "check-their-calendars",
+       "Asked for records of a 2016 meeting about “Russia or Trump,” the FBI said it couldn’t search without knowing which of its people took part. It suggested checking three officials’ calendars."
+      ]
+     ],
+     "articles": []
+    }
+   ]
+  },
+  {
+   "name": "Bombings",
+   "topics": [
+    {
+     "subject": "Oklahoma City bombing",
+     "name": "The Oklahoma City bombing",
+     "nav": "Oklahoma City",
+     "kicker": "The truck bomb of April 19, 1995",
+     "summary": [
+      "On April 19, 1995, a truck bomb tore apart a federal office building in Oklahoma City. It killed 168 people, 19 of them children. Timothy McVeigh, a former soldier who was angry at the federal government, was convicted and put to death in 2001. Terry Nichols, who helped him, is in prison for life.",
+      "Some witnesses said they saw another man with McVeigh. He became known as John Doe No. 2. The FBI decided it was a mix-up with an innocent soldier who had been at the same truck rental shop. No such man was ever charged, and people still argue about it."
+     ],
+     "bullets": [
+      [
+       "hotel-guests",
+       "By November 1995 the FBI had records on 2.6 million hotel guests, to trace McVeigh and Nichols. So far they had produced 42 “hits.”"
+      ],
+      [
+       "secret-sketch",
+       "Besides the famous John Doe No. 2 drawing, the FBI had a sketch of another possible third man. It kept that one secret even from other police. Then a TV show aired a bank robber’s sketch that looked like it. No one was charged as that man."
+      ],
+      [
+       "ten-missing-people",
+       "While trying to name one victim, the FBI tracked down 10 missing people."
+      ],
+      [
+       "seen-with-mcveigh",
+       "Six months after the bombing, agents still had 22 open leads on who witnesses said they saw with McVeigh."
+      ],
+      [
+       "koresh-letter",
+       "A letter claiming to be from David Koresh, a sect leader who died near Waco, Texas, in 1993, named April 19, 1995. It came the day before the bombing. Nothing in the file ties it to the attack."
+      ]
+     ],
+     "articles": [
+      "the-net-after-oklahoma-city"
+     ]
+    },
+    {
+     "subject": "1996 Olympics bombing",
+     "name": "The 1996 Olympics bombing",
+     "nav": "1996 Olympics",
+     "kicker": "The Atlanta bombing, and the hero the FBI suspected",
+     "summary": [
+      "Atlanta hosted the Summer Olympics in 1996. On July 27, a pipe bomb in a backpack went off at a crowded concert in Centennial Olympic Park. One woman was killed, a TV cameraman died of a heart attack, and more than 100 people were hurt.",
+      "Richard Jewell, a guard who spotted the bag and helped clear the area, was first called a hero and then wrongly treated as a suspect. The Justice Department cleared him that October. Eric Rudolph pleaded guilty in 2005 and is in prison for life."
+     ],
+     "bullets": [
+      [
+       "tape-ran-out",
+       "While it wrongly suspected Jewell, the FBI had him secretly taped at home, and the recorder ran out of tape."
+      ],
+      [
+       "bag-they-nudged",
+       "Before the blast, some young men nudged a heavy bag under their bench with their feet, one of them told the FBI."
+      ],
+      [
+       "battery-not-in-stock",
+       "While chasing the wrong man, agents asked a Radio Shack where Jewell had shopped about a battery the store didn’t carry."
+      ]
+     ],
+     "articles": []
+    }
+   ]
+  },
+  {
+   "name": "Crime",
+   "topics": [
+    {
+     "subject": "Organized crime: United States",
+     "name": "Organized crime in the United States",
+     "nav": "The Mafia in the U.S.",
+     "kicker": "The Mafia, its informants and the FBI",
+     "summary": [
+      "The Mafia is a set of crime families that grew powerful in American cities in the 1920s and 1930s. They made money from gambling, loans, drugs and control over unions and businesses, and they used violence to protect it.",
+      "For years, many historians say, the FBI under J. Edgar Hoover paid the Mafia little attention. In 1963 a member named Joseph Valachi described it in public. A 1970 law known as RICO later helped send many bosses to prison. Many claims in these files come from one source and were never proven."
+     ],
+     "bullets": [
+      [
+       "dead-men-on-list",
+       "The FBI’s 1979 list of members of the Gambino crime family had at least 37 dead men on it."
+      ],
+      [
+       "hoodlum-letter",
+       "In 1967 the FBI mailed three Mafia leaders a fake letter from an angry Communist, hoping to start a feud."
+      ],
+      [
+       "these-men-are-with-me",
+       "Two famous mobsters, Frank Costello and Meyer Lansky, visited boss Lucky Luciano on Ellis Island in 1946 with passes meant for relatives."
+      ],
+      [
+       "asked-before-killing",
+       "Valachi said he had asked to talk to a federal drug agent before he killed a fellow prisoner in 1962. He claimed a prison official leaked it to the mob."
+      ],
+      [
+       "home-video-guess",
+       "In 1971 Jack Molinas, a basketball player once jailed for fixing games, told the FBI that a survey said most early home videos would be sex films."
+      ]
+     ],
+     "articles": [
+      "mob-files",
+      "hoodwink",
+      "gambino-review",
+      "poster-sting",
+      "luciano-file",
+      "valachi-killing",
+      "molinas-after-basketball"
+     ]
+    },
+    {
+     "subject": "Organized crime: international",
+     "name": "Organized crime around the world",
+     "nav": "Crime abroad",
+     "kicker": "Lucky Luciano, Pablo Escobar and others the FBI followed abroad",
+     "summary": [
+      "Crime crosses borders, and so did the people in these files. Lucky Luciano was a New York Mafia boss who was sent back to Italy in 1946. Pablo Escobar ran a cocaine empire in Colombia until he was killed in a police raid there in 1993. Harry Stonehill was an American businessman at the center of a huge bribery scandal in the Philippines in 1962. He was thrown out of the country.",
+      "The FBI has little power outside the United States, so it often had to ask other countries for help. Many claims in these files come from one source and were never proven."
+     ],
+     "bullets": [
+      [
+       "film-of-the-killing",
+       "In 1966 the FBI was told that arms dealer Mitchell WerBell was offering to sell film of a killing that hadn’t happened: Cuban leader Fidel Castro’s. WerBell denied any plan, and Castro lived until 2016."
+      ],
+      [
+       "takeout-hideout",
+       "To find Escobar, a source told the FBI to look for small restaurants straining to cook for 30 or 40 people."
+      ],
+      [
+       "embargo-that-never-was",
+       "In 1947 U.S. drug officials said Cuba would get no more medical narcotics until it threw out Luciano, who had slipped in. After Cuba gave in, the U.S. Embassy said no ban had been in place."
+      ],
+      [
+       "kennedy-in-tokyo",
+       "In 1962 the FBI rushed a memo on Stonehill to Attorney General Robert Kennedy in Tokyo. A man was planning to fly there and tell Kennedy about Stonehill in person."
+      ],
+      [
+       "living-at-the-embassy",
+       "In 1946 FBI Director J. Edgar Hoover asked if Luciano was living in the U.S. Embassy in Rome. The answer was that no one lived there."
+      ]
+     ],
+     "articles": [
+      "abroad-files",
+      "nugan-files",
+      "escobar-on-the-run",
+      "lewin-file",
+      "luciano-in-havana",
+      "werbell-castro-plot",
+      "stonehill-file"
+     ]
+    },
+    {
+     "subject": "John Wayne Gacy",
+     "name": "John Wayne Gacy",
+     "nav": "Gacy",
+     "kicker": "One of America’s worst serial killers",
+     "summary": [
+      "John Wayne Gacy was a building contractor near Chicago who sometimes performed as a clown. Between 1972 and 1978 he murdered at least 33 young men and boys and hid most of the bodies at his home. He was convicted in 1980 and put to death in 1994.",
+      "Five of his victims have still not been named. Police have searched other places in Chicago but found no more bodies."
+     ],
+     "bullets": [
+      [
+       "gacy-hannibal",
+       "In 1980 the FBI checked whether Gacy could be tied to a 1967 case in Hannibal, Missouri. It found no sign he had ever been there."
+      ]
+     ],
+     "articles": []
+    },
+    {
+     "subject": "1970s abuse rings",
+     "name": "1970s abuse rings",
+     "nav": "1970s abuse rings",
+     "kicker": "Francis Shelden, charged in Michigan and never tried",
+     "summary": [
+      "In the 1970s, police uncovered groups of men who sexually abused children. One case centered on North Fox Island in Lake Michigan, which was partly owned by a rich businessman named Francis Shelden.",
+      "Shelden slipped away before he was charged in Michigan in 1976. The FBI tried for years to get him back. He never stood trial, and he died in the Netherlands in 1996. The briefs leave out graphic detail and say nothing that could point to a victim."
+     ],
+     "bullets": [
+      [
+       "found-then-shelved",
+       "In 1978 the FBI had Shelden’s address in the Netherlands. The next year it put his case on hold for six months, saying there was no treaty to bring him back."
+      ],
+      [
+       "sri-lanka-plan",
+       "When the FBI couldn’t get Shelden back from the Netherlands, it weighed having him arrested in Sri Lanka."
+      ],
+      [
+       "consulate-wrote-to-fugitive",
+       "In 1980 a U.S. consulate wrote to Shelden, a wanted man, and offered him an appointment about his citizenship. The letter didn’t mention the warrant."
+      ],
+      [
+       "request-withdrawn",
+       "In 1987 the U.S. withdrew its request for the Dutch to send Shelden back. The message gave no reason. By then he had become a Dutch citizen."
+      ],
+      [
+       "girl-scouts-said-no",
+       "In 1976 a Girl Scout council refused to lease its camp to a group later named in the case."
+      ]
+     ],
+     "articles": [
+      "the-one-who-got-away"
+     ]
+    },
+    {
+     "subject": "More from the Vault",
+     "name": "More from the Vault",
+     "nav": "More",
+     "kicker": "Smaller files that don’t fit one famous case",
+     "summary": [
+      "Not every FBI file belongs to a famous case. These pages come from several smaller ones. They include a paid Mafia informant, and offices above a Times Square adult store that agents searched for signs of an old killing."
+     ],
+     "bullets": [
+      [
+       "blame-shifted",
+       "A Mafia informant said he had blamed his own leak on three other men. The FBI memo that says so also backed paying him."
+      ],
+      [
+       "show-world-search",
+       "Agents searched offices above a Times Square adult store in 1985 for old bullet holes and bloodstains. They found none."
+      ]
+     ],
+     "articles": [
+      "crime-files"
+     ]
+    }
+   ]
+  }
+ ],
+ "article_labels": {
+  "kennedy-doubts": "The doubts after Dallas",
+  "bugging-feud": "The fight over hidden microphones",
+  "file-on-the-boss": "The FBI’s file on its own boss",
+  "kings-1964": "King’s Nobel year",
+  "ray-after-the-plea": "James Earl Ray after his guilty plea",
+  "still-looking": "The search for Communists",
+  "who-got-logged": "Who ended up in the file",
+  "cover-stories": "Agents and their cover stories",
+  "no-protection": "Asking the FBI for protection",
+  "email-case": "The email case",
+  "clinton-pages": "A pardon, a rumor and some emails",
+  "the-one-who-got-away": "The hunt for Francis Shelden",
+  "crime-files": "Gaps in the crime files",
+  "the-net-after-oklahoma-city": "The hunt after the bombing",
+  "what-the-fbi-knew-about-watergate": "What the FBI knew",
+  "mob-files": "Informants inside the Mafia",
+  "hoodwink": "The fake letters",
+  "gambino-review": "The Gambino family",
+  "poster-sting": "The history poster sting",
+  "luciano-file": "Lucky Luciano",
+  "valachi-killing": "Joseph Valachi",
+  "molinas-after-basketball": "Jack Molinas",
+  "abroad-files": "Three men on the run",
+  "nugan-files": "The failed Sydney bank",
+  "escobar-on-the-run": "Pablo Escobar",
+  "lewin-file": "Ted Lewin",
+  "luciano-in-havana": "Lucky Luciano in Havana",
+  "werbell-castro-plot": "The alleged Castro plot",
+  "stonehill-file": "Harry Stonehill"
+ },
+ "title": "Pick a case"
+}

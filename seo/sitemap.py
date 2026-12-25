@@ -143,6 +143,7 @@ def write_sitemaps(site_dir, paths, cfg, dives, images=None):
         elif p.startswith(("/fbi-vault-surprises/", "/epstein-files/")):
             import json
             name = p.strip("/").split("/")[1] if p not in ("/fbi-vault-surprises/", "/epstein-files/") else "_section"
+            name = "_section" if name.startswith("topic-") else name
             f_ = site_dir / "vault_briefs" / f"{name}.json"
             v = json.loads((f_ if f_.exists() else site_dir / "vault_articles" / f"{name}.json").read_text(encoding="utf-8"))
             lastmod = v.get("updated") or v.get("published") or today

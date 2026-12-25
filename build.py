@@ -33,12 +33,12 @@ if (D/'vault_briefs'/'_section.json').exists():
     _he = lambda s: html.escape(_vsmart(s))
     t = t.replace('<!--__VAULT__-->', f'<section class="vault band" id="vault" aria-labelledby="vh"><div class="wrap"><div class="rhead"><div><span class="kick">{_he(_v["kicker"])}</span>'
                   f'<h2 id="vh">{_he(_v["title"])}</h2></div><p class="lede" style="margin:0">{_vlede(_v)}</p></div><div id="vaultcards"></div>'
-                  f'<div class="ddcta"><a class="btn pink big" href="/fbi-vault-surprises/">{_he(_v["home_cta"].replace("{n}", str(sum(not a["_ep"] for a in _v["arts"]))))} →</a>'
-                  f'<a class="btn big" href="/fbi-vault-surprises/#all-the-surprises">{_he(_v["home_cta2"].replace("{n}", str(sum(not b["_ep"] for b in _v["all"]))))} →</a></div></div></section>'
+                  f'<div class="ddcta"><a class="btn pink big" href="/fbi-vault-surprises/">{_he(_v["home_cta"])} →</a>'
+                  '</div></div></section>'
                   f'<section class="vault vlt-ep band" id="epstein-files" aria-labelledby="eh"><div class="wrap"><div class="rhead"><div><span class="kick">{_he(_v["epstein"]["kicker"])}</span>'
-                  f'<h2 id="eh">{_he(_v["epstein"]["title"])}</h2></div><p class="lede" style="margin:0">{_vlede(_v["epstein"])}</p></div><div id="epsteincards"></div>'
+                  f'<h2 id="eh">{_he(_v["epstein"]["title"])}</h2></div><p class="lede" style="margin:0">{_vlede({"intro": _v["epstein"]["home_intro"]})}</p></div><div id="epsteincards"></div>'
                   f'<div class="ddcta"><a class="btn pink big" href="/epstein-files/">{_he(_v["epstein"]["home_cta"])} →</a>'
-                  f'<a class="btn big" href="/epstein-files/#by-topic">{_he(_v["epstein"]["home_cta2"].replace("{n}", str(sum(b["_ep"] for b in _v["all"]))))} →</a></div></div></section>')
+                  '</div></div></section>')
 # PERF: games are NOT inlined. Each stays at games/<id>.js (upload the games/ folder)
 # and loads only when its cabinet is opened. The page gets just the cabinet
 # title/tagline (read from the module itself via node; fallback below) + a cache-busting src.

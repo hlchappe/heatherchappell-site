@@ -4,13 +4,12 @@
  "meta_description": "Plain-language articles on little-reported facts in the FBI's public files, from JFK and Watergate to the Mafia. Each links to its FBI file.",
  "updated": "2026-12-25",
  "kicker": "New · AI articles Claude writes for me",
- "intro": "The FBI posts scanned case files in an online reading room called the Vault. {Claude} reads them for me and writes articles on facts that have had little or no news coverage. Each article links to its surprises: short briefs on one fact, with the page it comes from.",
- "home_cta": "Read all {n} articles",
+ "intro": "The FBI posts old case files in an online reading room called the Vault. {Claude} reads them for me and pulls out facts that have had little or no news coverage. Pick a case. Each one starts with what happened, so you don’t need to know the history.",
+ "home_cta": "Open The FBI Vault",
  "how_title": "How to read these",
  "how": "These files hold tips, rumors and opinions along with facts, so each piece says who claimed what. Being named in a file is no sign of guilt. “We found no earlier report” means that web searches turned up nothing; older newspapers and books may have more. Claude wrote the articles and briefs. A separate AI check compared the briefs with saved pictures of the FBI pages, and the articles with the briefs. A few FBI dates rest on the first reader’s notes.",
  "correct_cta": "Spot a mistake? Tell me.",
  "articles_title": "The articles",
- "articles_note": "Each article ties a set of surprises into one story and links to every one of them.",
  "articles": [
   "kennedy-doubts",
   "bugging-feud",
@@ -294,7 +293,7 @@
   },
   {
    "name": "Watergate",
-   "note": "These pages come from a few parts of a much larger FBI file. Being named in the file is no sign of guilt.",
+   "note": "Most of these pages come from a few parts of a much larger FBI file. Being named in the file is no sign of guilt.",
    "briefs": [
     "day-one-log",
     "thought-it-was-a-bomb",
@@ -327,7 +326,10 @@
     "naacp-fund-break-in",
     "missing-hotel-record",
     "keep-break-ins-quiet",
-    "case-forty-one"
+    "case-forty-one",
+    "mi5-source",
+    "one-quarter-lie",
+    "home-movie"
    ]
   },
   {
@@ -432,12 +434,9 @@
   {
    "name": "More from the Vault",
    "briefs": [
-    "mi5-source",
     "blame-shifted",
     "films-back",
     "show-world-search",
-    "one-quarter-lie",
-    "home-movie",
     "no-interviews-allowed"
    ]
   },
@@ -522,17 +521,6 @@
    "articles": []
   }
  ],
- "home_cta2": "See all {n} surprises",
- "briefs_title": "All the surprises",
- "briefs_note": "Every brief, by subject. Each one covers a single fact and links to its file and page.",
- "featured_articles": [
-  "kennedy-doubts",
-  "bugging-feud",
-  "kings-1964",
-  "ray-after-the-plea",
-  "still-looking",
-  "email-case"
- ],
  "epstein_articles": [
   "epstein-ai-money",
   "the-private-film",
@@ -553,7 +541,7 @@
   "topics_title": "By topic",
   "topics_note": "Each topic has its articles first, then its surprises, earliest first. A surprise is a short brief on one fact, with the file it comes from.",
   "home_cta": "Open The Epstein Files",
-  "home_cta2": "See all {n} Epstein surprises"
+  "home_intro": "His texts, word for word and in order, with an article by {Claude} and a SIDE EYE video for each part."
  },
  "old_anchors": [
   "from-the-epstein-files",
