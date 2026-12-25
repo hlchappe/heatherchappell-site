@@ -1,0 +1,42 @@
+{
+ "slug": "thought-it-was-a-bomb",
+ "headline": "The FBI’s first word on Watergate: five men seemed to be planting a bomb",
+ "fact": [
+  "The first word the FBI’s Washington office got about Watergate was about a bomb. Five men had been caught in the Democratic Party’s office, and it looked as if they had been trying to plant an explosive. Agents went straight to the police station. There they learned that the device was really for listening in."
+ ],
+ "quote": "it was indicated that they appeared to have been attempting to place a bomb",
+ "quote_by": "FBI timeline in its 1974 study, on what its Washington office was first told",
+ "surprising": [
+  "Watergate may be the best-known bugging case in the world. That it first came in as something else is seldom told. The attorney general got much the same news. He later said he was told around 8 a.m. that it might be a bombing case."
+ ],
+ "context": [
+  "The mix-up was easy to make. The burglars’ gear included a fire alarm box with a wire hanging out. FBI agent Angelo Lano recalled in 2020 that a detective thought it was a bomb. Lano told him no, because there was a microphone at the end of the wire.",
+  "A plain burglary would have been a job for city police, as acting FBI director L. Patrick Gray told senators in 1973. The FBI’s study says the listening device is what brought its agents into the case. Gray gave a different reason. He said his men were already in, under a law on stolen goods."
+ ],
+ "big_picture": [
+  "Once the device turned out to be a bug, agents began to look for a breach of the wiretap law. The work grew for years. By May 1974 the FBI had put more than 83,000 agent hours into the break-in, the cover-up and related cases."
+ ],
+ "source": [
+  {
+   "file": "Watergate Summary Part 01",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Summary%20Part%2001/view",
+   "page": "80 and 90 of 123"
+  }
+ ],
+ "newness": "This is not new. Gray and the attorney general both told it to the Senate in 1973, and Lano told it again in 2020. It is seldom mentioned in accounts of the case.",
+ "limits": "The study does not say who first called it a bomb, or how long the mistake lasted.",
+ "seo_title": "The morning Watergate looked like a bomb plot",
+ "meta_description": "The FBI’s first word on Watergate was about a bomb. Agents then learned that the device was a hidden microphone.",
+ "doc_date": "July 5, 1974 (events of June 17, 1972)",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Gray's testimony on city police, the bomb report and the stolen goods law, p. 3501; Kleindienst's on the 8 a.m. call, p. 3560",
+   "url": "https://archive.org/details/presidentialcamp09unit"
+  },
+  {
+   "claim": "Agent Angelo Lano's 2020 account of the device",
+   "url": "https://www.southcarolinapublicradio.org/sc-news/2020-02-21/watergates-fbi-investigators-reunite-for-the-first-time-in-nearly-50-years"
+  }
+ ]
+}

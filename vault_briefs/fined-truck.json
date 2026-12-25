@@ -1,0 +1,62 @@
+{
+ "slug": "fined-truck",
+ "headline": "A truck rushing gear to the Oklahoma City bombing was fined for not having the right permits",
+ "fact": [
+  "FBI headquarters needed gear in Oklahoma City fast. It hired a company called Iron Age to make an emergency delivery. The company’s Tulsa office was out of stock, so a truck set off from the Dallas area right away. The truck had no permits for Oklahoma. It was fined in Davis, a town in the south of the state. On April 27, 1995, the FBI’s Oklahoma City office wrote to the state’s tax agency about it."
+ ],
+ "quote": "This truck, working only in the central and north parts of Texas, did not have the proper permits for Oklahoma and was subsequently fined at Davis, Oklahoma.",
+ "quote_by": "Letter in the name of Bob A. Ricks, head of the FBI in Oklahoma, April 27, 1995",
+ "surprising": [
+  "After the bombing, gear and food poured in for the rescue crews. Yet the everyday rules for trucks still ran. So eight days into what was then the largest criminal case in U.S. history, a letter about a truck fine went out in the name of the FBI’s top man in the state."
+ ],
+ "context": [
+  "The letter does not say what was on the truck. A company named Iron Age was then a leading seller of safety shoes. Steel-toe boots were among the things given to rescue crews that week. No page here says that boots were the cargo.",
+  "Bob Ricks was already known to many Americans. In 1993, he spoke for the FBI at news briefings during the siege at Waco, Texas. That siege ended on April 19, 1993. The Oklahoma City bombing came two years later to the day and killed 168 people."
+ ],
+ "big_picture": [
+  "The FBI did not order the state to do anything. The letter followed a phone call two days before, and it came with papers the tax agency had asked for. It closed with a polite line: “Any assistance you could provide in this matter would be appreciated.” It is a small page in a file full of subpoenas and leads."
+ ],
+ "source": [
+  {
+   "file": "OKBOMB Part 01 (Final)",
+   "url": "https://vault.fbi.gov/OKBOMB/OKBOMB%20Part%2001%20%28Final%29/view",
+   "page": "82 of 101"
+  }
+ ],
+ "newness": "We found no earlier report of this letter.",
+ "limits": "The file does not show what the gear was, how large the fine was, or if the state dropped it.",
+ "seo_title": "The truck fined on its way to the bombing",
+ "meta_description": "A truck with emergency gear for the Oklahoma City bombing was fined over permits. The FBI then wrote to the state’s tax agency for help.",
+ "doc_date": "April 27, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Iron Age Corporation called itself a leading distributor of safety shoes in the United States (1998 filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001061792/000092701698003460/0000927016-98-003460.txt"
+  },
+  {
+   "claim": "Food, equipment and gear were donated in the days after the bombing; steel-toed boots were given to a firefighter",
+   "url": "https://memorialmuseum.com/artifact/kindness-responder-boots/"
+  },
+  {
+   "claim": "OKBOMB was at that time the largest criminal investigation ever undertaken",
+   "url": "https://oig.justice.gov/sites/default/files/archive/special/0203/exec.htm"
+  },
+  {
+   "claim": "Davis is in south-central Oklahoma, 23 miles north of Ardmore",
+   "url": "https://en.wikipedia.org/wiki/Davis,_OK"
+  },
+  {
+   "claim": "The Waco siege ended on April 19, 1993; the bombing came on its second anniversary",
+   "url": "https://www.history.com/articles/waco-siege"
+  },
+  {
+   "claim": "Bob Ricks was the FBI spokesman at Waco press conferences and ran the Oklahoma City office in 1995",
+   "url": "https://en.wikipedia.org/wiki/Bob_Ricks"
+  },
+  {
+   "claim": "The bombing killed 168 people",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  }
+ ]
+}

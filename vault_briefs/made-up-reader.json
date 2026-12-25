@@ -1,0 +1,57 @@
+{
+ "slug": "made-up-reader",
+ "headline": "The FBI gave a made-up letter writer a real address where people shared the same last name",
+ "fact": [
+  "In September 1967, the FBI mailed a letter from “I. Cohen” to the editor of The Worker, a Communist newspaper. No such writer existed. The FBI in New York had made up the name. But the return address was real. It was in Brooklyn, and the FBI told headquarters that several people named Cohen lived there."
+ ],
+ "quote": "The name \"I. COHEN\" is a fictitious one but there are several people with the surname COHEN residing at the [address] address.",
+ "quote_by": "FBI New York to headquarters, July 31, 1967; address left out here",
+ "surprising": [
+  "A fake name can be made up from nothing. This one was tied to a place where, by the FBI’s own account, real people had the same last name. The letter attacked the Mafia. If the paper printed it, agents thought of sending copies to Mafia leaders, “possibly accompanied by an abusive note.”"
+ ],
+ "context": [
+  "The FBI was trying to start a fight between the Communist Party and the Mafia. The secret plan, called Hoodwink, ran from 1966 to 1968. The letter was written to sound like “a long-time Jewish reader.” It called the Mafia an “octopus” and a “capitalist enemy” of working people.",
+  "A postscript asked the paper to print the letter but leave off the name. That would have kept “Cohen” out of print, though the address was on the envelope. The Worker never ran the letter. In 1968 New York asked to send a second one, with the same name and address. Headquarters said no."
+ ],
+ "big_picture": [
+  "The page notes the real Cohens without a word about any risk to them. It ends with a promise to protect someone else: “All precautions will be taken to protect the Bureau’s identity in this matter.” The one worry it puts in writing is that the FBI might be found out."
+ ],
+ "source": [
+  {
+   "file": "COINTELPRO Hoodwink Part 01 (Final)",
+   "url": "https://vault.fbi.gov/cointel-pro/hoodwink/COINTELPRO%20Hoodwink%20Part%2001%20%28Final%29/view",
+   "page": "45 of 62",
+   "note": "Two page numbers are left out because those pages show a real home address."
+  },
+  {
+   "file": "COINTELPRO Hoodwink Part 01 (Final)",
+   "url": "https://vault.fbi.gov/cointel-pro/hoodwink/COINTELPRO%20Hoodwink%20Part%2001%20%28Final%29/view",
+   "page": "37 of 62",
+   "note": "Two page numbers are left out because those pages show a real home address."
+  },
+  {
+   "file": "COINTELPRO Hoodwink Part 01 (Final)",
+   "url": "https://vault.fbi.gov/cointel-pro/hoodwink/COINTELPRO%20Hoodwink%20Part%2001%20%28Final%29/view",
+   "page": "7 of 62",
+   "note": "Two page numbers are left out because those pages show a real home address."
+  },
+  {
+   "file": "COINTELPRO Hoodwink Part 01 (Final)",
+   "url": "https://vault.fbi.gov/cointel-pro/hoodwink/COINTELPRO%20Hoodwink%20Part%2001%20%28Final%29/view",
+   "page": "6 of 62",
+   "note": "Two page numbers are left out because those pages show a real home address."
+  }
+ ],
+ "newness": "The Washington Post reported on the “I. Cohen” letter in 1975, and the file has long been online. We found no earlier report that the FBI used a real address where people named Cohen lived.",
+ "limits": "The memo does not say why the address was picked, and nothing on the pages checked shows that anyone living there was contacted or harmed.",
+ "seo_title": "FBI’s made-up letter writer had a real address",
+ "meta_description": "In 1967 the FBI invented a reader named “I. Cohen” to attack the Mafia in a Communist paper. The return address was real, with real Cohens living there.",
+ "doc_date": "July 31, 1967",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Washington Post described the 1967 letter signed “I. Cohen,” made to look as if it came from a long-time Jewish reader",
+   "url": "http://jfk.hood.edu/Collection/White%20Materials/White%20Assassination%20Clippings%20Folders/Security%20Folders/Security-FBI/Item%200950.pdf"
+  }
+ ]
+}

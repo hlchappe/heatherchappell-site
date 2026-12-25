@@ -1,0 +1,56 @@
+{
+ "slug": "second-truck-480",
+ "headline": "The FBI had 480 possible answers to the “second truck” seen at McVeigh’s motel",
+ "fact": [
+  "Some witnesses told the FBI they saw a Ryder truck at Timothy McVeigh’s motel in Kansas on April 16, 1995. That was a day before he rented one. So the FBI ran truck rental records and hotel records through its databases. It found 480 people with Ryder trucks whose trips could have taken them near the motel that day."
+ ],
+ "quote": "IDENTIFICATION OF 480 INDIVIDUALS RENTING RYDER TRUCKS WHO, ON 4/16/95, TRAVELED ROUTES WHICH COULD HAVE PLACED THEM IN THE VICINITY OF THE DREAMLAND MOTEL WHERE WITNESSES BELIEVED THEY OBSERVED A SECOND RYDER TRUCK",
+ "quote_by": "FBI Oklahoma City command post, report to all field offices, November 6, 1995",
+ "surprising": [
+  "Agents also checked with companies that rented Ryder trucks in downtown Oklahoma City. With one company still to call, they had learned that a Ryder truck was downtown at 7 a.m. on April 19, about two hours before the bomb went off. The report does not say whose it was, or that it had any part in the attack."
+ ],
+ "context": [
+  "McVeigh rented the bomb truck on April 17 in Junction City, Kansas. He was staying at a motel there. Two days later, the bomb in that truck killed 168 people.",
+  "The odd sightings became a fight at his 1997 trial, where his lawyers used them to question the date of the rental. A witness had also said in public that McVeigh himself had a truck at the motel that Sunday. The FBI thought he was in Oklahoma City that day. Its report says agents were working to “eliminate” sightings that did not fit “the known facts.”"
+ ],
+ "big_picture": [
+  "Ryder trucks were common on the road. A witness could have been right about seeing a truck and wrong about whose it was. The report shows agents testing that idea more than six months after the bombing. It does not show that they settled it."
+ ],
+ "source": [
+  {
+   "file": "BOMBROB and Operation Punchout Part 05",
+   "url": "https://vault.fbi.gov/bombrob-and-operation-punchout/bombrob-and-operation-punchout-part-05/view",
+   "page": "6 of 469",
+   "note": "A page number is left out because that page names someone who was never charged in the bombing."
+  },
+  {
+   "file": "BOMBROB and Operation Punchout Part 04",
+   "url": "https://vault.fbi.gov/bombrob-and-operation-punchout/bombrob-and-operation-punchout-part-04/view",
+   "page": "470 of 471"
+  }
+ ],
+ "newness": "The second-truck sightings have been in the news since 1995. A researcher’s site has posted this same FBI report, but we found no earlier story on the 480 renters or the truck downtown at 7 a.m.",
+ "limits": "The report does not say how many of the 480 were ever contacted, or whether any of them stopped at the motel.",
+ "seo_title": "The 480 Ryder renters near McVeigh’s motel",
+ "meta_description": "Witnesses saw a Ryder truck at McVeigh’s motel a day too early. In 1995 the FBI found 480 renters whose trips could have put them nearby.",
+ "doc_date": "November 6, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The bombing killed 168 people, 19 of them children",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  },
+  {
+   "claim": "At the 1997 trial, defense witnesses said they saw a Ryder truck at the motel on April 16, a day before the rental; the defense used it to question the timeline",
+   "url": "https://libertarianinstitute.org/documents/1997_05_27-CNN-McVeigh_defense_focuses_on_Ryder_truck_timeline.pdf"
+  },
+  {
+   "claim": "In November 1995 CNN reported a witness's account that McVeigh had a Ryder truck at the motel that Sunday, and that the FBI thought McVeigh was in Oklahoma City that day",
+   "url": "https://libertarianinstitute.org/documents/1995_11_24-CNN-Oklahoma_Bombing_Investigators_Hit_Troublesome_Snags_Easter_Truck.pdf"
+  },
+  {
+   "claim": "McVeigh rented the truck on April 17, 1995 in Junction City",
+   "url": "https://www.pbs.org/wgbh/pages/frontline/documents/mcveigh/mcveigh3.html"
+  }
+ ]
+}

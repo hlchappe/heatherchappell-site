@@ -1,0 +1,62 @@
+{
+ "slug": "yellow-car-no-plate",
+ "headline": "A sworn tip put a car like McVeigh’s in the city on Easter. The clock says it likely wasn’t his",
+ "fact": [
+  "On April 21, 1995, a woman swore to a statement at a police station in Oklahoma. She said she was stopped at a light at about 7:45 p.m. on April 16, Easter Sunday, in Oklahoma City. An old yellow car went by with no license plate. The driver was a young man with very short hair. He and the car “looked very much like the man on television.” The police faxed her words to the FBI."
+ ],
+ "quote": "I always have a habit of looking at license plates as they pass and there was no license on the car.",
+ "quote_by": "A driver’s sworn statement to police, April 21, 1995; the name is blacked out",
+ "surprising": [
+  "Timothy McVeigh did leave his getaway car, a yellow 1977 Mercury, in the city that day. But in 1997, the lead prosecutor told jurors, “There will be no witnesses who saw McVeigh’s car in Oklahoma City on Easter or thereafter.” Her sworn statement had reached the FBI two years before."
+ ],
+ "context": [
+  "The time is against it. At 3:08 that afternoon, McVeigh called Terry Nichols from a pay phone in Herington, Kansas. Prosecutors said the drive took about four and a half hours. So the car could hardly have been downtown before 7:35 or 7:40. A camera there caught a truck like Nichols’s at about 8:18 and 8:24. Nichols had come to bring McVeigh back.",
+  "The place and the plate are against it too. She was about seven miles south of downtown, and McVeigh was coming from the north. A PBS timeline says he took off the back plate when he parked. She also came forward only after seeing him on television."
+ ],
+ "big_picture": [
+  "On April 19, McVeigh bombed the Murrah Federal Building and killed 168 people. A state trooper stopped his Mercury less than 80 minutes later because it had no plate. By that May, the press was reporting that witness accounts of McVeigh varied. This one can be checked against phone records and a camera clock. It fits poorly."
+ ],
+ "source": [
+  {
+   "file": "OKBOMB Part 01 (Final)",
+   "url": "https://vault.fbi.gov/OKBOMB/OKBOMB%20Part%2001%20%28Final%29/view",
+   "page": "69, 70 and 71 of 101"
+  }
+ ],
+ "newness": "We found no earlier report of this statement. Many other claimed sightings of McVeigh and his car have been reported since 1995.",
+ "limits": "The pages do not show that the car was McVeigh’s or that agents followed up, and she saw the driver only from the side.",
+ "seo_title": "The yellow car on Easter Sunday, 1995",
+ "meta_description": "A driver told police she saw a car like Timothy McVeigh’s in Oklahoma City three days before the bombing. The known times are against it.",
+ "doc_date": "April 21, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "McVeigh drove the car to Oklahoma City on April 16, took off the back plate when he parked it, and left a note asking that it not be towed; Nichols drove him back to Kansas (timeline, no source given there)",
+   "url": "https://www.pbs.org/wgbh/pages/frontline/documents/mcveigh/mcveigh3.html"
+  },
+  {
+   "claim": "Lead prosecutor Joseph Hartzler, April 24, 1997: no witnesses saw the car in Oklahoma City on Easter or thereafter; the call came from a pay phone in Herington; the drive is about four and a half hours; the camera showed a truck like Nichols's a little more than five hours after the call",
+   "url": "https://claytoncramer.com/primary/McVeighTrial/0424-1.htm"
+  },
+  {
+   "claim": "The call was logged at 3:08 p.m., lasted about 3 minutes, and Nichols left 10 or 15 minutes later",
+   "url": "https://law.utexas.edu/wp-content/uploads/sites/34/2019/04/N121P.pdf"
+  },
+  {
+   "claim": "The camera frames of a pickup with a camper shell on April 16 are stamped 20:17:47 to 20:17:51 and 20:23:59 to 20:24:03",
+   "url": "https://claytoncramer.com/primary/McVeighTrial/0513-2.htm"
+  },
+  {
+   "claim": "The trooper stopped the yellow 1977 Mercury a little before 10:20 a.m.; it had no rear tag",
+   "url": "https://famous-trials.com/oklacity/714-mcveigharrest"
+  },
+  {
+   "claim": "In May 1995 the Washington Post reported that witness accounts of McVeigh varied",
+   "url": "https://libertarianinstitute.org/documents/1995_05_17-WaPo-Bomb_Probe_Obstacles_Surfacing_Witness_Accounts_Vary_On_McVeigh_Sightings.pdf"
+  },
+  {
+   "claim": "The bombing killed 168 people",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  }
+ ]
+}

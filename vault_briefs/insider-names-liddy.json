@@ -1,0 +1,59 @@
+{
+ "slug": "insider-names-liddy",
+ "headline": "Two weeks after Watergate, a campaign insider gave the FBI a clue it couldn’t yet read",
+ "fact": [
+  "On July 1, 1972, Penny Gleason, who worked in security at Nixon’s campaign, talked to the FBI for seven hours. She said Gordon Liddy, a campaign lawyer, was in the office on the morning of the arrests with Powell Moore, a campaign press aide. She had never seen the two together before."
+ ],
+ "quote": "On morning of 6/17/72, was seen in committee offices with POWELL MOORE, MITCHELL’s press man. GLEASON had never seen them together before.",
+ "quote_by": "FBI notes on Gordon Liddy from the Penny Gleason interview, July 1, 1972",
+ "surprising": [
+  "That same day, Liddy and Moore drove to a golf club to find Attorney General Richard Kleindienst. Liddy asked if he could get the burglars out of jail. Kleindienst refused. He did not tell the FBI, which learned of the visit more than a year later."
+ ],
+ "context": [
+  "The FBI spoke with Moore on July 24, 1972, three weeks after Gleason named him. An FBI study says he “made no mention” of the golf club meeting. Nothing in these pages accuses him of a crime. Kleindienst said he told the Justice Department to treat the burglars like anyone else.",
+  "Gleason had more to say. A campaign office chief, she said, was feeding agents “busy work” leads to tie them up. Files kept by James McCord, the burglar who ran security, were taken out the day after the arrests. She did not think they held plans for the break-in. At first, people there had thought the FBI was putting on a “whitewash.” By July the mood was “panic.”"
+ ],
+ "big_picture": [
+  "In 1974 the FBI looked back at the golf club visit. It wrote that it was “easy to speculate” the cover-up would “have never gotten off the ground” if Kleindienst had spoken up. Agents would have gone straight at Liddy and John Mitchell, the campaign’s chief. An insider had already put Liddy and Moore side by side."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 54",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2054/view",
+   "page": "89 and 90 of 219"
+  },
+  {
+   "file": "Watergate Summary Part 01",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Summary%20Part%2001/view",
+   "page": "68 and 69 of 123"
+  }
+ ],
+ "newness": "The golf club visit has been public since 1973, and Gleason’s talks with the FBI have been written about since 1984. One agent says her interview soon leaked to The Washington Post. We found no earlier report of these lines from it, or of the FBI’s verdict on the visit.",
+ "limits": "These are one person’s words, as the FBI summed them up. She did not mention the golf club, and the file does not show that agents saw what her sighting meant.",
+ "seo_title": "The insider who saw Liddy that morning",
+ "meta_description": "On July 1, 1972 a Nixon campaign insider told the FBI that Gordon Liddy was with a press aide on the morning of the arrests.",
+ "doc_date": "July 1, 1972 (interview); July 5, 1974 (study)",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Liddy and Moore met Kleindienst at the Burning Tree club on June 17, 1972 to ask about the burglars' release; he refused",
+   "url": "https://archive.org/details/FinalReportOfTheSenateSelectCommitteeOnPresidentialCampaignActivities"
+  },
+  {
+   "claim": "Penny Gleason's interviews with the FBI are described in Jim Hougan's 1984 book",
+   "url": "https://spartacus-educational.com/JFKrussellL.htm"
+  },
+  {
+   "claim": "FBI agent Paul Magallanes's account of the long interview, and that it soon appeared in The Washington Post",
+   "url": "https://www.southcarolinapublicradio.org/sc-news/2020-02-21/watergates-fbi-investigators-reunite-for-the-first-time-in-nearly-50-years"
+  },
+  {
+   "claim": "Robert Odle, the office chief, was the campaign's director of administration (p. 9)",
+   "url": "https://archive.org/details/presidentialcamp01unit"
+  },
+  {
+   "claim": "Liddy was a lawyer for the campaign; John Mitchell led it",
+   "url": "https://en.wikipedia.org/wiki/Watergate_scandal"
+  }
+ ]
+}

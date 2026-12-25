@@ -1,0 +1,43 @@
+{
+ "slug": "rancid-cheese",
+ "headline": "Report in an FBI mob file says rancid cheese was turned back a day before a creamery fire",
+ "fact": [
+  "An FBI file on the Gambino crime family holds a 1977 report on the mob and the cheese trade. It says border guards turned back two truckloads of rancid cheese bound for Alburg Creamery in Vermont. That was the day before the plant burned. Had the cheese gotten through, the report says, it would have burned too."
+ ],
+ "quote": "two big truckloads of rancid cheese destined for Alburg Creamery had been shipped ... the day before.",
+ "quote_by": "1977 report by non-FBI staff, citing a Customs report",
+ "surprising": [
+  "The FBI put its own warning on the report. People outside the FBI wrote it, and “some conclusions can not be supported based on available FBI data.” One part did reach court. That case turned on a claim that good cheese had been bad."
+ ],
+ "context": [
+  "The fire was on July 13, 1973. Six months later the creamery was ruled bankrupt. It was owned by a New York dairy company, which also usually bought most of its cheese and owed it a large sum. Nine days later, the dairy’s books gained a $210,711.05 credit for bad cheese from 1971.",
+  "Prosecutors said that would take more than 400,000 pounds of rancid cheese. A former manager said the smell problem had ended in 1969. In 1975 a jury convicted an officer of both companies and the dairy’s office manager of bankruptcy crimes. An appeals court agreed in 1976. No arson was proven. A 1980 Pennsylvania state report called the fire suspicious."
+ ],
+ "big_picture": [
+  "The fraud is a matter of court record. The story of the two trucks rests on the 1977 report, which cites a Customs report. The court ruling mentions the fire but not the trucks, and it does not mention the mob."
+ ],
+ "source": [
+  {
+   "file": "Gambino LCN Family Part 02",
+   "url": "https://vault.fbi.gov/gambino-lcn-family/gambino-lcn-family-part-02/view",
+   "page": "136–137 of 158",
+   "note": "Other page numbers are left out because those pages name companies in unproven claims."
+  }
+ ],
+ "newness": "The FBI added this file to its Vault in September 2026. The bankruptcy case is in a 1976 court ruling, and a 1980 Pennsylvania state report covers the creamery’s debts and fire. Reporter Jonathan Kwitny also covered the mob and cheese in a 1979 book, Vicious Circles, which we have not checked. We found no earlier report of the two truckloads.",
+ "limits": "The report does not show who set the fire, or that anyone did, and the FBI did not vouch for all of its conclusions.",
+ "seo_title": "FBI mob file: rancid cheese and a creamery fire",
+ "meta_description": "A 1977 report in the FBI’s Gambino file says two loads of rancid cheese were turned back at the border a day before a Vermont creamery burned.",
+ "doc_date": "1977",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The creamery's fire, bankruptcy, $210,711.05 credit, more than 400,000 pounds, the former manager's testimony, and the convictions, affirmed in 1976",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F2/544/607/238914/"
+  },
+  {
+   "claim": "Pennsylvania Crime Commission, March 1980: the creamery was destroyed by fire of suspicious origin",
+   "url": "https://ojp.gov/pdffiles1/Digitization/70579NCJRS.pdf"
+  }
+ ]
+}

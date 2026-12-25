@@ -1,0 +1,67 @@
+{
+ "slug": "stable-and-reliable",
+ "headline": "The FBI called a Mafia informant “stable and reliable” soon after a memo on a possible hit",
+ "fact": [
+  "The FBI’s New York office vouched for one of its Mafia sources in a short note dated February 1, 1968. It calls him a “regularly paid top echelon criminal informant.” It says he is “emotionally stable and reliable” and has given nothing “known to be false.” A March 1969 report uses almost the same words."
+ ],
+ "quote": "This informant is considered to be emotionally stable and reliable. He has not furnished any information known to be false.",
+ "quote_by": "FBI New York office, February 1, 1968",
+ "surprising": [
+  "Just days before, a memo at FBI headquarters had raised a darker subject. It said mob boss Joe Colombo had asked an informant to find the hangouts of a rival, Bill Bonanno. No reason was given. The informant thought Colombo might order a “hit,” or murder. The memo passed that on and backed paying him."
+ ],
+ "context": [
+  "The informant’s name is blacked out. The papers are in the FBI file titled Gregory Scarpa, Sr. Scarpa belonged to Colombo’s Mafia family. In 1993 he pleaded guilty to three murders. “Top Echelon” was an FBI program, begun in 1961, to win over sources high up in organized crime.",
+  "A later memo, from about August 1968, says the informant was getting up to $600 a month. It says he owed Colombo and another boss, Carlo Gambino, almost $20,000 after heavy gambling losses. It asked for an extra lump sum, because his tips had helped agents find stolen goods. Bonanno was not killed. He died of a heart attack in 2008."
+ ],
+ "big_picture": [
+  "The praise looks like a standard line. A 2013 book by Peter Lance says FBI memos used the same words about Scarpa again and again, starting in 1962. The talk of a possible murder sat in a separate memo in the same file. The lines seen in the February note do not mention it."
+ ],
+ "source": [
+  {
+   "file": "Gregory Scarpa, Sr Part 03",
+   "url": "https://vault.fbi.gov/gregory-scarpa-sr/Gregory%20Scarpa%2C%20Sr%20Part%2003/view",
+   "page": "38, 81, 82 and 113 of 164",
+   "note": "Two page numbers are left out because those pages name private people in unproven claims."
+  },
+  {
+   "file": "Gregory Scarpa, Sr Part 03",
+   "url": "https://vault.fbi.gov/gregory-scarpa-sr/Gregory%20Scarpa%2C%20Sr%20Part%2003/view",
+   "page": "38, 81, 82 and 113 of 164",
+   "note": "Two page numbers are left out because those pages name private people in unproven claims."
+  },
+  {
+   "file": "Gregory Scarpa, Sr Part 03",
+   "url": "https://vault.fbi.gov/gregory-scarpa-sr/Gregory%20Scarpa%2C%20Sr%20Part%2003/view",
+   "page": "38, 81, 82 and 113 of 164",
+   "note": "Two page numbers are left out because those pages name private people in unproven claims."
+  }
+ ],
+ "newness": "Partly reported. Peter Lance’s 2013 book on Scarpa quotes the FBI’s “emotionally stable and reliable” line, from memos that began in 1962. We found no earlier report that sets the February 1968 note beside the memo on a possible hit. We could check only the book’s opening chapters, so it may cover this too.",
+ "limits": "The names are blacked out, so the link between these papers rests on the shared file; the note does not say how the office judged him, and the pages do not show whether anyone warned Bonanno.",
+ "seo_title": "FBI called Mafia informant “stable and reliable”",
+ "meta_description": "A 1968 FBI note calls a paid Mafia informant “emotionally stable and reliable.” A memo days earlier told of a possible mob hit.",
+ "doc_date": "February 1, 1968",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Gregory Scarpa pleaded guilty to three murders on May 6, 1993, and died in a federal prison medical center in June 1994",
+   "url": "https://en.wikipedia.org/wiki/Gregory_Scarpa"
+  },
+  {
+   "claim": "Joe Colombo was boss of one of New York's five Mafia families from 1964 to 1971",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Colombo"
+  },
+  {
+   "claim": "The FBI's Top Echelon Criminal Informant Program was set up in 1961 to develop sources in the upper ranks of organized crime",
+   "url": "https://oig.justice.gov/sites/default/files/archive/special/0509/chapter3.htm"
+  },
+  {
+   "claim": "Bill Bonanno died of a heart attack on January 1, 2008",
+   "url": "https://en.wikipedia.org/wiki/Salvatore_Bonanno"
+  },
+  {
+   "claim": "FBI memos repeatedly called Scarpa “emotionally stable and reliable,” beginning in 1962",
+   "url": "https://www.everand.com/book/726445885/Deal-with-the-Devil-The-FBI-s-Secret-Thirty-Year-Relationship-with-a-Mafia-Killer"
+  }
+ ]
+}

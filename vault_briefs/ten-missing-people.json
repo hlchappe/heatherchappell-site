@@ -1,0 +1,46 @@
+{
+ "slug": "ten-missing-people",
+ "headline": "Trying to name one bombing victim, the FBI tracked down 10 missing people",
+ "fact": [
+  "More than six months after the Oklahoma City bombing, the FBI was still trying to put a name to remains found in the wreck of the federal building. So agents looked for people who had dropped out of sight. They checked food stamp rolls and military lists. Along the way, they located 10 missing people."
+ ],
+ "quote": "FIFTY-NINE OF THE 71 OKLAHOMA CITY FOOD STAMP RECIPIENTS WHO STOPPED PICKING UP THEIR FOOD STAMPS FOLLOWING THE BOMBING HAVE BEEN LOCATED AND ELIMINATED",
+ "quote_by": "FBI Oklahoma City command post, report to all field offices, November 6, 1995",
+ "surprising": [
+  "The search had a side effect. Five women who had left the military without leave were arrested. The FBI had every branch’s list of such absences but one, the Marines’. That list was due within a week."
+ ],
+ "context": [
+  "The bomb on April 19, 1995, killed 168 people, 19 of them children. That fall, officials thought there might be one more victim whose name no one knew.",
+  "The FBI report says that “numerous leads” were still open. In February 1996, the search ended another way. The state medical examiner said tests had matched the remains to someone already counted among the dead. The mix-up came from errors in the medical examiner’s own office."
+ ],
+ "big_picture": [
+  "The food stamp check shows how agents thought. A person nobody has reported missing may still leave a gap somewhere, like aid that is never picked up. Agents had found and ruled out 59 of 71 such people by then. In a case known for its suspects, this was slow work done for one of the dead."
+ ],
+ "source": [
+  {
+   "file": "BOMBROB and Operation Punchout Part 04",
+   "url": "https://vault.fbi.gov/bombrob-and-operation-punchout/bombrob-and-operation-punchout-part-04/view",
+   "page": "467 of 471"
+  }
+ ],
+ "newness": "The search for an extra victim was in the news in 1995, and one paper said that October that four missing women had been found. A researcher has quoted other parts of this FBI report. We found no earlier report of the food stamp check, the 10 missing people, or the five arrests.",
+ "limits": "The report does not say who the 10 people were or how they were found. Details about the remains are left out here.",
+ "seo_title": "The search for one unnamed bombing victim",
+ "meta_description": "To name one Oklahoma City bombing victim, the FBI checked food stamp rolls and military lists. It located 10 missing people on the way.",
+ "doc_date": "November 6, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The bombing killed 168 people, 19 of them children",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  },
+  {
+   "claim": "Dallas Morning News, October 19, 1995: officials spoke of a possible 169th victim; missing person reports had led nowhere, and four of the missing women had been found",
+   "url": "https://libertarianinstitute.org/documents/1995_10_19-Dallas_Morning_News-Leg_Lost_in_Blast_Still_A_Mystery.pdf"
+  },
+  {
+   "claim": "The state medical examiner said in February 1996 that tests matched the remains to a victim already identified, and described errors by that office. Source: Associated Press in the Deseret News, February 23, 1996. Link left out because the page names the victim.",
+   "url": ""
+  }
+ ]
+}

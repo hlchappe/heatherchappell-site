@@ -1,0 +1,52 @@
+{
+ "slug": "republican-number",
+ "headline": "The FBI checked a phone number in an Italian scandal. It was an old Republican Party line",
+ "fact": [
+  "In January 1989, the FBI’s Rome office asked who held a certain Washington phone number. The request sat in the case of Licio Gelli, head of an outlawed Italian lodge. The answer came back in about a week. The number was a “roll-over” for another line. The phone company listed the Republican National Committee as the customer. Service had ended in October 1983."
+ ],
+ "quote": "THIS NUMBER WAS SUBSCRIBED [covered by a stamp] THE REPUBLICAN NATIONAL COMMITTEE",
+ "quote_by": "FBI Washington office message, January 18, 1989, citing phone company security",
+ "surprising": [
+  "An Italian criminal case is an odd place to find a U.S. party’s phone line. The person or agency that asked is blacked out, with a note to protect the name. The pages do not say where the number was found or who used it. They do not show that anyone called it."
+ ],
+ "context": [
+  "Gelli ran P-2, a secret Masonic lodge whose members included politicians, generals and spy chiefs. The list of names came out in 1981 and shook Italy. By 1989 he was back in Italy after years on the run. The FBI message says he had been sent there to stand trial over the failed bank Banco Ambrosiano.",
+  "The committee is the party’s national office. The parts of these pages that can be read name no one there, and they do not say Gelli knew anyone at the party."
+ ],
+ "big_picture": [
+  "The file leaves this as a loose end. A closed phone line points to no crime by the party or by anyone who worked there. The Washington office gave its answer and marked its part of the case finished."
+ ],
+ "source": [
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "61 of 85"
+  },
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "59 of 85"
+  },
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "60 of 85"
+  }
+ ],
+ "newness": "The Italian newspaper Il Fatto Quotidiano reported this phone check on July 29, 2025. We found no earlier report of it in English.",
+ "limits": "The pages do not say where the number was found, who used it, or that anyone at the party knew Gelli.",
+ "seo_title": "Old Republican Party phone line in FBI’s Gelli file",
+ "meta_description": "In 1989 the FBI checked a phone number in its file on Italian lodge boss Licio Gelli. It had been a Republican National Committee line until 1983.",
+ "doc_date": "January 18, 1989",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "P-2 list found in March 1981; members included politicians, military officers and secret service heads; Italian law dissolved the lodge in January 1982",
+   "url": "https://en.wikipedia.org/wiki/Propaganda_Due"
+  },
+  {
+   "claim": "Gelli was extradited to Italy in February 1988",
+   "url": "https://en.wikipedia.org/wiki/Licio_Gelli"
+  }
+ ]
+}

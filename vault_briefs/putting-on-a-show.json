@@ -1,0 +1,59 @@
+{
+ "slug": "putting-on-a-show",
+ "headline": "The FBI’s man in charge of guarding White House files said it was for “putting on a show”",
+ "fact": [
+  "In the spring of 1973, FBI agents stood guard over the papers of three top Nixon aides. On May 2, John McDermott, who ran the FBI’s Washington office, asked Mark Felt to get them out. He called the job “mere window dressing.” He warned that White House staff cleared to sort the files could still pull papers, and that his agents had no power to stop them."
+ ],
+ "quote": "Our role, therefore, is reduced to that of unthinking hallway sentries performing GS-3 level guard duty, exercising absolutely no effective control over these files.",
+ "quote_by": "John J. McDermott to Mark Felt, May 2, 1973. GS-3 was a low federal pay grade",
+ "surprising": [
+  "The guards made the news on May 1, and most people would take an FBI guard to mean the records were safe. The man whose agents did the guarding told Felt that he could not promise that. He expected the files to be sorted by people who had worked for the same aides."
+ ],
+ "context": [
+  "The three aides were H. R. Haldeman, John Ehrlichman and John Dean. They left on April 30, 1973, as the cover-up came apart. Agents were sent to watch their files, and Nixon was angry to find one outside an office door.",
+  "Someone at the FBI did not agree with McDermott. Next to “window dressing” is a handwritten note that looks like “Not me,” with initials that look like WDR. That fits William D. Ruckelshaus, the FBI’s new acting chief. The word “No” is written three more times, once beside the line that papers could be stripped and once by “putting on a show.”"
+ ],
+ "big_picture": [
+  "The guard duty was over within days. A short note dated May 7 says the agents were relieved early that day and the Secret Service took over. Nixon’s records went on to be the center of the case, and in 1974 the Supreme Court made him hand over tapes."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 46",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2046/view",
+   "page": "95 and 96 of 188"
+  },
+  {
+   "file": "Watergate Part 47",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2047/view",
+   "page": "130 of 249"
+  }
+ ],
+ "newness": "The guard duty is well known. We found no earlier report of this memo or of the notes written on it.",
+ "limits": "The memo warns of what could happen. It does not say any paper was taken, and the wording of the note and the name behind the initials are our reading.",
+ "seo_title": "The FBI guards at Nixon’s White House",
+ "meta_description": "In May 1973 the FBI official whose agents guarded White House files called the job window dressing. His boss seems to have written “Not me.”",
+ "doc_date": "May 2 and May 7, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FBI guards were posted at the Haldeman and Ehrlichman offices, and Nixon was angry to find one there on May 1, 1973",
+   "url": "https://plainblogaboutpolitics.blogspot.com/2013/05/may-1-1973.html"
+  },
+  {
+   "claim": "Tape logs of May 1973 list the FBI guards",
+   "url": "https://nixonfoundation.org/artifact/tape-908-conversation-21-908-021"
+  },
+  {
+   "claim": "Haldeman, Ehrlichman and Dean left on April 30, 1973; the Supreme Court ordered the tapes handed over in July 1974",
+   "url": "https://en.wikipedia.org/wiki/Watergate_scandal"
+  },
+  {
+   "claim": "Ruckelshaus was acting FBI director from April 30, 1973",
+   "url": "https://en.wikipedia.org/wiki/William_Ruckelshaus"
+  },
+  {
+   "claim": "News reports of May 1, 1973 said FBI agents were guarding the files of Ehrlichman, Haldeman and Dean",
+   "url": "https://www.ultimate70s.com/seventies_history/19730501/news"
+  }
+ ]
+}

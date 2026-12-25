@@ -1,0 +1,42 @@
+{
+ "slug": "no-efforts-as-such",
+ "headline": "The FBI admitted it did not set out to learn who paid the Watergate burglars’ lawyers",
+ "fact": [
+  "In June 1973 the FBI’s new acting director sent his Watergate staff a list of hard questions. One asked what had been done to learn who paid for the seven defendants’ bail, living costs and lawyers. The written answer was that no efforts were made, “as such.” Bank accounts were checked, but mostly to learn who paid for the break-in."
+ ],
+ "quote": "No efforts were made to determine the source of income to the defendants for bail, living expenses and attorneys’ fees as such.",
+ "quote_by": "R. E. Long, FBI memo answering Acting Director William Ruckelshaus, June 15, 1973",
+ "surprising": [
+  "The hush money is now one of the best known parts of Watergate. Agents had looked at bank records and talked to the men’s friends and neighbors. By the FBI’s own account, none of that was aimed at who was paying the bills after the arrests."
+ ],
+ "context": [
+  "The payments were hidden. One stack of cash was left for Howard Hunt’s wife in an airport locker. In June 1973 Senator Sam Ervin put the total at about $450,000 for lawyers, pay and family costs. In March 1973 White House lawyer John Dean had warned Nixon of “continued blackmail.”",
+  "The memo also defends the work. It says the FBI made “an all-out effort” on the break-in. It says interviews had pointed to no one beyond Hunt, Gordon Liddy and the five men caught inside. It adds that White House and campaign lawyers sat in on interviews, which got in the way."
+ ],
+ "big_picture": [
+  "The question of who was paying the men turned out to lead toward the White House. In 1972, by its own account, the FBI had not set out to answer it. A year later, the money was at the center of the case."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 54",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2054/view",
+   "page": "126 and 132 of 219"
+  }
+ ],
+ "newness": "The hush money has been public since 1973. We found no earlier report of this FBI answer.",
+ "limits": "“As such” matters: the FBI did review bank accounts. The memo does not say what a closer look would have found.",
+ "seo_title": "The hush money question the FBI didn’t chase",
+ "meta_description": "In 1973 the FBI’s chief asked what was done to find who paid the Watergate burglars’ lawyers. The answer: no efforts, “as such.”",
+ "doc_date": "June 15, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Senator Ervin put the payments for lawyers, pay and families at about $450,000 (p. 768)",
+   "url": "https://archive.org/details/presidentialcamp02unit"
+  },
+  {
+   "claim": "$40,000 left for Mrs. Hunt in a locker at National Airport (p. 53), and Dean's March 1973 'continued blackmail' warning",
+   "url": "https://archive.org/details/FinalReportOfTheSenateSelectCommitteeOnPresidentialCampaignActivities"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "street-meeting-with-bernstein",
+ "headline": "The FBI let its Watergate agent meet Carl Bernstein in the hope he’d name his source",
+ "fact": [
+  "In October 1972 Washington Post reporter Carl Bernstein wanted to interview Angelo Lano, the FBI’s lead Watergate agent. Lano would not comment. Bernstein said he could not name his source but could give a “good clue.” A senior FBI official then approved a meeting. The two men met on a street in Washington. The study says the effort got nowhere, and Lano ended the talk."
+ ],
+ "quote": "with the approval of then Assistant Director Bates, Lano met with Bernstein on a street in Washington, D. C., for the specific purpose of having Bernstein identify his source.",
+ "quote_by": "FBI study of its Watergate work, July 5, 1974",
+ "surprising": [
+  "The usual story has reporters working on nervous officials. Here the FBI was working on the reporter. At the time, Bernstein’s partner, Bob Woodward, was getting guidance from the FBI’s own number two, Mark Felt."
+ ],
+ "context": [
+  "The Post had been running story after story on dirty tricks by Nixon’s side. Leaks had already caused a storm inside the FBI. In a single week that summer, inspectors questioned 45 FBI workers about them, “with negative results.”",
+  "Later in October, the Post ran a story about a secret cash fund. The FBI’s study says the two reporters then saw Lano in court and were upset. They told him they were under pressure to name a source and would have to name him. Lano denied being the source and gave the FBI a sworn statement. The study does not give the reporters’ side. Felt said in 2005 that he was Deep Throat, Woodward’s secret source."
+ ],
+ "big_picture": [
+  "The study was written in 1974, when Felt’s role was still a secret. It says the hard facts on who leaked had “not as yet come to light.”"
+ ],
+ "source": [
+  {
+   "file": "Watergate Summary Part 01",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Summary%20Part%2001/view",
+   "page": "61 and 62 of 123"
+  }
+ ],
+ "newness": "FBI memos on the meeting have been public since 2005. We found little reporting on the study’s blunt words about its purpose.",
+ "limits": "This is the FBI’s account. It does not say what Bernstein thought the meeting was for, and it does not give his version of what was said.",
+ "seo_title": "When the FBI tried to get Bernstein’s source",
+ "meta_description": "In October 1972 the FBI let its lead Watergate agent meet Carl Bernstein on the street, hoping he would reveal his source.",
+ "doc_date": "July 5, 1974 (events of October 1972)",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FBI memos on the Lano and Bernstein meeting, posted June 22, 2005. In one, Bernstein would say only that he had 'a very high source'",
+   "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB156/index2.htm"
+  },
+  {
+   "claim": "Felt was the FBI's number-two official and said in 2005 that he was Deep Throat",
+   "url": "https://en.wikipedia.org/wiki/Mark_Felt"
+  }
+ ]
+}

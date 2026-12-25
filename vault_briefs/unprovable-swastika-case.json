@@ -1,0 +1,50 @@
+{
+ "slug": "unprovable-swastika-case",
+ "headline": "Days after the bombing, the FBI pulled out a hate case its agent had called “unprovable”",
+ "fact": [
+  "Three days after the Oklahoma City bombing, the FBI’s Detroit office sent a long fax to the bombing command post. At its heart was an old case. In 1989, someone had painted swastikas on a home. Agents had looked hard at one man, a believer in government plots. In a 1994 memo, an agent wrote that the man should be “considered ARMED AND DANGEROUS,” though he was “not known to carry a weapon.”"
+ ],
+ "quote": "In captioned investigation, writer became convinced that [redacted] spray painted Swastikas on the residence of [redacted], but the case was unprovable.",
+ "quote_by": "An FBI agent in the Detroit office, memo of June 2, 1994",
+ "surprising": [
+  "The FBI had closed the case years before, noting that there were “no known witnesses.” At least two people had told agents they never heard the man say anything racist. Another said he admired Hitler. Yet the file stayed alive. In February 1995, two months before the bombing, it got a news story about a Michigan militia."
+ ],
+ "context": [
+  "Agents had turned to Michigan by then. Timothy McVeigh had lived for part of 1994 in a farmhouse there, the home of Terry Nichols’s brother. Agents searched it the day before this fax. McVeigh and Terry Nichols were later convicted of the bombing. It killed 168 people.",
+  "The man in the old case believed the government kept prison camps for people like him, the memo says. The same idea spread through the militia movement in the 1990s. His name is blacked out all through the file. No page here says he was charged with anything, or that he had any part in the bombing."
+ ],
+ "big_picture": [
+  "This is how a dragnet works on paper. In three days, a man who was never charged in these pages became a lead in the FBI’s biggest case. The pages show years of worry about him, and an agent who admitted there was no way to prove it."
+ ],
+ "source": [
+  {
+   "file": "OKBOMB Part 01 (Final)",
+   "url": "https://vault.fbi.gov/OKBOMB/OKBOMB%20Part%2001%20%28Final%29/view",
+   "page": "20, 24, 35, 44, 52, 53, 55, 56, 59 and 60 of 101"
+  }
+ ],
+ "newness": "We found no earlier report of this fax or the case behind it. The FBI’s wider look at Michigan militia circles after the bombing was big news in 1995.",
+ "limits": "The pages do not show what the bombing team did with the fax or whether anyone spoke to the man again.",
+ "seo_title": "The old hate case sent to the bombing team",
+ "meta_description": "Three days after the Oklahoma City bombing, the FBI’s Detroit office sent in an old swastika case that its own agent had called unprovable.",
+ "doc_date": "June 2, 1994, and April 22, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The bombing killed 168 people, 19 of them children; the FBI did more than 28,000 interviews and followed more than 43,000 leads",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  },
+  {
+   "claim": "Neighbors said McVeigh lived for part of 1994 in the Michigan farmhouse of Terry Nichols's brother; agents searched it on Friday, April 21, 1995",
+   "url": "https://www.spokesman.com/stories/1995/apr/23/town-reflects-on-the-radicals-next-door/"
+  },
+  {
+   "claim": "Militia groups in the 1990s claimed the government was building concentration camps for dissenters",
+   "url": "https://www.adl.org/resources/backgrounders/militia-movement"
+  },
+  {
+   "claim": "McVeigh and Terry Nichols were convicted in 1997",
+   "url": "https://www.history.com/articles/oklahoma-city-bombing"
+  }
+ ]
+}

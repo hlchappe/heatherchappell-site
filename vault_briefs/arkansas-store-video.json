@@ -1,0 +1,58 @@
+{
+ "slug": "arkansas-store-video",
+ "headline": "Two men with accents used a store’s pay phone. A day after the bombing, the FBI had the tape",
+ "fact": [
+  "The FBI’s bombing file holds a tip from a small store in northwest Arkansas. A man there said two “mid-eastern males” came in on the evening of April 18, 1995, the night before the bombing. They bought a small item and used the pay phone. One was looking for his brother. On April 20, the store gave the FBI its original security tape. Agents planned to get a court order for the phone records."
+ ],
+ "quote": "After hearing the radio reports of the bombing in Oklahoma City, [redacted] became real suspicious of these two individual and felt he had to contact someone.",
+ "quote_by": "FBI interview of a man at the store, April 20, 1995; the name is blacked out",
+ "surprising": [
+  "No one at the store described a crime. One of the men asked about buying the business and how many people lived in town. Both “spoke with a heavy accent.” That was enough to put their faces in the file of what was then the largest criminal case in U.S. history. The FBI noted that the tape gave “a clear picture of the two males.”"
+ ],
+ "context": [
+  "In the first hours, many people assumed that the bombers came from the Middle East. An alert sent out that day described suspects of “Middle Eastern appearance.” Experts on television said much the same. A Jordanian American man was stopped on a trip overseas and questioned for hours. He had no part in the attack.",
+  "By April 21, the FBI had Timothy McVeigh, an Army veteran from New York State. He and Terry Nichols were both convicted. In 1998, a county grand jury said the claimed Middle Eastern link “simply did not exist.”"
+ ],
+ "big_picture": [
+  "The false alarms of that week are well known. This is what one tip looked like on paper. Someone also wrote the date 5/21/01 on both interview reports. All that month, FBI offices were still finding bombing papers that McVeigh’s lawyers had never been given. The pages do not say why these two were marked."
+ ],
+ "source": [
+  {
+   "file": "OKBOMB Part 01 (Final)",
+   "url": "https://vault.fbi.gov/OKBOMB/OKBOMB%20Part%2001%20%28Final%29/view",
+   "page": "14, 15, 16, 17, 18 and 19 of 101"
+  }
+ ],
+ "newness": "We found no earlier report of this tip. The wider rush to suspect Middle Eastern men has been reported since 1995.",
+ "limits": "These pages do not say who the two men were or what the phone records showed, and no page accuses them of a crime.",
+ "seo_title": "The Arkansas store tape in the bombing file",
+ "meta_description": "A man at a store grew suspicious of two men with accents after the Oklahoma City bombing. A day later, the FBI had the store’s tape.",
+ "doc_date": "April 20 and 21, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "An alert on the day of the bombing described two suspects of 'Middle Eastern appearance'; network experts pointed to the Middle East; a Jordanian American was stopped in London and questioned for six hours",
+   "url": "https://ajrarchive.org/Article.asp?id=1980"
+  },
+  {
+   "claim": "The 1998 county grand jury said the so-called Middle Eastern connection 'simply did not exist'",
+   "url": "https://libertarianinstitute.org/documents/REPORT-1998_12_30-Oklahoma_County_Grand_Jury_Final_Report_Indictment.pdf"
+  },
+  {
+   "claim": "OKBOMB was then the largest criminal investigation ever undertaken; FBI field offices kept finding papers not given to the defense through the end of May 2001",
+   "url": "https://oig.justice.gov/sites/default/files/archive/special/0203/exec.htm"
+  },
+  {
+   "claim": "Federal agents took McVeigh into custody on April 21, 1995",
+   "url": "https://www.pbs.org/wgbh/pages/frontline/documents/mcveigh/mcveigh3.html"
+  },
+  {
+   "claim": "McVeigh was from Pendleton, New York, and had served in the Army",
+   "url": "https://ebsco.com/research-starters/biography/timothy-mcveigh"
+  },
+  {
+   "claim": "McVeigh was convicted; Nichols was convicted and got a life sentence",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  }
+ ]
+}

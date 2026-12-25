@@ -1,0 +1,46 @@
+{
+ "slug": "missing-hotel-record",
+ "headline": "The FBI wanted a hotel phone record from July 6, 1972. The hotel said it couldn’t find it",
+ "fact": [
+  "In June 1973 the FBI was going through a California hotel’s records from the summer before. Clark MacGregor, Nixon’s campaign chief, had stayed there in July 1972. The hotel did find other lost papers from that week, for White House lawyer John Dean. It could not find the record of a long-distance call MacGregor made on July 6. The manager said he had “no idea what happened” to it."
+ ],
+ "quote": "[The manager] stated he still has not located record of long distance telephone call made by Clark Mac Gregor on 7/6/72.",
+ "quote_by": "FBI Los Angeles office, on a talk with the hotel’s credit manager, June 13, 1973",
+ "surprising": [
+  "July 6, 1972 is a key date in Watergate. That morning the acting FBI chief, L. Patrick Gray, warned Nixon that people on his staff were hurting him. Gray said he had just told MacGregor the same thing and asked him to pass it on. So who said what to whom by phone mattered a great deal."
+ ],
+ "context": [
+  "The hotel kept its records in a storage area with two known keys. The Watergate special prosecutor’s office asked the FBI to question everyone there. It wanted to know who could get at the files, and what else had been taken or had “mysteriously disappeared.”",
+  "Five months later MacGregor told senators under oath that Gray did call him. He put it late on July 5, California time. As he recalled it, Gray did not bring up the FBI or ask him to tell the President. MacGregor said he did not call Nixon, and that White House phone records backed him up."
+ ],
+ "big_picture": [
+  "The two accounts of that day never matched. The missing paper covers a call MacGregor placed himself, and Gray’s was one he received. It might have shown nothing of note. These pages do not say who was on the other end."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 54",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2054/view",
+   "page": "73, 74 and 76 of 219"
+  }
+ ],
+ "newness": "The clash between Gray and MacGregor was aired in the Senate in 1973. We found no earlier report of the missing hotel record.",
+ "limits": "No one is accused of taking the record. These pages do not show whether it turned up later, or who the call was to. Prosecutors also wanted the phone company checked.",
+ "seo_title": "The missing Watergate hotel phone record",
+ "meta_description": "In 1973 the FBI asked a California hotel for its phone records. One call by Nixon’s campaign chief was missing.",
+ "doc_date": "June 13, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Gray testified that he spoke with MacGregor at 10:51 a.m. and warned Nixon at 11:28 a.m. on July 6, 1972 (pp. 3462, 3536)",
+   "url": "https://archive.org/details/presidentialcamp09unit"
+  },
+  {
+   "claim": "Gray phoned MacGregor, said men around the President seemed to be interfering, and asked him to pass it on",
+   "url": "https://content.time.com/time/subscriber/article/0,33009,907269-7,00.html"
+  },
+  {
+   "claim": "MacGregor's testimony of November 1, 1973, pp. 4914-4920: the call came late on July 5; no mention of the FBI or request to tell the President as he recalled it; he did not call Nixon; he had been told phone records showed no such call",
+   "url": "https://archive.org/details/presidentialcamp12unit"
+  }
+ ]
+}

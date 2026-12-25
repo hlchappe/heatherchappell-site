@@ -1,0 +1,47 @@
+{
+ "slug": "five-missing-telephones",
+ "headline": "Martha Mitchell’s hotel records list five missing phones, a broken window and a medical charge",
+ "fact": [
+  "In May 1973 the FBI collected hotel records from the Newporter Inn in California. Martha Mitchell had stayed there in June 1972, the week of the Watergate arrests. The records show a $50 medical charge and a $3.95 drugstore bill on June 19. On June 27 came a $66.08 bill for damage to her villa: one front window, and five telephones that had to be replaced."
+ ],
+ "quote": "Bill cites one window repair, front entry, replacing of five telephones which were apparently removed from Villa D.",
+ "quote_by": "FBI Los Angeles office teletype, May 3, 1973",
+ "surprising": [
+  "Many people brushed off her story at the time. The hotel’s records show damage and medical costs. The Nixon campaign’s finance committee paid the bill. A check for $1,687.51 went out on December 7, 1972, more than five months later. It covered the stay of several people."
+ ],
+ "context": [
+  "Martha Mitchell was married to John Mitchell, who ran Nixon’s campaign. She said that after the arrests a guard pulled out her phone to stop her from talking to a reporter, that her hand was cut on a window, and that she was held down and given a shot.",
+  "The guard has denied parts of her account. He told the FBI in 1973 that he pulled two phone lines and that she broke the window herself. The bill does not say who took the phones, how the window broke or what the medical charge was for."
+ ],
+ "big_picture": [
+  "The records hold one more surprise. L. Patrick Gray, the acting head of the FBI, slept at the same hotel on June 17, the night of the arrests. He was in the area to make public appearances. An agent had asked that he be billed for his own room, and the campaign’s check left out his costs. Nothing in the pages says he met anyone from the Mitchell party."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 47",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2047/view",
+   "page": "119 of 249",
+   "note": "Other page numbers are left out because those pages show private people’s details."
+  }
+ ],
+ "newness": "Her story has been public since 1972. We found no earlier report of the bill, who paid it, or Gray’s stay.",
+ "limits": "The bill fits parts of her story and parts of the guard’s. It does not settle who did what.",
+ "seo_title": "Martha Mitchell’s Watergate hotel bill",
+ "meta_description": "FBI pages list the bill from Martha Mitchell’s 1972 hotel stay: five telephones, a window, a medical charge, and who paid for it.",
+ "doc_date": "May 3, 1973 (hotel stay of June 1972)",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The guard's 1973 FBI interviews: two phone lines pulled, and she broke the window",
+   "url": "https://www.necessarystorms.com/home/notes-to-the-silencing-of-martha-mitchell"
+  },
+  {
+   "claim": "She said her hand was cut when the guard pushed her into a window (October 1972 newspaper)",
+   "url": "https://www.newspapers.com/newspage/61875643/"
+  },
+  {
+   "claim": "Her account of the phone and the shot, how it was brushed off, and the guard's denial of the kidnapping claims",
+   "url": "https://www.history.com/articles/martha-mitchell-watergate-kidnapping"
+  }
+ ]
+}

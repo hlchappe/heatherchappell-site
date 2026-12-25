@@ -1,0 +1,53 @@
+{
+ "slug": "raid-sold-out",
+ "headline": "An FBI informant claimed in 1968 that New York police sold out a gambling tip",
+ "fact": [
+  "An FBI informant said in February 1968 that a tip given to New York City police had ended in the “police selling it out.” Officers made “a number of insignificant gambling arrests,” he said. But other men who were there were not arrested. One of them had $5,000 in cash on him, by his account."
+ ],
+ "quote": "information furnished to the NYCPD had resulted in the \"police selling it out\" and that although they had made a number of insignificant gambling arrests",
+ "quote_by": "FBI New York report to headquarters, 1968, giving the informant’s words of February 7, 1968",
+ "surprising": [
+  "Only weeks before, an FBI headquarters memo in the same file had held up tips like this as a success. It said police used an informant’s information to arrest 50 people on gambling charges. Fourteen of them were Mafia members. Now the claim was that one set of arrests had left out several men who were right there."
+ ],
+ "context": [
+  "The informant’s name is blacked out on the page. The report sits in the FBI file titled Gregory Scarpa, Sr. Scarpa was a Mafia member in Brooklyn with a long arrest record. The page says one man who was not arrested carried stolen credit cards. Another had a list of stolen cigarettes for sale.",
+  "Police corruption soon became a public scandal in New York. In May 1970, Mayor John Lindsay set up the Knapp Commission to look into it. Its report said that mob gambling had been protected at the precinct, division and borough levels."
+ ],
+ "big_picture": [
+  "The page is an early, private note on a problem the city would face in public two years later. It shows that the FBI heard the claim and wrote it down. It gives no sign that anyone checked it, or that the police were ever asked about it."
+ ],
+ "source": [
+  {
+   "file": "Gregory Scarpa, Sr Part 03",
+   "url": "https://vault.fbi.gov/gregory-scarpa-sr/Gregory%20Scarpa%2C%20Sr%20Part%2003/view",
+   "page": "",
+   "note": "Two page numbers are left out because those pages name private people in unproven claims."
+  },
+  {
+   "file": "Gregory Scarpa, Sr Part 03",
+   "url": "https://vault.fbi.gov/gregory-scarpa-sr/Gregory%20Scarpa%2C%20Sr%20Part%2003/view",
+   "page": "",
+   "note": "Two page numbers are left out because those pages name private people in unproven claims."
+  }
+ ],
+ "newness": "Payoffs to New York police from gambling are well known from the Knapp Commission. We found no earlier report of this informant’s claim. Peter Lance’s 2013 book on Scarpa draws on these files, and we could check only its opening chapters.",
+ "limits": "This is one paid informant’s word, and the page does not say who sold out the tip, for how much, or whether anyone was charged.",
+ "seo_title": "1968 informant: New York police sold out a tip",
+ "meta_description": "In 1968 an FBI informant said New York police sold out a gambling tip, making minor arrests while other men who were there were not arrested.",
+ "doc_date": "1968, about a talk on February 7, 1968",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Mayor John Lindsay created the Knapp Commission in May 1970 to look into police corruption; its report found widespread corruption",
+   "url": "https://en.wikipedia.org/wiki/Knapp_Commission"
+  },
+  {
+   "claim": "The Knapp report said organized crime's gambling operations were protected at precinct, division and borough levels",
+   "url": "https://www.villagevoice.com/the-knapp-connection/"
+  },
+  {
+   "claim": "Scarpa was a Brooklyn member of the Colombo family with a long criminal record",
+   "url": "https://en.wikipedia.org/wiki/Gregory_Scarpa"
+  }
+ ]
+}

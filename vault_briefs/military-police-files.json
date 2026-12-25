@@ -1,0 +1,52 @@
+{
+ "slug": "military-police-files",
+ "headline": "Agents searched a military police unit’s files, medical records too. No firm link was found",
+ "fact": [
+  "In November 1995, the FBI went through the personnel records of everyone in a military police unit near St. Louis, plus some people in other units there. It took nine days. Agents were working two cases at once: the Oklahoma City bombing and a string of bank robberies. They compared photos in the files with sketches from both."
+ ],
+ "quote": "MEDICAL RECORDS WERE CHECKED TO DETERMINE ANY PERTINENT INJURIES OR DEFORMITIES. ALTHOUGH NO DEFINITE CONNECTIONS COULD BE MADE ...",
+ "quote_by": "FBI St. Louis, report to the FBI Director, November 22, 1995",
+ "surprising": [
+  "Agents looked for training with explosives. They checked medical files for injuries. In three of the robberies, witnesses had said the man who bought the getaway car seemed to have something wrong with his hands. An Army agent on the bombing team then asked an Army safety office about white men aged 20 to 40 whose arms or legs had been hurt in blasts."
+ ],
+ "context": [
+  "Bombing agents had seen a bank robbery sketch on TV that looked like a secret sketch of their own. Other clues pointed to the military. A getaway car buyer wore old Army-style boots. A van stopped by police held a smoke grenade like one the robbers used. The pages do not say why this one unit was picked.",
+  "The robbers had hit at least 17 banks. They later turned out to be a white supremacist gang. Six days before this report, the FBI lab had said prints from six of the cases did not belong to Timothy McVeigh or Terry Nichols."
+ ],
+ "big_picture": [
+  "The gang’s two leaders were caught in January 1996. Agents dropped the bombing idea after the robbers gave an alibi, the Associated Press reported in 2004. It said other records cast doubt on that alibi. No one in the gang was charged in the bombing. These pages show one way the FBI tested the idea in 1995."
+ ],
+ "source": [
+  {
+   "file": "BOMBROB and Operation Punchout Part 05",
+   "url": "https://vault.fbi.gov/bombrob-and-operation-punchout/bombrob-and-operation-punchout-part-05/view",
+   "page": "13, 14, 18, 20, 21 and 23 of 469"
+  },
+  {
+   "file": "BOMBROB and Operation Punchout Part 04",
+   "url": "https://vault.fbi.gov/bombrob-and-operation-punchout/bombrob-and-operation-punchout-part-04/view",
+   "page": "470 of 471",
+   "note": "Page numbers are left out because those pages name someone who was never charged in the bombing."
+  }
+ ],
+ "newness": "The FBI’s look at a tie between the two cases has been reported since at least 2004, and the print check was reported in 2024. We found no earlier report of the search of the police unit’s records.",
+ "limits": "The report says a few members merited a closer look in the bank case. Their names are blacked out, and nothing in the pages read shows any of them did wrong.",
+ "seo_title": "The FBI’s search of a military police unit",
+ "meta_description": "In 1995 the FBI checked a whole military police unit’s files against sketches from the Oklahoma City bombing and a bank gang. No firm link.",
+ "doc_date": "November 16 and 22, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The bank gang, the Aryan Republican Army, robbed 22 Midwest banks from 1994 to 1996; its two leaders were caught in January 1996",
+   "url": "https://en.wikipedia.org/wiki/Aryan_Republican_Army"
+  },
+  {
+   "claim": "The AP reported in 2004 that the FBI suspected a link between the bank gang and the bombing, then dropped it after the robbers gave an alibi that other records contradicted; it reports no bombing charge against the gang",
+   "url": "https://www.cbsnews.com/news/okc-bombing-a-wider-conspiracy"
+  },
+  {
+   "claim": "In 2024 a writer reported FBI files showing prints from the two cases were compared",
+   "url": "https://okcfacts.substack.com/p/documents-released-in-2024-prove"
+  }
+ ]
+}

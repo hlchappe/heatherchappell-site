@@ -1,0 +1,62 @@
+{
+ "slug": "calvi-gun-trace",
+ "headline": "Weeks after a banker was found hanged, an FBI office asked for a weapon trace, then dropped it",
+ "fact": [
+  "Italian banker Roberto Calvi was found hanged in London in June 1982. On July 6, the FBI’s Rome office asked for a weapon to be traced. Washington was to check if it had been reported lost or stolen. Agents there were also to ask the federal firearms bureau who owned it. Six days later, Rome told them to stop."
+ ],
+ "quote": "WFO IS REQUESTED TO CONTACT ALCOHOL, TOBACCO AND FIREARMS BUREAU (ATFB) IN EFFORTS TO TRACE OWNERSHIP OF ABOVE WEAPON.",
+ "quote_by": "FBI Rome office message, July 6, 1982 (WFO is the FBI’s Washington field office)",
+ "surprising": [
+  "Calvi was found hanging under a bridge, and no weapon is part of the usual story. The paragraph that seems to describe this one is blacked out. So is the reason for dropping the search, and the name of whoever first asked for it."
+ ],
+ "context": [
+  "Calvi ran Banco Ambrosiano, a large Milan bank with close ties to the Vatican. The press called him “God’s banker.” The bank was failing with more than a billion dollars missing. FBI headquarters had asked about him that May, on the idea that he might be a key to money laundering.",
+  "The July 6 message says two theories “abound,” suicide and murder. A London inquest that month ruled it suicide. A second one left the cause open. In 2007, a Rome court treated the death as murder but cleared all five people on trial. No one has been convicted of it."
+ ],
+ "big_picture": [
+  "The pages add a small, odd piece to a case that has filled many books. They do not say the weapon was found near Calvi or had any link to how he died. Italy was still asking the FBI for help on Calvi ten years later, a 1993 letter shows."
+ ],
+ "source": [
+  {
+   "file": "Roberto Calvi Part 01 (Final)",
+   "url": "https://vault.fbi.gov/roberto-calvi/Roberto%20Calvi%20Part%2001%20%28Final%29/view",
+   "page": "19 of 29"
+  },
+  {
+   "file": "Roberto Calvi Part 01 (Final)",
+   "url": "https://vault.fbi.gov/roberto-calvi/Roberto%20Calvi%20Part%2001%20%28Final%29/view",
+   "page": "17 of 29"
+  },
+  {
+   "file": "Roberto Calvi Part 01 (Final)",
+   "url": "https://vault.fbi.gov/roberto-calvi/Roberto%20Calvi%20Part%2001%20%28Final%29/view",
+   "page": "18 of 29"
+  },
+  {
+   "file": "Roberto Calvi Part 01 (Final)",
+   "url": "https://vault.fbi.gov/roberto-calvi/Roberto%20Calvi%20Part%2001%20%28Final%29/view",
+   "page": "10 of 29"
+  },
+  {
+   "file": "Roberto Calvi Part 01 (Final)",
+   "url": "https://vault.fbi.gov/roberto-calvi/Roberto%20Calvi%20Part%2001%20%28Final%29/view",
+   "page": "8 of 29"
+  }
+ ],
+ "newness": "MuckRock wrote about this FBI file on March 7, 2017, and noted that the Bureau was asked to stop its inquiries. We found no earlier report of the weapon trace.",
+ "limits": "The pages do not show what the weapon was, whose it was, where it turned up or why the search ended.",
+ "seo_title": "FBI weapon trace in the Roberto Calvi case",
+ "meta_description": "Weeks after banker Roberto Calvi was found hanged in London in 1982, the FBI’s Rome office asked for a weapon to be traced, then called it off.",
+ "doc_date": "July 6, 1982",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Calvi was found hanging under Blackfriars Bridge; close ties to the Vatican; about $1.3 billion in missing loans; five acquitted",
+   "url": "https://www.nbcnews.com/id/wbna19075395"
+  },
+  {
+   "claim": "July 1982 inquest: suicide; July 1983 inquest: open verdict; June 2007 Rome court cleared five and ruled the death murder",
+   "url": "https://en.wikipedia.org/wiki/Roberto_Calvi"
+  }
+ ]
+}

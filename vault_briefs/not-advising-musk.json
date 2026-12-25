@@ -1,0 +1,55 @@
+{
+ "slug": "not-advising-musk",
+ "headline": "Epstein let a reporter think he was helping Tesla. Then he denied advising Musk, by text",
+ "fact": [
+  "On August 30, 2018, Epstein texted a contact whose name is blacked out. He said a news report had it wrong and that he was not advising Elon Musk. Two weeks earlier he had left a New York Times writer with a different idea. The text is only Epstein's own word. It does match what Musk's side has always said."
+ ],
+ "quote": "BTW. Contrary to cnbc report  I am not advising Elon musk . And I told them so",
+ "quote_by": "Jeffrey Epstein, text message, August 30, 2018",
+ "surprising": [
+  "James Stewart of the Times visited Epstein on August 16, 2018, to ask about Tesla. Epstein would not give details. He said that once his work for the carmaker came out, he would have to stop, since he was \"radioactive.\" Stewart later wrote that Epstein had probably \"embellished his role.\" Two weeks later, in private, Epstein denied advising Musk."
+ ],
+ "context": [
+  "It was a rough month for Musk. On August 7 he tweeted that he might take Tesla private with \"funding secured.\" The government began to look into it. Rumors spread that Epstein was helping him find a new Tesla chairman.",
+  "Stewart told the story in August 2019, two days after Epstein died in jail. Musk's spokesperson said then that \"it is incorrect to say that Epstein ever advised Elon on anything.\"",
+  "Files released in 2026 show that Musk and Epstein did email about possible visits in earlier years. Musk has said he turned down invitations to the island."
+ ],
+ "big_picture": [
+  "The Tesla story has been told since 2019 as Epstein's word against Musk's. This text adds Epstein's own private denial, sent while the rumor was still fresh."
+ ],
+ "source": [
+  {
+   "file": "EFTA00509242, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00509242.pdf",
+   "page": "2 (stamped EFTA00509243)"
+  }
+ ],
+ "newness": "We found no news story on this text. A Substack writer posted it in a long list of Epstein's 2018 messages. What Epstein told the Times has been widely reported. Paywalled stories, social media and video could not be searched.",
+ "limits": "The text does not mention Tesla by name, we could not find the CNBC report, and one text does not prove what he did or did not do.",
+ "seo_title": "Epstein's private denial that he advised Elon Musk",
+ "meta_description": "In August 2018 Epstein texted that he was not advising Elon Musk. Two weeks before, he had let a New York Times writer think he was.",
+ "doc_date": "August 30, 2018",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "James Stewart's New York Times column, republished by The Irish Times, August 13, 2019",
+   "url": "https://www.irishtimes.com/news/world/us/the-day-jeffrey-epstein-told-me-he-had-dirt-on-powerful-people-1.3984817"
+  },
+  {
+   "claim": "CNBC, August 12, 2019: Stewart's account, \"embellished his role,\" the August 7 tweet, the denial",
+   "url": "https://www.cnbc.com/2019/08/12/nyt-column-epstein-said-he-was-helping-elon-musk-on-tesla-chairman.html"
+  },
+  {
+   "claim": "Daily Beast, August 2019: Musk's spokesperson's denial",
+   "url": "https://www.thedailybeast.com/elon-musk-denies-asking-jeffrey-epstein-for-business-advice"
+  },
+  {
+   "claim": "Fortune, January 30, 2026: emails between Musk and Epstein about visits",
+   "url": "https://fortune.com/2026/01/30/elon-musk-jeffrey-epstein-email-visits-justice-department/"
+  },
+  {
+   "claim": "Bloomberg, January 31, 2026: Musk says he repeatedly declined invitations (headline; story paywalled)",
+   "url": "https://www.bloomberg.com/news/articles/2026-01-31/musk-says-he-repeatedly-declined-invitations-from-epstein"
+  }
+ ]
+}

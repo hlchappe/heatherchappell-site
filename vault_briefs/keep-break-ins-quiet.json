@@ -1,0 +1,46 @@
+{
+ "slug": "keep-break-ins-quiet",
+ "headline": "After Watergate, an FBI division opposed making the rules on secret break-ins public",
+ "fact": [
+  "In October 1975 the Watergate prosecutors issued a long public report. One idea in it was simple. The government should tell the public its rules, past and present, for secret break-ins. These were the ones done in the name of national security. On November 26, the FBI’s Intelligence Division opposed that in writing. It said a debate would reveal “past practices” and help the country’s rivals abroad."
+ ],
+ "quote": "such a discussion would inevitably result in revelation of past practices in this field, which would only be to the advantage of our adversaries in the international environment",
+ "quote_by": "F. J. Cassidy, FBI Intelligence Division memo, November 26, 1975",
+ "surprising": [
+  "Watergate began with a break-in, and the public was angry about it. Three years later, one part of the FBI said open debate on the government’s own break-ins would be “contrary to the public interest.”"
+ ],
+ "context": [
+  "The prosecutors’ report looked beyond the burglars. It asked how agencies like the FBI could be kept out of politics. National security had been used as a defense before. Nixon’s aide John Ehrlichman used it in 1973 when senators asked about the 1971 burglary of a psychiatrist’s office.",
+  "The Intelligence Division did not object to everything. It backed written rules on what to gather and how, and was helping to shape them. It agreed that the FBI should not become part of a President’s political machine. The break-ins themselves were no longer a full secret by then. FBI Director Clarence Kelley had admitted in July 1975 that agents had carried out such burglaries in the past."
+ ],
+ "big_picture": [
+  "The memo gives the worry in the division’s own words. It expected that talk about the rules would lead straight to what had already been done."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 82",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2082/view",
+   "page": "29 and 30 of 205"
+  }
+ ],
+ "newness": "FBI break-ins were in the news in 1975. We found no earlier report of this memo.",
+ "limits": "This is the view of one FBI division. The page does not say what the past practices were, or what the FBI’s leaders decided.",
+ "seo_title": "The FBI memo on keeping break-ins quiet",
+ "meta_description": "In 1975 an FBI division objected to a Watergate report’s call to make the rules on secret government break-ins public.",
+ "doc_date": "November 26, 1975",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FBI Director Clarence Kelley admitted past FBI burglaries on July 14, 1975",
+   "url": "https://todayinclh.com/?p=4589"
+  },
+  {
+   "claim": "The prosecutors' report came out in October 1975",
+   "url": "https://time.com/archive/6847310/watergate-a-questioning-of-conduct/"
+  },
+  {
+   "claim": "Ehrlichman defended the psychiatrist's-office burglary on national security grounds before the Senate in 1973 (Book 6, p. 2601)",
+   "url": "https://archive.org/details/presidentialcamp06unit"
+  }
+ ]
+}

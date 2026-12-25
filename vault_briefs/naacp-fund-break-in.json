@@ -1,0 +1,50 @@
+{
+ "slug": "naacp-fund-break-in",
+ "headline": "The NAACP’s legal fund asked if Watergate’s burglars had hit it too. The FBI stopped looking",
+ "fact": [
+  "Someone broke into the NAACP Legal Defense Fund’s New York office on Labor Day weekend in 1971. A safe was badly damaged, but nothing was reported missing. That same weekend, a White House team burgled the office of Daniel Ellsberg’s psychiatrist in California. In 1973 the fund’s lawyers asked if there was a link. They had no evidence of one."
+ ],
+ "quote": "No further investigation is being conducted by the NYO concerning the LDF burglary and its possible relation to captioned matter.",
+ "quote_by": "FBI New York office (NYO), June 8, 1973",
+ "surprising": [
+  "The fund’s lawyers did not claim proof. They gave the FBI a list of reasons the White House team, known as the “plumbers,” might have cared about them. It ran from school busing cases to Muhammad Ali. The Supreme Court had thrown out his draft conviction that June, and the fund counted the win as its own."
+ ],
+ "context": [
+  "Howard Hunt and Gordon Liddy were behind the California burglary, and they later planned Watergate. The fund’s list also named the Black Panther Bobby Seale, a New York Times reporter’s fight over his sources, and the Pentagon Papers.",
+  "New York police had not dusted the office for fingerprints. With no one hurt and nothing missing, the FBI noted, it was normal for them to close such a case at once. Police searched for hidden bugs in May 1973 and found none. The FBI then wrote that nothing supported the claim, and stopped. Hunt told a grand jury that he spent one night in New York that weekend on the way home. That shows only that he was in the city."
+ ],
+ "big_picture": [
+  "The memo is a picture of how wide the worry had spread by 1973. A respected law office went back through its cases and listed six reasons a White House team might have wanted a look."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 54",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2054/view",
+   "page": "38, 39, 41 to 43, 46 and 143 of 219"
+  }
+ ],
+ "newness": "Newspapers and Rolling Stone covered this break-in in 1973 and 1974. We found little about it since, and no earlier report of the fund’s list or the FBI’s closing line.",
+ "limits": "No evidence tied Hunt or Liddy to this burglary. The special prosecutor later kept a file on it, which is not covered here.",
+ "seo_title": "The NAACP fund break-in and Watergate",
+ "meta_description": "The NAACP’s legal fund asked the FBI in 1973 if the Watergate burglars had broken into its office. The FBI soon stopped looking.",
+ "doc_date": "May 24 to June 18, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Rolling Stone's October 10, 1974 account of the fund burglary",
+   "url": "https://archive.org/details/fink-robert-the-unsolved-break-ins-1970-1974-rolling-stone-no.-171-oct.-10-1974-"
+  },
+  {
+   "claim": "Hunt told a grand jury he stayed overnight in New York that weekend and was back in Washington with Liddy by midday Sunday (p. 1302); Hunt and Liddy reported to the White House on the California burglary (p. 1301)",
+   "url": "https://archive.org/details/statementofinfor0703unit"
+  },
+  {
+   "claim": "The special prosecutor kept a file titled NAACP Legal Defense Fund - burglary",
+   "url": "https://www.archives.gov/research/investigations/watergate/plumbers-task-force.html"
+  },
+  {
+   "claim": "The Supreme Court reversed Muhammad Ali’s draft conviction on June 28, 1971",
+   "url": "https://en.wikipedia.org/wiki/Clay_v._United_States"
+  }
+ ]
+}

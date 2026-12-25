@@ -1,0 +1,51 @@
+{
+ "slug": "bahamas-rule",
+ "headline": "The FBI had leads on an Italian fugitive in the Bahamas. A rule kept it from following them",
+ "fact": [
+  "In March 1984, the FBI’s Rome office sent leads on where to find Licio Gelli, a famous Italian fugitive. They pointed to the Grand Bahamas. Five days later, headquarters said no. The FBI, it wrote, may not ask one foreign country for help on behalf of another in this kind of case."
+ ],
+ "quote": "THE FBI IS UNABLE TO PURSUE THE LEADS TO LOCATE LICIO GELLI IN THE GRAND BAHAMAS",
+ "quote_by": "FBI headquarters message to Rome, March 28, 1984",
+ "surprising": [
+  "Rome had asked for the Miami office to check the tip and find him. It wanted the message passed to Jacksonville and Tampa too. Beside that line, someone wrote “not disseminated.” Headquarters wrote that the message had not been passed to the three Florida offices."
+ ],
+ "context": [
+  "Gelli was the head of P-2, a secret Masonic lodge. In 1981, police found a list of nearly 1,000 members, among them politicians, generals and the heads of Italy’s spy services. He was also wanted over the fall of a large bank, Banco Ambrosiano.",
+  "Swiss police caught him in 1982. He broke out of a Geneva prison in August 1983, before he could be sent to Italy. By the next spring he had been missing for seven months. The FBI labeled his case “foreign police cooperation,” meaning it was helping with another country’s case."
+ ],
+ "big_picture": [
+  "The page spells out a plain limit on the FBI’s reach. As headquarters read the rule, the Bureau could not act as a go-between for Italy and the Bahamas. Gelli stayed free for more than three more years. He gave himself up in Geneva in September 1987."
+ ],
+ "source": [
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "49 of 85"
+  },
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "48 of 85"
+  }
+ ],
+ "newness": "The Italian newspaper Il Fatto Quotidiano reported on July 29, 2025 that the FBI could not follow the Bahamas leads. We found no earlier report in English, and no report of the undelivered Florida message.",
+ "limits": "The pages do not show that Gelli was ever in the Bahamas or what the tip was based on.",
+ "seo_title": "The rule that stopped an FBI hunt in the Bahamas",
+ "meta_description": "In 1984 the FBI had leads placing Italian fugitive Licio Gelli in the Bahamas. Headquarters said a rule on foreign requests meant it could not act.",
+ "doc_date": "March 28, 1984",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "P-2 list of nearly 1,000 names found in 1981, including heads of the secret services",
+   "url": "https://en.wikipedia.org/wiki/Propaganda_Due"
+  },
+  {
+   "claim": "Arrested in Geneva September 1982; escaped August 10, 1983; surrendered in Geneva September 1987",
+   "url": "https://en.wikipedia.org/wiki/Licio_Gelli"
+  },
+  {
+   "claim": "At his escape he was awaiting possible extradition on fraud charges tied to Banco Ambrosiano",
+   "url": "https://csmonitor.com/1983/0811/081123.html"
+  }
+ ]
+}

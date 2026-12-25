@@ -1,0 +1,55 @@
+{
+ "slug": "seen-with-mcveigh",
+ "headline": "Six months after the bombing, the FBI had 22 open leads on who was seen with McVeigh",
+ "fact": [
+  "In November 1995, the FBI told all of its offices that it was still trying to name a possible helper. Several people in Kansas and Oklahoma said they had seen one or more people with Timothy McVeigh in the days before the bombing. Agents had 22 leads left to run down."
+ ],
+ "quote": "REPORTS VARY AS TO THE DESCRIPTION OF THIS ASSOCIATE(S) AND WHETHER THERE WAS MORE THAN ONE PERSON WITH MCVEIGH. THERE ARE PRESENTLY 22 OUTSTANDING LEADS IN THIS AREA",
+ "quote_by": "FBI Oklahoma City command post, report to all field offices, November 6, 1995",
+ "surprising": [
+  "In public, the mystery man was fading. In June, the FBI had cleared a man who looked like the famous John Doe No. 2 sketch, though it said it was still checking for a second man. By late November, The New York Times reported, prosecutors said they had little solid proof that John Doe No. 2 ever existed."
+ ],
+ "context": [
+  "The bomb killed 168 people on April 19, 1995. A grand jury charged McVeigh and Terry Nichols that August. A third man, Michael Fortier, admitted he knew of the plan and did not warn anyone.",
+  "The report is careful. It says efforts went on to find “any possible” unknown suspect. It also says the witnesses did not agree on what the person looked like, or on how many people there were."
+ ],
+ "big_picture": [
+  "No one else was ever charged with helping carry out the bombing. In 1998, a county grand jury in Oklahoma looked at the sightings again. It said John Doe No. 2 was most likely the man already cleared, but that it could not fully close the question. The November report shows why the sightings were so hard to use."
+ ],
+ "source": [
+  {
+   "file": "BOMBROB and Operation Punchout Part 05",
+   "url": "https://vault.fbi.gov/bombrob-and-operation-punchout/bombrob-and-operation-punchout-part-05/view",
+   "page": "",
+   "note": "A page number is left out because that page names someone who was never charged in the bombing."
+  }
+ ],
+ "newness": "The John Doe question has been widely reported for 30 years, and a researcher’s site has posted this same FBI report. We found no earlier story on the count of 22 leads.",
+ "limits": "A lead is only something to check. The report does not say such a person existed.",
+ "seo_title": "The FBI’s 22 open leads after Oklahoma City",
+ "meta_description": "In November 1995, an FBI report shows, agents still had 22 open leads on one or more people witnesses said they saw with Timothy McVeigh.",
+ "doc_date": "November 6, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The bombing killed 168 people, 19 of them children",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  },
+  {
+   "claim": "On June 14, 1995, the FBI said a man who resembled the John Doe No. 2 sketch was not connected with the bombing, and that it was still checking whether a second man took part in the truck rental",
+   "url": "https://www.justice.gov/archive/opa/pr/Pre_96/June95/336.txt.html"
+  },
+  {
+   "claim": "In late November 1995 the third man had not been found or identified, and prosecutors said their inquiry had turned up little concrete evidence he existed (New York Times, December 3, 1995)",
+   "url": "https://libertarianinstitute.org/documents/1995_12_03-NY_Times-Sightings_of_John_Doe_2_In_Blast_Case_Mystery_1.pdf"
+  },
+  {
+   "claim": "McVeigh and Nichols were indicted in August 1995; Fortier pleaded guilty and was sentenced for not warning anyone",
+   "url": "https://www.history.com/articles/oklahoma-city-bombing"
+  },
+  {
+   "claim": "The 1998 county grand jury said John Doe No. 2 was most likely the man already cleared, but that it could not put final closure to the question",
+   "url": "https://libertarianinstitute.org/documents/REPORT-1998_12_30-Oklahoma_County_Grand_Jury_Final_Report_Indictment.pdf"
+  }
+ ]
+}

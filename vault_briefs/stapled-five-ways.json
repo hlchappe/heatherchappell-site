@@ -1,0 +1,38 @@
+{
+ "slug": "stapled-five-ways",
+ "headline": "The FBI marked every page of the Watergate summary it lent to the Senate",
+ "fact": [
+  "In April 1973 the FBI made five sets of its long summary of the Watergate case. No two were the same. An internal memo of April 23 says each set was stapled in its own way, and each had its own marks on every page. That same day, a letter on Justice Department paper lent the summary to Senator Sam Ervin’s Watergate committee."
+ ],
+ "quote": "Each of the five sets of the summary memorandum is stapled differently and each copy of the memorandum has distinguishing markings on each page.",
+ "quote_by": "C. A. Nuzum, FBI headquarters memo, April 23, 1973",
+ "surprising": [
+  "The memo does not say what the marks were for. The likely reason is plain enough. If a page had turned up in a newspaper, the FBI could have checked whose copy it came from. That is our reading, and the memo states no purpose."
+ ],
+ "context": [
+  "The Senate had set up its committee that February, and the televised hearings were still weeks away. The letter to Ervin named the four people allowed to hold the summary: Ervin, Senator Howard Baker and the two lead lawyers, Samuel Dash and Fred Thompson.",
+  "It called the loan a “unique act” and warned against “loss, unauthorized disclosure, or other misuse.” The one page of the letter in the file says nothing about the marks. Leaks were a sore point that month. Agents had just swept the grand jury room for bugs and looked into the firm that typed the secret testimony."
+ ],
+ "big_picture": [
+  "The FBI kept a record of the marks. Copies of the first pages, with the marks and staples shown in red ink, went into its file. A second memo says the clean originals were not to be marked at all, or copied before the need had been talked over with one of two officials."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 45",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2045/view",
+   "page": "21, 212 and 215 of 249"
+  }
+ ],
+ "newness": "We found no earlier report of the marked copies.",
+ "limits": "The pages do not show whether the senators were told about the marks, who had the fifth set, or whether any copy leaked.",
+ "seo_title": "The marked Watergate file the FBI lent out",
+ "meta_description": "In April 1973 the FBI stapled each copy of its Watergate summary differently and marked every page before a copy went to the Senate.",
+ "doc_date": "April 23, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Senate voted to set up the Watergate committee on February 7, 1973, and hearings opened on May 17, 1973; Ervin and Baker led it, with Dash and Thompson as counsel",
+   "url": "https://en.wikipedia.org/wiki/United_States_Senate_Watergate_Committee"
+  }
+ ]
+}

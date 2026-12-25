@@ -1,0 +1,50 @@
+{
+ "slug": "hotel-guests",
+ "headline": "The FBI pulled records on 2.6 million hotel guests to track McVeigh. It got 42 hits",
+ "fact": [
+  "To learn where the Oklahoma City bombers had slept, the FBI collected hotel and motel records along certain roads and for certain dates. By early November 1995, it had them from 1,381 places. They covered 2,613,790 registered guests. The useful computer records went into a database. They had turned up 42 “hits” for Timothy McVeigh and Terry Nichols. Part of that line is blacked out."
+ ],
+ "quote": "INFORMATION BEING RECEIVED FROM 1,381 HOTELS REGARDING 2,613,790 REGISTERED GUESTS. TO DATE, THESE RECORDS HAVE PRODUCED 42 “HITS”",
+ "quote_by": "FBI Oklahoma City command post, report to all field offices, November 6, 1995",
+ "surprising": [
+  "That is about one hit for every 62,000 guests. Almost everyone else on those lists had simply checked in somewhere. The count was not final, either. The FBI planned to gather more records that month around two towns in Missouri and Arkansas."
+ ],
+ "context": [
+  "The bombing on April 19, 1995, killed 168 people. McVeigh had spent months on the road before it, staying in motels and going to gun shows. The same report says the FBI had found 37 gun shows that he or Nichols had been to.",
+  "The report also gave a new rule to agents who were checking hotels and gun shows. They were to stop showing people a set of photos unless the person already had a clear memory of McVeigh or Nichols. The report does not say why."
+ ],
+ "big_picture": [
+  "The search kept growing. The FBI now says it went through more than 13.2 million hotel records in the case. This report catches the work partway, six months in. It shows how much the FBI had to gather to get a handful of matches."
+ ],
+ "source": [
+  {
+   "file": "BOMBROB and Operation Punchout Part 05",
+   "url": "https://vault.fbi.gov/bombrob-and-operation-punchout/bombrob-and-operation-punchout-part-05/view",
+   "page": "4 and 5 of 469"
+  }
+ ],
+ "newness": "The size of the hotel search is known. A 1998 county grand jury report put it at more than 2.7 million motel records, and the FBI now says 13.2 million. A researcher’s site has posted this same FBI report, but we found no earlier story on the 42 hits.",
+ "limits": "The report does not say what the 42 hits were, or whether any of them mattered at trial.",
+ "seo_title": "2.6 million hotel guests, 42 hits",
+ "meta_description": "In November 1995, the FBI had records on 2.6 million hotel guests in the Oklahoma City bombing case. They had given agents 42 hits.",
+ "doc_date": "November 6, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The bombing killed 168 people, 19 of them children",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  },
+  {
+   "claim": "The FBI says it searched more than 13.2 million hotel registration records in the case",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  },
+  {
+   "claim": "The 1998 county grand jury said over 2,700,000 motel records were examined on the travels of McVeigh and Nichols",
+   "url": "https://libertarianinstitute.org/documents/REPORT-1998_12_30-Oklahoma_County_Grand_Jury_Final_Report_Indictment.pdf"
+  },
+  {
+   "claim": "McVeigh's months of travel, motels and gun shows before the bombing",
+   "url": "https://www.pbs.org/wgbh/pages/frontline/documents/mcveigh/mcveigh2.html"
+  }
+ ]
+}

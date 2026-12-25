@@ -1,0 +1,54 @@
+{
+ "slug": "colombo-film-ring",
+ "headline": "Joe Colombo took a cut of an obscene film business, an FBI informant said in 1969",
+ "fact": [
+  "An informant told the FBI on January 8, 1969, that mob boss Joe Colombo was getting a share of money from the “obscene film field.” He said he had at times seen Colombo receive $400 to $700 “as his percentage.” Orders were talked over on Mondays, he said. Colombo was paid the Monday after that."
+ ],
+ "quote": "JOE COLOMBO is receiving a percentage of money made by [redacted] with their involvement in the obscene film field.",
+ "quote_by": "FBI New York report to the Director, March 4, 1969, giving the informant’s words",
+ "surprising": [
+  "The Mafia’s part in adult film is often told through “Deep Throat,” the 1972 hit paid for by a member of the Colombo family. This account is more than three years older, and it puts the boss himself in the story. The sums were small for the head of a crime family."
+ ],
+ "context": [
+  "The informant’s name is blacked out. The report is in the FBI file titled Gregory Scarpa, Sr., a member of Colombo’s Mafia family. That January the informant also gave agents three film reels he had got for $5 each. The FBI said it used the samples to get a search warrant. On February 6, agents arrested eight people. A second informant and offices in Cleveland and Pittsburgh had helped.",
+  "The FBI’s file on Michael Thevis, an Atlanta pornography dealer, describes a raid on a Staten Island film plant that same day. It says the “Joe Colombo Family” had put up money for the plant. The dates match. No page read shows it was the same case."
+ ],
+ "big_picture": [
+  "The report ties a sitting mob boss to the early film trade, down to the dollar amounts. FBI headquarters repeated the claim in a memo that March. It still rested on one paid informant. No page seen says Colombo was charged over the films."
+ ],
+ "source": [
+  {
+   "file": "Gregory Scarpa, Sr Part 03",
+   "url": "https://vault.fbi.gov/gregory-scarpa-sr/Gregory%20Scarpa%2C%20Sr%20Part%2003/view",
+   "page": "113, 116, 117 and 120 of 164",
+   "note": "A page number is left out because that page names private people in an unproven claim."
+  },
+  {
+   "file": "Gregory Scarpa, Sr Part 03",
+   "url": "https://vault.fbi.gov/gregory-scarpa-sr/Gregory%20Scarpa%2C%20Sr%20Part%2003/view",
+   "page": "113, 116, 117 and 120 of 164",
+   "note": "A page number is left out because that page names private people in an unproven claim."
+  },
+  {
+   "file": "Michael Thevis Part 01",
+   "url": "https://vault.fbi.gov/michael-thevis/Michael%20Thevis%20Part%2001/view",
+   "page": "125 of 666"
+  }
+ ],
+ "newness": "Partly reported. The Daily Beast wrote in 2017 that Colombo financed a Brooklyn pornography warehouse raided in 1969, and his family’s later part in adult film is well known. We found no earlier report of this informant’s account of his personal cut. Peter Lance’s 2013 book on Scarpa draws on these files, and we could check only its opening chapters.",
+ "limits": "The cut is one informant’s claim, and the names of the people said to have paid Colombo are blacked out.",
+ "seo_title": "Informant: Joe Colombo took a cut of film ring",
+ "meta_description": "A 1969 FBI report says an informant saw Mafia boss Joe Colombo receive $400 to $700 at a time as his share of an obscene film business.",
+ "doc_date": "March 4, 1969",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Joe Colombo was boss of one of New York's five Mafia families from 1964 to 1971",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Colombo"
+  },
+  {
+   "claim": "“Deep Throat” opened in June 1972 and was financed by Anthony Peraino, a member of the Colombo family",
+   "url": "https://en.wikipedia.org/wiki/Deep_Throat_(film)"
+  }
+ ]
+}

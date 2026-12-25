@@ -1,0 +1,47 @@
+{
+ "slug": "nothing-to-support-it",
+ "headline": "An FBI mob case began with a tip. In 1970 the source had sent nothing specific to back it",
+ "fact": [
+  "The FBI’s Atlanta office explained in 1970 why it was looking into Michael Thevis, who published adult books. A source had said in November 1969 that he was “backed financially by New York mobsters” and linked to the Mafia. The report then adds that the source had sent no “further specific information” to support that."
+ ],
+ "quote": "No further specific information concerning the above indicated allegation has been received from AT T-1 since November, 1969 in the way of supporting information.",
+ "quote_by": "FBI Atlanta report, 1970; “AT T-1” is the code for the source",
+ "surprising": [
+  "The gap is stated openly, right below the tip. Informant tips often open cases, so that part is ordinary. Yet at least half a year had gone by, and the first source had added nothing firm. The remark covers that one source only."
+ ],
+ "context": [
+  "Other leads did come in. Another page in the file says agents raided a Staten Island film plant in February 1969. They found records of films going to Thevis. The page says money from the Colombo Mafia family had helped set up the plant.",
+  "A February 1972 report went further. It said his business was “reportedly controlled” by a New York company, and that two Mafia bosses “reportedly” owned it. They were Carlo Gambino and Samuel DeCavalcante. Thevis denied any Mafia tie. The FBI agent who led a later case against him told the Daily Beast that he “was not a made man,” or sworn member."
+ ],
+ "big_picture": [
+  "The Mafia claim was still marked “reportedly” more than two years after the first tip. Thevis was convicted of racketeering years later, in a case built on murder and arson against rivals. The page sets down how little the first source had given the FBI when this inquiry began."
+ ],
+ "source": [
+  {
+   "file": "Michael Thevis Part 01",
+   "url": "https://vault.fbi.gov/michael-thevis/Michael%20Thevis%20Part%2001/view",
+   "page": "120 of 666"
+  },
+  {
+   "file": "Michael Thevis Part 01",
+   "url": "https://vault.fbi.gov/michael-thevis/Michael%20Thevis%20Part%2001/view",
+   "page": "222 of 666 (also 124 and 125)"
+  }
+ ],
+ "newness": "The dispute over Thevis and the Mafia has been reported. Time magazine wrote in 1978 that officials in Washington suspected a Mafia hand in one killing, while FBI agents in Atlanta disagreed. The Daily Beast covered claims of Mafia ties in 2017. We found no earlier report of the FBI’s 1970 note on its first source.",
+ "limits": "The page does not say who the source was, and it does not show the tip was false.",
+ "seo_title": "FBI’s Thevis mob case began with one thin tip",
+ "meta_description": "A 1970 FBI report says its case on publisher Michael Thevis began with a tip about New York mobsters. The source had sent nothing more to support it.",
+ "doc_date": "1970, after June 3",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Thevis denied Mafia ties; Paul King, the FBI agent who led the later case, said he “was not a made man” and that the FBI concluded he was not involved with the Mafia",
+   "url": "https://www.thedailybeast.com/the-scarface-of-sex"
+  },
+  {
+   "claim": "The government's racketeering evidence was of murders and arsons against competitors; the convictions were affirmed January 11, 1982",
+   "url": "https://openjurist.org/665/f2d/616/united-states-v-g-thevis"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "outside-of-mit",
+ "headline": "MIT would pay $60,000. The AI researcher wanted $100,000. Epstein on the gap: “no sweat”",
+ "fact": [
+  "In October 2013, Joi Ito, the head of MIT's Media Lab, was trying to hire Joscha Bach, a German AI researcher. MIT's pay would be about $60,000 a year, and Bach wanted $100,000. Ito emailed Jeffrey Epstein to ask if he would “just gift him money to make up for the diff.” Epstein replied, “many ways, no sweat.” The emails do not show that he ever paid that sum."
+ ],
+ "quote": "OK, so I'll process him at 60K at MIT and tell him that you'll work with him on the spread.",
+ "quote_by": "Joi Ito to Jeffrey Epstein, October 30, 2013. Epstein's reply: “great.”",
+ "surprising": [
+  "A university normally sets its own pay. Here a lab head and a donor worked out a side payment in a few short emails. Ito then told Bach that Epstein would “cover the difference outside of the MIT relationship.” Bach asked Epstein for about $100,000. The answer was “no problem.”"
+ ],
+ "context": [
+  "MIT's own report in 2020 said the lab hired Bach in large part because Epstein subsidized the cost. It counted $300,000 in gifts to MIT for his research. We saw no mention there of this side plan.",
+  "The next April, as Bach's time at MIT began, he thanked Epstein for $35,000 wired to his own account. He called it “travel support,” and the email does not link it to his pay.",
+  "Bach has said he could not have moved a family of four to the US on that kind of salary. He has also said he should have given “more consideration to my ethical concerns.” Ito has voiced “deep regret” for the concern caused by coverage of his emails. He says members of MIT's senior leadership approved the gifts to MIT."
+ ],
+ "big_picture": [
+  "Epstein had pleaded guilty in Florida five years earlier to charges that included soliciting a minor for prostitution. These emails show a donor who was also asked to top up one worker's pay. The lab's director knew the plan before the job began."
+ ],
+ "source": [
+  {
+   "file": "EFTA00974268, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00974268.pdf",
+   "page": "1 (stamped EFTA00974268)"
+  },
+  {
+   "file": "EFTA00669050, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00669050.pdf",
+   "page": "1 (stamped EFTA00669050)"
+  },
+  {
+   "file": "EFTA00986789, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00986789.pdf",
+   "page": "1 (stamped EFTA00986789)"
+  }
+ ],
+ "newness": "Partly reported. In March 2026 The Ink, a newsletter, printed Ito's “outside of the MIT relationship” note to Bach and Epstein's “no problem.” In February 2026 ZDF, a German broadcaster, reported that Epstein seemed to step in when the MIT pay was low. SFGate also covered a gap in Bach's pay. Der Spiegel reported that Bach apparently got more than a million dollars from Epstein over the years. We found no news report of Ito's own exchange with Epstein. A volunteer wiki sums it up. We could not read the SFGate story or all of the Spiegel one, or search other paywalled stories, social media or video.",
+ "limits": "The emails show an offer and a plan; they do not show whether, when or how the $40,000 gap was paid.",
+ "seo_title": "Epstein, MIT's lab chief and a researcher's pay gap",
+ "meta_description": "In 2013 emails, MIT's Media Lab chief asked Jeffrey Epstein to make up the gap between a researcher's $60,000 MIT pay and the $100,000 he wanted.",
+ "doc_date": "October 30 to 31, 2013",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Ink, March 28, 2026: Ito's note to Bach (“outside of the MIT relationship”), the $60,000 offer and “no problem”; it does not quote Ito's emails to Epstein",
+   "url": "https://the.ink/p/epsteins-mind-concierge"
+  },
+  {
+   "claim": "ZDF, February 4, 2026: Epstein apparently stepped in when Bach was offered only a low salary at MIT",
+   "url": "https://www.zdfheute.de/politik/ausland/epstein-deutscher-forscher-foerderung-100.html"
+  },
+  {
+   "claim": "Der Spiegel, February 9, 2026: Bach “apparently received more than a million dollars from Jeffrey Epstein” (rest of the story paywalled)",
+   "url": "https://derspiegel.substack.com/p/how-a-german-researcher-launched"
+  },
+  {
+   "claim": "MIT report (January 2020): the Media Lab hired Bach “in large part because Epstein subsidized the cost”; $300,000 in donations supported his research",
+   "url": "https://web.mit.edu/fact2020/files/MIT-report.pdf"
+  },
+  {
+   "claim": "Bach, interview with Die Zeit, February 12, 2026: could not have funded a move to the US and living costs for a family of four on a postdoctoral salary; “I should have given more consideration to my ethical concerns”",
+   "url": "https://joscha.substack.com/p/i-had-a-feeling-that-epstein-had"
+  },
+  {
+   "claim": "Ito's March 3, 2026 statement: “deep regret for the concern caused” by media coverage of his emails; “Members of MIT's senior leadership also approved accepting his donations”",
+   "url": "https://joi.ito.com/weblog/2026/03/03/statement-on-media-coverage.html"
+  },
+  {
+   "claim": "Bach worked at the MIT Media Lab from April 2014 to October 2016",
+   "url": "https://www.bostonglobe.com/2025/11/21/metro/epstein-emails-mit-joscha-bach/"
+  },
+  {
+   "claim": "A volunteer wiki sums up the pay-gap emails, citing another copy, EFTA00632206, and cites SFGate on the gap in Bach's pay",
+   "url": "https://epsteinwiki.com/knowledge-base/joscha-bach/"
+  },
+  {
+   "claim": "Epstein's 2008 guilty plea in Florida",
+   "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+  }
+ ]
+}

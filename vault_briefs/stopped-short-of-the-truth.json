@@ -1,0 +1,46 @@
+{
+ "slug": "stopped-short-of-the-truth",
+ "headline": "Nixon’s campaign bookkeeper told its lawyers what she knew. One said, “Jesus Christ!”",
+ "fact": [
+  "On July 18, 1972, a month after the break-in, campaign bookkeeper Judith Hoback talked to the FBI. She said she had answered every question the grand jury asked her. Afterward she told campaign lawyers that she had “stopped short of the truth.” They asked what she meant. She listed the cash paid out of the treasurer’s safe, and to whom."
+ ],
+ "quote": "Immediately following these disclosures, Attorney O’Brien remarked, “JESUS CHRIST!”",
+ "quote_by": "FBI interview of Judith Hoback, July 18, 1972. Paul O’Brien was a lawyer for the campaign",
+ "surprising": [
+  "Hoback is known as the Bookkeeper, a key source in “All the President’s Men.” This page has her laying out the money for the campaign’s own lawyers that July, and then for the FBI. The election was still almost four months away."
+ ],
+ "context": [
+  "By her count, Gordon Liddy got $81,000 or $89,000. Bart Porter got more than $100,000. Jeb Magruder got what she thought was over $50,000. Liddy had helped plan the break-in, and the other two were campaign officials.",
+  "The treasurer, Hugh Sloan, was in the room. First he checked that the talk was private under the law, and then he told her to go on. When she was done he told the lawyers, “Wait until you hear what I have to say.” Then he sent her out, to protect her."
+ ],
+ "big_picture": [
+  "She also passed on something Sloan had told her. He said a person at the campaign had asked him more than once to “take a dive or a fall.” She quoted his reply: “You’ve got the wrong pigeon.” She was sure he had not gone along. Sloan had quit days earlier, and he was never charged."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 46",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2046/view",
+   "page": "160 and 161 of 188"
+  }
+ ],
+ "newness": "Hoback’s role has been public for decades, and she has told her story. We found no earlier report of these words from her FBI interview.",
+ "limits": "This is Hoback’s account, and the “dive” story is secondhand. The page does not name who made the suggestion. It accuses the lawyers of nothing.",
+ "seo_title": "What Nixon’s bookkeeper told the FBI",
+ "meta_description": "A month after the Watergate break-in, bookkeeper Judith Hoback told the FBI how campaign lawyers took the news about the cash.",
+ "doc_date": "July 18, 1972",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Hoback was the Bookkeeper of All the President's Men",
+   "url": "https://en.wikipedia.org/wiki/Judy_Hoback_Miller"
+  },
+  {
+   "claim": "Liddy helped plan the break-in; Magruder and Porter were campaign officials",
+   "url": "https://en.wikipedia.org/wiki/Watergate_scandal"
+  },
+  {
+   "claim": "Sloan resigned as treasurer on July 14, 1972 (timeline); the prosecutors' final report lists no charges against him",
+   "url": "https://archive.org/stream/WatergateSpecialProsuectionForceReport/Watergate%20Special%20Prosuection%20Force%20Report_djvu.txt"
+  }
+ ]
+}

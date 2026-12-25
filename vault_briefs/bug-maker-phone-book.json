@@ -1,0 +1,57 @@
+{
+ "slug": "bug-maker-phone-book",
+ "headline": "It took the FBI ten months to trace a Watergate burglar’s supplier. He was in the phone book",
+ "fact": [
+  "In April 1973 an FBI agent told the Watergate prosecutor that a Chicago phone book listed Stevens Research Laboratories. The prosecutor wanted its owner, Michael Stevens, questioned at once about his dealings with burglar James McCord. An FBI note says Stevens had not come up at headquarters in the Watergate case until then."
+ ],
+ "quote": "have not come to the attention of FBI Headquarters in the Watergate case prior to this time.",
+ "quote_by": "FBI General Investigative Division note on Stevens and a co-worker, April 11, 1973",
+ "surprising": [
+  "The break-in was in June 1972, and the trial was over by the end of January 1973. All that time, a man who sold gear to McCord had not been tied to the case at headquarters. The FBI’s Chicago office already had two older cases that named Stevens."
+ ],
+ "context": [
+  "When agents reached him, Stevens would not talk unless he was promised he would not be charged. The next month McCord gave senators a list of what he had spent on gear. It had $5,400 for “Stevens Laboratory, Chicago.”",
+  "In June 1973 the FBI’s lab studied two devices said to have been built by Stevens. One seemed to match a transmitter seized at the arrests in its circuit board and layout. The other did not, but a lab worksheet called it a likely copy of transmitters the FBI got after the trial. A woman who had rented him space said he told her he had sometimes made such gear for the FBI. The report does not back that up."
+ ],
+ "big_picture": [
+  "McCord was arrested inside the Watergate office with some of the gear. Finding out who had sold to him took the FBI most of a year. By then the seven men in the case had pleaded guilty or been found guilty."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 43",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2043/view",
+   "page": "168 and 170 of 249"
+  },
+  {
+   "file": "Watergate Part 54",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2054/view",
+   "page": "195 and 196 of 219",
+   "note": "A page number is left out because that page shows a private person’s details."
+  },
+  {
+   "file": "Watergate Summary Part 01",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Summary%20Part%2001/view",
+   "page": "84 of 123"
+  }
+ ],
+ "newness": "Stevens’s name has been public since 1973, and writers have covered his claims since 1984. We found no earlier report of how late the FBI connected him to the case.",
+ "limits": "Some of the pages are blacked out. They do not show that Stevens knew what the gear was for, or that he was charged with anything.",
+ "seo_title": "The Watergate gear supplier the FBI found late",
+ "meta_description": "The FBI did not tie a Chicago gear maker to Watergate until April 1973. His lab was listed in the phone book.",
+ "doc_date": "April 11 to June 29, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "McCord's list of spending, with $5,400 for Stevens Laboratory, Chicago (p. 448)",
+   "url": "https://archive.org/details/presidentialcamp01unit"
+  },
+  {
+   "claim": "Later writing about Stevens and his claims",
+   "url": "https://covertactionmagazine.com/2023/12/11/nixon-aide-said-cia-murdered-dorothy-hunt-wife-of-watergate-burglar-e-howard-hunt-who-knew-too-much-about-the-cias-role-in-watergate-and-other-crimes/"
+  },
+  {
+   "claim": "The seven defendants had pleaded guilty or been convicted by January 30, 1973",
+   "url": "https://en.wikipedia.org/wiki/Watergate_scandal"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "hotel-pierre-call",
+ "headline": "A caller said he was a fugitive Italian lodge boss. He asked for the U.S. Secretary of State",
+ "fact": [
+  "On January 23, 1982, the U.S. State Department got a phone call from a man who gave his name as Licio Gelli. He said he was at the Hotel Pierre in New York and wanted to speak to the Secretary of State. An official refused to talk to him, and the call ended. An FBI message sent six days later describes the call."
+ ],
+ "quote": "GELLI STATED HE WAS AT THE HOTEL PIERRE IN NYC AND WISHED TO TALK WITH THE SECRETARY OF STATE.",
+ "quote_by": "FBI headquarters message to New York and Rome, January 29, 1982",
+ "surprising": [
+  "Italy had been hunting Gelli since the spring of 1981. A man on the run might be expected to lie low, not to ring a government and name his hotel. Headquarters told agents in New York to check the hotel quietly. The hotel said Gelli was not a resident there on or about that date. New York then closed the matter."
+ ],
+ "context": [
+  "Gelli ran Propaganda Due, or P-2, a secret Masonic lodge in Italy. In March 1981, police raided his villa and found a list of nearly 1,000 names. It had politicians, judges, military officers and spy chiefs on it. The scandal helped bring down the Italian government.",
+  "Gelli fled. Rome and Milan issued warrants that May, and an FBI message says he faced charges of “espionage and other crimes.” Swiss police caught him at a Geneva bank in September 1982, about eight months after the call."
+ ],
+ "big_picture": [
+  "The FBI message treats the caller as Gelli, but nothing on these pages proves it was him. It could have been a hoax. What the pages do show is how the tip was handled: one hotel was asked, one answer came back, and the New York office was done by February 9."
+ ],
+ "source": [
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "25 of 85"
+  },
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "26 of 85"
+  },
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "12 of 85"
+  }
+ ],
+ "newness": "The Italian newspaper Il Fatto Quotidiano reported this call on July 29, 2025. We found no earlier report of it in English.",
+ "limits": "The pages do not prove the caller was Gelli, and they do not say what he wanted to talk about.",
+ "seo_title": "“Gelli” phoned the State Department, FBI file says",
+ "meta_description": "A 1982 FBI message says a man giving the name of fugitive lodge boss Licio Gelli phoned the State Department and asked for the Secretary of State.",
+ "doc_date": "January 29, 1982",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "March 1981 raid found a list of nearly 1,000 P-2 names; the scandal helped bring down the government",
+   "url": "https://en.wikipedia.org/wiki/Propaganda_Due"
+  },
+  {
+   "claim": "Swiss police arrested Gelli at a Geneva bank in September 1982 after 16 months on the run",
+   "url": "https://time.com/archive/6859618/italy-bank-error"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "bug-detector",
+ "headline": "A mob boss’s son had a gadget to spot hidden bugs. The FBI was taping him anyway",
+ "fact": [
+  "Two FBI messages from March 1982 say Joseph Bonanno Jr. had gear for spotting wiretaps and radio bugs. One calls it an “RF indicator” that “measures radio transmissions.” The FBI was already recording its informant’s talks in the same case. An April message says the informant was usually “wired” for sound when meeting the men."
+ ],
+ "quote": "SUBJECT JOSEPH CHARLES BONANNO, JR., IN POSSESSION OF ELECTRONIC GEAR IN ORDER TO DETECT ELECTRONIC INTERCEPTS (I.E. TELEPHONE AND RADIO TRANSMISSIONS)",
+ "quote_by": "FBI Sacramento message to headquarters, late March 1982",
+ "surprising": [
+  "A gadget like this might be expected to scare off an informant with a hidden recorder. The taping went on. By mid-June, two agents had gone through more than 90 tapes. The FBI also said it had matched Bonanno to the man using the name “Joseph Biscotti.”"
+ ],
+ "context": [
+  "Bonanno was a son of Joe Bonanno, a retired Mafia boss. The FBI was looking at Sunburst Industries, a firm that used worthless purchase orders for a US history poster to raise money. The FBI said the men were “alert for any law enforcement investigation.”",
+  "The tapes mattered later. A federal appeals court quoted from Bonanno’s talks with the informant when it upheld his fraud conviction in 1988. His brother Salvatore, who was charged in the same case, was found not guilty."
+ ],
+ "big_picture": [
+  "The court opinion gives some of what was said on the tapes. These messages add what the FBI knew while the taping was going on. Agents knew that one of the men had gear to check for bugs. In mid-April they still described their informant as usually wired."
+ ],
+ "source": [
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "61 of 154"
+  },
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "62 of 154"
+  },
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "70 of 154"
+  },
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "66 of 154"
+  },
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "94 of 154"
+  },
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "137 of 154"
+  }
+ ],
+ "newness": "The FBI’s tapes in this case are described in a 1988 court opinion. We found no earlier report of the bug detector or the “Biscotti” name.",
+ "limits": "The readable parts of the pages do not show whether the device was ever switched on near the informant or whether it worked.",
+ "seo_title": "Mob boss’s son had a bug detector as FBI taped him",
+ "meta_description": "FBI messages from March 1982 say Joseph Bonanno Jr. had a device to detect radio bugs. The FBI was secretly recording talks in the same case.",
+ "doc_date": "March 22, 1982, and later that month",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The informant recorded calls and meetings; the appeals court quoted Joseph Bonanno Jr.’s statements to him in upholding the conviction; Salvatore Bonanno was found not guilty",
+   "url": "https://openjurist.org/852/f2d/434"
+  }
+ ]
+}

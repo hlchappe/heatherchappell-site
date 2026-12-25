@@ -1,0 +1,56 @@
+{
+ "slug": "spy-library",
+ "headline": "FBI analysts said their library had plenty on spies and “little to none” on the mob",
+ "fact": [
+  "The FBI’s New York analysts looked at how agents learned about organized crime in 1980. They found a thin shelf. The library held a good deal on spying, they wrote, but almost nothing on the mob, white collar crime or crooked labor deals. Agents “by and large are not encouraged to read on their own,” the report adds."
+ ],
+ "quote": "Although considerable information exists in the library concerning espionage matters, little to none exists concerning Organized Crime, White Collar Crime or Labor Racketeering.",
+ "quote_by": "FBI New York Investigative Analysis Unit, March 3, 1980",
+ "surprising": [
+  "New York was home to five Mafia families, so its agents might be expected to get steady lessons on them. The report says there was no regular training on organized crime “anywhere on the Division.” It says there was no cross-training either, which would let agents learn from other squads."
+ ],
+ "context": [
+  "The lines come from a 1980 FBI study of the Gambino crime family, one of the five. The study’s aim was to judge what the New York office knew and how well it had done.",
+  "By then the mob was supposed to rank high. Law professor James B. Jacobs wrote that it became the FBI’s top priority after longtime director J. Edgar Hoover died in 1972. Congress had passed a strong new law against crime groups, known as RICO, in 1970. Jacobs says it took prosecutors about ten years to start using it. The FBI still made some big cases. One on the dockworkers’ union, opened in 1975, led to more than 110 convictions."
+ ],
+ "big_picture": [
+  "Going after a crime family takes more than arrests. Agents have to know who runs it and how it makes money. The report treats books and lessons as part of that job. It also says its findings should not be used to blame any one agent or manager."
+ ],
+ "source": [
+  {
+   "file": "Gambino LCN Family Part 02",
+   "url": "https://vault.fbi.gov/gambino-lcn-family/gambino-lcn-family-part-02/view",
+   "page": "88 of 158"
+  },
+  {
+   "file": "Gambino LCN Family Part 02",
+   "url": "https://vault.fbi.gov/gambino-lcn-family/gambino-lcn-family-part-02/view",
+   "page": "40 of 158"
+  },
+  {
+   "file": "Gambino LCN Family Part 02",
+   "url": "https://vault.fbi.gov/gambino-lcn-family/gambino-lcn-family-part-02/view",
+   "page": "5 of 158"
+  }
+ ],
+ "newness": "The FBI added this file to its Vault in September 2026. We found no earlier report of these remarks on the library or the training.",
+ "limits": "The pages give no count of the books, and they do not show that any case was lost because of the gap.",
+ "seo_title": "FBI library had plenty on spies, little on the mob",
+ "meta_description": "A 1980 FBI report said New York agents had a library with plenty on spying, little to none on organized crime, and no regular training on the mob.",
+ "doc_date": "March 3, 1980",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Organized crime became the FBI's top priority after Hoover's death; RICO passed in 1970 and took about a decade to come into use",
+   "url": "https://journals.uchicago.edu/doi/10.1086/706895"
+  },
+  {
+   "claim": "The UNIRAC dockworkers' union case, opened in 1975, led to more than 110 convictions",
+   "url": "https://archives.fbi.gov/archives/news/stories/2008/december/unirac_121608"
+  },
+  {
+   "claim": "New York has five Mafia families",
+   "url": "https://www.fbi.gov/investigate/organized-crime/history-of-la-cosa-nostra"
+  }
+ ]
+}

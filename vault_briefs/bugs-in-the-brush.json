@@ -1,0 +1,42 @@
+{
+ "slug": "bugs-in-the-brush",
+ "headline": "A Watergate burglar led the FBI through the snow to spy gear he had hidden by a road",
+ "fact": [
+  "In April 1973, burglar James McCord took two FBI agents to farmland west of Poolesville, Maryland. He pointed to a spot off a side road where he had hidden gear in the brush. Agents searched for about forty minutes in heavy snow. They came away with several listening devices and other electronics. McCord said more was still out there."
+ ],
+ "quote": "He indicated certain equipment as well as oral and telephone intercepting devices were hidden in the brush.",
+ "quote_by": "FBI Washington office, report to headquarters, April 12, 1973",
+ "surprising": [
+  "McCord had been tried and found guilty in January. This gear came to light three months later, when he chose to show it. He told the agents he would not give the spot to the press or to anyone else."
+ ],
+ "context": [
+  "McCord ran security for Nixon’s campaign. He was one of five men caught in the Democratic Party’s office on June 17, 1972. In March 1973 he wrote to the judge that people had lied at the trial, and then he began to talk.",
+  "The farm was the first of three stops. At the second, McCord could not find two tape recorders he had left in briefcases. Four days later agents went back without him. This time snow was no longer in the way. They found both recorders in heavy brush, and six more devices at the farm. At the third stop, near his home, McCord showed them four storm drains. He said he had dropped about six bugs down them soon after he got out of jail in June 1972. Agents saw no way to get those back."
+ ],
+ "big_picture": [
+  "The burglary case had already gone to a jury. Even so, spy gear was still lying in the brush outside Washington. The FBI learned where because one of the burglars had decided to talk."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 43",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2043/view",
+   "page": "187 to 190, 206 and 207 of 249"
+  }
+ ],
+ "newness": "We found no earlier report of this trip. McCord wrote a book in 1974 that we could not check, so he may have told it there.",
+ "limits": "The pages do not say how the gear got to these spots, or which pieces had been used in the break-in.",
+ "seo_title": "McCord’s hidden Watergate spy gear",
+ "meta_description": "In April 1973 James McCord led FBI agents through snow to listening devices he had hidden in roadside brush in Maryland.",
+ "doc_date": "April 12 to 17, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "McCord ran security for the campaign, was arrested with four others on June 17, 1972, and wrote to Judge Sirica in March 1973 that defendants had lied",
+   "url": "https://en.wikipedia.org/wiki/James_W._McCord_Jr."
+  },
+  {
+   "claim": "The jury found McCord guilty on January 30, 1973",
+   "url": "https://en.wikipedia.org/wiki/Watergate_scandal"
+  }
+ ]
+}

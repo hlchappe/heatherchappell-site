@@ -1,0 +1,46 @@
+{
+ "slug": "felt-stops-the-leaks",
+ "headline": "Deep Throat’s order to the FBI: sign for every sensitive Watergate paper you touch",
+ "fact": [
+  "On April 13, 1973, Mark Felt called a senior FBI man with new rules. From then on, most Watergate papers had to be carried by hand or sent in an envelope. Each one needed a list, signed by all who read it or moved it. Felt said the acting director, L. Patrick Gray, wanted to be sure there were no leaks."
+ ],
+ "quote": "a strictly need-to-know basis and that all precautions should be taken to prevent any leaks of sensitive information",
+ "quote_by": "R. J. Gallagher, FBI headquarters memo, April 13, 1973, on what the Washington office was told",
+ "surprising": [
+  "Felt was Deep Throat, the hidden source who had been guiding Bob Woodward of The Washington Post. Here he is setting the rules meant to keep Watergate papers from getting out."
+ ],
+ "context": [
+  "The trigger was a fresh find. The day before, burglar James McCord had led agents to listening devices he had hidden in Maryland. A note in Gray’s hand that morning says he had told Felt to order “tight security.” So the idea was Gray’s, and Felt carried it out.",
+  "This was not the first time. Felt had run leak hunts in September 1972 and February 1973. In January 1973 Gray told him that White House staff thought he was the source. Felt denied it, and Gray kept him on. Two weeks after this memo, Gray resigned. He had burned papers from the safe of Howard Hunt, who helped plan the break-in."
+ ],
+ "big_picture": [
+  "Felt’s double role has been known since he spoke up in 2005. The sheets kept in this file add a small, plain detail. His own signature is on four of them, dated April 17 and 18, along with the names of clerks and agents and Gray’s initials."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 43",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2043/view",
+   "page": "190, 191, 205, 209, 214 and 221 of 249"
+  }
+ ],
+ "newness": "Reporters have written since 2005 that Felt was put in charge of leak hunts. We found no earlier report of this April 1973 order and its sign-in list.",
+ "limits": "The memo does not show Felt leaking at the time, or say that anyone doubted him.",
+ "seo_title": "Deep Throat’s rules to stop FBI leaks",
+ "meta_description": "In April 1973 Mark Felt, later known as Deep Throat, told the FBI to keep a signed list of all who handled key Watergate papers.",
+ "doc_date": "April 13 to 18, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Felt ran leak hunts in September 1972 and February 1973; in January 1973 Gray told him the White House suspected him, he denied it, and Gray kept him on",
+   "url": "https://www.thenation.com/article/archive/how-deep-throat-fooled-fbi/"
+  },
+  {
+   "claim": "Gray resigned on April 27, 1973 after it came out that he had destroyed papers from Hunt's safe",
+   "url": "https://en.wikipedia.org/wiki/L._Patrick_Gray"
+  },
+  {
+   "claim": "Felt was Deep Throat, Bob Woodward's source, and said so in 2005",
+   "url": "https://en.wikipedia.org/wiki/Mark_Felt"
+  }
+ ]
+}

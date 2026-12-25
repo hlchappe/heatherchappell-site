@@ -1,0 +1,54 @@
+{
+ "slug": "sketch-warning",
+ "headline": "On the day of the bombing, an artist warned a sketch “can direct an entire investigation”",
+ "fact": [
+  "A freelance sketch artist sent a fax on April 19, 1995, the day of the Oklahoma City bombing. It was marked for Oklahoma’s governor, federal agents, and state police. It begged them to protect the memory of any witness and to call before police made a sketch. The artist could not get through to the FBI in Oklahoma City. So an FBI office in another state passed the offer on."
+ ],
+ "quote": "As you know, a composite can direct an entire investigation!",
+ "quote_by": "A freelance sketch artist, fax of April 19, 1995; the name is blacked out",
+ "surprising": [
+  "The fax was sent the day before the FBI put out its own two sketches. One of them looked a lot like Timothy McVeigh. The other, known as John Doe No. 2, set off a huge hunt. The FBI came to believe it showed an Army private who had nothing to do with the bombing."
+ ],
+ "context": [
+  "The fax gave a reason for the hurry. It said that showing a witness “facial catalogs,” or books of face parts, could harm a “fragile” memory. After that, the artist wrote, getting an accurate picture back was hard.",
+  "The FBI’s sketches came from workers at the Kansas shop where the bomb truck was rented. The FBI’s theory is that one worker mixed up two visits, about a day apart. The Oklahoma City memorial’s museum says the FBI took in 43,450 leads, and 15,664 of them came from the drawings. In 1998, a county grand jury called the private the most likely John Doe No. 2. It also said it could not close the question for good."
+ ],
+ "big_picture": [
+  "The file shows the offer was sent to Oklahoma City. It does not show what anyone there did with it. The FBI’s cover note is stamped April 21, a day after both sketches came out. By then, the drawings were already steering the case."
+ ],
+ "source": [
+  {
+   "file": "OKBOMB Part 01 (Final)",
+   "url": "https://vault.fbi.gov/OKBOMB/OKBOMB%20Part%2001%20%28Final%29/view",
+   "page": "73 and 74 of 101"
+  }
+ ],
+ "newness": "We found no earlier report of this fax. How the John Doe No. 2 sketch was made, and what was wrong with it, has been widely reported since 1995.",
+ "limits": "The fax does not show that the FBI’s sketches were made badly, and the artist was also offering to do the job.",
+ "seo_title": "The day-one warning about the bombing sketches",
+ "meta_description": "On the day of the Oklahoma City bombing, a sketch artist warned officials that one drawing could steer the whole case. Then came John Doe No. 2.",
+ "doc_date": "April 19, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The FBI got 43,450 leads, 15,664 of them from the John Doe drawings; the second sketch was matched to a man whose rental had no tie to the bombing",
+   "url": "https://memorialmuseum.com/artifact/fbi-sketch-of-john-doe-2/"
+  },
+  {
+   "claim": "The FBI's theory: a shop worker confused the private's visit, about 24 hours after McVeigh's, with McVeigh's",
+   "url": "https://1995blog.com/2019/09/30/recalling-john-doe-no-2-phantom-suspect-of-the-1995-okc-bombing/"
+  },
+  {
+   "claim": "The 1998 county grand jury called the private the most likely John Doe 2 and said it could not put the question to rest",
+   "url": "https://libertarianinstitute.org/documents/REPORT-1998_12_30-Oklahoma_County_Grand_Jury_Final_Report_Indictment.pdf"
+  },
+  {
+   "claim": "The FBI released the two sketches at a news conference on Thursday, April 20, 1995",
+   "url": "https://www.spokesman.com/stories/1995/apr/21/nationwide-manhunt-launched-two-suspects-are"
+  },
+  {
+   "claim": "On June 14, 1995, the Justice Department said a man who resembled the John Doe No. 2 sketch was not connected with the bombing",
+   "url": "https://www.justice.gov/archive/opa/pr/Pre_96/June95/336.txt.html"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "slug": "as-much-as-he-could-get",
+ "headline": "A Nixon fundraiser said he was asked for “as much as he could get” and was not told why",
+ "fact": [
+  "Darius Keaton had raised money for Nixon’s 1972 campaign in the West. He told the FBI that he flew to Washington in January 1973, after the election was won. There he met Fred LaRue, a top campaign aide. LaRue wanted more money and would not say what for. Keaton said he put him off and never tried to raise it."
+ ],
+ "quote": "La Rue asked him to contribute himself or arrange to get others to contribute more money – as much as he could get.",
+ "quote_by": "FBI San Francisco teletype on its April 30, 1973 interview with Keaton",
+ "surprising": [
+  "The meeting was on January 16, 1973, in the middle of the burglars’ trial. The votes had been counted two months before. LaRue later pleaded guilty to his part in the cover-up, which included passing cash to the Watergate defendants. The page does not say this money was for them."
+ ],
+ "context": [
+  "Keaton had already had one odd request. In July 1972, he said, campaign official Bart Porter told him $16,050 was needed at once and that nothing about it was “shady or sneaky.” Porter had him wire it to a young campaign worker he did not know. That was Roger Stone, later a well-known political adviser.",
+  "Stone told agents he was a “mere messenger.” He said he picked up the money and gave it to Porter that day, and was not told its purpose. That part was reported in 2018. Stone was not charged in Watergate."
+ ],
+ "big_picture": [
+  "By late April 1973 the FBI had questioned Porter. Keaton said Porter then phoned him to make sure it was Keaton, and not LaRue, who had sent the $16,050. The pages never say where that money went. Porter later pleaded guilty to lying to the FBI."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 46",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2046/view",
+   "page": "75 and 77 of 188",
+   "note": "Other page numbers are left out because those pages show private people’s details."
+  },
+  {
+   "file": "Watergate Part 47",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2047/view",
+   "page": "110 of 249",
+   "note": "Other page numbers are left out because those pages show private people’s details."
+  }
+ ],
+ "newness": "The $16,050 and Stone’s part in it were reported in 2018. We found no earlier report of the January 1973 meeting with LaRue.",
+ "limits": "This is Keaton’s account. The same page has him denying he gave $16,000 after the break-in, though he gave agents a copy of his receipt for a money order dated July 1, 1972. No page accuses him of a crime.",
+ "seo_title": "The January 1973 ask for more Nixon cash",
+ "meta_description": "A Nixon fundraiser told the FBI that in January 1973 Fred LaRue asked him for as much money as he could get and would not say why.",
+ "doc_date": "May 1 and 3, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Fred LaRue pleaded guilty in June 1973 and handled cash for the Watergate defendants",
+   "url": "https://en.wikipedia.org/wiki/Fred_LaRue"
+  },
+  {
+   "claim": "The $16,050, Keaton, Porter and Stone were reported from FBI files on September 7, 2018",
+   "url": "https://propertyofthepeople.org/?p=1021"
+  },
+  {
+   "claim": "Porter pleaded guilty in January 1974 to lying to the FBI",
+   "url": "https://en.wikipedia.org/wiki/Herbert_Porter"
+  },
+  {
+   "claim": "The trial ran from January 8 to January 30, 1973; LaRue pleaded guilty in June 1973 and Porter on January 28, 1974",
+   "url": "https://archive.org/stream/WatergateSpecialProsuectionForceReport/Watergate%20Special%20Prosuection%20Force%20Report_djvu.txt"
+  }
+ ]
+}

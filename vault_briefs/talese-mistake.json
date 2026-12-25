@@ -1,0 +1,68 @@
+{
+ "slug": "talese-mistake",
+ "headline": "An FBI message said a mob boss’s son wrote “Honor Thy Father.” Gay Talese wrote it",
+ "fact": [
+  "An FBI message from May 1982 calls Salvatore Bonanno the author of “Honor Thy Father.” That is a mistake. The writer Gay Talese wrote the book, a 1971 bestseller. Bonanno, a son of the Mafia boss Joe Bonanno, was its main character. The message reports that agents had arrested him in Tucson, Arizona, on May 17 in a fraud case about a history poster. A jury later found him not guilty in that case."
+ ],
+ "quote": "LCN FAMILY FIGURE, SALVATORE VINCENT BONANNO, AUTHOR OF “HONOR THY FATHER”",
+ "quote_by": "FBI Sacramento message, May 19, 1982; “LCN” stands for La Cosa Nostra, the Mafia",
+ "surprising": [
+  "The book was no obscure title. Nearly 200,000 copies had sold by November 1971, and a TV movie followed. The FBI had kept files on the Bonanno family for years. Yet its Sacramento office gave the subject of the book credit for writing it."
+ ],
+ "context": [
+  "Talese met Bonanno, known as Bill, at a courthouse in 1965. Talese spent about six years on the book. It follows the family through a Mafia feud in the 1960s.",
+  "Bonanno already faced a state case when the message was sent. In January 1981, he was charged in California with grand theft. He was accused of cheating older people over home repairs. The message says he was a fugitive for ten months, until his arrest in November 1981 at a beach town south of Tijuana, Mexico. He pleaded not guilty. In November 1985, a jury convicted him on eight counts in that state case."
+ ],
+ "big_picture": [
+  "The slip changes nothing about the arrest. It does show that a plain error can sit in an official file next to correct dates and places. Bonanno did become an author in time. His own book, “Bound by Honor,” came out in 1999."
+ ],
+ "source": [
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "126 of 154"
+  },
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "128 of 154"
+  },
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "141 of 154"
+  }
+ ],
+ "newness": "Bonanno’s arrests and trials were known at the time, and the book’s true author is well known. We found no earlier report of the FBI’s mistake.",
+ "limits": "The page does not show how the error came about or whether anyone at the FBI fixed it.",
+ "seo_title": "FBI credited “Honor Thy Father” to the wrong man",
+ "meta_description": "A 1982 FBI message calls Salvatore Bonanno the author of “Honor Thy Father.” Gay Talese wrote the 1971 bestseller, and Bonanno was its subject.",
+ "doc_date": "May 19, 1982",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Gay Talese wrote Honor Thy Father (1971); nearly 200,000 copies had sold by November 1971; Talese met Bill Bonanno in a courthouse in 1965; the book covers the Banana War",
+   "url": "https://en.wikipedia.org/wiki/Honor_Thy_Father"
+  },
+  {
+   "claim": "Talese spent six years with Bill Bonanno for the book",
+   "url": "https://www.newsweek.com/gay-talese-sopranos-and-real-mob-102043"
+  },
+  {
+   "claim": "Bonanno was arrested in Rosarito Beach, Mexico, in November 1981 and pleaded not guilty to grand theft; investigators said elderly customers were cheated over home remodeling",
+   "url": "https://www.upi.com/Archives/1981/11/25/Bonanno-pleads-not-guilty/5242375512400/"
+  },
+  {
+   "claim": "Indicted January 23, 1981 over home repairs for older people; 1973 TV movie of the book; Bound by Honor published in 1999",
+   "url": "https://en.wikipedia.org/wiki/Salvatore_Bonanno"
+  },
+  {
+   "claim": "Salvatore Bonanno was found not guilty in the poster case",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F2/852/434/451175/"
+  },
+  {
+   "claim": "Time’s October 4, 1971 review names Gay Talese as the author and says he met Bill Bonanno in a courtroom corridor in 1965",
+   "url": "https://time.com/archive/6839291/books-second-banana"
+  }
+ ]
+}

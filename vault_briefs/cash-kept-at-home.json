@@ -1,0 +1,46 @@
+{
+ "slug": "cash-kept-at-home",
+ "headline": "The head of Northrop told the FBI his $50,000 for Nixon’s side was cash he kept at home",
+ "fact": [
+  "On July 31, 1972, Thomas V. Jones gave $50,000 in $100 bills to Nixon’s lawyer, Herbert Kalmbach. Jones ran Northrop, which built military planes. In June 1973 he told FBI agents where the cash came from. He had been saving it up at his house for years, he said, as a personal fund for the unexpected."
+ ],
+ "quote": "Cash used for this contribution obtained from personal cash contingency fund Jones had been accumulating for years at his residence.",
+ "quote_by": "FBI Los Angeles office, on its interview with Thomas V. Jones, June 15, 1973",
+ "surprising": [
+  "Less than a year later, Jones and Northrop pleaded guilty over illegal campaign gifts. The Senate Watergate committee reported that the whole $50,000 was company money. Northrop sold planes to the government, and the law barred firms like that from giving to campaigns."
+ ],
+ "context": [
+  "Kalmbach raised money for Nixon. That summer he was also finding cash for the Watergate burglars, and the Jones money was passed along for them. Kalmbach remembered the sum as $75,000. Jones told the FBI that Kalmbach spoke only of general campaign costs. He denied knowing how it would be spent. The Senate committee found no evidence that he knew.",
+  "Jones also told agents that he and three other executives had given $102,000 that spring, using a loan from a French friend. The committee found that this was company money as well, and that loan papers had been backdated to hide it. Its report said the scheme “involved lying to the FBI.”"
+ ],
+ "big_picture": [
+  "The interview and the guilty plea sit less than eleven months apart. Side by side, they show how a hidden company gift was first explained to federal agents."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 54",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2054/view",
+   "page": "99 and 100 of 219"
+  }
+ ],
+ "newness": "Not new in outline. Jones’s claim was in the news in 1973, and the Senate’s 1974 report said he had told investigators the cash was his own. We found little reporting on the FBI interview itself.",
+ "limits": "The page records his words and does not test them. He pleaded guilty over the gifts. Nothing seen here shows he was charged with lying to the FBI.",
+ "seo_title": "The Northrop chief’s $50,000 in cash",
+ "meta_description": "The head of Northrop told the FBI in 1973 that $50,000 in cash for Nixon’s side came from savings at home. Then came a guilty plea.",
+ "doc_date": "June 15, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Senate committee's 1974 report: the $50,000 and the $100,000 were Northrop money, loan notes were backdated, Jones told the FBI and others a different story, no evidence he knew the use of the cash, guilty pleas on May 1, 1974 (pp. 486-489); the scheme 'involved lying to the FBI' (p. 447); Kalmbach's $75,000 and its use for the Watergate defendants (p. 54)",
+   "url": "https://archive.org/details/FinalReportOfTheSenateSelectCommitteeOnPresidentialCampaignActivities"
+  },
+  {
+   "claim": "Northrop pleaded guilty under the law on gifts by government contractors; Jones pleaded guilty to aiding and abetting the illegal contribution",
+   "url": "https://archive.org/stream/WatergateSpecialProsuectionForceReport/Watergate%20Special%20Prosuection%20Force%20Report_djvu.txt"
+  },
+  {
+   "claim": "When the story broke Jones said the money was his own; Kalmbach said $75,000 and Jones $50,000",
+   "url": "https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V09N02_21.pdf"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "slug": "burned-at-the-farm",
+ "headline": "The FBI was told that spare copies of secret Watergate testimony were burned at a farm",
+ "fact": [
+  "In April 1973, words from the secret Watergate grand jury were turning up in the press. The FBI went to the firm that typed the transcripts. Prosecutors got two copies of each one, and the firm had been keeping a third in its safe. The woman in charge told agents that, after a call from the lead prosecutor, she took the spare copies to her farm and burned them."
+ ],
+ "quote": "all transcripts in this matter and took them to her farm where she burned them",
+ "quote_by": "FBI Washington office report, April 18, 1973",
+ "surprising": [
+  "The firm had a second weak spot. Two of its workers typed at home and brought back their pages with the used carbon paper, the inked sheets that made the copies. At the office those went into the trash."
+ ],
+ "context": [
+  "Grand jurors and those who type up their work must keep it secret by law. Prosecutor Earl Silbert first had the FBI sweep the jury room for bugs. It was clean. Then he passed on that columnist Jack Anderson was about to print long quotes. They were word for word, so Silbert thought the leak was at the typing firm.",
+  "Agents spoke with the firm’s key workers and turned up no leaker. Once she learned about the carbons, the woman said, she ordered them all burned from then on. The one lead left was the man who hauled the trash. On a cover note someone put a question mark beside the farm story, and a handwritten line suggests a lie detector test for her. The pages do not say why she burned the copies."
+ ],
+ "big_picture": [
+  "How the words got out is still told two ways. In 2010 The Nation, reviewing a book on Anderson, said his source had combed through the trash and brought him “a handful of stenographic carbons.” In 1992 Silbert said he believed it was a court reporter. He had not run that inquiry, and he gave no name."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 43",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2043/view",
+   "page": "213 of 249",
+   "note": "Other page numbers are left out because those pages show private people’s details."
+  }
+ ],
+ "newness": "Anderson’s use of the transcripts was big news in 1973, and both later accounts of the leak are public. We found no earlier report of what the FBI learned at the firm, or of the burned copies.",
+ "limits": "No one at the firm was found to have leaked anything in these pages. They do not show who gave Anderson the transcripts, whether the trash hauler was found or whether the test was given. The later pages covered here, from late April to mid-May 1973, do not say how the inquiry ended.",
+ "seo_title": "The Watergate transcripts burned at a farm",
+ "meta_description": "In April 1973 the FBI looked for a Watergate leak at a typing firm. Spare copies had been burned, and carbon paper had gone in the trash.",
+ "doc_date": "April 17 to 19, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Jack Anderson obtained and quoted secret Watergate grand jury transcripts",
+   "url": "https://archive.dartmouthalumnimagazine.com/article/1973/12/1/watergate-and-the-press"
+  },
+  {
+   "claim": "Anderson's source had combed through the trash and brought him 'a handful of stenographic carbons' of the sealed testimony; he published until the Justice Department persuaded him to stop (Diane Simon, reviewing Mark Feldstein's Poisoning the Press, 2010)",
+   "url": "https://www.thenation.com/article/archive/merry-go-round-jack-anderson/"
+  },
+  {
+   "claim": "Silbert's oral history of March 7, 1992 (pp. 84-85): the inquiry was assigned to someone else, he thought it found the source, and he believed it was a court reporter",
+   "url": "https://dcchs.org/wp-content/uploads/2019/03/silbert-interview-transcript.pdf"
+  }
+ ]
+}

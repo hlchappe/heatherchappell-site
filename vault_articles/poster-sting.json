@@ -1,0 +1,84 @@
+{
+ "slug": "poster-sting",
+ "subject": "Organized crime: United States",
+ "title": "A history poster, a bug detector and “show” money: inside a 1982 FBI fraud sting",
+ "dek": "Two sons of retired Mafia boss Joe Bonanno were charged in a fraud over a US history poster. One was convicted. The other was found not guilty.",
+ "sections": [
+  {
+   "h": "",
+   "paras": [
+    "In March 1982, FBI agents in Sacramento, California, told headquarters that Joseph Bonanno Jr. had [a device for spotting hidden bugs](brief:bug-detector). They were looking into a fraud, and the FBI was already taping talks in the case.",
+    "His father was Joe Bonanno, a retired Mafia boss. The family name brings to mind New York mob wars. This case was about a wall poster on US history.",
+    "Joseph Bonanno Jr. was convicted. His brother Salvatore Bonanno was charged too, and he was found not guilty in this case. The FBI’s papers on it are in a file added to its online Vault on November 30, 2026. They show how plain the parts of a mob-linked case can be. This one was built from order forms, tapes and a bank deposit no one was supposed to spend."
+   ]
+  },
+  {
+   "h": "The poster deal",
+   "paras": [
+    "The poster belonged to a firm called Sunburst Industries. A purchase order is a promise to buy goods. Sunburst used worthless ones to raise cash, a federal appeals court later said.",
+    "The FBI said investors were offered [fake orders for the poster](brief:history-poster) at 91 percent of their value. They were told they would get their full money back in 30 days. One lender put up $200,000. The check meant to pay it back bounced."
+   ]
+  },
+  {
+   "h": "Money for show",
+   "paras": [
+    "The FBI gave the case a code name, “Skin Burn.” In mob and fraud cases, a Senate hearing record says, the bureau sometimes used a bank deposit to show that it had money.",
+    "In April 1982, headquarters had funds wired for the case. The next day it told Sacramento that the money [“should not be spent.”](brief:money-for-show) A note on the same page says it was “for show purposes only.” The Justice Department’s second in command had approved the deposit. Another note describes a plan to spread the money over nine bank accounts. The amount is blacked out.",
+    "Even this took paperwork. Federal officials were generally barred from putting public money in banks. The FBI had special leave to do it for undercover work, but that had run out on February 1. A headquarters note says Justice Department lawyers told the FBI it could still open new accounts. Another says the code name itself was given to help get “a requested banking exemption.”",
+    "Sacramento expected the targets to check on the deposit through a contact. The pages do not show if they ever did."
+   ]
+  },
+  {
+   "h": "The gadget and the tapes",
+   "paras": [
+    "The FBI said the men were “alert for any law enforcement investigation.” One message calls Bonanno’s device an “RF indicator” that “measures radio transmissions.” The FBI also said it had matched him to the man using the name “Joseph Biscotti.”",
+    "The taping went on. In mid-April, a message said an informant was still usually “wired” for sound when meeting the men. By mid-June, two agents had gone through more than 90 tapes. The parts of the pages that can be read do not show whether the device was ever switched on near the informant, or whether it worked."
+   ]
+  },
+  {
+   "h": "The wrong author",
+   "paras": [
+    "Agents arrested Salvatore Bonanno in Tucson, Arizona, on May 17, 1982. The FBI message about it calls him [the author of “Honor Thy Father.”](brief:talese-mistake) He was the book’s main character. Gay Talese wrote it, and it was a bestseller in 1971. The page does not show how the error came about.",
+    "The arrest was in the poster case. Salvatore Bonanno also faced a separate state case in California, where he was accused of cheating older people over home repairs. He pleaded not guilty. In November 1985, a jury convicted him of eight counts of grand theft in that state case."
+   ]
+  },
+  {
+   "h": "Fifteen charts and two verdicts",
+   "paras": [
+    "The poster case was set for trial in April 1984. Agents had asked the FBI Lab to copy and enlarge papers from the case. The lab made 15 charts, each 40 by 60 inches, and one smaller one. So a case about a poster got poster-size displays of its own.",
+    "The trial did not happen that spring. The judge shut out some of the evidence and threw out the case. An appeals court brought it back in 1985. The pages do not show whether a jury ever saw the charts.",
+    "The trial came in 1986. Salvatore Bonanno was found not guilty. Joseph Bonanno Jr. was convicted, and the FBI says he was given four years in prison. In 1988, an appeals court quoted from his talks with the informant and upheld his conviction."
+   ]
+  }
+ ],
+ "limits": "This article rests on a selection of pages from one 154-page FBI file, with many lines blacked out. The FBI’s messages from 1982 and its 1984 summary were written before the trial, and they give the bureau’s side. The outcome comes from court rulings and later FBI records.",
+ "seo_title": "Inside a 1982 FBI sting over a US history poster",
+ "meta_description": "A 1982 FBI sting looked at fake orders for a US history poster. One son of mob boss Joe Bonanno was convicted. The other was found not guilty.",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Sunburst used worthless purchase orders for the poster; a lender put up $200,000 and the repayment check bounced; Joseph Bonanno Jr.’s conviction was upheld in 1988 in a ruling that quotes his talks; Salvatore Bonanno was found not guilty.",
+   "url": "https://openjurist.org/852/f2d/434"
+  },
+  {
+   "claim": "The trial was set for April 1984; the judge shut out evidence and dismissed the case; an appeals court reversed that in 1985.",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F2/763/1040/198621/"
+  },
+  {
+   "claim": "Joseph Bonanno Jr. was sentenced to four years in November 1986.",
+   "url": "https://www.fbi.gov/history/field-office-histories/sacramento"
+  },
+  {
+   "claim": "Federal officials were generally barred from putting public money in banks; the FBI’s special leave ran out on February 1, 1982; deposits were used to show the bureau had money in some mob and fraud cases.",
+   "url": "https://www.ojp.gov/pdffiles1/Digitization/100071NCJRS.pdf"
+  },
+  {
+   "claim": "Gay Talese wrote “Honor Thy Father” (1971), about the Bonanno family.",
+   "url": "https://en.wikipedia.org/wiki/Honor_Thy_Father"
+  },
+  {
+   "claim": "Salvatore Bonanno pleaded not guilty in the state case; investigators said older customers were cheated over home repairs.",
+   "url": "https://www.upi.com/Archives/1981/11/25/Bonanno-pleads-not-guilty/5242375512400/"
+  }
+ ]
+}

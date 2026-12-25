@@ -1,0 +1,51 @@
+{
+ "slug": "garbage-sting",
+ "headline": "FBI garbage sting jailed Joseph Gambino. Its own analysts said it failed its main goal",
+ "fact": [
+  "An undercover FBI garbage case named Gemini sent Joseph Gambino to prison. In a March 1980 study of the Gambino crime family, the FBI’s own New York analysts said the case still fell short. The New York office had “failed its primary objective,” they wrote. That goal was to get inside a garbage haulers’ trade group and build a case on it."
+ ],
+ "quote": "the NYO failed its primary objective to prosecute and penetrate the Association of Trade Waste Removers ... business is conducted on an \"as usual\" basis in his absence",
+ "quote_by": "FBI New York Investigative Analysis Unit, March 3, 1980. NYO means the FBI’s New York Office",
+ "surprising": [
+  "A prison term usually counts as a win, and this one took undercover work to get. The analysts looked at what came next. With him gone, they said, business went on “as usual.”"
+ ],
+ "context": [
+  "Agents arrested Joseph Gambino on March 2, 1977. A court ruling from that year tells how the sting worked. In fall 1976 the FBI set up its own garbage company. It opened a Bronx office, bought trucks and signed up a service station that December.",
+  "Then Carlo Conti came to the office. He threatened to throw an undercover agent out of the window, and the talk was taped. Conti and Joseph Gambino were convicted of conspiracy, extortion and other crimes. Joseph Gambino was also convicted of tax evasion. The trial judge found that the two kept control of garbage stops by threats and beatings. An appeals court upheld every conviction in November 1977. Its ruling says Joseph Gambino was active in a garbage company. It does not tie him to a crime family."
+ ],
+ "big_picture": [
+  "The page shows a gap between winning a case and changing a trade. A 1982 study paid for by the Justice Department said waste haulers in the New York area ran a cartel, a pact to block rivals. It said mob ties helped hold that pact together."
+ ],
+ "source": [
+  {
+   "file": "Gambino LCN Family Part 02",
+   "url": "https://vault.fbi.gov/gambino-lcn-family/gambino-lcn-family-part-02/view",
+   "page": "78 of 158"
+  },
+  {
+   "file": "Gambino LCN Family Part 02",
+   "url": "https://vault.fbi.gov/gambino-lcn-family/gambino-lcn-family-part-02/view",
+   "page": "127 of 158 (also 135)"
+  }
+ ],
+ "newness": "The FBI added this file to its Vault in September 2026. The sting and the convictions are on record in a 1977 court ruling. We found no earlier report that the FBI’s analysts called it a failure at its main goal.",
+ "limits": "The page shows only that the FBI was aiming at the trade group; it is no proof that the group did wrong.",
+ "seo_title": "FBI garbage sting jailed a Gambino, missed its goal",
+ "meta_description": "A 1980 FBI report said a garbage sting put a Gambino in prison but failed its main goal, and that business went on “as usual” without him.",
+ "doc_date": "March 3, 1980",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The FBI set up a garbage company in fall 1976; Joseph Gambino and Carlo Conti were convicted, and the convictions were affirmed November 21, 1977",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F2/566/414/400189/"
+  },
+  {
+   "claim": "Text of the ruling, with no use of the name Gemini",
+   "url": "https://law.resource.org/pub/us/case/reporter/F2/566/566.F2d.414.77-1337.77-1336.294.348.html"
+  },
+  {
+   "claim": "A 1982 National Institute of Justice study found a cartel in New York area waste hauling, kept together in part by organized crime",
+   "url": "https://nij.ojp.gov/index%2ephp/library/publications/racketeering-legitimate-industries-two-case-studies-executive-summary"
+  }
+ ]
+}

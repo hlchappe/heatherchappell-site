@@ -1,0 +1,55 @@
+{
+ "slug": "call-from-perry",
+ "headline": "The FBI ran down a call from McVeigh’s jail town. It was a man telling family he was safe",
+ "fact": [
+  "At 11:04 a.m. on April 19, 1995, two hours after the Oklahoma City bomb went off, someone in Perry, Oklahoma, phoned Lake Havasu City, Arizona. The FBI singled out the call and worked out who made it. It was a man calling his father-in-law. He wanted to say that the blast had not hurt him or his family."
+ ],
+ "quote": "AN INDIVIDUAL CALLING HIS FATHER-IN-LAW TO INFORM THEM THAT HE AND HIS FAMILY TRAVELING THROUGH OKLAHOMA WERE NOT HARMED BY THE EXPLOSION",
+ "quote_by": "FBI Oklahoma City command post, report to all field offices, November 6, 1995",
+ "surprising": [
+  "On paper, the call could look bad. A state trooper had stopped Timothy McVeigh near Perry about 45 minutes before, and he was taken to the jail in that town. He had also spent much of early 1995 in Kingman, Arizona, in the same county as Lake Havasu City. But the caller and his family were just traveling through Oklahoma."
+ ],
+ "context": [
+  "The bomb killed 168 people. McVeigh was stopped at about 10:20 that morning because his car had no license plate. He was still in the Perry jail two days later, when the FBI found out he was there.",
+  "The answer about the call came in a report sent to every FBI office more than six months later. The same report tracks another call, made from Terry Nichols’s home phone to a Nebraska newspaper six days before the bombing. Agents were still trying to learn why."
+ ],
+ "big_picture": [
+  "Some facts in a big case seem to fit and do not. The time was close, the town was right, and the caller was phoning a part of Arizona that McVeigh knew. The FBI had to find the man to learn that the call was harmless. The report gives it two sentences."
+ ],
+ "source": [
+  {
+   "file": "BOMBROB and Operation Punchout Part 05",
+   "url": "https://vault.fbi.gov/bombrob-and-operation-punchout/bombrob-and-operation-punchout-part-05/view",
+   "page": "3 and 8 of 469",
+   "note": "A page number is left out because that page names someone who was never charged in the bombing."
+  }
+ ],
+ "newness": "We found no earlier report of this call. A researcher’s site has posted the middle part of this FBI report, which breaks off just as the call comes up.",
+ "limits": "The report does not say why the FBI flagged the call. The reasons given here come from what is known about McVeigh.",
+ "seo_title": "The phone call from Perry, Oklahoma",
+ "meta_description": "Two hours after the Oklahoma City bombing, a call went from Perry to Arizona. The FBI checked it. A traveler was telling family he was safe.",
+ "doc_date": "November 6, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The bombing killed 168 people, 19 of them children",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  },
+  {
+   "claim": "McVeigh was stopped at about 10:20 a.m. for having no license plate and taken to the county jail in Perry",
+   "url": "https://famous-trials.com/oklacity/714-mcveigharrest"
+  },
+  {
+   "claim": "New York Times, April 22, 1995: the FBI learned on April 21 that McVeigh was in the Perry jail, less than an hour before a court hearing",
+   "url": "https://libertarianinstitute.org/documents/1995_04_22-NY_Times-Just_Before_He_Was_to_Be_Freed_Prime_Bombing_Suspect_Is_Identified.pdf"
+  },
+  {
+   "claim": "McVeigh rented motel rooms in Kingman, Arizona, in January, February and April 1995",
+   "url": "https://www.pbs.org/wgbh/pages/frontline/documents/mcveigh/mcveigh2.html"
+  },
+  {
+   "claim": "Kingman and Lake Havasu City are both in Mohave County, Arizona",
+   "url": "https://en.wikipedia.org/wiki/Mohave_County"
+  }
+ ]
+}

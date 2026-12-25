@@ -1,0 +1,54 @@
+{
+ "slug": "ay-instead-of-ai",
+ "headline": "Epstein said he wanted to fund \"AY,\" machines that ask why, instead of AI",
+ "fact": [
+  "On October 1, 2018, Epstein emailed three scientists with an idea he called \"AY.\" He said it meant questions made by a machine, as in \"why.\" He wrote that such questions, or even math proofs, seemed more interesting to him than a machine's answers. He ended with \"Lets try.\" The file shows no reply, so it does not show what the three thought."
+ ],
+ "quote": "I believe deep mind is incorrectly named, as it is mostly deep brain.",
+ "quote_by": "Jeffrey Epstein to Joi Ito, Martin Nowak and Joscha Bach, October 1, 2018",
+ "surprising": [
+  "Epstein is known for paying for AI work. Here he sets AI aside and says he would like to fund something else. He also pokes at the name of DeepMind, Google's famous AI lab. To him, a machine that turns out answers was \"mostly deep brain.\""
+ ],
+ "context": [
+  "Ito then ran the MIT Media Lab. Nowak led a Harvard program that got $6.5 million from Epstein. Bach had worked at both schools with help from Epstein's money.",
+  "Epstein was arrested on federal sex trafficking charges nine months later and died in jail before trial. Ito said he was sorry for taking the money, and he quit in September 2019. Harvard limited Nowak's work for two years in 2021 over his dealings with Epstein. Bach has written that Epstein \"never influenced the topics or goals of my research.\""
+ ],
+ "big_picture": [
+  "The note is a small window on how Epstein dealt with scientists late in his life. Ten years after his guilty plea, he was still floating research ideas to people at top schools and talking about paying for them. No file read here shows that \"AY\" went further."
+ ],
+ "source": [
+  {
+   "file": "EFTA01021357, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01021357.pdf",
+   "page": "1 (stamped EFTA01021357)"
+  }
+ ],
+ "newness": "We found no earlier report of this. Paywalled stories, social media and video could not be fully searched.",
+ "limits": "This is one email from Epstein. It shows no answer, no plan and no payment.",
+ "seo_title": "Epstein's \"AY\" idea: machines that ask why",
+ "meta_description": "In an October 2018 email to three scientists, Epstein said he would like to fund machine-made questions, which he called \"AY,\" instead of AI.",
+ "doc_date": "October 1, 2018",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Ito apologized August 15, 2019 and resigned as MIT Media Lab director September 7, 2019",
+   "url": "https://www.technologyreview.com/2019/09/07/133122/joi-ito-mit-media-lab-resignation-jeffrey-epstein-sex-abuse-donation/"
+  },
+  {
+   "claim": "Harvard sanctioned Nowak in March 2021, with limits for two years; Epstein gave his program $6.5 million, 1998 to 2008",
+   "url": "https://www.harvardmagazine.com/2021/03/martin-nowak-sanctioned-for-jeffrey-epstein-involvement"
+  },
+  {
+   "claim": "Bach: funded in part by Epstein 2013 to 2017 at MIT Media Lab and Harvard; 'Epstein never influenced the topics or goals of my research'",
+   "url": "https://joscha.substack.com/p/on-the-jeffrey-epstein-affair"
+  },
+  {
+   "claim": "2008 plea; July 6, 2019 arrest; August 10, 2019 death",
+   "url": "https://www.wusf.org/2025-07-25/jeffrey-epstein-files-tracing-the-legal-cases-that-led-to-sex-trafficking-charges"
+  },
+  {
+   "claim": "DeepMind has been owned by Google since 2014",
+   "url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  }
+ ]
+}

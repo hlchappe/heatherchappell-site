@@ -1,0 +1,64 @@
+{
+ "slug": "libel-the-critics",
+ "headline": "The FBI weighed a libel suit to “discourage and stop” a critic of its JFK murder probe",
+ "fact": [
+  "Harold Weisberg wrote books that attacked the official story of President Kennedy’s murder. On January 26, 1967, an FBI lab memo said his claims seemed to be libel, which means false written claims that hurt someone’s name. It asked for a legal review, as part of an effort to “discourage and stop” such attacks. Five days later, the FBI’s legal unit agreed the claims were libelous."
+ ],
+ "quote": "in an effort to discourage and stop such highly irresponsible and unwarranted attacks against the Bureau on the part of Weisberg and others like him, [redacted]",
+ "quote_by": "FBI lab memo to Mr. Conrad, January 26, 1967",
+ "surprising": [
+  "You might expect the FBI to answer a critic with facts. It did some of that. In July 1966, someone tied to a TV talk show asked for help to refute Weisberg before he came on. The FBI sent public material. The 1967 memos went further and brought in the FBI’s legal staff."
+ ],
+ "context": [
+  "The Warren Commission studied the 1963 murder. Its 1964 report said Lee Harvey Oswald acted alone. Weisberg, a former reporter and Senate investigator, published his own books to dispute it. The memo dealt with his second one, “Whitewash II.” The FBI said it implied that a lab agent had cut frames from a film of the shooting. The memo called that false. It said the FBI’s copy still had those frames.",
+  "The FBI’s online copy blacks out what the lab proposed. A fuller copy in Weisberg’s own papers says the FBI might look into a libel suit in the agent’s name. A follow-up memo that February said the agent planned no action. It said no one could be sure a suit would help the FBI."
+ ],
+ "big_picture": [
+  "The FBI had a real complaint, since the book accused one of its agents of tampering with evidence. The memo’s stated aim was wider than that one claim. It was to stop attacks on the FBI by Weisberg “and others like him.” In court papers, Weisberg later said the agent chose not to sue."
+ ],
+ "source": [
+  {
+   "file": "Harold Weisberg Part 01 (Final)",
+   "url": "https://vault.fbi.gov/harold-weisberg/Harold%20Weisberg%20Part%2001%20%28Final%29/view",
+   "page": "59 of 178"
+  },
+  {
+   "file": "Harold Weisberg Part 01 (Final)",
+   "url": "https://vault.fbi.gov/harold-weisberg/Harold%20Weisberg%20Part%2001%20%28Final%29/view",
+   "page": "60 of 178"
+  },
+  {
+   "file": "Harold Weisberg Part 01 (Final)",
+   "url": "https://vault.fbi.gov/harold-weisberg/Harold%20Weisberg%20Part%2001%20%28Final%29/view",
+   "page": "39 of 178"
+  }
+ ],
+ "newness": "Parts of this have been public for decades. Weisberg got a fuller copy of the memo, quoted it in a 1983 court affidavit and raised the lawsuit plan again in a 1985 motion. The papers are in a college archive. Our searches found no news story about it, but his later books may tell it, and we could not search them in full.",
+ "limits": "The lawsuit idea is blacked out in the FBI’s online copy and comes from the fuller copy in Weisberg’s papers at Hood College. No page read shows that a suit was filed.",
+ "seo_title": "FBI weighed a libel suit to stop a JFK critic, 1967",
+ "meta_description": "In 1967, an FBI lab memo sought a legal review to “discourage and stop” attacks by a critic of the JFK murder probe. A libel suit was one idea.",
+ "doc_date": "January 26, 1967",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Lawrence Journal-World, 2002: Harold Weisberg",
+   "url": "https://www2.ljworld.com/news/2002/feb/23/warren_commission_critic/"
+  },
+  {
+   "claim": "History.com: Warren report delivered, September 24, 1964",
+   "url": "https://www.history.com/this-day-in-history/september-24/warren-commission-report-delivered-to-president-johnson"
+  },
+  {
+   "claim": "Hood College, Weisberg Collection: fuller copy of the January 1967 memo",
+   "url": "http://jfk.hood.edu/Collection/Weisberg%20Subject%20Index%20Files/S%20Disk/Shaneyfelt%20Lyndal%20L%20Deposition%20in%20CA%2075-226%2003-29-77/Item%2002.pdf"
+  },
+  {
+   "claim": "Hood College, Weisberg Collection: 1983 court affidavit",
+   "url": "http://jfk.hood.edu/Collection/Civil%20Actions/CA%2078-322%20--%2078-420%20Weisberg%20V%20FBI/CA%2078-0322%20230.pdf"
+  },
+  {
+   "claim": "Hood College, Weisberg Collection: 1985 court motion",
+   "url": "http://jfk.hood.edu/Collection/Civil%20Actions/CA%2078-322%20--%2078-420%20Weisberg%20V%20FBI/CA%2078-0322%20401.pdf"
+  }
+ ]
+}

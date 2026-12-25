@@ -1,0 +1,61 @@
+{
+ "slug": "eighty-million-plan",
+ "headline": "Epstein was pitched an $80 million thinking machine that would go to college",
+ "fact": [
+  "On December 2, 2013, AI researcher Ben Goertzel wrote a 30-page funding proposal under the heading \"Jeffrey Epstein IV Foundation.\" It asked for about $80 million over eight years. A team of 80 would build a machine with human-level intelligence. The document is a request. Nothing we have seen shows that Epstein paid for it."
+ ],
+ "quote": "It will also be able to control robots moving commonsensically through everyday human environments, including attending and passing college classes.",
+ "quote_by": "Ben Goertzel, funding proposal, December 2, 2013",
+ "surprising": [
+  "ChatGPT was still nine years away. The plan said that in five years the machine would think like a child of 3 to 5. In three more it would rewrite its own code and work as a scientist. The budget had room for 1,000 cloud servers at $25 a month each."
+ ],
+ "context": [
+  "Goertzel had led AI work in Hong Kong that Epstein helped pay for. That autumn, a press release from Epstein's own website had praised his gift to that work. Two weeks before this proposal, Goertzel had emailed him with a smaller idea, about $750,000 a year for three years.",
+  "The $80 million plan came with a cheaper version. It would keep about 15 experts in places like the United States. Much of the rest would go to iCog Labs in Addis Ababa, Ethiopia, and the yearly cost would fall from $11 million to $3 million or less.",
+  "Goertzel said in 2026 that he got about $360,000 from Epstein in all. He wrote that he did not know of Epstein's crimes, \"or I wouldn't have been dealing with him.\""
+ ],
+ "big_picture": [
+  "The proposal says the AI field had spent decades on narrow tools and it was time to aim for a thinking machine again. It shows how large a sum one researcher hoped for, five years after Epstein's guilty plea in Florida."
+ ],
+ "source": [
+  {
+   "file": "EFTA01103465, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01103465.pdf",
+   "page": "1 and 2 (stamped EFTA01103465 and EFTA01103466)"
+  },
+  {
+   "file": "EFTA01103465, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01103465.pdf",
+   "page": "20 and 21 (stamped EFTA01103484 and EFTA01103485)"
+  },
+  {
+   "file": "EFTA01794097, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01794097.pdf",
+   "page": "3 (stamped EFTA01794099)"
+  }
+ ],
+ "newness": "We found no earlier report of this proposal. Goertzel's other funding from Epstein has been widely covered. Paywalled stories, social media and video could not be searched.",
+ "limits": "The saved copy covers 7 of the 30 pages, and it does not show whether Epstein read the plan or answered it.",
+ "seo_title": "The $80 million thinking machine pitched to Epstein",
+ "meta_description": "A 2013 proposal asked Jeffrey Epstein's foundation for about $80 million to build a thinking machine that could pass college classes.",
+ "doc_date": "December 2, 2013",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "PR Newswire, October 10, 2013: release issued by Epstein's own site on AI software in Hong Kong",
+   "url": "https://prnewswire.com/news-releases/harvard-investor-jeffrey-epstein-funds-revolutionary-thinking-software-in-hong-kong-227211821.html"
+  },
+  {
+   "claim": "Ben Goertzel: Goertzel vs Epstein, February 20, 2026 (about $360,000 in all)",
+   "url": "https://bengoertzel.substack.com/p/goertzel-vs-epstein"
+  },
+  {
+   "claim": "History.com: ChatGPT released November 30, 2022",
+   "url": "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai"
+  },
+  {
+   "claim": "Wikipedia: Jeffrey Epstein (convicted in Florida, 2008)",
+   "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+  }
+ ]
+}

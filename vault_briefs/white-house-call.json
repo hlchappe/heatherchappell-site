@@ -1,0 +1,69 @@
+{
+ "slug": "white-house-call",
+ "headline": "A White House watchdog called the FBI about a failed bank days after a newspaper story",
+ "fact": [
+  "On August 27, 1982, a lawyer for the President’s Intelligence Oversight Board phoned the FBI. A Wall Street Journal series that week had looked at Nugan Hand, a failed Sydney bank. The lawyer asked if the FBI held anything “derogatory,” or damaging, on former US intelligence officials who had done business with the bank."
+ ],
+ "quote": "concerning any derogatory information the FBI may have developed relative to former U.S. intelligence community officials involved in a business relationship with Nugan Hand, Ltd.",
+ "quote_by": "FBI Inspection Division memo, August 31, 1982",
+ "surprising": [
+  "In public, the CIA denied any part in the bank. The State Department said it was no US government operation. Yet a White House board was checking for itself three days after the first story ran. A CIA memo released in 2006 says the news stories were what set off the inquiry."
+ ],
+ "context": [
+  "The board had three members from outside the government. Its job was to tell the president about spy work that might break the law.",
+  "Nugan Hand failed in 1980 after one of its founders, Frank Nugan, was found dead. The Journal reported that retired US officers and former CIA people had worked for the bank or with it. That is no sign that any of them did wrong.",
+  "The board’s counsel also met with a CIA officer on August 31. The officer said the agency had looked into the claims against it and found them false. On September 16, the FBI’s criminal division added a note to the FBI memo. It had asked all its staff and knew of no “substantive investigations,” or real cases, on the bank."
+ ],
+ "big_picture": [
+  "The board was set up to watch the spy agencies for the president. In this case, it was a newspaper that got its attention. The two sets of papers show how fast that can happen. Within a week of the first story, the board had asked both the FBI and the CIA about the bank."
+ ],
+ "source": [
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "282 of 478"
+  },
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "283 of 478"
+  },
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "285 of 478"
+  }
+ ],
+ "newness": "The former officials’ ties to the bank were reported in 1982 and are well known. CIA papers released in 2006 show that the board was looking into the bank. We found no earlier report of its call to the FBI. FBI papers on the bank have been online since at least 2015.",
+ "limits": "The pages do not show what the board decided, or that any former official did anything wrong. The board’s own meeting files are listed as closed at the Reagan Library.",
+ "seo_title": "White House board asked the FBI about Nugan Hand",
+ "meta_description": "In August 1982 a lawyer for a White House intelligence board phoned the FBI about former US officials with business ties to the failed Nugan Hand bank.",
+ "doc_date": "August 31, 1982",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Wall Street Journal series began August 24, 1982; it described retired officers' and former CIA people's ties to the bank, the CIA's denial and the State Department's statement that Nugan Hand was not in any way a US government operation",
+   "url": "https://www.cia.gov/readingroom/document/cia-rdp84b00049r000902240019-0"
+  },
+  {
+   "claim": "CIA memo for the record, August 31, 1982 (released August 21, 2006): the board's counsel said his inquiry was occasioned by the three Wall Street Journal articles of August 24 to 26; the CIA officer told him an internal investigation had found the claims against the agency false",
+   "url": "https://archive.org/details/cia-readingroom-document-cia-rdp84b00049r001102610020-4"
+  },
+  {
+   "claim": "CIA memo, September 9, 1982 (released 2006): the board's counsel 'currently is pursuing press allegations that CIA was involved' in the bank",
+   "url": "https://archive.org/details/cia-readingroom-document-cia-rdp84b00049r001102610016-9"
+  },
+  {
+   "claim": "Executive Order 12334 (December 4, 1981): three members from outside government, within the White House Office; the board tells the president of intelligence activities that may be unlawful",
+   "url": "https://www.presidency.ucsb.edu/documents/executive-order-12334-presidents-intelligence-oversight-board"
+  },
+  {
+   "claim": "Every folder listed in the Reagan Library's guide to the board's records is marked closed",
+   "url": "https://www.reaganlibrary.gov/sites/default/files/finding_aids_pdfs/219977.pdf"
+  },
+  {
+   "claim": "Frank Nugan was found dead in January 1980; the bank went into receivership that April",
+   "url": "https://adb.anu.edu.au/biography/nugan-francis-john-11266"
+  }
+ ]
+}

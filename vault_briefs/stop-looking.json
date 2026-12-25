@@ -1,0 +1,75 @@
+{
+ "slug": "stop-looking",
+ "headline": "An FBI officer wanted Australia’s drug inquiry to stop looking for FBI reports",
+ "fact": [
+  "In August 1982, an Australian royal commission on drugs wanted to see FBI reports on Nugan Hand, a failed Sydney bank. The FBI’s officer at the US embassy in Canberra sent a cable about it. The cable asked for a letter to use with officials who might get the commission to “desist,” or stop looking."
+ ],
+ "quote": "LEGAT MAY ADVISE INTERESTED OFFICIALS WHO MAY BE ABLE TO SUCCESSFULLY CONVINCE ARCID TO DESIST IN ITS EFFORTS TO LOCATE AND REVIEW THE ALLEGED BUREAU REPORTS RELATING TO NUGAN HAND",
+ "quote_by": "FBI officer in Canberra, August 9, 1982. LEGAT is the FBI’s embassy post. ARCID is the drug commission",
+ "surprising": [
+  "Allies often help each other with drug cases. Here an FBI officer hoped to head off one part of an ally’s official inquiry. In fairness, the FBI’s position was that it had done no real investigation of the bank, so there was no such report to find. The reply to the cable is blacked out."
+ ],
+ "context": [
+  "Nugan Hand fell apart in 1980 after one of its founders, Frank Nugan, was found dead. Talk of drug money and spy ties grew.",
+  "A month before the August cable, the same office had complained about the press. It said 119 heavily blacked-out pages had gone to an Australian journalist, and that news stories then called them a “report.” Press accounts said a paper, the National Times, was allowed to see 71 of about 151 pages.",
+  "In March 1983, Australia told its royal commission on drug trafficking to look into the bank itself. The judge in charge, Donald Stewart, later went through the files at FBI headquarters. In 1985 the government said he had seen nothing there to support claims that the CIA used the bank."
+ ],
+ "big_picture": [
+  "The blacked-out pages fed the story of a hidden FBI report. The cable shows an officer hoping to end the search for one. In the end, a judge got to see the files, and Australia told the public what he made of them."
+ ],
+ "source": [
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "278 of 478"
+  },
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "279 of 478"
+  },
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "274 of 478"
+  },
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "275 of 478"
+  },
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "285 of 478"
+  }
+ ],
+ "newness": "The press reported in 1982 that the FBI had blacked out most of its Nugan Hand pages and would not share more with Australian police. We found no earlier report of this request to get the commission to stop looking. FBI papers on the bank have been online since at least 2015.",
+ "limits": "The reply is blacked out, so the pages do not show whether a letter was sent or whether anyone spoke to the commission.",
+ "seo_title": "FBI officer hoped a drug inquiry would stop looking",
+ "meta_description": "In 1982 an FBI officer in Canberra asked for a letter to help get an Australian drug inquiry to stop seeking FBI reports on the Nugan Hand bank.",
+ "doc_date": "August 9, 1982",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The National Times was told it could see 71 of some 151 FBI pages, with page after page blacked out; an FBI team that visited Sydney in April 1982 would not release more; Australian police said they never got the FBI's information",
+   "url": "https://www.cia.gov/readingroom/document/cia-rdp84b00049r000902240019-0"
+  },
+  {
+   "claim": "The same page count and black-outs, reported in Canada",
+   "url": "https://archive.macleans.ca/article/1982/9/6/the-scandal-of-nugan-hand"
+  },
+  {
+   "claim": "Letters Patent of March 28, 1983 widened Donald Stewart's royal commission on drug trafficking (set up June 25, 1981) to cover the Nugan Hand Group",
+   "url": "https://www.legislation.gov.au/C2004Q01014/asmade/1983-03-28/text/original/pdf"
+  },
+  {
+   "claim": "Ministerial statement, Australian House of Representatives, November 27, 1985 (Hansard p. 3785): the report notes that the Royal Commissioner examined the FBI files at FBI headquarters and there was nothing in them which would lend credence to the CIA allegation (Hansard page in the Cabinet papers on Nugan Hand, Part 2, on the Internet Archive)",
+   "url": "https://archive.org/details/Nugan-Hand"
+  },
+  {
+   "claim": "Frank Nugan was found dead in January 1980; the bank went into receivership that April",
+   "url": "https://adb.anu.edu.au/biography/nugan-francis-john-11266"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "one-agent-part-time",
+ "headline": "A prosecutor asked for six FBI agents on a murder crew. At first he got one, part time",
+ "fact": [
+  "Federal prosecutor Walter Mack wanted six FBI agents for a case against Roy DeMeo’s Mafia crew in 1982. An FBI summary says a New York squad had “no manpower” to give him full time. One agent was assigned part time at first. The same page says the crew “murdered over two-hundred (200) people” between 1970 and 1983."
+ ],
+ "quote": "had no manpower to assign on a full time basis. Instead, SA [redacted] was assigned on a part-time basis, to assist Mack and his team in what ever way he could.",
+ "quote_by": "FBI New York summary of the DeMeo case, undated on the page, written after June 1989",
+ "surprising": [
+  "A crew blamed for that many deaths might seem sure to get a full team at once. The summary gives a plain reason. The squad was tied up in a major case on Angelo Ruggiero, another Gambino mobster. The gap closed, though. FBI involvement “increased rapidly,” it says, and an agent was then “fully assigned.”"
+ ],
+ "context": [
+  "DeMeo was a soldier, or sworn member, in the Gambino family. His crew worked out of Brooklyn. The page lists stolen cars, drugs, pornography and loansharking, which means lending at illegal rates. City police, postal agents and tax agents joined the March 1982 meeting too. DeMeo was murdered in 1983.",
+  "The 200 figure is the FBI’s own. The court case was smaller. A 1984 indictment tied Gambino boss Paul Castellano and 20 others to 25 murders, the Christian Science Monitor reported. The FBI summary counts 22 convictions over two trials, the second ending in June 1989."
+ ],
+ "big_picture": [
+  "The page shows how thin the FBI’s part was at the start of a case that became famous. The same squad already had another Gambino target. That case mattered as well. Recordings of Ruggiero later helped agents get approval to bug the home of Castellano."
+ ],
+ "source": [
+  {
+   "file": "Roy Albert Demeo Part 03 (Final)",
+   "url": "https://vault.fbi.gov/roy-albert-demeo/Roy%20Albert%20Demeo%20Part%2003%20%28Final%29/view",
+   "page": "138 of 599"
+  }
+ ],
+ "newness": "The crew’s killings and the task force that chased it are well known. We found no earlier report of this staffing request. The 1992 book Murder Machine tells the story of the case, and we could not check it.",
+ "limits": "The page does not say how long the part-time help lasted or what difference it made.",
+ "seo_title": "FBI lent one part-time agent to DeMeo murder case",
+ "meta_description": "An FBI summary says a prosecutor asked for six agents to go after Roy DeMeo’s Mafia crew in 1982. A busy New York squad lent one, part time.",
+ "doc_date": "Undated on the page; written after June 1989",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "A 1984 indictment tied Paul Castellano and 20 associates to 25 murders",
+   "url": "https://www.csmonitor.com/1984/0402/040246.html"
+  },
+  {
+   "claim": "Roy DeMeo led a Gambino crew tied to as many as 200 killings",
+   "url": "https://themobmuseum.org/blog/roy-demeo-no-3-on-list-of-top-5-most-notorious-mob-hitmen/"
+  },
+  {
+   "claim": "Recordings of Angelo Ruggiero gave the legal basis for bugging Paul Castellano's home",
+   "url": "https://en.wikipedia.org/wiki/Angelo_Ruggiero"
+  }
+ ]
+}

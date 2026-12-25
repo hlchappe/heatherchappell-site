@@ -1,0 +1,38 @@
+{
+ "slug": "as-informative-as-newspapers",
+ "headline": "The FBI said the CIA’s Watergate answers told it about as much as the daily paper",
+ "fact": [
+  "In a 1974 study of its own work, the FBI looked back at what the CIA had told it about people tied to Watergate. When the FBI sent over names to check, the CIA’s “guarded” answers were about as useful as reading the news, the study said. It also said CIA staff had seemed “considerably less than responsive and candid.”"
+ ],
+ "quote": "the guarded information we received in response to name checks was about as informative as were the daily newspapers",
+ "quote_by": "FBI study of its Watergate work, July 5, 1974",
+ "surprising": [
+  "Six weeks after the break-in, the CIA did hand over something useful. A top CIA man brought a note to acting FBI chief L. Patrick Gray. It said the CIA had helped planner Howard Hunt with false papers and a disguise, lent him a hidden camera, and developed a roll of film for him. The study says Gray then ordered no more digging into what the note described."
+ ],
+ "context": [
+  "Hunt had once worked for the CIA. The film showed the office of a psychiatrist who had treated Daniel Ellsberg, the man who leaked the Pentagon Papers. Hunt’s team later broke in there. The note said only that the pictures showed a place no one could name.",
+  "The study does not blame the CIA for Watergate. It says the FBI found no evidence that the CIA planned the break-in or carried it out. The authors also believed the CIA’s help to Hunt had nothing to do with it. A panel on the CIA, set up by President Ford, said in 1975 that the agency had failed to give the Justice Department facts it should have known were relevant."
+ ],
+ "big_picture": [
+  "The FBI was defending its own record when it wrote this, and that shapes the tone. Still, the note shows that a lead to an earlier burglary sat in the FBI chief’s hands in July 1972."
+ ],
+ "source": [
+  {
+   "file": "Watergate Summary Part 01",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Summary%20Part%2001/view",
+   "page": "71, 73 and 74 of 123"
+  }
+ ],
+ "newness": "The CIA’s help to Hunt has been public since the 1970s. We found little reporting on how sharply the FBI put it in its own study.",
+ "limits": "This is the FBI’s side of the story. The study does not say that Gray or anyone else at the FBI knew what the film showed.",
+ "seo_title": "What the FBI really thought of the CIA’s help",
+ "meta_description": "In a 1974 study, the FBI said the CIA’s answers about the Watergate burglars were about as informative as the daily papers.",
+ "doc_date": "July 5, 1974",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Rockefeller Commission (1975) on Hunt's CIA career, CIA aid to Hunt, the film of the psychiatrist's office, and the failure to give the Justice Department what the CIA had",
+   "url": "https://www.fordlibrarymuseum.gov/library/exhibits/intelligence/RockComm_Chap14_InvolveWH.pdf"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "senate-fifty-names",
+ "headline": "Senate staff asked about Epstein and Trump in 2018, texts labeled Bannon say",
+ "fact": [
+  "Eight and a half hours of questions, fifteen minutes of them about Epstein. That is how texts from November 20, 2018, describe a talk with Senate staff. They come from a contact the Justice Department's file labels Steve Bannon. The same contact told Epstein that each witness was asked about the same 50 names. This is one side's account. Being on such a list is no sign of wrongdoing."
+ ],
+ "quote": "Yes ::: \"what is his relationship with potus \" ; \"does he talk about trump\"; \"when was last time he saw trump\"... etc etc etc",
+ "quote_by": "Text labeled Steve Bannon, on the questions about Epstein, November 21, 2018",
+ "surprising": [
+  "This was more than seven months before Epstein's arrest, and a week before the Miami Herald series made him front-page news. Yet by this account, a Senate panel looking into Russia and the 2016 election already had him on its list. “Why me?” Epstein asked. “Somehow your name has come up in this thing,” came the answer."
+ ],
+ "context": [
+  "The Senate Intelligence Committee was looking into Russia and Trump's 2016 campaign, which Bannon had helped run. Reuters had reported in October that its staff planned to interview him in late November. A text labeled Bannon two days before this one says “Senate intel prep.”",
+  "The texts say the list held 25 Russian names and 25 American ones, with Epstein near the top of the American half. We found no public word from the committee on such a list. Trump has said he had “nothing to do with Jeffrey Epstein.”"
+ ],
+ "big_picture": [
+  "If the account is right, Senate staff were asking about Epstein and Trump before the case returned to the headlines. Epstein heard the questions within hours, from a witness who had just faced them."
+ ],
+ "source": [
+  {
+   "file": "EFTA01615447, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01615447.pdf",
+   "page": "1 (stamped EFTA01615447)"
+  },
+  {
+   "file": "EFTA01615447, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01615447.pdf",
+   "page": "2 (stamped EFTA01615448)"
+  },
+  {
+   "file": "EFTA01615447, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01615447.pdf",
+   "page": "3 (stamped EFTA01615449)"
+  },
+  {
+   "file": "EFTA01615451, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01615451.pdf",
+   "page": "2 (stamped EFTA01615452)"
+  },
+  {
+   "file": "EFTA01615451, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01615451.pdf",
+   "page": "3 (stamped EFTA01615453)"
+  },
+  {
+   "file": "EFTA01615441, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01615441.pdf",
+   "page": "5 (stamped EFTA01615445)"
+  }
+ ],
+ "newness": "We found little reporting on this. A reporter posted about the interview in November 2025, and a few small sites and newsletters quoted the texts that month. We could not search paywalled stories, social media or video in full.",
+ "limits": "The texts do not show the list itself, why any name was on it, or what the witness told the staff.",
+ "seo_title": "Senate staff asked about Epstein in 2018, texts say",
+ "meta_description": "Texts from November 2018 say Senate Intelligence staff asked a witness about Jeffrey Epstein and Trump, months before Epstein's arrest.",
+ "doc_date": "November 20, 2018",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Senate Intelligence Committee planned a staff interview of Bannon in late November 2018 (Reuters, via VOA)",
+   "url": "https://www.voanews.com/a/sources-us-senate-panel-probes-former-trump-aide-bannon/4637390.html"
+  },
+  {
+   "claim": "The Miami Herald series ran November 28, 2018; Epstein was arrested July 6, 2019",
+   "url": "https://globalnews.ca/news/5750853/jeffrey-epstein-case-timeline"
+  },
+  {
+   "claim": "Trump's February 2026 remark",
+   "url": "https://www.business-standard.com/world-news/i-have-nothing-to-hide-trump-rubbishes-links-with-jeffrey-epstein-126021700203_1.html"
+  },
+  {
+   "claim": "Earlier small-site coverage (Seth Hettena, November 19, 2025)",
+   "url": "https://sethhettena.com/2025/11/19/senate-investigators-probed-trumps-ties-to-epstein/"
+  }
+ ]
+}

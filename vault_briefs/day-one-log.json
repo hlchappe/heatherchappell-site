@@ -1,0 +1,50 @@
+{
+ "slug": "day-one-log",
+ "headline": "An FBI man said Ehrlichman tried to kill the case on day one. His log doesn’t show the call",
+ "fact": [
+  "FBI supervisor D. F. Bledsoe wrote down his calls on June 17, 1972, the day of the Watergate arrests. His log runs seven handwritten pages, from 4:06 p.m. to 10:55 p.m. No line that can be read has the White House telling him to stop. John Ehrlichman, a top Nixon aide, comes up once, at 8:35 p.m. The note says another aide had alerted him."
+ ],
+ "quote": "Search of hotel room located a check re EVERETTE HOWARD HUNT JR. WFO says he is a White House consultant and ex CIA employee.",
+ "quote_by": "D. F. Bledsoe’s handwritten log, 7:11 p.m., June 17, 1972. WFO is the FBI’s Washington office",
+ "surprising": [
+  "In 2009 a retired FBI man named Daniel Bledsoe told a vivid story. He said Ehrlichman phoned him about 4 p.m. that day, claimed a mandate from the President, and told him to end the case. He said he refused. A 2012 book on the FBI retold it."
+ ],
+ "context": [
+  "Bledsoe also recalled keeping a running log, and a new man coming on at 4 p.m. to relieve him. The log in the file starts at 4:06 p.m., with orders to get enough people in to work the case. It shows him on duty for almost seven more hours. He said he told Mark Felt, the FBI’s number two, right after the call. The first call to Felt in the log is at 8:27 p.m.",
+  "The pages also show how fast the FBI saw a White House tie. By 7:11 p.m. it had Howard Hunt’s name and job. Felt later became famous as Deep Throat, the secret source for The Washington Post."
+ ],
+ "big_picture": [
+  "The log does not prove the story false. A call at 4 p.m. would come just before the first entry, and he may have left it out. He was also looking back 37 years. But his own notes from that day are now public, and they do not back it up."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 54",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2054/view",
+   "page": "161 to 169 of 219"
+  }
+ ],
+ "newness": "The Ehrlichman story has been in print since at least 2012, and historians have written about the FBI’s first calls to the White House. We found no earlier report that sets the story beside this log.",
+ "limits": "A missing entry does not prove a call never came. Two late entries on the CIA are partly blacked out, and some words are hard to read. One such line, right after the Ehrlichman note, speaks of “abnormal pressure” and the CIA.",
+ "seo_title": "The FBI log from Watergate’s first night",
+ "meta_description": "A retired FBI man said the White House ordered him to end Watergate on day one. His handwritten log from that day has no such call.",
+ "doc_date": "June 17, 1972 (added to the file June 20, 1973)",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Daniel Bledsoe's interview of August 19, 2009: the Ehrlichman call at about 4 p.m., the running log, the supervisor coming to relieve him at 4 p.m., his call to Felt right afterward",
+   "url": "https://www.socxfbi.org/Common/Uploaded%20files/OralHistory/Bledsoe%20Interview.pdf"
+  },
+  {
+   "claim": "The story was retold in Tim Weiner's 2012 book Enemies, excerpted online in February 2012",
+   "url": "https://www.huffingtonpost.com/2012/02/16/fbi-watergate_n_1279478.html"
+  },
+  {
+   "claim": "The FBI's Washington office contacted White House aide Alexander Butterfield that evening about Hunt",
+   "url": "https://millercenter.org/node/42786"
+  },
+  {
+   "claim": "Mark Felt said in 2005 that he was Deep Throat",
+   "url": "https://en.wikipedia.org/wiki/Mark_Felt"
+  }
+ ]
+}

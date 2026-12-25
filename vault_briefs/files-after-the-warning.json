@@ -1,0 +1,50 @@
+{
+ "slug": "files-after-the-warning",
+ "headline": "FBI lawyers said files couldn’t leave without approval. Next day, Watergate files went out",
+ "fact": [
+  "On July 20, 1972, the FBI’s own legal office put its advice in writing. FBI records were in the attorney general’s custody, it said, and technically could not leave the department without his consent. The next day, an FBI timeline says, acting director L. Patrick Gray began sending Watergate files to White House lawyer John Dean without clearing them first."
+ ],
+ "quote": "Acting Director Gray starts sending FBI file material including FD-302 interview reports to John Dean at the White House without clearing the reports through the Attorney General.",
+ "quote_by": "FBI timeline in its 1974 study. An FD-302 is the form for a witness interview",
+ "surprising": [
+  "That Dean got the files is well known. The order of the dates is less so. The FBI’s own list puts the written advice and the first files one day apart."
+ ],
+ "context": [
+  "Dean was helping to run the cover-up, and he later pleaded guilty for his part in it. The files let him see what witnesses had told agents. The FBI’s study called this “probably the most serious blunder” Gray made in the case. It says word first got beyond Gray’s own staff in February 1973, after the trial.",
+  "Gray saw it another way. He told senators that same month that his lawyers had called a request from the head of the executive branch “an entirely different matter.” He also said he had ordered a summary sent to the attorney general. The Senate never confirmed him as director. He resigned that April and was never indicted over Watergate."
+ ],
+ "big_picture": [
+  "The same timeline has a second gap. On September 15, 1972, the day seven men were indicted, a Justice Department spokesman said the investigation had ended. The FBI wrote that its agents and the grand jury were still working on many open leads."
+ ],
+ "source": [
+  {
+   "file": "Watergate Summary Part 01",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Summary%20Part%2001/view",
+   "page": "24, 25, 94 and 95 of 123"
+  }
+ ],
+ "newness": "Gray admitted sending files to Dean in 1973, and it was front-page news. We found little reporting on the one-day gap in the FBI’s own timeline.",
+ "limits": "The FBI wrote this in 1974 to review its own conduct. The page says the July 20 memo was sent to Gray. It does not say whether he had read it before the files went out.",
+ "seo_title": "The FBI warning before files went to Dean",
+ "meta_description": "The FBI’s legal office warned that files could not leave without approval. The next day, Watergate files began going to John Dean.",
+ "doc_date": "July 5, 1974 (events of July and September 1972)",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Gray's February 28, 1973 testimony on the legal advice and on Dean's request",
+   "url": "http://plainblogaboutpolitics.blogspot.com/2013/02/february-28-1973.html"
+  },
+  {
+   "claim": "Gray admitted giving Dean more than 80 FBI reports",
+   "url": "https://content.time.com/time/subscriber/article/0,33009,906977-2,00.html"
+  },
+  {
+   "claim": "Gray was nominated, failed to win Senate confirmation, resigned April 27, 1973, and was never indicted in relation to Watergate",
+   "url": "https://en.wikipedia.org/wiki/L._Patrick_Gray"
+  },
+  {
+   "claim": "Dean pleaded guilty to conspiracy to obstruct justice",
+   "url": "https://archive.org/stream/WatergateSpecialProsuectionForceReport/Watergate%20Special%20Prosuection%20Force%20Report_djvu.txt"
+  }
+ ]
+}

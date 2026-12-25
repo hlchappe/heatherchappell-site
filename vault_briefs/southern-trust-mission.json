@@ -1,0 +1,51 @@
+{
+ "slug": "southern-trust-mission",
+ "headline": "Why Epstein's island company paid for AI: an email cites its 'mission statement'",
+ "fact": [
+  "In January 2015, Epstein's accountant, Richard Kahn, asked which account should send $25,000 to AI researcher Ben Goertzel. The last payment had come from \"STC,\" he wrote, on the position that Goertzel was serving that company's mission. STC was Southern Trust Company, Epstein's firm in the US Virgin Islands. This time Epstein picked his charity, Enhanced Education. The email does not call any payment improper."
+ ],
+ "quote": "last time we sent him money was January 2014 and we sent from STC taking the position he was working toward STC mission statement",
+ "quote_by": "Richard Kahn, email to Jeffrey Epstein, January 7, 2015",
+ "surprising": [
+  "The money had started out as a gift. In December 2013, Epstein told Kahn to send $45,000 through a nonprofit, Humanity+, to match a Hong Kong government grant. The bank details were wrong at first, and days later the $45,000 came back. Goertzel then named his own consulting firm as the best route for $60,000. Kahn asked to send that from the island company."
+ ],
+ "context": [
+  "Epstein had told Virgin Islands officials that Southern Trust would mine DNA and financial data. The islands gave it a 90 percent cut in its income tax. The government later sued and claimed that the company \"did not perform\" that business. Epstein's estate settled in 2022 and agreed to return more than $80 million in tax benefits. It admitted no fault. Kahn, who helps run the estate, denied any wrongdoing.",
+  "Goertzel published his own list of Epstein's support in February 2026. It shows $45,000 for the Hong Kong grant in 2014. The list does not mention Southern Trust."
+ ],
+ "big_picture": [
+  "What Southern Trust really did became part of a court fight worth millions. This email is a rare look at how one payment from it was explained inside Epstein's office."
+ ],
+ "source": [
+  {
+   "file": "EFTA00867128, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00867128.pdf",
+   "page": "1 (stamped EFTA00867128)"
+  },
+  {
+   "file": "EFTA00979293, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00979293.pdf",
+   "page": "1, 2 and 4 (stamped EFTA00979293, EFTA00979294 and EFTA00979296)"
+  }
+ ],
+ "newness": "We found no earlier report of this email. Goertzel's Epstein money and Southern Trust's tax breaks have both been covered. Paywalled stories, social media and video could not be searched.",
+ "limits": "The emails do not show how much was sent in January 2014, and no copy of the company's mission statement is in them.",
+ "seo_title": "Epstein's island company and its 'mission statement'",
+ "meta_description": "In 2015 Epstein's accountant wrote that an AI researcher was paid by a Virgin Islands company because he served its 'mission statement.'",
+ "doc_date": "January 7, 2015",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Miami Herald via Yahoo News, February 14, 2020: DNA and financial data plan, 90 percent income tax exemption, complaint's claim",
+   "url": "https://www.yahoo.com/news/jeffrey-epstein-case-threatens-drag-183335015.html"
+  },
+  {
+   "claim": "NPR, December 1, 2022: settlement, more than $80 million, no admission, co-executors deny wrongdoing",
+   "url": "https://www.npr.org/2022/12/01/1140096222"
+  },
+  {
+   "claim": "Ben Goertzel: Goertzel vs Epstein, February 20, 2026",
+   "url": "https://bengoertzel.substack.com/p/goertzel-vs-epstein"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "never-investigated",
+ "headline": "In 1981 the FBI listed years of claims about a bank it said it had not investigated",
+ "fact": [
+  "In November 1981, FBI headquarters wrote to its offices in Hong Kong and Manila about Nugan Hand, a failed Sydney bank. The message listed years of claims that the bank had washed dirty money. It also said the FBI had not investigated the bank “as a substantive violation.” That appears to mean it had opened no full case of its own."
+ ],
+ "quote": "IT IS A MATTER OF FACT THAT THE FBI IS NOT, AND HAS NOT, INVESTIGATED NHB AND ITS ACTIVITIES AS A SUBSTANTIVE VIOLATION",
+ "quote_by": "FBI headquarters teletype, November 17, 1981. NHB is the Nugan Hand Bank",
+ "surprising": [
+  "The claims were not new to the FBI. In April 1980, its Hong Kong office had reported claims that the bank washed money for mobsters and corrupt officials. It had also heard talk of fake US cash. “None of these allegations have ever been proven,” the office wrote."
+ ],
+ "context": [
+  "Frank Nugan, a founder of the bank, was found dead in January 1980. A coroner ruled it a suicide. The bank fell apart, and investors were owed about $50 million.",
+  "The Hong Kong office said several agencies in Australia had been looking into Nugan. Inquiries there went on for years. In 1985 a royal commission reported that the bank and some of its officers had broken company, tax and currency laws. It found no evidence that the bank knowingly took part in the drug trade. But it said some officers took cash with no questions asked. At least once, the bank had moved money that a member of a drug ring picked up overseas."
+ ],
+ "big_picture": [
+  "The FBI had claims about the bank on file for more than a year before this message. By its own account, it had not made a case of them. The main inquiries took place in Australia, where the bank was based."
+ ],
+ "source": [
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "291 of 478"
+  },
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "292 of 478"
+  },
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "293 of 478"
+  },
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "82 of 478"
+  },
+  {
+   "file": "Nugan Limited Part 01",
+   "url": "https://vault.fbi.gov/nugan-limited/nugan-limited-part-01/view",
+   "page": "83 of 478"
+  }
+ ],
+ "newness": "The claims about the bank are well known, and so are Australian complaints that the FBI gave little help. We found no earlier report of this message. FBI papers on the bank have been online since at least 2015.",
+ "limits": "The message does not prove any of the claims, and it speaks only for the FBI, not for other US agencies.",
+ "seo_title": "FBI said it had not investigated Nugan Hand bank",
+ "meta_description": "A 1981 FBI message listed years of unproven money-washing claims about Australia’s Nugan Hand bank and said the FBI had not investigated it.",
+ "doc_date": "November 17, 1981",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Investors were owed some $50 million; several Australian inquiries in the 1980s; investigators complained of a lack of FBI help",
+   "url": "https://www.propublica.org/article/after-disappearing-from-australia-a-cia-linked-fugitive-found-in-idaho"
+  },
+  {
+   "claim": "Ministerial statement, Australian House of Representatives, November 27, 1985 (Hansard pp. 3784 to 3785): the royal commission found breaches of company, tax and foreign exchange laws; no evidence that the group was knowingly involved in the drug trade; some officers took cash deposits with the assurance of no questions; on at least one occasion it transferred money overseas for collection by a member of the Mr Asia drug syndicate, with no evidence that anyone in the group knew what it was for (Hansard page in the Cabinet papers on Nugan Hand, Part 2, on the Internet Archive)",
+   "url": "https://archive.org/details/Nugan-Hand"
+  },
+  {
+   "claim": "Frank Nugan was found dead in January 1980, and an inquest ruled it a suicide",
+   "url": "https://adb.anu.edu.au/biography/nugan-francis-john-11266"
+  }
+ ]
+}

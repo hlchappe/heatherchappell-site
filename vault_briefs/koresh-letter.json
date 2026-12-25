@@ -1,0 +1,46 @@
+{
+ "slug": "koresh-letter",
+ "headline": "A letter in David Koresh’s name pointed to April 19. It came the day before the bombing",
+ "fact": [
+  "A California church got a strange piece of mail on April 18, 1995. It held a letter that claimed to be from “Dave Koresh,” a computer disk, a news story about Waco, and a page from the novel Ulysses. A man who worked there threw it out on April 20. That evening, after a church member called the FBI, it was pulled from the trash and saved for agents."
+ ],
+ "quote": "DAVID KORESH’s handlers have strongly urged him that, on 4/19/95 -- the second anniversary of his “death” -- he should present himself",
+ "quote_by": "FBI Los Angeles, describing the letter to the FBI Director, April 21, 1995",
+ "surprising": [
+  "The letter was dated April 1 and named the very day of the bombing. But it did not mention a bomb, as the FBI described it. It wrote of Koresh as if he were alive, and said he should go to the United Nations. There he would ask a court to look into arrest warrants for Janet Reno, the attorney general, “for the crime of genocide.”"
+ ],
+ "context": [
+  "David Koresh led a religious group near Waco, Texas. He died on April 19, 1993, when a siege by federal agents ended in fire. Reno had approved the FBI’s plan. Two years later to the day, Timothy McVeigh bombed the Murrah Federal Building in Oklahoma City and killed 168 people. Anger over Waco was a main reason.",
+  "The worker told agents the church often got “crank letters.” He did not know who would have sent this one. The FBI still passed the envelope, the letter, and the disk to its bombing team in Oklahoma City."
+ ],
+ "big_picture": [
+  "The date already had meaning. For people angry about Waco, April 19 was the day to remember, and McVeigh picked it for that reason. The letter shows how much odd mail and rumor the FBI had to sort in the first days, and why some of it could not just be tossed out."
+ ],
+ "source": [
+  {
+   "file": "OKBOMB Part 01 (Final)",
+   "url": "https://vault.fbi.gov/OKBOMB/OKBOMB%20Part%2001%20%28Final%29/view",
+   "page": "10, 11, 12 and 13 of 101"
+  }
+ ],
+ "newness": "We found no earlier report of this letter.",
+ "limits": "Nothing in the file ties the letter to the bombing, and the file does not say who sent it.",
+ "seo_title": "The “Koresh” letter that named April 19",
+ "meta_description": "A letter in David Koresh’s name pointed to April 19, 1995. It reached a California church the day before the Oklahoma City bombing.",
+ "doc_date": "April 20 and 21, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Waco siege ended in fire on April 19, 1993; Reno had approved the plan to use gas; the bombing came on the second anniversary",
+   "url": "https://www.history.com/articles/waco-siege"
+  },
+  {
+   "claim": "The bombing killed 168 people, 19 of them children; the FBI did more than 28,000 interviews and followed more than 43,000 leads",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  },
+  {
+   "claim": "Waco was McVeigh's main grievance, and he chose April 19 because it was the anniversary of the last day of the standoff",
+   "url": "https://adl.org/sites/default/files/History-of-the-Oklahoma-City-Bombing.pdf"
+  }
+ ]
+}

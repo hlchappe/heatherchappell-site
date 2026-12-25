@@ -1,0 +1,51 @@
+{
+ "slug": "gray-note-mccord-wrong",
+ "headline": "Ten months after Watergate, the FBI was still checking whether it had missed a bug",
+ "fact": [
+  "On April 6, 1973, FBI agents checked every office phone at Democratic Party headquarters for bugs. They found none. Days later a memo reached acting director L. Patrick Gray. It said phone company men had taken the phones apart right after the 1972 break-in, and found nothing then either. Gray wrote by hand: “Good. So Mc Cord is not correct.”"
+ ],
+ "quote": "The size and location of the wiretapping device found on 9/13/72, in Oliver’s telephone was such that it would have been readily visible upon removal of the telephone instrument cover.",
+ "quote_by": "FBI lab memo, April 12, 1973",
+ "surprising": [
+  "Most people think of the Watergate bugs as a settled fact. Yet a bug turned up in party official Spencer Oliver’s phone in September 1972, three months after the arrests. The FBI’s lab said it had checked that phone in late June and found it clean."
+ ],
+ "context": [
+  "The burglars’ lookout, Alfred Baldwin, said he had listened in on Oliver’s phone up to June 16. If so, the FBI and the phone company had both missed the bug. The lead prosecutor thought the FBI had “goofed.” A top Justice Department official told senators the FBI missed it and did not want to admit it.",
+  "The FBI’s own 1974 review lays out both sides. The bug was dead when found, but once turned on it worked in the range Baldwin described. James McCord, one of the burglars, said it was just like the one he had placed. No one kept notes on which phones had been checked in June. The review says neither side can be proven right."
+ ],
+ "big_picture": [
+  "The April 1973 pages show how much this point still mattered to the FBI. It checked the phones again ten months late and walked the phone company’s man back through the rooms. A year later its own review called more debate “fruitless.”"
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 43",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2043/view",
+   "page": "174, 198 and 199 of 249"
+  },
+  {
+   "file": "Watergate Summary Part 01",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Summary%20Part%2001/view",
+   "page": "84 and 85 of 123"
+  }
+ ],
+ "newness": "The dispute was aired in the Senate in 1973 and in The New York Times in 1984. We found no earlier report of Gray’s note or of the April 1973 sweep.",
+ "limits": "What McCord told the grand jury is blacked out, so the page does not show which claim Gray was calling wrong. The pages do not say who put the September bug in place.",
+ "seo_title": "The Watergate bug the FBI said wasn’t there",
+ "meta_description": "In April 1973 the FBI swept the Democrats’ phones again and its chief wrote “So Mc Cord is not correct.”",
+ "doc_date": "April 9 to 16, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Petersen told senators on August 7, 1973 that he thought the FBI missed the bug and did not want to admit it",
+   "url": "https://archive.org/details/presidentialcamp09unit"
+  },
+  {
+   "claim": "The New York Times of November 6, 1984 covered the FBI and prosecutor memos: Silbert's 'goofed' line, and Baldwin's testimony about Oliver's phone",
+   "url": ""
+  },
+  {
+   "claim": "Earl Silbert led the first federal prosecution of the burglary",
+   "url": "https://www.nafusa.org/2022/09/death-of-earl-silbert/"
+  }
+ ]
+}

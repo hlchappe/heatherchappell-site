@@ -1,0 +1,43 @@
+{
+ "slug": "cash-with-postage-due",
+ "headline": "Watergate cash came in the mail with postage due, a go-between told the FBI",
+ "fact": [
+  "Manuel Artime said three plain white envelopes came to his Miami home in the mail, all at once. Each held 30 used $100 bills and some sheets of blank paper, for a total of $9,000. None had a return address. Two of them did not have enough stamps. His wife paid the mailman eight cents for each one. He told this to the FBI on May 4, 1973."
+ ],
+ "quote": "Two of these envelopes required postage due of eight cents each for which his wife paid the postman.",
+ "quote_by": "FBI Miami teletype on its interview with Manuel Artime, May 4, 1973",
+ "surprising": [
+  "Howard Hunt, who helped plan the break-in, had set him up to expect something smoother. Artime said Hunt told him someone would call, offer money and use a password: “I am a friend of your brother.” What came was cash in the mail, sent in what he called a “reckless and amateurish way.”"
+ ],
+ "context": [
+  "Artime was a leader of the 1961 Bay of Pigs invasion and an old friend of Hunt. Four of the Watergate burglars were from Miami. He said the money was for a relief fund for those men and their families, and that he gave it out within a day or two.",
+  "Cash to the defendants became a main part of the cover-up case, since prosecutors said it was meant to keep them quiet. Artime said he had also taken $12,000 from Hunt in person. He told agents he was sorry that his first interview, in April, had not been fully accurate."
+ ],
+ "big_picture": [
+  "He did not think the envelopes came straight from Hunt. But when Hunt later asked if he had the money, he said yes. He had kept one torn envelope. The FBI sent it to its lab to look for fingerprints and to study the typing."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 47",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2047/view",
+   "page": "124 of 249",
+   "note": "Other page numbers are left out because those pages show private people’s details."
+  }
+ ],
+ "newness": "Artime’s part in getting money to the Miami men has long been known. We found no earlier report of the envelopes or the password.",
+ "limits": "This is Artime’s account. The pages do not show who mailed the money or what the lab found.",
+ "seo_title": "The Watergate cash that came by mail",
+ "meta_description": "A friend of Howard Hunt told the FBI that $9,000 for the Watergate burglars’ families came in plain envelopes, two with postage due.",
+ "doc_date": "May 4 to 9, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Artime was a Bay of Pigs leader who raised money for the Miami burglars; he died in 1977",
+   "url": "https://en.wikipedia.org/wiki/Manuel_Artime"
+  },
+  {
+   "claim": "Hunt helped plan the break-in; payments to the defendants were part of the cover-up case",
+   "url": "https://en.wikipedia.org/wiki/Watergate_scandal"
+  }
+ ]
+}

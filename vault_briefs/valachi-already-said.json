@@ -1,0 +1,61 @@
+{
+ "slug": "valachi-already-said",
+ "headline": "FBI headquarters asked about a mob figure’s court case. He already had a 15-year sentence",
+ "fact": [
+  "In October 1964, FBI headquarters sent out an order about Settimo Accardi. Find out what came of his first court hearing, it said, citing a New York Times story from 11 months earlier. Find out, too, whether he was in the Mafia. By then he had been found guilty, and a judge had given him 15 years."
+ ],
+ "quote": "Every effort should be made to determine if he is a member of La Cosa Nostra and, if so, the \"family\" to which he belongs.",
+ "quote_by": "FBI headquarters order, October 9, 1964; “New York” is crossed out as the addressee and “Newark” written in",
+ "surprising": [
+  "The answers were close at hand. Newark’s own file held an August 1964 news story on the sentence. New York’s files held a claim by Joseph Valachi, the first major Mafia turncoat. He had told the FBI in February 1963 that Accardi was a member. He did not know which family."
+ ],
+ "context": [
+  "Accardi was a New Jersey mob figure who fled a drug trial in 1955. He was found in Italy and sent back in November 1963. That same fall, Valachi told a Senate panel how the Mafia worked. Headquarters noted that new facts about the Mafia had come in since Accardi fled.",
+  "Headquarters wanted a report in 30 days. The order was typed to New York, which stamped it in on October 12. Someone crossed out “New York” and wrote “Newark.” Newark then asked New York for help. New York’s reply is dated January 5, 1965, almost three months after the order. It got the court results from a supervisor at the narcotics bureau, the agency that had chased Accardi for years. Later accounts place him in the Lucchese family."
+ ],
+ "big_picture": [
+  "The exchange shows how slowly news could move inside the FBI, even about a man whose case had been in the papers. New York had held a key witness’s word on him for well over a year. The order passed through that office and moved on."
+ ],
+ "source": [
+  {
+   "file": "Settimo Accardo (Final)",
+   "url": "https://vault.fbi.gov/settimo-accardo/settimo-accardo-final/view",
+   "page": "19 of 74"
+  },
+  {
+   "file": "Settimo Accardo (Final)",
+   "url": "https://vault.fbi.gov/settimo-accardo/settimo-accardo-final/view",
+   "page": "23 of 74"
+  },
+  {
+   "file": "Settimo Accardo (Final)",
+   "url": "https://vault.fbi.gov/settimo-accardo/settimo-accardo-final/view",
+   "page": "24 of 74"
+  },
+  {
+   "file": "Settimo Accardo (Final)",
+   "url": "https://vault.fbi.gov/settimo-accardo/settimo-accardo-final/view",
+   "page": "18 of 74"
+  }
+ ],
+ "newness": "Accardi’s case and Valachi’s story are both well known. We found no earlier report of this order or of New York’s reply. An e-book about him by Robert Grey Reynolds Jr. could not be checked.",
+ "limits": "Valachi’s statement is a claim, the pages do not show whether New York had already passed it to headquarters, and they give two dates for the sentence, July 24 and August 24, 1964.",
+ "seo_title": "FBI asked about a mob case that was already over",
+ "meta_description": "In October 1964 FBI headquarters asked what became of Settimo Accardi and if he was in the Mafia. He had 15 years, and Valachi had named him in 1963.",
+ "doc_date": "October 9, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Valachi testified before a Senate subcommittee in October 1963 and is called the first major Mafia turncoat",
+   "url": "https://archives.fbi.gov/archives/news/stories/2007/august/mobintel2_080907"
+  },
+  {
+   "claim": "Accardi was a capo in the Lucchese family's New Jersey faction",
+   "url": "https://en.wikipedia.org/wiki/List_of_past_Lucchese_crime_family_mobsters"
+  },
+  {
+   "claim": "Accardi was tried and found guilty in 1964",
+   "url": "https://openjurist.org/379/f2d/312"
+  }
+ ]
+}

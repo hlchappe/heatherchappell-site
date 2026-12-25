@@ -1,0 +1,57 @@
+{
+ "slug": "history-poster",
+ "headline": "The FBI Lab made 15 big trial charts for a fraud case about a US history poster",
+ "fact": [
+  "In April 1984, an FBI form listed 15 trial charts made by its lab, each 40 by 60 inches, and one smaller chart. They were for a fraud case about a poster on US history. Agents had asked the lab to copy and enlarge papers from the case. The FBI said investors were offered fake purchase orders for the poster at 91 percent of their value. They were told they would get their full money back in 30 days."
+ ],
+ "quote": "fraudulent purchase orders for the U.S. Historical Poster at 91% of its fair market value with their full investment being returned within a 30-day period",
+ "quote_by": "FBI Sacramento to the FBI Laboratory, March 19, 1984, before the trial",
+ "surprising": [
+  "The Bonanno name brings to mind New York mob wars. This case turned on paperwork for a wall poster. Two sons of the retired Mafia boss Joe Bonanno were charged. To explain it to a jury, the FBI made poster-size displays of its own."
+ ],
+ "context": [
+  "The poster belonged to a firm called Sunburst Industries. A purchase order is a promise to buy goods. Sunburst used worthless ones to raise cash, a federal appeals court later said. One lender put up $200,000. The check meant to pay it back bounced.",
+  "The charts were ready for a trial set for that same month. The judge instead shut out some of the evidence and threw out the case. An appeals court brought it back in 1985.",
+  "At the 1986 trial, Joseph Bonanno Jr. was convicted. The FBI says he got four years in prison. Salvatore Bonanno was found not guilty in the poster case. An FBI message from 1987 notes that a state jury had convicted him of grand theft in a separate case in 1985."
+ ],
+ "big_picture": [
+  "The lab papers show the plain side of a mob-linked case. Much of it turned on order forms, and jurors had to be able to follow them. The FBI had its charts made about two years before a jury gave a verdict."
+ ],
+ "source": [
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "149 of 154"
+  },
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "151 of 154"
+  },
+  {
+   "file": "Joseph Bonanno Part 24 (Final)",
+   "url": "https://vault.fbi.gov/joseph-bonanno/joseph-bonanno-part-24-final/view",
+   "page": "140 of 154 (also 141)"
+  }
+ ],
+ "newness": "The poster fraud itself is known. Court opinions from 1985 and 1988 lay it out, and an FBI history page describes it. We found no earlier report of the trial charts.",
+ "limits": "The pages do not show what the charts looked like or whether the jury ever saw them.",
+ "seo_title": "FBI Lab made 15 big charts for a poster fraud",
+ "meta_description": "The FBI Lab made 15 big charts for a history poster fraud case. One son of mob boss Joe Bonanno was convicted. The other was found not guilty.",
+ "doc_date": "March 19 and April 11, 1984",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Joseph Bonanno Jr. was convicted over fake purchase orders for a “United States historical poster”; Salvatore Bonanno was found not guilty; a lender put up $200,000 and the repayment check bounced; conviction affirmed in 1988",
+   "url": "https://openjurist.org/852/f2d/434"
+  },
+  {
+   "claim": "The FBI says Joseph Bonanno Jr. promised a nine percent return in 30 days from a poster company and was sentenced to four years in November 1986",
+   "url": "https://www.fbi.gov/history/field-office-histories/sacramento"
+  },
+  {
+   "claim": "Trial was set for April 24, 1984; the judge excluded evidence from a trash search and dismissed the indictment; the Ninth Circuit reversed in 1985",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F2/763/1040/198621/"
+  }
+ ]
+}

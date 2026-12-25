@@ -1,0 +1,42 @@
+{
+ "slug": "case-forty-one",
+ "headline": "The FBI’s file on Nixon’s altered tapes was closed as number 41 on a list, suspects unknown",
+ "fact": [
+  "In June 1976 the FBI asked the Watergate prosecutor about 50 old cases. It had sent them over for review two years before and had not had an answer. A reply came that August. It listed 41 cases as closed. The last one was the case of the missing and altered White House tapes. The suspects were still “Unknown Subjects.”"
+ ],
+ "quote": "Unknown Subjects Missing and Altered White House Tapes & Documents; Perjury; Obstruction of Justice; Destruction of Government Property",
+ "quote_by": "Special Prosecutor Charles Ruff’s list for the FBI, August 1976",
+ "surprising": [
+  "The tapes helped bring down a President. A gap of 18 and a half minutes on one of them is still one of the case’s best-known puzzles. In this reply, the end of the FBI’s case on the tapes is one line on a list, below a bank, airlines and oil companies."
+ ],
+ "context": [
+  "Nixon’s office taped his talks in secret. When a court ordered tapes handed over in 1973, the White House said two of the talks had never been recorded, and a third tape had the famous gap. Experts said the gap was made by several separate erasures, done on purpose. In 1975 the prosecutors told the public they could not say who did it.",
+  "Most of the 50 cases were about campaign money. Four went to the tax agency and two to another Justice Department office. Two were left open. One of those had the name of Charles “Bebe” Rebozo, a close friend of Nixon. The prosecutors had already said in 1975 that the evidence they gathered on Rebozo and a cash gift would not support a charge. A name on the list is no sign of guilt."
+ ],
+ "big_picture": [
+  "The list shows how a huge scandal wound down on paper. The office that had chased a President was clearing old cases by number, and the tapes went with the rest."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 82",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2082/view",
+   "page": "43, 50, 53, 55 and 56 of 205"
+  }
+ ],
+ "newness": "It was public by 1975 that no one could be blamed for the gap. We found no earlier report of this 1976 list.",
+ "limits": "The page does not mention the gap itself. The case title covers all missing and altered tapes and papers. One of the 50 cases does not appear in the reply’s lists.",
+ "seo_title": "Case 41: how the Nixon tapes file was closed",
+ "meta_description": "In 1976 the FBI’s case on the missing and altered White House tapes was closed as number 41 on a list, with no suspect named.",
+ "doc_date": "June 28 to August 31, 1976",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Two talks said never to have been recorded; experts found at least five separate, intentional erasures; no one could be held responsible; the evidence in the Hughes-Rebozo inquiry 'would not support an indictment'",
+   "url": "https://archive.org/stream/WatergateSpecialProsuectionForceReport/Watergate%20Special%20Prosuection%20Force%20Report_djvu.txt"
+  },
+  {
+   "claim": "Rebozo was a close friend of Nixon",
+   "url": "https://en.wikipedia.org/wiki/Bebe_Rebozo"
+  }
+ ]
+}

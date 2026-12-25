@@ -1,0 +1,56 @@
+{
+ "slug": "swedish-tree",
+ "headline": "The FBI was asked if a lodge boss sent a telegram hinting at a Swedish leader’s murder",
+ "fact": [
+  "In May 1990, the FBI’s Rome office passed on a list of questions. One asked if Licio Gelli, an Italian lodge boss, had really sent a telegram with the words “Tell your friend that a Swedish tree will fall.” Another asked if the FBI was looking into the murder of Olof Palme, the prime minister of Sweden, who was shot in 1986."
+ ],
+ "quote": "DID GELLI ACTUALLY SEND A TELEGRAM TO A SUPPORTER OF THE AMERICAN ADMINISTRATION IN WHICH HE STATES, “TELL YOUR FRIEND THAT A SWEDISH TREE WILL FALL.”?",
+ "quote_by": "Question passed on by the FBI’s Rome office, May 21, 1990",
+ "surprising": [
+  "The questions came from a news story. Rome sent along a translation from the Italian paper La Repubblica, which was itself repeating a Swedish paper. The name of whoever asked is blacked out. A handwritten note told the Los Angeles office to write a reply fit to hand to “Italian authorities.”"
+ ],
+ "context": [
+  "Gelli ran P-2, a secret Masonic lodge tied to one of Italy’s worst scandals. The story said the telegram went out three days before the murder, but the translation dates it February 28, 1986. That is the day Palme was shot. Later accounts give the date as February 25.",
+  "The Italian paper Il Fatto Quotidiano, which got about 80 pages of the file, said no answer was among them. A Swedish writer says a former head of the murder inquiry recalled that police dropped the telegram lead after they got material from the FBI. Sweden closed the case in 2020. Prosecutors now say they cannot prove who did it."
+ ],
+ "big_picture": [
+  "The telegram story still turns up in articles about the murder. This page shows only that someone thought it worth asking the FBI. It gives no sign that the telegram was real or that Gelli had a part in the crime."
+ ],
+ "source": [
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "72 of 85"
+  },
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "73 of 85"
+  },
+  {
+   "file": "Licio Gelli (Final)",
+   "url": "https://vault.fbi.gov/licio-gelli/licio-gelli-final/view",
+   "page": "74 of 85"
+  }
+ ],
+ "newness": "The telegram claim has been in print since 1990. Il Fatto Quotidiano reported these FBI questions in Italian on July 29, 2025. We found no earlier report of them in English.",
+ "limits": "The page repeats a press claim; it does not show that the telegram existed or say who killed Palme.",
+ "seo_title": "FBI was asked about the “Swedish tree” telegram",
+ "meta_description": "In 1990 the FBI was asked to check an unproven press claim: that lodge boss Licio Gelli sent a telegram hinting at the murder of Sweden’s Olof Palme.",
+ "doc_date": "May 21, 1990",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Palme was shot on February 28, 1986; the case closed in 2020 and a later review said it is not possible to prove who did it",
+   "url": "https://www.yahoo.com/news/articles/swedish-prosecutor-refuses-reopen-olof-125534112.html"
+  },
+  {
+   "claim": "The Swedish daily Dagens Nyheter reported the telegram in spring 1990; the telegram is dated February 25, 1986 in later accounts",
+   "url": "https://www.ilfattoquotidiano.it/2013/02/27/olof-palme-caso-ancora-aperto/514605/"
+  },
+  {
+   "claim": "A former chief investigator recalled that the telegram lead was dropped after police got FBI material",
+   "url": "https://henrysoderstrom.substack.com/p/the-palme-assassination-40-years"
+  }
+ ]
+}

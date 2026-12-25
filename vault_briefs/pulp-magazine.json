@@ -1,0 +1,67 @@
+{
+ "slug": "pulp-magazine",
+ "headline": "The FBI cancelled its wanted notice in 1956. It was still hunting the man in 1959",
+ "fact": [
+  "A caller from True Detective, a crime magazine, phoned the FBI in New York in September 1959. He wanted the record of Settimo Accardi for a feature called “Line-up.” Federal narcotics agents wanted the magazine to run an item on Accardi, he said. The FBI checked. Its own wanted notice had been cancelled three years before."
+ ],
+ "quote": "A check developed that the I.O. on ACCARDO was cancelled 6/18/56 when subject was apprehended in Italy.",
+ "quote_by": "FBI New York memo, September 8, 1959. An I.O., or identification order, is a wanted notice; the file spells the name two ways",
+ "surprising": [
+  "The memo says the notice ended when Accardi was caught in Italy. Yet he was still wanted. Just two months before the call, an FBI report said its offices were “currently” seeking him as a fugitive. It cited the same notice, number 2900. The memo gives no hint that anyone saw a conflict."
+ ],
+ "context": [
+  "Accardi, a New Jersey mob figure, had run off in 1955 rather than face a drug trial in New York. In June 1956 a Newark paper said he had turned up in a small town in Sicily. The July 1959 FBI report said he had been running a laundromat in Palermo.",
+  "Word of his whereabouts was mixed. In May 1959, two other federal agencies said he had sold his laundromats and might be sneaking back to America by ship. The FBI supervisor explained the rules on sharing records, and the caller said he would ask the narcotics bureau. Accardi was arrested in Turin, Italy, in April 1963 and sent back that fall. He was convicted in 1964."
+ ],
+ "big_picture": [
+  "The FBI’s own papers did not line up on whether the hunt for one man was over. If the caller had it right, narcotics agents were asking a newsstand magazine for help with a fugitive whose FBI notice was no longer active."
+ ],
+ "source": [
+  {
+   "file": "Settimo Accardo (Final)",
+   "url": "https://vault.fbi.gov/settimo-accardo/settimo-accardo-final/view",
+   "page": "58 of 74"
+  },
+  {
+   "file": "Settimo Accardo (Final)",
+   "url": "https://vault.fbi.gov/settimo-accardo/settimo-accardo-final/view",
+   "page": "42 of 74"
+  },
+  {
+   "file": "Settimo Accardo (Final)",
+   "url": "https://vault.fbi.gov/settimo-accardo/settimo-accardo-final/view",
+   "page": "44 of 74"
+  },
+  {
+   "file": "Settimo Accardo (Final)",
+   "url": "https://vault.fbi.gov/settimo-accardo/settimo-accardo-final/view",
+   "page": "56 of 74"
+  },
+  {
+   "file": "Settimo Accardo (Final)",
+   "url": "https://vault.fbi.gov/settimo-accardo/settimo-accardo-final/view",
+   "page": "57 of 74"
+  },
+  {
+   "file": "Settimo Accardo (Final)",
+   "url": "https://vault.fbi.gov/settimo-accardo/settimo-accardo-final/view",
+   "page": "10 of 74"
+  }
+ ],
+ "newness": "Accardi’s flight and return are covered in short accounts of his life. We found no earlier report of the magazine’s call or the cancelled notice. An e-book about him by Robert Grey Reynolds Jr. could not be checked.",
+ "limits": "The narcotics bureau’s wish for a story is the caller’s word, and the pages do not explain what happened in Italy in June 1956 or whether a new notice was issued.",
+ "seo_title": "FBI cancelled wanted notice on a man it still sought",
+ "meta_description": "A 1959 call from True Detective magazine turned up an odd fact: the FBI had cancelled its wanted notice on a drug fugitive it was still seeking.",
+ "doc_date": "September 8, 1959",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Identification orders were the FBI's wanted flyers, first issued in 1919",
+   "url": "https://archives.fbi.gov/archives/news/stories/2006/december/firstio_121506"
+  },
+  {
+   "claim": "Accardi was returned from Italy in 1963 and found guilty in 1964",
+   "url": "https://openjurist.org/379/f2d/312"
+  }
+ ]
+}

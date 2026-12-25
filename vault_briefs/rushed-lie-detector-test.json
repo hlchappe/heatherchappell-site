@@ -1,0 +1,50 @@
+{
+ "slug": "rushed-lie-detector-test",
+ "headline": "The FBI office behind a key Watergate lie detector test said it was rushed and badly briefed",
+ "fact": [
+  "In April 1973 prosecutors had the FBI give lie detector tests to two former Nixon aides, Jeb Magruder and Gordon Strachan. The examiner’s office sent headquarters a report on them, and it held a complaint. The examiner had not been told enough before the test of Strachan. Time was also too short, because Strachan was about to leave the country."
+ ],
+ "quote": "It is felt that the briefing of the polygraph examiner was inadequate to conduct a more thorough investigation.",
+ "quote_by": "FBI Philadelphia office to headquarters, April 24, 1973. A polygraph is a lie detector",
+ "surprising": [
+  "Magruder was becoming a star witness, and prosecutors wanted to be sure of him. One goal on their list was to learn if he was “falsely accusing others.” Among those he had named were John Mitchell, the former attorney general, and John Dean, the White House lawyer."
+ ],
+ "context": [
+  "Magruder had been the campaign’s number two. By April 19, when the FBI sat him down, he had admitted lying to a grand jury. Strachan had worked for H. R. Haldeman, Nixon’s chief of staff. The two men’s stories did not match.",
+  "Strachan’s lawyer thought his test on April 20 was “off the record.” The agents said it was not. Questions had to wait until the next day. The examiner’s briefing was a short phone call with the lead prosecutor. When that prosecutor asked to see the charts himself, the FBI’s view was that it would not be proper, though he could be told the results."
+ ],
+ "big_picture": [
+  "Courts have long been wary of these tests, and this memo shows one reason. A 1974 prosecutor’s memo says Strachan’s results pointed to dishonest answers. He was charged that year, and all charges were dropped in 1975. We did not find Magruder’s results. He later went to prison for his part in the bugging and the cover-up."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 45",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2045/view",
+   "page": "14 to 17 of 249"
+  }
+ ],
+ "newness": "The tests, and the finding on Strachan, have been reported. We found no earlier report of the examiner’s complaint.",
+ "limits": "The results are not in the pages covered here. A lie detector test does not prove that anyone lied.",
+ "seo_title": "A rushed Watergate lie detector test",
+ "meta_description": "In April 1973 an FBI office said a Watergate lie detector test was rushed and that its examiner was not told enough beforehand.",
+ "doc_date": "April 24, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "A Special Prosecutor memo of July 15, 1974 on the tests and Strachan's results",
+   "url": "https://shepardonwatergate.com/documents/RN030.pdf"
+  },
+  {
+   "claim": "Strachan was indicted March 1, 1974 and the charges were dismissed in 1975 on the prosecutor's own motion; Magruder pleaded guilty to conspiracy over the wiretapping and the obstruction and began a prison term June 4, 1974",
+   "url": "https://archive.org/stream/WatergateSpecialProsuectionForceReport/Watergate%20Special%20Prosuection%20Force%20Report_djvu.txt"
+  },
+  {
+   "claim": "Magruder told investigators in April 1973 that Mitchell and Dean had approved payments to keep the wiretappers quiet",
+   "url": "https://content.time.com/time/subscriber/article/0,33009,907096-5,00.html"
+  },
+  {
+   "claim": "Magruder was deputy director of the 1972 campaign and began cooperating with prosecutors in April 1973",
+   "url": "https://en.wikipedia.org/wiki/Jeb_Stuart_Magruder"
+  }
+ ]
+}

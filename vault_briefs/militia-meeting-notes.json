@@ -1,0 +1,58 @@
+{
+ "slug": "militia-meeting-notes",
+ "headline": "Investigators sat in on an Oklahoma militia meeting two months before the bombing",
+ "fact": [
+  "About 70 people came to a militia meeting in the public library in Moore, Oklahoma, on February 11, 1995. Someone wrote it all down for a case file. That report is now in the FBI’s file on the Oklahoma City bombing. It lists names taken from the sign-in sheet. It also says one person asked when the group would go “from Ballots to Bullets.”"
+ ],
+ "quote": "One member of the audience asked [redacted] when the group would go from Ballots to Bullets. [redacted] said when all the food was exhausted and the police come to our door.",
+ "quote_by": "Report on the meeting of February 11, 1995; the writer’s name is blacked out",
+ "surprising": [
+  "It is easy to assume that the authorities took notice of Oklahoma’s militia only after the bombing. This report shows that investigators had someone in the room 67 days earlier. The report itself is careful. Its first lines call it “raw intelligence” and say parts were not confirmed."
+ ],
+ "context": [
+  "On April 19, 1995, a truck bomb destroyed the Murrah Federal Building in Oklahoma City and killed 168 people. Timothy McVeigh was put to death for it in 2001. His Army friend Terry Nichols is in prison for life.",
+  "Militias were private armed groups that feared the federal government. Many grew out of anger over Waco. There, about 76 people died in 1993 when a siege by federal agents ended in fire. The report says this crowd talked about Waco and “people being massacred.” It says one speaker wanted small “cells” of 10 to 20 people. He also said the group would not overthrow the government, “but just change” it."
+ ],
+ "big_picture": [
+  "The names in the report are blacked out, and no page in this file ties the meeting to McVeigh or to the bomb. A county grand jury later said it did not believe the government knew of the attack in advance. What the report adds is a dated, close-up look at the mood in one Oklahoma room that winter."
+ ],
+ "source": [
+  {
+   "file": "OKBOMB Part 01 (Final)",
+   "url": "https://vault.fbi.gov/OKBOMB/OKBOMB%20Part%2001%20%28Final%29/view",
+   "page": "61, 62, 63, 64 and 68 of 101"
+  }
+ ],
+ "newness": "We found no earlier report of this document. It is widely reported that a federal agency, the ATF, had an informant in a different group, at a compound called Elohim City, before the bombing.",
+ "limits": "The page does not name the agency that wrote the report, and it does not show when the FBI got it.",
+ "seo_title": "Oklahoma militia meeting watched before the bombing",
+ "meta_description": "A report in the FBI’s Oklahoma City bombing file shows investigators sat in on a militia meeting at a public library in February 1995.",
+ "doc_date": "February 11 and 13, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The bombing killed 168 people, 19 of them children; the FBI did more than 28,000 interviews and followed more than 43,000 leads",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  },
+  {
+   "claim": "The Waco siege ended on April 19, 1993; the bombing came on its second anniversary",
+   "url": "https://www.history.com/articles/waco-siege"
+  },
+  {
+   "claim": "An ATF informant was inside Elohim City before the bombing; the FBI and ATF said they had no word of a target and had never heard of McVeigh before his arrest",
+   "url": "https://www.cbsnews.com/news/what-feds-knew-before-okla-bombing"
+  },
+  {
+   "claim": "The Oklahoma County grand jury's 1998 report: 'we do not believe that the federal government had prior knowledge that this horrible terrorist attack was going to happen'",
+   "url": "https://libertarianinstitute.org/documents/REPORT-1998_12_30-Oklahoma_County_Grand_Jury_Final_Report_Indictment.pdf"
+  },
+  {
+   "claim": "McVeigh was put to death on June 11, 2001; Nichols, a friend from the Army, is serving life",
+   "url": "https://www.history.com/articles/oklahoma-city-bombing"
+  },
+  {
+   "claim": "Investigators counted 76 bodies at Waco; the government's handling of the siege partly fueled the growth of militias",
+   "url": "https://www.history.com/articles/waco-siege"
+  }
+ ]
+}

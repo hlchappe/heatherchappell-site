@@ -24,7 +24,15 @@
   "email-case",
   "clinton-pages",
   "the-one-who-got-away",
-  "crime-files"
+  "crime-files",
+  "the-net-after-oklahoma-city",
+  "what-the-fbi-knew-about-watergate",
+  "mob-files",
+  "hoodwink",
+  "gambino-review",
+  "poster-sting",
+  "abroad-files",
+  "nugan-files"
  ],
  "subjects": [
   {
@@ -39,7 +47,8 @@
     "tampa-fair-play",
     "lynd-on-kennedy",
     "was-the-cia-in-dallas",
-    "seven-weeks-of-mail"
+    "seven-weeks-of-mail",
+    "libel-the-critics"
    ]
   },
   {
@@ -120,7 +129,8 @@
     "new-situation",
     "bimini-rest",
     "dictated-letter",
-    "eleven-oclock-news"
+    "eleven-oclock-news",
+    "did-not-cooperate"
    ]
   },
   {
@@ -241,6 +251,30 @@
    ]
   },
   {
+   "name": "Oklahoma City bombing",
+   "note": "Timothy McVeigh and Terry Nichols were convicted of the 1995 bombing. Nothing in these pages shows that anyone else took part, and being named in a file is no sign of guilt.",
+   "briefs": [
+    "secret-sketch",
+    "hotel-guests",
+    "second-truck-480",
+    "seen-with-mcveigh",
+    "military-police-files",
+    "ten-missing-people",
+    "call-from-perry",
+    "militia-meeting-notes",
+    "union-hall-militia",
+    "koresh-letter",
+    "sketch-warning",
+    "arkansas-store-video",
+    "new-york-terror-reports",
+    "unprovable-swastika-case",
+    "pretend-russians",
+    "yellow-car-no-plate",
+    "fined-truck",
+    "leads-by-day-eleven"
+   ]
+  },
+  {
    "name": "1996 Olympics bombing",
    "note": "The FBI first suspected Richard Jewell, the guard who found the bag. The Justice Department cleared him in October 1996, and Eric Rudolph pleaded guilty in 2005.",
    "briefs": [
@@ -248,6 +282,91 @@
     "bag-they-nudged",
     "phone-booth-arrests",
     "battery-not-in-stock"
+   ]
+  },
+  {
+   "name": "Watergate",
+   "note": "These pages come from a few parts of a much larger FBI file. Being named in the file is no sign of guilt.",
+   "briefs": [
+    "day-one-log",
+    "thought-it-was-a-bomb",
+    "insider-names-liddy",
+    "stopped-short-of-the-truth",
+    "as-informative-as-newspapers",
+    "files-after-the-warning",
+    "no-efforts-as-such",
+    "gray-note-mccord-wrong",
+    "baker-keeps-a-secret",
+    "could-have-been-destroyed",
+    "bugs-in-the-brush",
+    "bug-maker-phone-book",
+    "third-man-at-the-photo-shop",
+    "rushed-lie-detector-test",
+    "martha-mitchell-calls",
+    "five-missing-telephones",
+    "sweep-the-grand-jury",
+    "burned-at-the-farm",
+    "street-meeting-with-bernstein",
+    "felt-stops-the-leaks",
+    "stapled-five-ways",
+    "putting-on-a-show",
+    "letter-to-george-bush",
+    "as-much-as-he-could-get",
+    "cash-with-postage-due",
+    "cash-kept-at-home",
+    "briefcase-at-the-mansion",
+    "motel-in-nicaragua",
+    "naacp-fund-break-in",
+    "missing-hotel-record",
+    "keep-break-ins-quiet",
+    "case-forty-one"
+   ]
+  },
+  {
+   "name": "Organized crime: United States",
+   "note": "Many claims in these files come from one source and were never proven. Being named in a file is no sign of guilt.",
+   "briefs": [
+    "stable-and-reliable",
+    "warned-the-police",
+    "colombo-film-ring",
+    "raid-sold-out",
+    "nothing-to-support-it",
+    "violin-cases",
+    "crushed-skull-deal",
+    "casino-upstairs",
+    "one-agent-part-time",
+    "hoodlum-letter",
+    "fake-attacks-idea",
+    "forgery-too-polished",
+    "made-up-reader",
+    "dead-men-on-list",
+    "know-little-more",
+    "spy-library",
+    "peddler-and-ravioli",
+    "garbage-sting",
+    "rancid-cheese",
+    "bug-detector",
+    "history-poster",
+    "money-for-show",
+    "talese-mistake"
+   ]
+  },
+  {
+   "name": "Organized crime: international",
+   "note": "These files follow cases that crossed borders. Many claims in these files come from one source and were never proven. Being named in a file is no sign of guilt.",
+   "briefs": [
+    "parking-fine",
+    "pulp-magazine",
+    "valachi-already-said",
+    "asked-the-masons",
+    "hotel-pierre-call",
+    "bahamas-rule",
+    "calvi-gun-trace",
+    "republican-number",
+    "swedish-tree",
+    "stop-looking",
+    "never-investigated",
+    "white-house-call"
    ]
   },
   {
@@ -271,13 +390,70 @@
     "minsky-wire",
     "ai-website",
     "name-is-enough",
-    "answer-giver"
+    "answer-giver",
+    "ay-instead-of-ai",
+    "black-letterhead",
+    "bunch-of-nuts",
+    "computer-has-no-soul",
+    "dna-invoice",
+    "edge-two-charities",
+    "eighty-million-plan",
+    "funding-windfall",
+    "harvard-fifty-thousand",
+    "machine-dominance",
+    "minsky-royal-society",
+    "outside-of-mit",
+    "southern-trust-mission",
+    "symposium-to-prosecutors",
+    "two-million-a-year"
+   ]
+  },
+  {
+   "name": "Epstein files: The film about Epstein",
+   "group": "epstein",
+   "note": "The name Steve Bannon on these texts is the Justice Department’s own label for the contact. Being named in these files is no evidence of wrongdoing.",
+   "briefs": [
+    "documentary-day-one",
+    "government-control-press",
+    "hundred-thousand-invoice",
+    "netflix-surrogates",
+    "never-trafficked",
+    "not-doing-the-book",
+    "off-your-dropbox",
+    "trafficking-center",
+    "working-title-cover"
+   ]
+  },
+  {
+   "name": "Epstein files: Power and access",
+   "group": "epstein",
+   "note": "These messages show contact, advice and claims. Being named in these files is no evidence of wrongdoing.",
+   "briefs": [
+    "berlin-meeting",
+    "job-if-he-quit",
+    "krauss-exit-line",
+    "media-empire-umbrella",
+    "miro-resignation",
+    "not-advising-musk",
+    "phones-not-secure",
+    "senate-fifty-names",
+    "summers-ukraine",
+    "what-can-i-give-them"
+   ]
+  },
+  {
+   "name": "Epstein files: The law and the release",
+   "group": "epstein",
+   "note": "Being named in these files is no evidence of wrongdoing.",
+   "briefs": [
+    "judge-letter",
+    "missing-hundred"
    ]
   }
  ],
  "home_cta2": "See all {n} surprises",
  "epstein_title": "From the Epstein files",
- "epstein_note": "An article on Epstein’s money for AI research, plus SIDE EYE episodes that show Jeffrey Epstein’s texts word for word, in the order they were sent, from the Justice Department’s Epstein Library.",
+ "epstein_note": "Articles on Epstein’s AI money, the film about him and his powerful contacts, plus SIDE EYE episodes that show Jeffrey Epstein’s texts word for word, in the order they were sent, from the Justice Department’s Epstein Library.",
  "briefs_title": "All the surprises",
  "briefs_note": "Every brief, by subject. Each one covers a single fact and links to its file and page.",
  "featured_articles": [
@@ -289,6 +465,9 @@
   "email-case"
  ],
  "epstein_articles": [
-  "epstein-ai-money"
+  "epstein-ai-money",
+  "the-private-film",
+  "eight-months-before-arrest",
+  "man-in-the-middle"
  ]
 }

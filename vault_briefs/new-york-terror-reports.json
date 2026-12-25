@@ -1,0 +1,58 @@
+{
+ "slug": "new-york-terror-reports",
+ "headline": "One day after the bombing, New York agents sent Oklahoma reports from their terrorism cases",
+ "fact": [
+  "The FBI’s New York office wrote to the FBI Director on April 20, 1995, the day after the Oklahoma City bombing. With the message came two reports, “generated from various terrorism related investigations.” Copies were marked for Oklahoma City and Kansas City. The subject of the reports is blacked out. New York also said a search had been widened, because the truck in the bombing seemed to have come from near Junction City, Kansas."
+ ],
+ "quote": "a vehicle which may have carried an improvised explosive device was rented approximately two hundred fifty miles away in the Junction City, Kansas, area",
+ "quote_by": "FBI New York, message to the Director, April 20, 1995",
+ "surprising": [
+  "The bombers turned out to be two Americans who had met in the Army. On day two, though, the FBI was still hunting for two men it could not name. This message shows two trails side by side. One led to a truck rental in Kansas. The other led into the terrorism files of the New York office."
+ ],
+ "context": [
+  "New York knew this kind of attack. A truck bomb had hit the World Trade Center there in 1993. In April 1995, a sheikh and his followers were on trial in the city for a plot to blow up landmarks. Nothing in the message says the two reports were about that group.",
+  "To many experts, the Oklahoma City blast looked much like the one in 1993. The likeness pointed many people the wrong way. On April 21, Timothy McVeigh was charged. He and Terry Nichols were later convicted. The bomb killed 168 people."
+ ],
+ "big_picture": [
+  "Parts of this first stage are still closed. The FBI lists 19 pages it held back from this release. Fourteen of them, in one block, carry a code for police methods. The list does not say whether those are the New York reports."
+ ],
+ "source": [
+  {
+   "file": "OKBOMB Part 01 (Final)",
+   "url": "https://vault.fbi.gov/OKBOMB/OKBOMB%20Part%2001%20%28Final%29/view",
+   "page": "1, 8 and 9 of 101"
+  }
+ ],
+ "newness": "We found no earlier report of this message. The early focus on foreign terrorists has been widely reported since 1995.",
+ "limits": "The message as released does not show which cases the reports came from, and it does not name a suspect or a group.",
+ "seo_title": "New York’s terror files and the bombing",
+ "meta_description": "The day after the Oklahoma City bombing, the FBI’s New York office sent in two reports from its terrorism cases. Their contents are blacked out.",
+ "doc_date": "April 20, 1995",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The New York landmarks plot trial opened January 30, 1995, and was under way in April 1995",
+   "url": "https://www.encyclopedia.com/law/law-magazines/sheik-omar-abdel-rahman-trial-1995-96"
+  },
+  {
+   "claim": "Experts on the day compared the blast to the 1993 World Trade Center bombing",
+   "url": "https://ajrarchive.org/Article.asp?id=1980"
+  },
+  {
+   "claim": "The bombing killed 168 people, 19 of them children; the FBI did more than 28,000 interviews and followed more than 43,000 leads",
+   "url": "https://www.fbi.gov/news/stories/25-years-after-oklahoma-city-bombing-041520"
+  },
+  {
+   "claim": "On April 20, 1995, the FBI said two men suspected of renting the truck in Junction City had not been identified",
+   "url": "https://www.spokesman.com/stories/1995/apr/21/nationwide-manhunt-launched-two-suspects-are"
+  },
+  {
+   "claim": "McVeigh and Nichols met in the Army; McVeigh was charged on April 21, 1995; both were convicted in 1997",
+   "url": "https://www.history.com/articles/oklahoma-city-bombing"
+  },
+  {
+   "claim": "Exemption b7E covers law enforcement techniques and procedures",
+   "url": "https://www.justice.gov/oip/exemption7e.htm"
+  }
+ ]
+}

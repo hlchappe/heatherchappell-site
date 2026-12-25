@@ -1,0 +1,51 @@
+{
+ "slug": "dead-men-on-list",
+ "headline": "The FBI’s 1979 list of Gambino mobsters had at least 37 dead men on it",
+ "fact": [
+  "The FBI’s June 1979 list of Gambino crime family members held 227 names. When the bureau’s New York analysts checked the files, at least 37 of those men were “in fact dead.” Another eight had been dying as early as 1974. And 92 were over 65. The analysts put this in a report dated March 3, 1980."
+ ],
+ "quote": "One individual continues to be carried on the list because his name was found on a slip of paper in the possession of a La Cosa Nostra (LCN) corpse.",
+ "quote_by": "FBI New York Investigative Analysis Unit, March 3, 1980",
+ "surprising": [
+  "An FBI list of Mafia members sounds like something built on hard proof. Some of these names had very little behind them. One man was there because of a slip of paper found on a dead mobster. The report says no other records on him were ever found. Some names were put on by mistake and never taken off."
+ ],
+ "context": [
+  "The Gambino family was one of New York’s five Mafia families. Its longtime boss, Carlo Gambino, died in 1976, and Paul Castellano took over. The FBI report calls itself a “critical analysis” of what the New York office knew about the family. One main investigator, with some help from two other agents, spent 35 work days on it. The work took in more than 250 case files.",
+  "Some men were listed only because Joseph Valachi had named them. Valachi was the mobster who told his story to the Senate in 1963. A Mafia history blog gives an FBI count from about spring 1980: 190 living members. That equals 227 minus 37. No page read shows the two are linked."
+ ],
+ "big_picture": [
+  "A list like this was how the FBI kept track of who was in the mob. The report says more than 40 percent of the men on it were dead, dying, known to be inactive or leaders in title only. It also shows the bureau checking its own work and putting the bad news on paper."
+ ],
+ "source": [
+  {
+   "file": "Gambino LCN Family Part 02",
+   "url": "https://vault.fbi.gov/gambino-lcn-family/gambino-lcn-family-part-02/view",
+   "page": "7 of 158"
+  },
+  {
+   "file": "Gambino LCN Family Part 02",
+   "url": "https://vault.fbi.gov/gambino-lcn-family/gambino-lcn-family-part-02/view",
+   "page": "5 of 158"
+  }
+ ],
+ "newness": "The FBI added this file to its Vault in September 2026. We found no earlier report of the 37 dead men or the slip of paper. A Mafia history blog has posted an FBI estimate of 190 living members from about spring 1980.",
+ "limits": "The page does not name the men, and a name on the list is no proof that a man was in the Mafia.",
+ "seo_title": "FBI’s Gambino list had at least 37 dead men on it",
+ "meta_description": "A 1980 FBI report checked the bureau’s list of 227 Gambino family members. At least 37 were dead. One was there because of a slip of paper.",
+ "doc_date": "March 3, 1980",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Carlo Gambino died October 15, 1976, and Paul Castellano took over; the family is one of New York's Five Families",
+   "url": "https://en.wikipedia.org/wiki/Gambinos"
+  },
+  {
+   "claim": "Joseph Valachi testified before the Senate in 1963",
+   "url": "https://www.fbi.gov/investigate/organized-crime/history-of-la-cosa-nostra"
+  },
+  {
+   "claim": "An FBI estimate from about spring 1980 gives 190 living Gambino members",
+   "url": "https://lcnbios.blogspot.com/2019/08/new-york-membership-estimates-1980.html"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "casino-upstairs",
+ "headline": "An FBI source said a high-stakes gambling den ran right above a legal betting office",
+ "fact": [
+  "A source told the FBI in March 1981 about a “high level gambling business” in Manhattan. It was over an Off-Track Betting office, the source said. That was a legal shop for bets on horse races. The game upstairs had been open about three weeks. It was said to run after midnight, with craps, roulette and blackjack for high stakes."
+ ],
+ "quote": "Source stated that craps, roulette, and blackjack are played and high stakes betting is taking place.",
+ "quote_by": "FBI New York memo on what a source said, March 13, 1981",
+ "surprising": [
+  "Off-Track Betting was sold to the public partly as a way to hurt illegal gambling. Mayors had argued that it would drive out illegal bookmakers and ease the load on police. If the source was right, the two kinds of betting shared one building, with the legal one downstairs."
+ ],
+ "context": [
+  "New York City’s Off-Track Betting offices opened in April 1971. Casino games such as roulette were a different matter. The nearest legal casinos were in Atlantic City, New Jersey, where the first one had opened in 1978.",
+  "The memo sits in an FBI file on the Colombo family, one of New York’s five Mafia families. The page does not say who ran the game. Names on it are blacked out, along with other details. It does not say whether the FBI checked the tip, and it lists no raid or arrest."
+ ],
+ "big_picture": [
+  "The page is a small one: a few lines from one person, typed up and filed. It shows the kind of tip the FBI was taking in as it built its picture of the Colombo family. It also gives a glimpse of how close legal and illegal betting could sit in the city, if the tip was true."
+ ],
+ "source": [
+  {
+   "file": "Colombo LCN Family",
+   "url": "https://vault.fbi.gov/colombo-lcn-family/colombo-lcn-family/view",
+   "page": "68 of 183"
+  }
+ ],
+ "newness": "Illegal gambling in New York in these years was widely reported. We found no earlier report of this tip.",
+ "limits": "This is one unnamed source’s claim; the page does not show that the casino existed or that the Colombo family had a part in it.",
+ "seo_title": "FBI tip: a casino above a legal betting office",
+ "meta_description": "An FBI source said in 1981 that a high-stakes game with craps, roulette and blackjack ran after midnight above a legal Manhattan betting office.",
+ "doc_date": "March 13, 1981",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "New York City OTB began operations April 8, 1971; mayors argued it would drive out illegal bookmakers and ease the burden on police",
+   "url": "https://company-histories.com/New-York-City-OffTrack-Betting-Corporation-Company-History.html"
+  },
+  {
+   "claim": "Backers said off-track betting would lessen organized crime's grip on betting",
+   "url": "https://www.ebsco.com/research-starters/politics-and-government/new-york-state-allows-offtrack-betting"
+  },
+  {
+   "claim": "Atlantic City's first legal casino opened in 1978",
+   "url": "https://en.wikipedia.org/wiki/Resorts_Casino_Hotel"
+  }
+ ]
+}

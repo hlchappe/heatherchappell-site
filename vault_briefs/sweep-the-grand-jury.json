@@ -1,0 +1,50 @@
+{
+ "slug": "sweep-the-grand-jury",
+ "headline": "Watergate’s prosecutor had the FBI sweep the secret grand jury room. The room was clean",
+ "fact": [
+  "On April 17, 1973, prosecutor Earl Silbert had a worry. James McCord was telling a grand jury what he knew about Watergate, and Silbert was concerned that his words were leaking. He asked the FBI to sweep the grand jury room as soon as possible. The FBI’s lab and its Washington office began to set it up at once."
+ ],
+ "quote": "AUSA Silbert is concerned about leaks concerning the testimony of McCord to the grand jury. He requested that the sweep be conducted as soon as possible.",
+ "quote_by": "R. J. Gallagher, FBI headquarters memo, April 17, 1973. AUSA means assistant U.S. attorney",
+ "surprising": [
+  "A grand jury room is one of the most private places in the law. The case itself was about hidden microphones in an office. Ten months on, the prosecutor wanted his own hearing room checked."
+ ],
+ "context": [
+  "A grand jury meets in secret to decide who should be charged. McCord, one of the burglars, had been found guilty in January. In March he told the trial judge that people had lied in court. By April he was talking to the grand jury too.",
+  "The memo has one more twist. Before the lab was called in, the request was cleared with Mark Felt, the FBI’s number two. In 2005 Felt said he was Deep Throat, the secret source who helped Bob Woodward of The Washington Post. The memo gives no hint that Felt had anything to do with these leaks."
+ ],
+ "big_picture": [
+  "The sweep was done by 5:10 that same afternoon, and it turned up nothing. Nineteen minutes later headquarters heard of a new idea. Jack Anderson’s column was about to quote a different witness at length, word for word. The prosecutor now thought the leak was at the firm that typed the testimony."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 43",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2043/view",
+   "page": "194 and 213 of 249"
+  }
+ ],
+ "newness": "Leaks from the grand jury were news at the time. We found no earlier report of the sweep or its result.",
+ "limits": "The memos do not say why the room was checked first, or who was behind the leaks.",
+ "seo_title": "The FBI sweep of the Watergate grand jury",
+ "meta_description": "In April 1973 Watergate prosecutor Earl Silbert, worried about leaks, had the FBI sweep the grand jury room. It found nothing.",
+ "doc_date": "April 17, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Felt said in 2005 that he was Deep Throat",
+   "url": "https://en.wikipedia.org/wiki/Mark_Felt"
+  },
+  {
+   "claim": "Silbert led the first federal prosecution of the Watergate burglary",
+   "url": "https://www.nafusa.org/2022/09/death-of-earl-silbert/"
+  },
+  {
+   "claim": "McCord's March 1973 letter to the judge saying defendants had lied",
+   "url": "https://en.wikipedia.org/wiki/James_W._McCord_Jr."
+  },
+  {
+   "claim": "The January 30, 1973 verdict",
+   "url": "https://en.wikipedia.org/wiki/Watergate_scandal"
+  }
+ ]
+}

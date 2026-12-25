@@ -1,0 +1,47 @@
+{
+ "slug": "could-have-been-destroyed",
+ "headline": "FBI chief Gray wrote that Hunt’s papers “could have been destroyed.” He had burned some himself",
+ "fact": [
+  "In March 1973, acting FBI director L. Patrick Gray wrote out a list of points for his staff. Number nine was about papers from the White House office of Howard Hunt, who helped plan the Watergate break-in. They could have been destroyed, Gray wrote, and no one had a duty to give them to the FBI. He did not say on the page that he had burned some of them."
+ ],
+ "quote": "What was found in Hunt’s office could have been destroyed. There was no duty or obligation to turn over Presidential papers to the FBI, or to any one else.",
+ "quote_by": "Point 9 in Gray’s notes, as copied out by the FBI’s legal office. The handwritten page is in the file",
+ "surprising": [
+  "Gray later testified that he had burned the papers at home the Christmas before, along with the holiday trash. So when he wrote point nine, the ashes were less than three months old."
+ ],
+ "context": [
+  "The argument was not his own idea. It came from a paper that government lawyers had filed in court, and FBI staff noted the page for each point. Gray was in the middle of a Senate fight to become the FBI’s permanent director. He asked for a “polished and tightened” version and wrote, “I will just keep repeating.” The FBI’s lawyers advised him not to discuss it in public.",
+  "On April 26 the burning became news, and the next day he quit."
+ ],
+ "big_picture": [
+  "Four days after that, the new acting chief had the same FBI legal office list the crimes that might be involved. Its memo ran from wrongly disposing of government records to perjury, and said it could not be sure without more facts. It named two White House aides as well. On May 4 the FBI asked the Justice Department to approve an inquiry. Gray was never charged over Watergate."
+ ],
+ "source": [
+  {
+   "file": "Watergate Part 47",
+   "url": "https://vault.fbi.gov/watergate/Watergate%20Part%2047/view",
+   "page": "33, 35, 38, 84 to 86 and 88 of 249",
+   "note": "One page number is left out because that page has not been checked for private details."
+  }
+ ],
+ "newness": "The burning has been known since April 1973. We found no earlier report of these notes or of the memo on possible crimes.",
+ "limits": "The notes speak of what the White House could have done with the papers. They admit nothing, and any link to his own act is ours.",
+ "seo_title": "Patrick Gray’s notes on Hunt’s papers",
+ "meta_description": "In March 1973 the FBI’s acting director wrote that Howard Hunt’s papers could have been destroyed. He had already burned some of them.",
+ "doc_date": "March 11 to May 4, 1973",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Gray testified in August 1973 that he burned the papers in Christmas week 1972",
+   "url": "https://digital.bentley.umich.edu/midaily/mdp.39015071754563/667/download_text"
+  },
+  {
+   "claim": "The story broke on April 26, 1973",
+   "url": "https://shepardonwatergate.com/detailed-chronology/"
+  },
+  {
+   "claim": "Gray resigned on April 27, 1973 after it came out that he had destroyed papers from Hunt's safe; he was never indicted over Watergate; a 1978 indictment in a separate case was dropped in 1980",
+   "url": "https://en.wikipedia.org/wiki/L._Patrick_Gray"
+  }
+ ]
+}

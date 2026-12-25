@@ -1,0 +1,56 @@
+{
+ "slug": "violin-cases",
+ "headline": "An FBI report says a porn boss took men with violin cases along to collect his debts",
+ "fact": [
+  "Michael Thevis, a pornography dealer, had customers around San Francisco who were behind on their bills, a 1971 FBI report says. It says he hired two men and took them with him to collect. They wore “1930 style clothing” and carried violin cases. The report says he “allegedly received excellent results.” Its summary does not say who told the story."
+ ],
+ "quote": "employed two men, attired in 1930 style clothing, had them carry violin cases and accompany him on collections. THEVIS allegedly received excellent results in collecting his accounts.",
+ "quote_by": "FBI Atlanta report, September 17, 1971",
+ "surprising": [
+  "In gangster movies, a violin case is where the machine gun is hidden. The report does not say what was in these cases, if anything. It tells the story with a straight face, in a file marked “Anti-Racketeering.” At the time, agents were looking into claims that real mobsters stood behind Thevis."
+ ],
+ "context": [
+  "Thevis ran his business from Atlanta. A 1970 FBI report says his companies sent books and magazines to all 50 states and several foreign countries. He told the FBI that his products were not “hard core.”",
+  "The next line of the 1971 summary is about a murder. It gives an informant’s belief about why a rival bookstore owner had been killed, with part of the reason blacked out. That killing later became part of the federal case against Thevis. A jury convicted him of racketeering, and an appeals court upheld the verdict in 1982."
+ ],
+ "big_picture": [
+  "A 2017 Daily Beast account of his life says Thevis denied any tie to the Mafia but thought it did not hurt if people believed in one. If the FBI’s story is true, the violin cases would fit that. Men dressed as movie gangsters would have let customers imagine the rest."
+ ],
+ "source": [
+  {
+   "file": "Michael Thevis Part 01",
+   "url": "https://vault.fbi.gov/michael-thevis/Michael%20Thevis%20Part%2001/view",
+   "page": "189 of 666"
+  },
+  {
+   "file": "Michael Thevis Part 01",
+   "url": "https://vault.fbi.gov/michael-thevis/Michael%20Thevis%20Part%2001/view",
+   "page": "201 of 666"
+  },
+  {
+   "file": "Michael Thevis Part 01",
+   "url": "https://vault.fbi.gov/michael-thevis/Michael%20Thevis%20Part%2001/view",
+   "page": "120 of 666"
+  }
+ ],
+ "newness": "Thevis’s life has been covered at length, including by the Daily Beast in 2017. We found no earlier report of the violin case story.",
+ "limits": "The summary names no source for the story, and it does not show that anyone was hurt or openly threatened on these visits.",
+ "seo_title": "FBI: porn boss used violin cases to collect debts",
+ "meta_description": "A 1971 FBI report says Michael Thevis hired two men in 1930s-style clothes, with violin cases, to go along when he collected debts near San Francisco.",
+ "doc_date": "September 17, 1971",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The gun hidden in a violin case is a stock image of gangster movies, and may be mostly a movie myth",
+   "url": "https://www.classicfm.com/discover-music/tommy-guns-violin-cases-gangster-films-history/"
+  },
+  {
+   "claim": "Thevis denied having anything to do with the Mafia but thought it did not hurt that people believed he did",
+   "url": "https://www.thedailybeast.com/the-scarface-of-sex"
+  },
+  {
+   "claim": "The government's racketeering evidence included the murders of two competitors; the convictions were affirmed January 11, 1982",
+   "url": "https://openjurist.org/665/f2d/616/united-states-v-g-thevis"
+  }
+ ]
+}

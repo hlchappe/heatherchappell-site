@@ -1,0 +1,62 @@
+{
+ "slug": "did-not-cooperate",
+ "headline": "The FBI said it “did not cooperate” on a James Earl Ray book, but it did go over the draft",
+ "fact": [
+  "One sentence in an FBI memo of April 1, 1969, says two things about a writer. The FBI “did not cooperate” with him on his book. But it “did look over his rough manuscript,” and “several major discrepancies regarding us were pointed out to him.” The Vault’s copy blacks out his name. An older copy in a college archive shows the name: Clay Blair Jr., author of “The Strange Case of James Earl Ray.”"
+ ],
+ "quote": "We did not cooperate with [redacted] in connection with preparation of his book but we did look over his rough manuscript",
+ "quote_by": "G. E. Malmfeldt, FBI memo to Mr. Bishop, April 1, 1969",
+ "surprising": [
+  "Many people would call it help when someone reads a draft and lists the errors. Blair said in his foreword that the FBI had aided him, according to Harold Weisberg, who was writing a rival book. Yet the FBI’s own memo said it had not cooperated."
+ ],
+ "context": [
+  "Ray had pleaded guilty in March 1969 to killing Martin Luther King Jr. Weisberg, known for attacking the official story of President Kennedy’s murder, asked the FBI for facts and photographs. He wanted the “same courtesy” Blair got. The memo called his claims about agents “baseless” and advised no reply.",
+  "A late 1968 FBI memo tells how the draft came in. Blair gave the FBI a copy and asked for its cooperation. The FBI said no, but it reviewed all 377 pages. One objection was about vodka. The draft said there was no evidence that Ray drank it. The FBI said it had proof from Mexico that he did. The memo advised telling Blair the objections."
+ ],
+ "big_picture": [
+  "The memos show how the FBI dealt with two writers on one case. Blair heard its objections. Weisberg, a critic, was to get silence. In 1975, Weisberg asked for records of any help to authors, Blair included. The FBI director answered that a search showed no information on King’s murder had gone to any writer, says a 1984 court brief for Weisberg."
+ ],
+ "source": [
+  {
+   "file": "Harold Weisberg Part 01 (Final)",
+   "url": "https://vault.fbi.gov/harold-weisberg/Harold%20Weisberg%20Part%2001%20%28Final%29/view",
+   "page": "91 of 178"
+  }
+ ],
+ "newness": "This is not new to the record. Weisberg wrote in “Frame-Up,” his 1971 book, that Blair credited the FBI with aid. A fuller copy of the 1969 memo, from a 1984 FBI release, is in his papers at Hood College, and the 1968 memo is in King case files posted online. Our searches found no news story about either memo, though we could not search every book.",
+ "limits": "The Vault’s copy does not show the author’s name, and no page read shows whether Blair changed his book or whether the FBI thought its notes counted as giving him information.",
+ "seo_title": "FBI “did not cooperate” but went over a Ray book draft",
+ "meta_description": "A 1969 FBI memo said it did not cooperate with the author of a James Earl Ray book, then said it had looked over his draft and pointed out errors.",
+ "doc_date": "April 1, 1969",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Hood College, Weisberg Collection: older copy of the April 1969 memo",
+   "url": "http://jfk.hood.edu/Collection/Weisberg%20Subject%20Index%20Files/Weisberg-Subject-Adds%201-23-09/FBI%209-26-84%20Releases%20Records%20Relating%20To%20Harold%20Weisberg/Weisberg%20Records%2011.pdf"
+  },
+  {
+   "claim": "The Black Vault: late 1968 FBI memo on Blair’s draft",
+   "url": "https://documents3.theblackvault.com/documents/mlkfiles/44-hq-38861_hs1-233652821_23-03-part_2_of_4.pdf"
+  },
+  {
+   "claim": "Harold Weisberg, “Frame-Up”: preface",
+   "url": "https://www.everand.com/book/463993863/Frame-Up-The-Assassination-of-Martin-Luther-King"
+  },
+  {
+   "claim": "Texas A&M library record: “Frame-Up,” 1971",
+   "url": "https://libcat.library.tamu.edu/Record/in00002054967/Description"
+  },
+  {
+   "claim": "Hood College, Weisberg Collection: 1984 appeals brief",
+   "url": "http://jfk.hood.edu/Collection/Civil%20Actions/CA%2082-1229%20Weisberg%20V%20DoJ%20To%20Be%20Filed/CA%2082-1229%20Weisberg%20V%20DOJ%20046.pdf"
+  },
+  {
+   "claim": "CourtListener: Weisberg v. Justice Department, 1984",
+   "url": "https://www.courtlistener.com/opinion/442963/harold-weisberg-v-us-department-of-justice-two-cases-harold-weisberg/"
+  },
+  {
+   "claim": "Justia: 1975 federal court ruling on Ray’s guilty plea",
+   "url": "https://law.justia.com/cases/federal/district-courts/FSupp/392/601/1580089/"
+  }
+ ]
+}
