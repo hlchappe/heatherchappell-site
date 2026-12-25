@@ -1171,12 +1171,20 @@ def render_episode(e, eps, path, arts_by_slug, dv, DD):
             b += '<div class="chips">' + "".join(f"<span>{esc(x)}</span>" for x in e["topics"]) + "</div>"
     rel = [arts_by_slug[s] for s in e.get("related_articles") or [] if s in arts_by_slug]
     rdv = [s for s in e.get("related_dives") or [] if s in dv]
-    if rel or rdv:
+    rbr = []  # AI articles in the FBI Vault and Epstein Files section, by slug
+    for s in e.get("related_briefs") or []:
+        f_ = pathlib.Path(__file__).resolve().parent.parent / "vault_articles" / f"{s}.json"
+        if f_.exists():
+            rbr.append((s, json.loads(f_.read_text(encoding="utf-8"))["title"]))
+    if rel or rdv or rbr:
         toc.append(("ep-read", "Read more"))
         b += '<h2 id="ep-read">Read the magazine feature</h2>' if rel else '<h2 id="ep-read">Read more</h2>'
         b += '<div class="xcards">' + "".join(
             xcard(a["_path"], _hero(a), f"SIDE EYE Vol. 1 · {a.get('section') or 'Feature'}", a["title"], a.get("dek") or a.get("summary") or "",
                   img_alt=f"Opening page of {a['title']}") for a in rel) + "</div>"
+        if rbr:
+            b += '<h3 style="font-size:20px;margin:28px 0 12px">AI article on this part</h3>' + "".join(
+                f'<p><a href="/fbi-vault-surprises/{s}/">{esc(x)}</a></p>' for s, x in rbr)
         if rdv:
             b += '<h3 style="font-size:20px;margin:28px 0 12px">Related deep dives</h3><ul class="dd">'
         for s in rdv:
