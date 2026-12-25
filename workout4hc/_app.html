@@ -108,11 +108,17 @@ const GRP={U:{n:'Upper body',c:'var(--u)',tab:'upper'},L:{n:'Lower body',c:'var(
    shoulders, arms and back each get direct work every week, back to 10+ sets across lats, mid back and lower back,
    and calves every week (LL1 moves to its own slot; LL rotates the other two). Earlier weeks stay as they were. */
 const ADD0='2026-12-14';
+/* Dec 24 (Heather's words): "I just got a resistance band bar for barbell style exercises. Please research good exercises to add for this piece of
+   equipment then update both apps". Four bar holds join the rotation from Monday Dec 28 (lists l3), inside the same 54 sets: hip thrust (BB1), Romanian
+   deadlift (BB2), bent-over row (BB3), curl (BB4). Bar moves stay below chest height, so a slipping band stays away from the face and neck. BALT is
+   what each one goes back to when the bar is switched off: the move it shares its place with. The bar row and the bar Romanian deadlift both lean on
+   the low back, so the lists keep them in different weeks. */
+const BAR0='2026-12-28',BALT={BB1:'HB7:weights',BB2:'HA6:weights',BB3:'PL12:band',BB4:'PL5:band'};
 const ADD={1:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:2,CF:4,PLB:3},2:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:3,CF:5,PLB:3},3:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:3,CF:5,PLB:3}};
 const STD=[
  {s:'PA',g:'U',l:['PU7:door']},{s:'CH',g:'U',l:['PU8:door'],l2:['PU11:band'],from:ADD0},{s:'PB',g:'U',l:['PU5:band','PU10'],l2:['PU10:band']},{s:'TR',g:'U',l:['PU6:weights','PU5:band'],l2:['PU5:band','PU9:door'],from:ADD0},{s:'SH',g:'U',l:['PU10','PL8:weights'],l2:['PL6:band','PL6:weights'],from:ADD0},
- {s:'PLA',g:'U',l:['PL12'],l2:['PL12','PL9:door']},{s:'PLB',g:'U',l:['PL11:door']},{s:'LT',g:'U',l:['PL4:weights'],from:ADD0},{s:'BI',g:'U',l:['PL5:band'],from:ADD0},{s:'LB',g:'U',l:['HA4:weights'],from:ADD0},
- {s:'SQ',g:'L',l:['SQ7:weights']},{s:'HA',g:'L',l:['HA1:weights','HA6:weights','HA7:weights']},{s:'HB',g:'L',l:['HB7:weights','HB2','HB8:weights'],l2:['HB7:weights','HB2','HB7:weights','HB8:weights']},
+ {s:'PLA',g:'U',l:['PL12'],l2:['PL12','PL9:door'],l3:['PL9:door','BB3:bar']},{s:'PLB',g:'U',l:['PL11:door']},{s:'LT',g:'U',l:['PL4:weights'],from:ADD0},{s:'BI',g:'U',l:['PL5:band'],l3:['BB4:bar','PL5:band'],from:ADD0},{s:'LB',g:'U',l:['HA4:weights'],from:ADD0},
+ {s:'SQ',g:'L',l:['SQ7:weights']},{s:'HA',g:'L',l:['HA1:weights','HA6:weights','HA7:weights'],l3:['BB2:bar','HA1:weights','HA7:weights','HA1:weights']},{s:'HB',g:'L',l:['HB7:weights','HB2','HB8:weights'],l2:['HB7:weights','HB2','HB7:weights','HB8:weights'],l3:['HB7:weights','BB1:bar','HB2','BB1:bar']},
  {s:'LU',g:'L',l:['LU1','LU7:band'],l2:['LU4:band','LU1','LU2:weights']},{s:'SD',g:'L',l:['LU5','SD1','LU5','SD2']},{s:'TE',g:'L',l:['SQ4:weights']},{s:'WS',g:'L',l:['WS1']},{s:'SW',g:'L',l:['SW1:weights'],from:ADD0},{s:'CF',g:'L',l:['LL1'],from:ADD0},{s:'LL',g:'L',l:['LL1','LL5','LL2'],l2:['LL5','LL2']},
  {s:'CA',g:'C',l:['CA1:weights']},{s:'RO',g:'C',l:['RO5:door']},{s:'AR',g:'C',l:['AR6:door'],l2:['AR3:weights','AR2:weights']},{s:'MO',g:'C',l:['MO10']}];
 /* Band moves: two per area, a new pair each week (all holds). Each one takes one set
@@ -149,7 +155,7 @@ const WIN={1:[30,45],2:[40,60],3:[40,60]};
 const SLOTG={CH:'U',TR:'U',SH:'U',LT:'U',BI:'U',LB:'U',CF:'L',PA:'U',PB:'U',PLA:'U',PLB:'U',BU:'U',SQ:'L',HA:'L',HB:'L',LU:'L',SD:'L',TE:'L',WS:'L',LL:'L',BL:'L',CA:'C',RO:'C',AR:'C',MO:'C',BC:'C'};
 const RF=new Set(['HB7']);
 const SIDED=new Set(['SQ4','HA1','LU1','LU2','LU3','LU4','LU5','LU6','PL6','PL8','CA1','RO1','RO5','AR1','AR2','AR6','LL4','TE2','HB4','HB5','HA7','HB8','HB7','SD1','SD2','LL5']);
-const VERN={work:'At work',band:'Band',door:'Door anchor band',trx:'TRX',weights:'Weights',body:'No equipment'};
+const VERN={work:'At work',band:'Band',door:'Door anchor band',bar:'Band bar',trx:'TRX',weights:'Weights',body:'No equipment'};
 const ROT0='2026-12-07';let ME='H';
 
 /* ---------- helpers ---------- */
@@ -219,7 +225,7 @@ function plan(ws){
   if(I.retest)for(const s in t)t[s]=Math.ceil(t[s]/2);
   Object.assign(t,I.retest?{SD:2,TE:1,LL:2,MO:2}:{SD:2,TE:2,LL:4,MO:5},{WS:3});}
   const items=[],bands=[];
-  const std=STD.filter(d=>!d.from||ws>=d.from).map(d=>[d,swp(rot((add&&d.l2)||d.l,ws)).split(':')]);const stdEx=new Set(std.map(x=>x[1][0]));
+  const std=STD.filter(d=>!d.from||ws>=d.from).map(d=>[d,swp(rot((ws>=BAR0&&d.l3)||(add&&d.l2)||d.l,ws)).split(':')]);const stdEx=new Set(std.map(x=>x[1][0]));
   for(const g of ['U','L','C'])for(const pool of (add?BAND2:BAND)[g]){let i=Math.round(diffD(ws,ROT0)/7),e=rot(pool,ws);
     if(add)for(let k=1;k<pool.length&&stdEx.has(e.split('>')[0].split(':')[0]);k++)e=pool[(((i+k)%pool.length)+pool.length)%pool.length];
     const [ev,from]=e.split('>');const [ex,v]=swp(ev).split(':');
@@ -232,7 +238,8 @@ function plan(ws){
    the door anchor or weights become bodyweight or drink-crate versions. Moves that land on the same exercise
    share one card with their sets added, so the weekly totals stay the same. Only Edwin's view; saved per device. */
 const CR='Hold the drink crate by its handles';
-const WK={PU7:['PU1','Push-up bottom hold, hands on the floor (or on a desk to make it easier)'],PU8:['PU11','Halfway push-up hold, no band. Hands on a desk to make it easier'],PU11:['PU11','Halfway push-up hold, no band. Hands on a desk to make it easier'],
+const WK={BB1:['HB7','Drink crate on the working hip, upper back on a chair'],BB2:['HA6',CR],BB3:['PL1','Bent over, row the drink crate by its handles'],BB4:['PL5','Curl the drink crate by its side handles'],
+ PU7:['PU1','Push-up bottom hold, hands on the floor (or on a desk to make it easier)'],PU8:['PU11','Halfway push-up hold, no band. Hands on a desk to make it easier'],PU11:['PU11','Halfway push-up hold, no band. Hands on a desk to make it easier'],
  PU9:['PU6','Hands on the edge of a desk, lean in and bend only the elbows, forehead toward your hands, and hold'],PU5:['PU5','Hold the drink crate overhead with both hands'],PU6:['PU5','Hold the drink crate overhead with both hands'],
  PU10:['PU10','A full bottle from the crate in each hand'],PL8:['PL8','Bent over, a full bottle in each hand'],PL12:['PL1','Bent over, row the drink crate by its handles'],PL9:['PL1','Bent over, row the drink crate by its handles'],
  PL11:['PL1','Bent over, row the drink crate by its handles'],PL4:['PL4','Lie on the floor, hold the drink crate over your chest and lower it behind your head'],
@@ -250,33 +257,34 @@ const isWork=()=>ME==='E'&&!!ls.get('work_E',false);
    Saved per device and per person. A move whose gear is off becomes another version of the same move, else the next
    move for the same muscles in GALT (best first), else it joins a card already there, so weekly totals never change.
    "I don't like the spanish squat, just remove": SQ2 and TE1 never come back. */
-const GEARS=[['trx','TRX'],['band','Bands'],['db','Dumbbells'],['kb','Kettlebells']];
+const GEARS=[['trx','TRX'],['band','Bands'],['bar','Band bar'],['db','Dumbbells'],['kb','Kettlebells']];
 const GONE=new Set(['SQ2','TE1']);
 const WREQ={SQ1:'kb',SQ3:'any',SQ5:'kb',SQ6:'any',SQ7:'kb',HA1:'any',HA2:'any',HA3:'any',HA6:'kb',HA7:'kb',HB7:'any',LU1:'db',LU4:'db',
  PU3:'any',PU5:'any',PU6:'db',PU10:'db',PL1:'any',PL12:'any',PL4:'any',PL5:'any',PL6:'db',PL8:'db',CA1:'any',CA2:'any',CA3:'any',CA4:'kb',RO2:'any',RO3:'any',SW1:'kb'};
 const GALT={PA:['PU7:door','PU1:weights','PU11:band','PU1:trx'],CH:['PU11:band','PU1:weights','PU1:trx'],
  PB:['PU10:band','PU10:weights','PU3:weights','PU3:band','PU3:trx','PU4:weights'],TR:['PU5:band','PU9:door','PU5:weights','PU6:weights','PU6:trx','PU5:trx','PU6:body'],
- SH:['PL6:band','PL6:weights','PU3:weights','PU10:weights','PU3:band','PU3:trx','PU4:weights'],PLA:['PL12:band','PL9:door','PL1:band','PL12:weights','PL1:weights','PL1:trx','PL2:band','PL2:trx','PL1:body','PL2:weights'],
+ SH:['PL6:band','PL6:weights','PU3:weights','PU10:weights','PU3:band','PU3:trx','PU4:weights'],PLA:['PL12:band','BB3:bar','PL9:door','PL1:band','PL12:weights','PL1:weights','PL1:trx','PL2:band','PL2:trx','PL1:body','PL2:weights'],
  PLB:['PL11:door','PL3:trx','PL4:weights','PL4:trx','PL1:weights','PL1:body'],LT:['PL4:weights','PL4:trx','PL11:door','PL3:trx','PL2:weights'],
- BI:['PL5:band','PL5:weights','PL5:trx','PL5:body'],LB:['HA4:weights'],
+ BI:['PL5:band','BB4:bar','PL5:weights','PL5:trx','PL5:body'],LB:['HA4:weights'],
  SQ:['SQ7:weights','SQ1:weights','SQ1:band','SQ3:band','SQ6:weights','SQ1:trx','SQ5:weights','SQ5:band','SQ1:body'],
- HA:['HA1:weights','HA6:weights','HA7:weights','HA6:band','HA2:band','HA5:door','HB1:trx','HB2:weights','HB3:weights','HA1:body','HA3:weights','HA2:weights'],
- HB:['HB7:weights','HB8:weights','HB4:door','HB5:door','SD2:weights','SD1:weights','HB2:weights','HB1:band','HB1:trx','HB2:trx','HB3:weights'],
+ HA:['HA1:weights','HA6:weights','HA7:weights','BB2:bar','HA6:band','HA2:band','HA5:door','HB1:trx','HB2:weights','HB3:weights','HA1:body','HA3:weights','HA2:weights'],
+ HB:['HB7:weights','BB1:bar','HB8:weights','HB4:door','HB5:door','SD2:weights','SD1:weights','HB2:weights','HB1:band','HB1:trx','HB2:trx','HB3:weights'],
  LU:['LU4:band','LU1:band','LU1:weights','LU4:weights','LU7:band','LU1:trx','LU4:trx','LU1:body','LU2:weights'],
  SD:['LU5:weights','SD1:weights','SD2:weights'],TE:['SQ4:weights'],WS:['WS1'],SW:['SW1:weights','HA6:band','HA6:weights','HA1:weights','HA7:weights','HA1:body','HB2:weights','HB3:weights'],
  CF:['LL1:weights'],LL:['LL5:weights','LL2:weights','LL1:weights','LL4:weights'],
  CA:['CA1:weights','CA3:weights','CA2:weights','CA3:trx','AR2:weights'],RO:['RO5:door','RO1:trx','RO4:weights','RO2:weights','RO3:weights'],
  AR:['AR3:weights','AR2:weights','AR6:door','AR1:trx','AR7:door','AR4:weights'],MO:['MO10']};
 const VPREF=['band','door','weights','body','trx'];
-function gearOn(){const g=ls.get('gear_'+ME,null);return g&&typeof g==='object'?{trx:!!g.trx,band:!!g.band,db:!!g.db,kb:!!g.kb}:{trx:true,band:true,db:true,kb:true}}
-function needOf(ex,ver){if(ver==='band'||ver==='door')return 'band';if(ver==='trx')return 'trx';if(ver==='weights')return WREQ[ex]||'none';return 'none'}
+function gearOn(){const g=ls.get('gear_'+ME,null);return g&&typeof g==='object'?{trx:!!g.trx,band:!!g.band,bar:!!g.band&&g.bar!==false,db:!!g.db,kb:!!g.kb}:{trx:true,band:true,bar:true,db:true,kb:true}}/* the bar only works with bands, so it is off whenever they are; choices saved before the bar existed count it as on */
+function needOf(ex,ver){if(ver==='band'||ver==='door')return 'band';if(ver==='trx')return 'trx';if(ver==='bar')return 'bar';if(ver==='weights')return WREQ[ex]||'none';return 'none'}
 function avail(ex,ver,G){if(GONE.has(ex)||!EXM[ex])return false;const v=(EXM[ex].v)||{};if(ver&&ver!=='work'&&!v[ver])return false;const n=needOf(ex,ver);return n==='none'||(n==='any'?(G.db||G.kb):!!G[n])}
-function gplan(ws){const G=gearOn(),P=plan(ws);if(Object.values(G).every(Boolean)&&!P.items.some(i=>GONE.has(i.ex)))return P;
+function gplan(ws){const G=gearOn(),P=plan(ws),pre=ws<BAR0;if(pre)G.bar=false;if(Object.keys(G).every(k=>G[k]||(pre&&k==='bar'))&&!P.items.some(i=>GONE.has(i.ex)))return P;
   const mk='g'+ws+'|'+JSON.stringify(G);if(memo.has(mk))return memo.get(mk);
   const items=P.items.map(it=>({...it,match:[{slot:it.slot,ex:it.band?it.ex:null}]}));
   const used={U:new Set(),L:new Set(),C:new Set()};for(const it of items)if(avail(it.ex,it.ver,G))used[it.g].add(it.ex);
   for(const it of items){if(avail(it.ex,it.ver,G))continue;const old=it.ex,list=GALT[it.band?it.from:it.slot]||[];let pick=null;
-    if(!GONE.has(old))for(const v of VPREF)if(avail(old,v,G)){pick=[old,v];break}
+    if(BALT[old]){const [ex,v]=BALT[old].split(':');if(avail(ex,v,G)&&!used[it.g].has(ex))pick=[ex,v]}
+    if(!pick&&!GONE.has(old))for(const v of VPREF)if(avail(old,v,G)){pick=[old,v];break}
     if(!pick&&!GONE.has(old)){const sg=x=>bpOf(x,'')+'|'+Object.keys(HELP[x]||{}).sort().join();for(const c of list){const [ex,v=''] =c.split(':');if(avail(ex,v,G)&&!used[it.g].has(ex)&&sg(ex)===sg(old)){pick=[ex,v];break}}}/* Dec 23: prefer a swap that credits the same body parts, so glutes stay at 15 with bands off */if(!pick)for(const c of list){const [ex,v=''] =c.split(':');if(avail(ex,v,G)&&!used[it.g].has(ex)){pick=[ex,v];break}}
     if(!pick)for(const c of list){const [ex,v=''] =c.split(':');if(avail(ex,v,G)){pick=[ex,v];break}}
     if(!pick)continue;it.ex=pick[0];it.ver=pick[1];it.swap=old;used[it.g].add(it.ex);if(it.band)it.match.push({slot:it.slot,ex:it.ex})}
@@ -289,11 +297,11 @@ function gearBar(){const G=gearOn(),none=!Object.values(G).some(Boolean);
 /* Dec 22 (Heather's words): "I want to see the body part that goes to failure in the iso hold highlighted in a color coded tag for each exercise".
    The muscle that usually gives out first in the hold, judged from each move's mechanics. Mobility moves have none. */
 const FAIL={SQ1:'Quads',SQ3:'Quads',SQ4:'Quads',SQ5:'Quads',SQ6:'Quads',SQ7:'Quads',WS1:'Quads',LU1:'Quads',LU2:'Quads',LU4:'Quads',LU5:'Quads',LU6:'Quads',LL3:'Quads',LL4:'Quads',
- LU3:'Inner thighs',HA5:'Glutes',HB4:'Glutes',HB5:'Glutes',HB7:'Glutes',HB8:'Glutes',SD1:'Glutes',SD2:'Glutes',LU7:'Glutes',SW1:'Glutes',
- HA1:'Hamstrings',HA2:'Hamstrings',HA6:'Hamstrings',HA7:'Hamstrings',HB1:'Hamstrings',HB2:'Hamstrings',HB3:'Hamstrings',HB6:'Hamstrings',
+ LU3:'Inner thighs',HA5:'Glutes',HB4:'Glutes',HB5:'Glutes',HB7:'Glutes',BB1:'Glutes',HB8:'Glutes',SD1:'Glutes',SD2:'Glutes',LU7:'Glutes',SW1:'Glutes',
+ HA1:'Hamstrings',HA2:'Hamstrings',HA6:'Hamstrings',BB2:'Hamstrings',HA7:'Hamstrings',HB1:'Hamstrings',HB2:'Hamstrings',HB3:'Hamstrings',HB6:'Hamstrings',
  HA3:'Low back',HA4:'Low back',LL1:'Calves',LL5:'Calves',TE2:'Calves',LL2:'Shins',
  PU7:'Chest',PU8:'Chest',PU1:'Chest',PU2:'Chest',PU11:'Chest',PU3:'Shoulders',PU4:'Shoulders',PU10:'Shoulders',PU9:'Triceps',PU5:'Triceps',PU6:'Triceps',
- PL9:'Back',PL1:'Back',PL11:'Back',PL12:'Back',PL3:'Back',PL4:'Back',PL10:'Upper back',PL2:'Upper back',PL7:'Upper back',PL8:'Upper back',PL5:'Biceps',PL6:'Rotator cuff',
+ PL9:'Back',PL1:'Back',PL11:'Back',PL12:'Back',BB3:'Back',PL3:'Back',PL4:'Back',PL10:'Upper back',PL2:'Upper back',PL7:'Upper back',PL8:'Upper back',PL5:'Biceps',BB4:'Biceps',PL6:'Rotator cuff',
  CA1:'Obliques',CA4:'Obliques',RO5:'Obliques',RO1:'Obliques',RO2:'Obliques',RO3:'Obliques',RO4:'Obliques',AR6:'Obliques',AR1:'Obliques',AR2:'Obliques',
  CA2:'Grip',CA3:'Grip',AR7:'Abs',AR3:'Abs',AR4:'Abs',AR5:'Hip flexors'};
 const FCOL={Quads:'#FFC09A',Glutes:'#FF9EC7',Hamstrings:'#D9B98C','Inner thighs':'#E9C2FF','Low back':'#F4A6A6',Calves:'#9FD8F5',Shins:'#C8E6A0',
@@ -310,9 +318,9 @@ const MOBP={MO1:'Calves',MO2:'Calves',MO3:'Hamstrings',MO4:'Hips',MO5:'Hips',MO6
  MO13:'Core',MO14:'Shoulders',MO15:'Back',MO16:'Quads',LU2:'Quads',FS:'Hamstrings',MS:'Hips'};
 /* Dec 22 evening: a move counts fully for each main muscle it works (Jeremy Ethier's way), so the body-part boxes match the 54. */
 const HELP={PU7:{Triceps:1,Shoulders:1},PU1:{Triceps:1,Shoulders:1},PU11:{Triceps:1,Shoulders:1},PU3:{Triceps:1},PU4:{Triceps:1},
- PL9:{Biceps:1},PL1:{Biceps:1},PL12:{Biceps:1},PL11:{Biceps:1},PL3:{Biceps:1},
+ PL9:{Biceps:1},PL1:{Biceps:1},PL12:{Biceps:1},BB3:{Biceps:1},PL11:{Biceps:1},PL3:{Biceps:1},
  SQ1:{Glutes:1},SQ3:{Glutes:1},SQ4:{Glutes:1},SQ5:{Glutes:1},SQ6:{Glutes:1},SQ7:{Glutes:1},LU1:{Glutes:1},LU2:{Glutes:1},LU4:{Glutes:1},
- HA1:{Glutes:1},HA3:{Glutes:1},HA6:{Glutes:1},HA7:{Glutes:1},HB2:{Glutes:1},SW1:{Hamstrings:1}};
+ HA1:{Glutes:1},HA3:{Glutes:1},HA6:{Glutes:1},BB2:{Glutes:1},HA7:{Glutes:1},HB2:{Glutes:1},SW1:{Hamstrings:1}};
 const bpOf=(ex,slot)=>(slot==='MO'&&MOBP[ex])||TAG2BP[FAIL[ex]]||MOBP[ex]||null;
 function bpWeek(ws){const plan={},done={},mob={};for(const b of BP){plan[b]=0;done[b]=0;mob[b]=0}
   for(const it of wplan(ws).items){const b=bpOf(it.ex,it.slot);if(!b)continue;plan[b]+=it.n;if(it.slot==='MO')mob[b]+=it.n;for(const [h,c] of Object.entries(HELP[it.ex]||{}))plan[h]+=it.n*c}
@@ -513,7 +521,7 @@ function tickTimer(){const s=Math.floor((Date.now()-timer.start)/1000);if(s===ti
 function stopTimer(){clearInterval(timer.iv);keepAwake(false);const t=timer;
   if(t.side==='L'){timer={key:t.key,run:false,side:'L',L:t.secs};render();return}
   timer=null;const it=itemBy(t.key);form={key:t.key,id:null,sided:t.side==='R',v:{...(t.side==='R'?(it&&RF.has(it.ex)?{R:t.L,L:t.secs}:{L:t.L,R:t.secs}):{s:t.secs}),g:it?lastGear(it.ex,it.ver):''}};render()}
-const gearLabel=v=>v==='work'?'Weight, if any':v==='band'||v==='door'?'Band color':v==='weights'?'Weight':'Band color or weight';
+const gearLabel=v=>v==='work'?'Weight, if any':v==='band'||v==='door'||v==='bar'?'Band color':v==='weights'?'Weight':'Band color or weight';
 function lastGear(ex,ver){let b=null;for(const t of S.ticks.values())if(t.p===ME&&t.ex===ex&&(t.ver||'')===(ver||'')&&t.gear&&(!b||t.t>b.t))b=t;return b?b.gear:''}
 const mmss=x=>Math.floor(x/60)+':'+pad(x%60);
 function stDur(){const se=EXM[itemBy(stimer.key).ex].session;return stimer.phase==='hold'?se.secs:se.rest}
@@ -538,7 +546,7 @@ document.addEventListener('change',ev=>{const el=ev.target;if(el.dataset.act==='
   render()});
 document.addEventListener('click',ev=>{
   const el=ev.target.closest('[data-act]');if(!el)return;const a=el.dataset.act,key=el.dataset.k;if(a==='hideduet'){ls.set('hideduet_'+today(),true);render();return}
-  if(a==='gear'){const G=gearOn(),g=el.dataset.g;let N;if(g==='none'){const off=!Object.values(G).some(Boolean);N={trx:off,band:off,db:off,kb:off}}else N={...G,[g]:!G[g]};ls.set('gear_'+ME,N);form=null;if(timer&&!timer.run)timer=null;memo.clear();render();return}
+  if(a==='gear'){const G=gearOn(),g=el.dataset.g;let N;if(g==='none'){const off=!Object.values(G).some(Boolean);N={trx:off,band:off,bar:off,db:off,kb:off}}else{N={...G,[g]:!G[g]};if(g==='bar'){if(N.bar)N.band=true}else N.bar=(ls.get('gear_'+ME,null)||{}).bar!==false}/* tapping the bar on turns Bands on too; Bands off hides the bar and Bands on brings it back */ls.set('gear_'+ME,N);form=null;if(timer&&!timer.run)timer=null;memo.clear();render();return}
   if(a==='log'){const it=itemBy(key);if(!it)return;if(timer&&timer.run)return;if(stimer)return;timer=null;form={key,id:null,sided:SIDED.has(it.ex)||((it.ex==='PL1'||it.ex==='PL12')&&it.ver==='weights'),v:{g:lastGear(it.ex,it.ver),...(EXM[it.ex].session?{s:EXM[it.ex].session.secs,r:EXM[it.ex].session.holds}:{})}};render();setTimeout(()=>($('#f_s')||$('#f_L')||$('#f_r'))?.focus({preventScroll:true}),30)}
   else if(a==='edit'){const t=S.ticks.get(el.dataset.id);if(!t||(timer&&timer.run))return;timer=null;const two=t.secsL!=null||t.secsR!=null;form={key,id:t.id,sided:two,v:{...(two?{L:t.secsL,R:t.secsR,r:t.reps}:{s:t.secs,r:t.reps}),g:t.gear||''}};render()}
   else if(a==='cancel'){form=null;render()}
@@ -585,7 +593,7 @@ function pfSave(patch){PF={...PF,...patch};if(db)db.doc('prefs/main').set(JSON.p
 function prefLS(k,v){if(pfApplying||!/^(gear_|work_)/.test(k))return;PF={...PF,ls:{...(PF.ls||{}),[k]:v}};if(db)db.doc('prefs/main').set(JSON.parse(JSON.stringify(PF)))}
 function swp(s){const [ex,...r]=s.split(':');const to=(PF.swap||{})[ex];return to&&EXM[to]&&!GONE.has(to)?[to,...r].join(':'):s}
 const fixNow=()=>({...FIX,...(PF.fix||{})});
-function slotName(s,ws){const d=STD.find(x=>x.s===s);if(!d)return s;const ex=swp(rot((d.l2||d.l),ws)).split(':')[0];return (EXM[ex]&&EXM[ex].name)||s}
+function slotName(s,ws){const d=STD.find(x=>x.s===s);if(!d)return s;const ex=swp(rot(((ws>=BAR0&&d.l3)||d.l2||d.l),ws)).split(':')[0];return (EXM[ex]&&EXM[ex].name)||s}
 function fixStats(draft){const ws=wkStart(today()),keep=PF.fix;PF={...PF,fix:draft};memo.clear();
   let tot={U:0,L:0,C:0},parts={};try{for(const it of wplan(ws).items)tot[it.g]+=it.n;const {plan,mob}=bpWeek(ws);for(const b of BP)parts[b]=Math.round((plan[b]-mob[b])*10)/10}
   finally{PF={...PF,fix:keep};memo.clear()}return {tot,parts}}

@@ -1,7 +1,7 @@
 /* Service worker: keeps the app opening with no signal. The app page is fetched fresh when online and the last
    signed-in copy is used when offline; the exercise list, scripts and pictures come from the cache. Saving and
    syncing go straight to the network (store.js keeps an outbox for when there is none). */
-const V = 'wkeg-264f6eb98f';
+const V = 'wkeg-1da27f46d8';
 const SHELL = ['./', '/workout4hc/store.js', '/workout4hc/data/ex.json', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { credentials: 'same-origin' })).catch(() => {})))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('wkeg-') && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

@@ -10,7 +10,7 @@ const check = (name, problems, detail) => { results.push([name, problems.length,
 const mondays = (from, to) => { const out = []; let d = new Date(from + 'T12:00:00'); const e = new Date(to + 'T12:00:00');
   while (d <= e) { out.push(d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0')); d.setDate(d.getDate() + 7); } return out; };
 const WEEKS = mondays('2026-12-14', '2029-03-05');
-const COMBOS = [...Array(16)].map((_, i) => ({ trx: !!(i & 1), band: !!(i & 2), db: !!(i & 4), kb: !!(i & 8) }));
+const COMBOS = [...Array(32)].map((_, i) => ({ trx: !!(i & 1), band: !!(i & 2), db: !!(i & 4), kb: !!(i & 8), bar: !!(i & 16) }));
 
 /* ---------- 1 and 2: rotation, totals, gear, body parts, every week and every switch ---------- */
 const runs = [['hc', 'H', false], ['eg', 'E', false], ['eg', 'E', true], ['hc', 'E', false], ['hc', 'E', true]];
@@ -37,6 +37,7 @@ for (const [app, me, work] of runs) {
         const k = it.g + '_' + it.ex; if (cards.has(k)) p1.push(`${tag}: duplicate move ${k}`); cards.add(k);
         if (it.ver !== 'work' && !T.avail(it.ex, it.ver, G)) p1.push(`${tag}: ${it.ex}:${it.ver} needs switched-off gear`);
         seen[it.ex] = 1;
+        if (/^BB\d/.test(it.ex) && (work || !G.bar || !G.band || ws < '2026-12-28')) p1.push(`${tag}: bar move ${it.ex} where there is no bar`);
       }
       const { plan, mob: m } = T.bpWeek(ws);
       for (const b of T.BP) {
@@ -53,7 +54,33 @@ for (const [app, me, work] of runs) {
   }
 }
 check('1. Rotation and totals: U21 / L25 / C8 / Mobility 28, no duplicate cards, no switched-off gear', p1,
-  `${WEEKS.length} weeks × 16 gear combos × 5 app views (Heather; Edwin; Edwin At work; Heather’s app in Edwin view, with and without At work) = ${n1} week plans`);
+  `${WEEKS.length} weeks × 32 gear combos × 5 app views (Heather; Edwin; Edwin At work; Heather’s app in Edwin view, with and without At work) = ${n1} week plans`);
+
+/* ---------- 1c. the band bar (from Dec 28) ---------- */
+{
+  const p = [], used = {}, sets = [];
+  for (const [app, me] of [['hc', 'H'], ['eg', 'E']]) {
+    const { T } = load(app); T.setME(me);
+    for (const ws of WEEKS) {
+      T.ls.set('gear_' + me, { trx: true, band: true, db: true, kb: true }); T.memo.clear();   // saved before the bar existed: counts as on
+      const on = T.wplan(ws).items, bar = on.filter(i => i.ver === 'bar');
+      if (ws < '2026-12-28' ? bar.length : !bar.length) p.push(`${app} ${ws}: ${bar.length} bar cards`);
+      if (ws >= '2026-12-28') sets.push(bar.reduce((a, i) => a + i.n, 0));
+      if (bar.some(i => i.ex === 'BB2') && bar.some(i => i.ex === 'BB3')) p.push(`${app} ${ws}: bar row and bar deadlift in the same week`);
+      for (const i of bar) { used[i.ex] = (used[i.ex] || 0) + 1; if (!T.FAIL[i.ex] || !T.EXM[i.ex].video || !T.EXM[i.ex].thumb) p.push(`${i.ex}: no tag, video or picture`); }
+      T.ls.set('gear_' + me, { trx: true, band: true, db: true, kb: true, bar: false }); T.memo.clear();
+      const off = T.wplan(ws), a = T.bpWeek(ws).plan;
+      if (off.items.some(i => i.ver === 'bar')) p.push(`${app} ${ws}: bar off but still shown`);
+      if (off.items.reduce((s, i) => s + i.n, 0) !== 54) p.push(`${app} ${ws}: not 54 with the bar off`);
+      T.ls.set('gear_' + me, null); T.memo.clear();
+      const b = T.bpWeek(ws).plan; for (const k of T.BP) if (a[k] !== b[k]) p.push(`${app} ${ws}: ${k} ${b[k]} with the bar, ${a[k]} without`);
+      T.ls.set('gear_' + me, { trx: true, band: false, db: true, kb: true, bar: true }); T.memo.clear();
+      if (T.gearOn().bar || T.wplan(ws).items.some(i => i.ver === 'bar')) p.push(`${app} ${ws}: bar on without bands`);
+    }
+  }
+  for (const id of ['BB1', 'BB2', 'BB3', 'BB4']) if (!used[id]) p.push(id + ' never comes up');
+  check('1c. Band bar: from Dec 28 only, every week has one, same body-part counts with it off, needs bands', p, `weeks per move (both apps): ${JSON.stringify(used)}; bar sets a week ${Math.min(...sets)}-${Math.max(...sets)}`);
+}
 
 /* body-part links: the linked view lists exactly the plan items that count for the part; logging there counts once */
 const p2b = [];

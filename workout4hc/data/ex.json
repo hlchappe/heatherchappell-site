@@ -1474,5 +1474,65 @@
   "v": {
    "weights": "Your 30 lb kettlebell (45 lb later)"
   }
+ },
+ {
+  "id": "BB1",
+  "name": "Band bar hip thrust hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=0__vysJfJzE",
+  "setup": "Sit on the floor with your upper back against the edge of the couch seat. Hook a band onto both ends of the bar and lay the bar across the crease of your hips, on a folded towel. Pin the middle of the band under both feet, shoes on, feet flat and hip-width.",
+  "hold": "Hold the bar in place, drive through both heels and lift your hips until you’re flat from shoulder to knee. Squeeze your glutes and hold.",
+  "watch": "Chin tucked, ribs down. Feel it in your glutes, not your low back. Check the band for nicks first, seat both ends fully on the bar, and keep your whole foot on the band. Let the tension off before you step off.",
+  "slot": "HB",
+  "thumb": "thumbs/BB1.jpg",
+  "v": {
+   "bar": "Bar across the hips, band under both feet"
+  }
+ },
+ {
+  "id": "BB2",
+  "name": "Band bar Romanian deadlift hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=bRTql5x3mr0",
+  "setup": "Hook a band onto both ends of the bar. Stand on the middle of the band, shoes on, feet hip-width, bar against your thighs with straight arms. Stand wider or double the band so it’s already tight when the bar is at your knees.",
+  "hold": "Soften your knees and push your hips back with a flat back, keeping the bar close to your legs, until it’s just below your knees. Hold there.",
+  "watch": "Stop when your hamstrings are nearly done, or right away if your low back takes over. The video uses a foot plate; standing on the band works too. Check the band for nicks first, seat both ends fully on the bar, and keep your whole foot on the band. Let the tension off before you step off.",
+  "slot": "HA",
+  "thumb": "thumbs/BB2.jpg",
+  "v": {
+   "bar": "Stand on the band, bar just below the knees"
+  }
+ },
+ {
+  "id": "BB3",
+  "name": "Band bar bent-over row hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=-SmNzMLl0KQ",
+  "setup": "Hook a band onto both ends of the bar. Stand on the middle of the band, shoes on, feet hip-width. Hold the bar palms down, hands just outside your shoulders. Soften your knees and hinge until your chest is at about 45°.",
+  "hold": "Pull the bar to your lower ribs, squeeze your shoulder blades together and hold.",
+  "watch": "Flat back, neck long, shoulders away from your ears. If your low back tires before your upper back, stand a little taller or use a lighter band. Check the band for nicks first, seat both ends fully on the bar, and keep your whole foot on the band. Let the tension off before you step off.",
+  "slot": "PLA",
+  "thumb": "thumbs/BB3.jpg",
+  "v": {
+   "bar": "Stand on the band, pull the bar to your lower ribs"
+  }
+ },
+ {
+  "id": "BB4",
+  "name": "Band bar curl hold",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=WNu4YRbXCY8",
+  "setup": "Hook a band onto both ends of the bar. Stand on the middle of the band, shoes on. Hold the bar palms up, hands shoulder-width, elbows at your sides.",
+  "hold": "Curl the bar until your elbows are bent to 90° and hold there. Stop at 90°, so the bar stays below your chest.",
+  "watch": "Wrists straight, elbows still, no leaning back. If the straight bar bothers your wrists, use the plain band curl. Check the band for nicks first, seat both ends fully on the bar, and keep your whole foot on the band. Let the tension off before you step off.",
+  "slot": "BI",
+  "thumb": "thumbs/BB4.jpg",
+  "v": {
+   "bar": "Stand on the band, elbows at 90°"
+  }
  }
 ]

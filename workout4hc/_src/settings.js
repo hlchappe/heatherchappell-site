@@ -15,7 +15,7 @@ function pfSave(patch){PF={...PF,...patch};if(db)db.doc('prefs/main').set(JSON.p
 function prefLS(k,v){if(pfApplying||!/^(gear_|work_)/.test(k))return;PF={...PF,ls:{...(PF.ls||{}),[k]:v}};if(db)db.doc('prefs/main').set(JSON.parse(JSON.stringify(PF)))}
 function swp(s){const [ex,...r]=s.split(':');const to=(PF.swap||{})[ex];return to&&EXM[to]&&!GONE.has(to)?[to,...r].join(':'):s}
 const fixNow=()=>({...FIX,...(PF.fix||{})});
-function slotName(s,ws){const d=STD.find(x=>x.s===s);if(!d)return s;const ex=swp(rot((d.l2||d.l),ws)).split(':')[0];return (EXM[ex]&&EXM[ex].name)||s}
+function slotName(s,ws){const d=STD.find(x=>x.s===s);if(!d)return s;const ex=swp(rot(((ws>=BAR0&&d.l3)||d.l2||d.l),ws)).split(':')[0];return (EXM[ex]&&EXM[ex].name)||s}
 function fixStats(draft){const ws=wkStart(today()),keep=PF.fix;PF={...PF,fix:draft};memo.clear();
   let tot={U:0,L:0,C:0},parts={};try{for(const it of wplan(ws).items)tot[it.g]+=it.n;const {plan,mob}=bpWeek(ws);for(const b of BP)parts[b]=Math.round((plan[b]-mob[b])*10)/10}
   finally{PF={...PF,fix:keep};memo.clear()}return {tot,parts}}
