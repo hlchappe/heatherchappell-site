@@ -1,0 +1,70 @@
+{
+ "slug": "mi5-source",
+ "headline": "Britain's MI5 was a coded FBI source on a man later caught at Watergate",
+ "fact": [
+  "An FBI report from Miami, dated January 6, 1969, cites a source called “MM T-3” on Frank Sturgis, who also used the name Frank Fiorini. A cover page gives the key to the code: “MM T-3 is MI-5.” Another cover page says the report was classified because it held information from MI5, the British security service."
+ ],
+ "quote": "He gave the impression of being a professional \"con-man\" who was prepared to tell whatever story suits him",
+ "quote_by": "Information from MI5 on interviews held in Belize, passed on November 6, 1968, as set down in the FBI report of January 6, 1969",
+ "surprising": [
+  "Sturgis is known as a Miami soldier of fortune, often linked to the CIA. A federal commission said in 1975 that he was never its employee or agent. A British report on him is an odd thing to meet in an FBI case. The likely reason is where he was held: British Honduras, a territory under British rule that is now Belize."
+ ],
+ "context": [
+  "In 1968 Sturgis led a small armed group that opposed Cuba's leader, Fidel Castro. A newspaper in Belize says he and 13 other men were jailed there late that year. The paper says their boat, the Amigo, was in local waters with weapons bound for Cuba.",
+  "Local officials questioned several of the men on October 29. Eight days later, MI5 passed the results to the FBI. They covered his name change, how he found recruits, and the pay he had promised. The “con-man” line was an opinion passed along with them, and the page does not say whose it was. On June 17, 1972, Sturgis was one of five men arrested inside the Democratic Party's offices at the Watergate."
+ ],
+ "big_picture": [
+  "The pages show how a failed raid led one country’s security service to report on a future Watergate burglar to another’s. They also show that the FBI had been given a low opinion of his honesty more than three years before the break-in made him famous."
+ ],
+ "source": [
+  {
+   "file": "Frank Sturgis (Frank Fiorini) Part 05 (Final)",
+   "url": "https://vault.fbi.gov/frank-sturgis-frank-fiorini/frank-sturgis-frank-fiorini-part-05-final/view",
+   "page": "8 of 79"
+  },
+  {
+   "file": "Frank Sturgis (Frank Fiorini) Part 05 (Final)",
+   "url": "https://vault.fbi.gov/frank-sturgis-frank-fiorini/frank-sturgis-frank-fiorini-part-05-final/view",
+   "page": "6 of 79"
+  },
+  {
+   "file": "Frank Sturgis (Frank Fiorini) Part 05 (Final)",
+   "url": "https://vault.fbi.gov/frank-sturgis-frank-fiorini/frank-sturgis-frank-fiorini-part-05-final/view",
+   "page": "10 of 79"
+  },
+  {
+   "file": "Frank Sturgis (Frank Fiorini) Part 05 (Final)",
+   "url": "https://vault.fbi.gov/frank-sturgis-frank-fiorini/frank-sturgis-frank-fiorini-part-05-final/view",
+   "page": "18 of 79"
+  },
+  {
+   "file": "Frank Sturgis (Frank Fiorini) Part 05 (Final)",
+   "url": "https://vault.fbi.gov/frank-sturgis-frank-fiorini/frank-sturgis-frank-fiorini-part-05-final/view",
+   "page": "19 of 79"
+  }
+ ],
+ "newness": "We found no earlier report that MI5 was an FBI source on Sturgis. The file carries a 2024 declassification stamp, but older sets of his FBI papers are online and we could not check them all.",
+ "limits": "The pages do not show that MI5 was watching Sturgis before he was held in British Honduras, who formed the “con-man” opinion, or whether Sturgis was one of the men questioned.",
+ "seo_title": "MI5 was an FBI source on Frank Sturgis",
+ "meta_description": "A 1969 FBI report on Frank Sturgis, later a Watergate burglar, used a coded source. A cover page names it: MI5, the British security service.",
+ "doc_date": "January 6, 1969",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Wikipedia: Frank Sturgis",
+   "url": "https://en.wikipedia.org/wiki/Frank_Sturgis"
+  },
+  {
+   "claim": "Gerald R. Ford Presidential Library",
+   "url": "https://www.fordlibrarymuseum.gov/museum/exhibits/watergate_files/bio_text_burglars.html"
+  },
+  {
+   "claim": "Amandala newspaper, Belize",
+   "url": "https://amandala.com.bz/news/belizeans-british-whos-back/"
+  },
+  {
+   "claim": "The National Archives (UK)",
+   "url": "https://www.nationalarchives.gov.uk/north-america/british-honduras/"
+  }
+ ]
+}

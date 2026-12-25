@@ -69,7 +69,8 @@
     "ride-to-ohare",
     "griffin-bell-instruction",
     "governors-staff-probe",
-    "ray-escape-warning"
+    "ray-escape-warning",
+    "develop-fully"
    ]
   },
   {
@@ -91,7 +92,8 @@
     "day-after-the-news",
     "celebrity-hacker-claim",
     "cia-help-sought",
-    "nothing-more-to-do-2018"
+    "nothing-more-to-do-2018",
+    "cia-objected"
    ]
   },
   {
@@ -106,11 +108,20 @@
    "briefs": [
     "found-then-shelved",
     "sri-lanka-plan",
+    "funeral-watch",
     "request-withdrawn",
     "consulate-wrote-to-fugitive",
     "wrong-birth-year",
     "girl-scouts-said-no",
     "closed-despite-the-names"
+   ]
+  },
+  {
+   "name": "More from the Vault",
+   "briefs": [
+    "mi5-source",
+    "blame-shifted",
+    "films-back"
    ]
   }
  ]

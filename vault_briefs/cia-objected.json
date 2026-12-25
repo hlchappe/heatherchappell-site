@@ -1,0 +1,47 @@
+{
+ "slug": "cia-objected",
+ "headline": "The CIA objected to an FBI plan for using emails in Clinton case interviews",
+ "fact": [
+  "The CIA told the FBI in February 2016 that it did not agree with a plan for the Hillary Clinton email case. The FBI had more emails that held CIA information. It planned to use them in witness interviews before the CIA had checked them. The CIA's memo, stamped February 25, went to the FBI director. It answered an FBI memo dated two days before."
+ ],
+ "quote": "it plans to use them in witness interviews under the terms previously approved for another batch of emails, but prior to CIA review. CIA non-concurs with this plan.",
+ "quote_by": "CIA memo to the FBI director, stamped February 25, 2016",
+ "surprising": [
+  "Most coverage of the case was about Clinton and her aides. This page shows a dispute between the CIA and the FBI over procedure while the case was still open. The CIA had already cleared a first batch of emails for use. It would not let those same terms cover a new batch it had not seen."
+ ],
+ "context": [
+  "Clinton used private email servers while she was secretary of state. The FBI looked into whether secret information had been mishandled. It asked other agencies to weigh in on emails that held their facts. The CIA said it could not tell if the official who cleared the first batch had the right to clear the second. It offered to help quickly, before the interviews.",
+  "The State Department wrote its own memo about an earlier FBI letter. It had a list of 74 people the FBI \"may want to interview.\" Being listed is no sign of wrongdoing. State did not object to the FBI's plan, but said anyone shown 22 Top Secret emails must have the proper clearance."
+ ],
+ "big_picture": [
+  "The memo shows that the CIA wanted to check its own secrets before the FBI used them, even in a major case. This was a dispute over steps to follow. It says nothing about anyone's guilt. The page does not show how the dispute ended. In July 2016, the Justice Department closed the case, and no one was charged."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 40",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2040/view",
+   "page": "11 and 12 of 22"
+  },
+  {
+   "file": "Hillary R. Clinton Part 33",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2033/view",
+   "page": "45 and 46"
+  }
+ ],
+ "newness": "This objection is little noticed: we found no earlier report of it. The page may have been public for years, and we did not read the Justice Department inspector general's 2018 report on the case in full, so it may be mentioned there.",
+ "limits": "The page does not show whether the CIA later cleared the second batch, or whether the FBI used those emails in interviews before it did.",
+ "seo_title": "CIA objected to an FBI plan in the Clinton email case",
+ "meta_description": "A February 2016 CIA memo objected to an FBI plan to use emails in Clinton case interviews before the CIA had reviewed them. No one was charged.",
+ "doc_date": "February 25, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FBI: Statement by Director James B. Comey, July 5, 2016",
+   "url": "https://www.fbi.gov/news/press-releases/statement-by-fbi-director-james-b-comey-on-the-investigation-of-secretary-hillary-clinton2019s-use-of-a-personal-e-mail-system"
+  },
+  {
+   "claim": "PBS: Justice Department Closes Clinton Email Investigation With No Charges",
+   "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  }
+ ]
+}

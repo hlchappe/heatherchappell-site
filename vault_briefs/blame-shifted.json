@@ -1,0 +1,50 @@
+{
+ "slug": "blame-shifted",
+ "headline": "An FBI mob informant said he pinned his own leak on others. The FBI backed paying him",
+ "fact": [
+  "After FBI agents seized stolen goods and arrested two men, a Mafia boss asked one of his members to look into it. That member was the FBI's own source. An FBI headquarters memo from January 6, 1969, says the informant claimed he had \"succeeded in shifting the blame\" from one of the arrested men onto three others. The same memo backed a lump-sum payment to him."
+ ],
+ "quote": "Informant states he succeeded in shifting the blame for disclosure in this matter from one of the two individuals arrested to the other three",
+ "quote_by": "FBI headquarters memo, A. Rosen to Mr. DeLoach, January 6, 1969",
+ "surprising": [
+  "The FBI knew the tip came from its own man. The memo says the informant himself would be in \"extreme personal danger\" if his work came out. It says nothing about any risk to the three men he blamed. It reports the blame as a gain, since it brought him closer to the two men arrested."
+ ],
+ "context": [
+  "Joe Colombo ran one of New York's five Mafia families. In November 1968, armed robbers hijacked 900 cases of cigarettes. The informant told the FBI about a hiding place in Brooklyn. Acting on his tip, agents arrested two men and found stolen goods worth more than $100,000. Days later, Colombo asked him to investigate. The informant said the three men he blamed had handled the stolen load.",
+  "His name is blacked out on the page. The memo is in the FBI file titled Gregory Scarpa, Sr. Scarpa was a violent member of the Colombo family. He pleaded guilty to three murders in 1993 and died in prison custody in 1994."
+ ],
+ "big_picture": [
+  "Later questions about the FBI and Scarpa centered on the 1980s and 1990s. This memo is from 1969, and it went to Cartha DeLoach, the FBI's number three official. It shows a top official was told that the source said he had moved the blame to others. The payment was for his tips, which the memo says helped recover over a million dollars in 1968."
+ ],
+ "source": [
+  {
+   "file": "Gregory Scarpa, Sr Part 03",
+   "url": "https://vault.fbi.gov/gregory-scarpa-sr/Gregory%20Scarpa%2C%20Sr%20Part%2003/view",
+   "page": "111 of 164 (also 112)"
+  }
+ ],
+ "newness": "We found no earlier report of this memo. The FBI had a Scarpa page online by 2012. Peter Lance’s 2013 book about him may cover it, and we could not search that book.",
+ "limits": "The blame story is the informant's own account, and the pages do not show whether Colombo believed it or that anything came of it.",
+ "seo_title": "FBI mob informant said he shifted blame for his leak",
+ "meta_description": "A 1969 FBI memo says a Mafia informant put the blame for his own leak on three other men. The same memo backed a payment to him.",
+ "doc_date": "January 6, 1969",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Mob Museum: Did Gregory Scarpa Sr Mastermind the Attempted Assassination of Joe Colombo",
+   "url": "https://themobmuseum.org/blog/did-gregory-scarpa-sr-mastermind-the-attempted-assassination-of-joe-colombo/"
+  },
+  {
+   "claim": "Wikipedia: Gregory Scarpa",
+   "url": "https://en.wikipedia.org/wiki/Gregory_Scarpa"
+  },
+  {
+   "claim": "History News Network",
+   "url": "https://historynewsnetwork.org/article/151032"
+  },
+  {
+   "claim": "UNT Web Archive: the Vault’s Scarpa page in 2012",
+   "url": "https://webarchive.library.unt.edu/web/20120913075147/http://vault.fbi.gov/gregory-scarpa-sr"
+  }
+ ]
+}
