@@ -1,0 +1,57 @@
+{
+ "slug": "million-dollar-guess",
+ "headline": "A Trump adviser guessed at a price. The next day, the FBI had it as a million-dollar Russian offer",
+ "fact": [
+  "On January 25, 2017, an FBI informant recorded Carter Page, a former Trump adviser, talking about a think tank he hoped to start. The informant pushed the idea of Russian money. Page guessed at how much. The next day, FBI agent Stephen Somma told a colleague that Page had \"been offered $1MM.\" The FBI's own review calls that \"grossly inaccurate.\""
+ ],
+ "quote": "What-what feels like the right number? One and one? Is that too big? Dollars?",
+ "quote_by": "Carter Page, on the FBI recording, January 25, 2017",
+ "surprising": [
+  "The transcript shows Page asking a question. In a day it had turned into an offer, and by February the team was treating it as fact. A line saying a senior Russian official had \"pledged\" the money was written up for the next secret court request. A Justice Department lawyer left it out."
+ ],
+ "context": [
+  "Crossfire Hurricane was the FBI's 2016 investigation of possible ties between Donald Trump's campaign and Russia. Special counsel Robert Mueller later found that Russia meddled in the election, and did not establish that the campaign conspired with it.",
+  "The FBI was then monitoring Page under a court order. On the recording, he also said a Russian deputy prime minister was \"fully supportive\" of the idea, and worried that Russian money might look \"too un-American.\" Page was never charged with a crime."
+ ],
+ "big_picture": [
+  "The tape was there to check. Somma said the informant told him about the offer, that the tape turned out to differ, and that it was \"an honest error.\""
+ ],
+ "source": [
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "430",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=431"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "431",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=432"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "222",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=223"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "223",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=224"
+  }
+ ],
+ "newness": "The 2019 inspector general report already described how the talk was exaggerated in the draft for the court, according to this review. We found no earlier report of Somma's chats about it or of his sworn answer.",
+ "limits": "Parts of the transcript are marked as unintelligible. The full recording is not public.",
+ "seo_title": "How a guess became a million-dollar Russian offer",
+ "meta_description": "Carter Page guessed at a price on tape. The next day, an FBI agent called it a $1 million offer. The FBI's own review says it wasn't.",
+ "doc_date": "January 25 and 26, 2017",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Russia interfered in 2016; the investigation did not establish a conspiracy with the campaign (Vol. I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  }
+ ]
+}

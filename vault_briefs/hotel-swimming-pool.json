@@ -1,0 +1,51 @@
+{
+ "slug": "hotel-swimming-pool",
+ "headline": "FBI analysts checked small details in the Steele dossier on Google Maps. One called it a \"waste of time\"",
+ "fact": [
+  "FBI analysts were told to test the Steele dossier, the set of reports that tied Donald Trump to Russia. One analyst swore that this meant checking small details, like whether a Moscow hotel had a pool if the dossier said it did. They used Google Maps for \"things like that.\" The analyst called the work \"a monumental waste of time\" and \"a joke I was embarrassed to have my name attached to.\""
+ ],
+ "quote": "Determining whether or not the Moscow Hilton has a swimming pool is of no value whatsoever.",
+ "quote_by": "An FBI analyst, name blacked out, in a sworn statement to internal affairs",
+ "surprising": [
+  "The dossier made grave claims about secret deals. A pool proves nothing about any of them. Anyone can look up a hotel. The results went into a table of 70 to 80 pages that the team called the \"Factrix.\""
+ ],
+ "context": [
+  "Crossfire Hurricane was the FBI's 2016 investigation of possible ties between Donald Trump's campaign and Russia. Special counsel Robert Mueller later found that Russia meddled in the election, and did not establish that the campaign conspired with it.",
+  "Jonathan Moffa, who ran the analysts, defended the table. He said it was \"the responsible thing\" to test each fact. He also swore that he would guess less than half of the claims were verified, \"and none of the ones related to Trump.\" The FBI had already used the reports to get court orders on Carter Page, a former campaign adviser."
+ ],
+ "big_picture": [
+  "A long table with many boxes ticked can look like strong proof. The boxes that mattered most stayed empty. Moffa said some of the facts they confirmed were not the important ones."
+ ],
+ "source": [
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "276",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=277"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "267",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=268"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "268",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=269"
+  }
+ ],
+ "newness": "The Factrix has been public since 2019. We found no earlier report of the Google Maps checks.",
+ "limits": "This is one analyst's view of the work. The Factrix itself is not in the released pages.",
+ "seo_title": "The FBI, the Steele dossier and Google Maps",
+ "meta_description": "An FBI analyst swore the team used Google Maps to check small details in the Steele dossier. \"A joke,\" the analyst said.",
+ "doc_date": "Work from 2016 and 2017; statements from 2020 and 2021",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Russia interfered in 2016; the investigation did not establish a conspiracy with the campaign (Vol. I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  }
+ ]
+}

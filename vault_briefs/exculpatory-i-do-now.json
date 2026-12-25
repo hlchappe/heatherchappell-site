@@ -1,0 +1,71 @@
+{
+ "slug": "exculpatory-i-do-now",
+ "headline": "An FBI agent held tapes that helped the man he was investigating. He says he didn't realize it",
+ "fact": [
+  "FBI agent Curtis Heide ran the case on George Papadopoulos, a young Trump campaign adviser. An informant secretly recorded Papadopoulos denying that the campaign was working with Russia. Heide later told internal affairs that the tapes pointed to innocence, and that he had not seen that at the time. The court handling a related case was never told about the denials."
+ ],
+ "quote": "I did not know then that it was exculpatory information; I do now.",
+ "quote_by": "Curtis Heide, in a sworn statement to FBI internal affairs",
+ "surprising": [
+  "Agents are trained to look for facts that help a suspect as well as facts that hurt. \"Exculpatory\" is the legal word for the helpful kind. Here the agent on the case says he had it on tape and did not know what it was."
+ ],
+ "context": [
+  "Crossfire Hurricane was the FBI's 2016 investigation of possible ties between Donald Trump's campaign and Russia. Special counsel Robert Mueller later found that Russia meddled in the election, and did not establish that the campaign conspired with it.",
+  "The case began with a remark Papadopoulos made to a foreign diplomat. In September 2016, he told an informant overseas that \"no one's collaborating, there's been no collusion.\" Agent Stephen Somma, who ran that operation, thought he sounded coached. That fall, a second informant, handled by Heide, recorded more denials. Those are the tapes Heide was talking about. He said he saved write-ups where the team could see them, but did not think he had told his bosses. Papadopoulos later pleaded guilty to lying to the FBI about his contacts."
+ ],
+ "big_picture": [
+  "The missing denials were two of the 17 major errors the inspector general listed in 2019: one for the September tape and one for the late October tape. This is the agent's own account of why it happened. He blamed a lack of experience, and also said he saw Papadopoulos as a liar."
+ ],
+ "source": [
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "189",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=190"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "180",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=181"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "184",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=185"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "182",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=183"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "185",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=186"
+  }
+ ],
+ "newness": "The recorded denials were public in 2019, and the inquiry into Heide was reported in 2022. We found no earlier report of this sworn answer.",
+ "limits": "Heide denied leaving anything out on purpose. The review does not say what came of the referral.",
+ "seo_title": "\"I do now\": an FBI agent on the Papadopoulos tapes",
+ "meta_description": "The FBI agent on the Papadopoulos case said he didn't know the recordings pointed to innocence. \"I do now,\" he swore.",
+ "doc_date": "Recordings from 2016; statement from 2020 or 2021",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Russia interfered in 2016; the investigation did not establish a conspiracy with the campaign (Vol. I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  },
+  {
+   "claim": "Papadopoulos's denials were left out of the applications (executive summary, p. ix).",
+   "url": "https://oig.justice.gov/reports/2019/o20012.pdf"
+  },
+  {
+   "claim": "Heide testified in 2022 that he was under internal review.",
+   "url": "https://www.cnn.com/2022/05/24/politics/fbi-trump-russia-sussmann-trial/index.html"
+  }
+ ]
+}

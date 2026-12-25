@@ -8,6 +8,8 @@ To add an FBI article: also list its slug in its topic's "articles" and give it 
 
 Overview articles: vault_articles/<slug>.json, listed in _section.json "articles"; "[words](brief:<slug>)" in the text links a brief.
 Epstein files: articles go in "epstein_articles" and in the "articles" list of their topic. Topics are the subjects with "group": "epstein"; section copy is under "epstein".
+An article can also have "summary" (the short version), "people" [{name, who}], "timeline" [{date, event}], "source" {file, url, note} and "related_briefs"; paragraphs that start "- " become a list.
+A source with "page_url" links its page number straight to that page of the PDF.
 The texts: each published episode named epstein-texts-<n> becomes a part by itself; its "related_briefs" names the article, and the dates come from its summary ("from ... , shown").
 
 load(site_dir)               -> section dict with "subjects": [{name, note, briefs: [brief, ...]}], "all": [brief, ...] and "arts": [article, ...]
@@ -100,7 +102,7 @@ def load(site_dir):
             raise ValueError(f"vault article {a['slug']} has the same address as a brief")
         used = re.findall(r"\]\(brief:([a-z0-9-]+)\)", " ".join(p for s in a["sections"] for p in s["paras"]))
         a["_ep"] = a["slug"] in (sec.get("epstein_articles") or [])
-        a["_briefs"] = [by[s] for s in dict.fromkeys(used)]  # KeyError here = a link to a brief that doesn't exist
+        a["_briefs"] = [by[s] for s in dict.fromkeys(used + (a.get("related_briefs") or []))]  # KeyError here = a link to a brief that doesn't exist
     # Epstein group: every published SIDE EYE episode whose slug starts "epstein-" (config.json has the list, episodes/<slug>.json the page)
     eps = json.loads((pathlib.Path(site_dir) / "config.json").read_text(encoding="utf-8")).get("youtube", {}).get("episodes") or []
     live = {e.get("id"): e for e in eps}
@@ -176,6 +178,29 @@ def linked(p):
     """Article text: "[words](brief:slug)" becomes a link to that brief, "[words](https://...)" a link to that page."""
     t = re.sub(r"\[([^\]]+)\]\(brief:([a-z0-9-]+)\)", lambda m: f'<a href="{ROOT}{m.group(2)}/">{m.group(1)}</a>', esc(p))
     return re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", lambda m: f'<a href="{m.group(2)}" {EXT}>{m.group(1)}</a>', t)
+
+
+def rich(p):
+    """Article text with links and **bold**."""
+    t = re.sub(r"(\[(?:[^\]]*, )?p\.) (\d+\])", "\\1 \\2", p)  # "p. 225" stays on one line
+    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", linked(t))
+
+
+def _list(items):
+    return '<ul class="vlt-ul">' + "".join(f"<li>{x}</li>" for x in items) + "</ul>"
+
+
+def _text(ps):
+    """Paragraphs of an article section; a run of "- " paragraphs is one list."""
+    out, run = "", []
+    for p in ps + [""]:
+        if p.startswith("- "):
+            run.append(rich(p[2:]))
+            continue
+        out += _list(run) if run else ""
+        run = []
+        out += f"<p>{rich(p)}</p>" if p else ""
+    return out
 
 
 def frag_home(sec):
@@ -336,8 +361,9 @@ def _pages(labels):
     return f'Page{"s" if many else ""} {txt}' + (f" of {total}" if total else "")
 
 
-# The third is the House Oversight Committee's public release folder of Epstein estate records
-SOURCE_SITES = ("https://vault.fbi.gov/", "https://www.justice.gov/epstein/", "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/")
+# The third is the House Oversight Committee's public release folder of Epstein estate records, the fourth has the FBI review of Crossfire Hurricane
+SOURCE_SITES = ("https://vault.fbi.gov/", "https://www.justice.gov/epstein/", "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/",
+                "https://www.whitehouse.gov/")
 
 FILE_NOTES = {"100-HQ-442529": "“Communist Influence in Racial Matters”",
               "FBI Vault file on a 1970s Chicago case": "The file is titled with one man’s name. Being named in a file is no sign of guilt."}
@@ -356,7 +382,10 @@ def _left_out(note, shown):
 
 def _sources(b):
     files, seen, why = [], {}, {}
+    direct = {}  # page number -> address of that page, for a PDF that can be opened at a page
     for s in b["source"]:
+        if s.get("page_url"):
+            direct.setdefault((s["file"], s["url"]), {})[int(s["page"])] = s["page_url"]
         why[s["file"]] = s.get("note")  # a source we name but don't link says why here
         k = (s["file"], s.get("url") or "")
         if k not in seen:
@@ -369,11 +398,18 @@ def _sources(b):
         name = esc(k[0])
         link = f'<a href="{_html.escape(k[1], quote=True)}" {EXT}>{name}</a>' if k[1].startswith(SOURCE_SITES) else name
         note = next((f"<i>{v}</i>" for f_, v in FILE_NOTES.items() if k[0].startswith(f_)), "") or (f"<i>{esc(_left_out(why[k[0]], any(seen[k])))}</i>" if why[k[0]] else "")
+        if k in direct:
+            pg = [f'<a href="{_html.escape(u, quote=True)}" {EXT}>{n}</a>' for n, u in sorted(direct[k].items())]
+            out += (f'<li><b>{link}<i>Page numbers are the ones printed on the page. The PDF count is one higher.</i></b>'
+                    f'<span class="pg">Page{"s" if len(pg) > 1 else ""} {" and ".join([", ".join(pg[:-1]), pg[-1]] if len(pg) > 1 else pg)}</span></li>')
+            continue
         out += f'<li><b>{link}{note}</b>{f"<span>{_pages(seen[k])}</span>" if any(seen[k]) else ""}</li>'
     return f'<ul class="vlt-src">{out}</ul>'
 
 
 def _where(b):
+    if any(s.get("url", "").startswith("https://www.whitehouse.gov/") for s in b["source"]):
+        return "In the FBI’s own review of the case, released by the White House:"
     if not b["_ep"]:
         return "In the FBI Vault, the bureau’s public reading room:"
     doj = all("Justice Department" in s["file"] or not s.get("url") for s in b["source"])
@@ -418,16 +454,33 @@ def render_article(a, sec):
     i = next(k for k, x in enumerate(every) if x["slug"] == a["slug"])
     prev, nxt = (every[i - 1] if i else None), (every[i + 1] if i < len(every) - 1 else None)
     h, toc = "", []
+    if a.get("summary"):
+        toc.append(("va-short", "The short version"))
+        h += f'<div class="dv-bl" id="va-short"><strong>The short version</strong>{_text(a["summary"])}</div>'
+    if a.get("people"):
+        toc.append(("va-who", "Who’s who"))
+        h += '<h2 id="va-who">Who’s who</h2>' + _list(f'<strong>{esc(x["name"])}:</strong> {esc(x["who"])}' for x in a["people"])
+        if a["sections"] and not a["sections"][0]["h"]:
+            h += '<hr class="vlt-hr">'
     for k, s in enumerate(a["sections"]):
         if s["h"]:
             toc.append((f"va-{k}", s["h"]))
             h += f'<h2 id="va-{k}">{esc(s["h"])}</h2>'
-        h += "".join(f"<p>{linked(p)}</p>" for p in s["paras"])
+        h += _text(s["paras"])
+    if a.get("timeline"):
+        toc.append(("va-time", "Timeline"))
+        h += '<h2 id="va-time">Timeline</h2><dl class="vlt-time">' + "".join(f'<div><dt>{esc(x["date"])}</dt><dd>{esc(x["event"])}</dd></div>' for x in a["timeline"]) + "</dl>"
     toc.append(("va-list", "The surprises in this story"))
     h += (f'<h2 id="va-list">The surprises in this story</h2><p>Each one opens a short brief with its {"source" if a["_ep"] else "FBI file and page"}.</p><ul class="vlt-src vlt-list">'
           + "".join(f'<li><a href="{path(b)}">{hl(b["headline"])}</a></li>' for b in a["_briefs"]) + "</ul>"
           f'<div class="dv-ctx vlt-one"><div><b>What these pages don’t show</b>{esc(a["limits"])}</div></div>')
-    if a.get("background"):
+    if a.get("source"):
+        x = a["source"]
+        toc.append(("va-src", "Sources"))
+        h += (f'<h2 id="va-src">Sources</h2><ul class="vlt-src"><li><b><a href="{_html.escape(x["url"], quote=True)}" {EXT}>{esc(x["file"])}</a><i>{esc(x["note"])}</i></b></li></ul>'
+              '<details class="dv-src vlt-bg"><summary>Other sources · show list</summary><ol>'
+              + "".join(f'<li><a href="{_html.escape(y["url"], quote=True)}" {EXT}>{esc(y["label"])}</a>. {esc(y["claim"])}</li>' for y in a["background"]) + "</ol></details>")
+    elif a.get("background"):
         h += ('<details class="dv-src vlt-bg"><summary>' + ("Sources" if a["_ep"] else "Background sources") + ' · show list</summary><p>'
               + ("Every file and page this article cites:" if a["_ep"] else "The FBI pages are listed on each brief. The rest comes from:") + '</p><ol>'
               + "".join(f'<li>{esc(x["claim"])}' + (f' <a href="{_html.escape(x["url"], quote=True)}" {EXT}>{_html.escape(re.sub(r"^www[.]", "", x["url"].split("/")[2]))}</a>' if x.get("url") else "") + "</li>" for x in a["background"])

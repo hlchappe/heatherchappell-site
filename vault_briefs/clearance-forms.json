@@ -1,0 +1,39 @@
+{
+ "slug": "clearance-forms",
+ "headline": "The FBI's Trump-Russia team looked at security clearance forms",
+ "fact": [
+  "People who need a security clearance fill out a long form, the SF-86, about their families, travel and foreign contacts. A supervisor on the FBI's Trump-Russia team swore he did not think the idea of mining campaign staff's background data ever went ahead. The FBI's own review says he \"was mistaken.\" It quotes the section chief over the analysts, Jonathan Moffa, saying he knew it was happening."
+ ],
+ "quote": "I knew we were looking at SF-86s for Crossfire Hurricane. While it was not my decision, I agreed with it.",
+ "quote_by": "Jonathan Moffa, in a 2021 sworn statement to FBI internal affairs",
+ "surprising": [
+  "People fill out these forms to get a job or a clearance. Few would expect the answers to be used as leads in an investigation of the campaign they worked for. Moffa saw no problem. He said the forms were \"fair game\" for \"any authorized purpose.\""
+ ],
+ "context": [
+  "Crossfire Hurricane was the FBI's 2016 investigation of possible ties between Donald Trump's campaign and Russia. Special counsel Robert Mueller later found that Russia meddled in the election, and did not establish that the campaign conspired with it.",
+  "The page says the idea came up in an email from Peter Strzok, who opened the case. Moffa told the inspector general in 2019 that lead analyst Brian Auten was using the forms. He also said he did not know of any FBI policy on it."
+ ],
+ "big_picture": [
+  "The review does not say the practice broke a rule. It raises a plain question about consent: whether facts people hand over to be trusted with secrets can later be used to look into them."
+ ],
+ "source": [
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "64",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=65"
+  }
+ ],
+ "newness": "We found two outlets, The Blaze and SFG Media, that reported this after the December 2026 release, and nothing before it.",
+ "limits": "The page does not say whose forms were read, how many, or what was found. Part of Moffa's answer is blacked out.",
+ "seo_title": "FBI's Trump-Russia team used clearance forms",
+ "meta_description": "The FBI's own review says its Trump-Russia team looked at SF-86 security clearance forms. A supervisor had thought it never happened.",
+ "doc_date": "Events of 2016 and 2017; statement from 2021",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Russia interfered in 2016; the investigation did not establish a conspiracy with the campaign (Vol. I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "slug": "crossfire-hurricane-deep-dive",
+ "subject": "Crossfire Hurricane",
+ "title": "FBI agents wrote down their doubts in the Trump-Russia case. The court was told little of it.",
+ "dek": "A 447-page review by the FBI's own internal affairs office shows who knew what in Crossfire Hurricane, and where the warnings stopped.",
+ "summary": [
+  "In 2016, the FBI opened a secret case called **Crossfire Hurricane**. The question was whether anyone in Donald Trump's campaign was working with Russia. Russia really did meddle in that election. But special counsel Robert Mueller, an outside prosecutor named to take over the case, **did not establish that the campaign conspired with Russia**.",
+  "In December 2026, the White House released a **447-page review the FBI had done of its own team**. It shows agents and analysts running into reasons for doubt, again and again. They typed those doubts into chats, reports and files. **The secret court that let them monitor a former Trump adviser was told little or nothing about most of them.**",
+  "The review sent the cases of **13 current and former employees to the FBI's discipline office**. That is not a finding of guilt. The review does not say the case was made up. In the pages released, it does not find that politics drove the case, though it says analysts did \"apparent political research.\""
+ ],
+ "people": [
+  {
+   "name": "Carter Page",
+   "who": "A volunteer adviser to the Trump campaign. The FBI got court orders to secretly monitor him. He was never charged."
+  },
+  {
+   "name": "George Papadopoulos",
+   "who": "Another campaign adviser. A remark he made over drinks started the case. He later pleaded guilty to lying to the FBI. Trump pardoned him in December 2020."
+  },
+  {
+   "name": "Christopher Steele",
+   "who": "A former British spy. He was paid to dig up information on Trump, and gave his reports to the FBI too."
+  },
+  {
+   "name": "Igor Danchenko",
+   "who": "Steele's main source. A jury later found him not guilty of lying to the FBI."
+  },
+  {
+   "name": "Stephen Somma",
+   "who": "The FBI case agent for Page."
+  },
+  {
+   "name": "Brian Auten",
+   "who": "The team's lead analyst."
+  },
+  {
+   "name": "Joe Pientka",
+   "who": "The agent who ran the team day to day in 2016."
+  },
+  {
+   "name": "Curtis Heide",
+   "who": "The case agent for Papadopoulos."
+  },
+  {
+   "name": "Peter Strzok",
+   "who": "The FBI section chief who opened the case. He was fired in 2018 over text messages that attacked Trump. He says his views never shaped his work."
+  }
+ ],
+ "sections": [
+  {
+   "h": "",
+   "paras": [
+    "On August 11, 2016, an FBI worker in London was passing word of a new secret case to British intelligence. He had a question for the agent running it back home (British intelligence is named in the [Durham report, p. 60](https://www.justice.gov/storage/durhamreport.pdf)). \"Dude, are we telling them everything we know, or is there more to this?\"",
+    "\"thats all we have,\" the agent, Joe Pientka, typed back. \"not holding anything back.\"",
+    "\"Damn that's thin,\" the London worker wrote.",
+    "\"i know,\" Pientka answered. \"it sucks.\" ([p. 225](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=226))",
+    "The case was 11 days old. Its code name was Crossfire Hurricane. It would run through a presidential election, into Trump's first months in office and on to a special counsel. That short chat holds the pattern of the whole story. Someone sees a problem and writes it down. Then the case rolls on."
+   ]
+  },
+  {
+   "h": "Why the FBI opened the case",
+   "paras": [
+    "Start with what is not in doubt. Russia attacked the 2016 election \"in sweeping and systematic fashion,\" special counsel Robert Mueller later found ([Mueller report, p. 1](https://www.justice.gov/storage/report.pdf)). Russian officers stole emails from Democrats, and WikiLeaks published them.",
+    "That spring, a young Trump campaign adviser named George Papadopoulos met a foreign diplomat in London. The diplomat came away thinking the campaign had been offered some kind of help from Russia, in the form of a leak that would hurt Hillary Clinton. After WikiLeaks put out the Democrats' emails in July, the diplomat's government passed the tip on. It reached FBI headquarters on July 28 ([p. 8](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=9)).",
+    "Three days later, Peter Strzok opened a full investigation and also signed off on it himself. \"I don't recall ever seeing a case opened that way,\" Pientka said years later, under oath ([p. 10](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=11)).",
+    "The FBI soon had cases on four men: Papadopoulos, Carter Page, campaign chairman Paul Manafort and Michael Flynn, a retired general who advised Trump. (An FBI office in New York had already opened a case on Page in April 2016 over past contacts with Russian spies.) Most of the analysts put on the job were new. Two of them had still been in basic training when the case began. The most experienced had nine months of analyst work ([p. 17](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=18)).",
+    "Official reviews split on whether opening the case was right. In 2019, the Justice Department's inspector general said the FBI had enough to open it. In 2023, special counsel John Durham said the bureau had to look into the tip but should not have jumped to a full investigation on that alone. Even in this harsh internal review, one unhappy analyst said, \"I had no problem with opening Crossfire Hurricane.\" The analyst's complaint was how far it spread ([p. 316](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=317))."
+   ]
+  },
+  {
+   "h": "The reports that changed everything",
+   "paras": [
+    "By mid-September, the team had little to show. Then, on September 19, 2016, it got a stack of reports from Christopher Steele, a former British spy who was also a paid FBI source. The set later became known as the Steele dossier.",
+    "The reports made huge claims. They said Trump's campaign was in a \"well-developed conspiracy\" with Russia and that Page was a go-between. Steele had been hired by a research firm, Fusion GPS. A law firm for Clinton's campaign and the Democratic Party was paying for the work. The FBI had part of that in writing by July 28, the same day the first tip arrived. An FBI note said Steele's company had been hired to collect information on Trump for \"a U.S. based law firm (identity unknown)\" ([p. 68](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=69)).",
+    "Some on the team were thrilled. \"It's the smoking gun we've been looking for,\" a colleague told Stephen Somma, the agent on Page's case, on September 21 ([p. 162](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=163)). Somma had a first draft of a request to monitor Page the same day, two days after the reports came in ([p. 138](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=139)).",
+    "Others were not thrilled. In sworn statements years later, one FBI employee said, \"I thought it was garbage.\" Curtis Heide, the agent on the Papadopoulos case, used a ruder word ([p. 134](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=135)).",
+    "The FBI keeps a file on each of its sources. No one on the team opened Steele's until November 2016 ([p. 101](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=102)). By then the court had already approved the surveillance, and the FBI had dropped Steele for talking to the press.",
+    "The court was told that Steele's past work had been \"corroborated and used in criminal proceedings\" ([p. 158](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=159)). The review traces those words to a memo of September 20. A junior staffer drafted it, had nothing to say about Steele's track record, and marked the gap in red so her boss would see it. Her boss was Brian Auten, the lead analyst. Auten filled it in. He said Steele's handler, or Pientka, had told him Steele's tips were used in a big soccer corruption case that led to criminal charges. He never checked the file or asked how they were used ([p. 161](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=162)). The agent who handled Steele told investigators he disagreed with the wording and had never been shown it. He said he had found Steele reliable, but that most of Steele's past reporting had not been confirmed ([p. 159](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=160)).",
+    "On October 14, a colleague asked Auten straight out if Steele was \"full of\" it. \"I don't think so,\" Auten wrote. \"Trust but verify.\" Auten later said he did not recall doing anything to check on Steele beyond what the handler told him. He saw that as the handler's job ([p. 109](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=110))."
+   ]
+  },
+  {
+   "h": "What the judge didn't hear",
+   "paras": [
+    "To secretly monitor an American in a case like this, the FBI must go to the Foreign Intelligence Surveillance Court. It meets in secret. The person being watched has no lawyer in the room and does not know it is happening. So the court depends on the FBI to share the facts that hurt its case, too.",
+    "The court approved the first order on Page on October 21, 2016. It renewed the order three times, into September 2017. Each request did carry a footnote on who paid for Steele's work. It said the FBI \"speculates\" that the person was likely looking for information to \"discredit\" Trump's campaign. It did not say that Democrats were paying. The Justice Department sent the court corrections later, starting in July 2018. But here is some of what the FBI knew and did not tell the court while the monitoring went on:",
+    "- **Page had helped another U.S. agency.** That agency told the FBI so in August 2016 and said it found Page credible. (The review blacks out the name. Court records in a later case show it was the CIA.) Somma told a Justice Department lawyer that this was \"dated\" and \"outside scope,\" but offered to send the details. The review says he was wrong ([p. 149](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=150)).",
+    "- **Page had said on tape that he didn't know Manafort.** In August 2016, a month before Steele's reports arrived, he told an FBI informant that he had \"literally never met\" Manafort, the man Steele's reports said he was working with ([p. 205](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=206)).",
+    "- **Papadopoulos had denied any collusion on tape.** In September 2016, he told an FBI informant that such help would be illegal. As far as he understood, he said, \"no one's collaborating, there's been no collusion\" ([p. 180](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=181)).",
+    "- **A warning about Steele's motive.** This one came after the first order, and was left out of the three renewals. A senior Justice Department official, Bruce Ohr, told the FBI in November 2016 that Steele was \"desperate that Donald Trump not get elected.\" The official also said he didn't think Steele was making things up ([p. 396](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=397)).",
+    "Papadopoulos denied it all again that fall, on recordings made by a second informant, who reported to Curtis Heide, the agent on the Papadopoulos case. He said he knew \"for a fact\" that no one in the campaign had a hand in releasing the stolen emails ([p. 185](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=186)). Years later, Heide told internal affairs that those recordings were \"exculpatory,\" which means they pointed to innocence. \"I did not know then that it was exculpatory information; I do now\" ([p. 189](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=190)).",
+    "Heide had also pushed for the simplest step of all. \"i think papa would talk to us,\" he wrote to Pientka on October 24, 2016. \"not crazy,\" Pientka replied, \"but i dont think we are doing that before election\" ([p. 184](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=185)). The FBI first interviewed Papadopoulos in January 2017. He lied about his contacts with a professor who claimed ties to Russia, and pleaded guilty to that ([p. 199](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=200)).",
+    "Many of these gaps were first made public in 2019, when the inspector general found at least 17 major errors or omissions in the four requests. In January 2020, the court said the Justice Department now viewed two of the four orders as not valid. The new review adds the chats and the sworn answers behind the errors."
+   ]
+  },
+  {
+   "h": "Steele's main source takes it apart",
+   "paras": [
+    "The biggest warning came in January 2017. Steele had not gathered the claims himself. Most of them came through one man, Igor Danchenko, a Russian-born analyst who lived in the Washington, D.C., area. Somma and Auten sat down with him for three days.",
+    "Danchenko said there was \"zero\" corroboration, meaning nothing to back up the election claims he had passed to Steele. He said Steele had misstated or exaggerated what he said ([p. 328](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=329)). The most famous story, about Trump in a Moscow hotel, was \"rumor and speculation\" ([p. 329](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=330)).",
+    "Auten put it all in a 57-page report. The review says the main conflicts were lost among small details ([p. 335](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=336)). On March 30, 2017, an FBI lawyer, Kevin Clinesmith, wrote to Auten that a note from Danchenko \"casts some uncertainty of course\" on a key claim. \"Correct,\" Auten wrote back. Danchenko and his lawyer had been \"sketchy\" about whether he had said it that way ([p. 331](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=332)).",
+    "The next renewal went to the court days later. It said nothing about the three days of talks or the doubts. A footnote called the source \"Russian-based\" and \"truthful and cooperative\" ([p. 377](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=378)). Three months earlier, Auten had written to a colleague, \"He's located in US\" ([p. 353](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=354)). Auten said he emailed Clinesmith in March 2017 to ask if \"Russia-based\" should be changed ([p. 386](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=387)). He told the Senate he got no answer ([p. 325](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=326)).",
+    "The FBI then signed Danchenko up as a paid source. His own FBI handler was not told that his words had been used to get court orders on Page. \"I had no idea they had a FISA,\" the handler swore, using the short name for these court orders. The handler asked to see the team's chart checking Steele's claims and was told no ([p. 346](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=347)).",
+    "Later, an analyst who had joined the special counsel's team drew her own chart of Steele's sources, by hand. In her view, some sources who were written up as different people \"were actually one and the same\" ([p. 356](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=357)). She raised the chance that Russia had fed the FBI false stories. The review found no sign that anyone followed up ([p. 365](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=366))."
+   ]
+  },
+  {
+   "h": "A million dollars that wasn't there",
+   "paras": [
+    "One small episode shows how a doubtful fact could harden.",
+    "On January 25, 2017, an FBI informant met with Page and recorded it. Page wanted to start a think tank. The informant pushed the idea of Russian money. Page said a Russian deputy prime minister was \"fully supportive\" and the Russians were eager to start. He also worried that their money might look \"too un-American.\" The informant said that if Page could tie the official to a dollar amount, he would try to match it. \"What-what feels like the right number?\" Page asked. \"One and one?\" ([p. 430](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=431)). Then he said, \"a million and a million?\" ([p. 431](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=432)).",
+    "The next day, Somma told a colleague that Page had \"been offered $1MM.\" The review calls that \"grossly inaccurate.\" No one in the printed part of the transcript says an offer was made. Some words are marked as unclear. Even so, a line saying a Russian official had pledged the money was written up for the next court request. A Justice Department lawyer left it out ([p. 431](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=432)).",
+    "Somma said he was repeating what the informant told him Page had said. The transcript turned out to be different. He thought the informant had made \"an honest error\" ([p. 223](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=224))."
+   ]
+  },
+  {
+   "h": "After the election, the circle grew",
+   "paras": [
+    "On Election Day, Pientka thought the work was nearly over. He listed which agents would go home and wrote \"close razor.\" Razor was the code name for the Flynn case. \"light at the end of the tunnel,\" a teammate wrote back. Trump won that night. None of the cases were closed ([p. 234](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=235)).",
+    "Instead, the team looked at more people around Trump. The review describes three steps that had drawn little notice before it came out. It does not date the first one:",
+    "- **Security forms.** People who apply for a security clearance fill out a long form about their lives, called an SF-86. Pientka said he thought the idea of mining campaign staff's background data was never carried out. The review says he \"was mistaken.\" Jonathan Moffa, who ran the analysts, said, \"I knew we were looking at SF-86s for Crossfire Hurricane,\" and called it \"fair game\" ([p. 64](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=65)).",
+    "- **A file on Hope Hicks.** Analysts wrote a \"targeting package\" on Hicks, a young White House aide, according to one team leader. The stated worry was that spies might go after the White House through her. The team leader and another agent thought it was \"a waste of time and an investigative overreach.\" The review accuses Hicks of nothing ([p. 50](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=51)).",
+    "- **Flynn's calls.** The review says the team and the FBI's Washington office \"intercepted Flynn's calls\" while he was Trump's national security adviser. It does not say whose phone line was tapped. The chats it quotes there are about a planned call with Russia's ambassador ([p. 237](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=238)). Flynn later pleaded guilty to lying to the FBI about earlier talks with the ambassador, tried to take the plea back, and was pardoned by Trump in 2020.",
+    "Yet one tip about Russia went nowhere. In November 2016, a colleague passed Somma a thirdhand claim that Russians were paying for Green Party candidate Jill Stein's vote recount. \"The information was never addressed,\" the review says ([p. 64](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=65)). Somma did not recall the message ([p. 65](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=66)). No proof of the claim is given, and nothing suggests Stein knew of it. At the time, Somma wrote that it was \"a bit outside of our lane, but it may get us some info.\""
+   ]
+  },
+  {
+   "h": "The missing proof file",
+   "paras": [
+    "Every request to the secret court needs a backup file with proof for each fact. The FBI calls it a Woods file. The one behind the first request on Page went missing. The one for the first renewal may have, too.",
+    "In May 2018, someone from the special counsel's office called Somma and asked him to come to Washington and build it again. He said it took about a day and a half. \"I could not find some of the documents, so it was not perfect,\" he swore. He put a note in the file. It said he had made \"a clean version\" so the notes would line up ([p. 391](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=392)). The part the review quotes does not say the first file was lost.",
+    "In January 2019, the inspector general's staff showed Pientka a Woods file and asked him about it. \"Is this our Woods or your copy of the Woods?\" he asked. \"This is what you all provided us,\" he was told. Pientka said he learned only later, from internal affairs, that it was the rebuilt one ([p. 393](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=394)). David Archey, an FBI leader on the special counsel's staff, said he did not recall thinking the file was lost. He said he told no one, and knew of no one being told, to make it look older than it was ([p. 394](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=395)). Another agent swore that Archey once asked if he'd be surprised to hear that the file \"did not exist\" ([p. 392](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=393)).",
+    "Word that the file had been rebuilt came out in September 2020, from unnamed sources. Pientka's Senate testimony that the original was missing was released in January 2021. The sworn accounts of how it was rebuilt are new."
+   ]
+  },
+  {
+   "h": "Who was blamed, and what happened to them",
+   "paras": [
+    "The FBI's internal affairs office began this review in March 2020. It sent 13 people to the discipline office ([p. 5](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=6)). Four of the names are blacked out. Two more people had been dealt with earlier ([p. 6](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=7)). That may be why some news stories say 13 and others say 15.",
+    "Most were listed under a code for poor or improper work tied to court matters. Many were listed for failing as supervisors. One, FBI lawyer Sally Moyer, was also listed for \"lack of candor under oath.\" The review says she played down her role ([p. 20](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=21)). Moyer swore she had read only a draft of the first request, and that reading them all was not her job ([p. 27](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=28)). Being sent to the discipline office is a step toward a decision. It is not a finding of guilt, and the review gives no outcomes.",
+    "Little is known about what came next. In 2025, The New York Times reported that Auten had been suspended for 30 days, The Daily Beast wrote, and that he was one of a number of officials disciplined. What happened to the rest has not been made public. Only one FBI employee was charged with a crime over the surveillance of Page. Lawyer Kevin Clinesmith changed an email so that it said Page was \"not a source\" for the CIA. He pleaded guilty and got probation.",
+    "In their sworn statements, the people closest to the case mostly pointed at someone else. Auten said it was not his job to decide what the court should hear. Somma said, \"Everything I did for the FISA and throughout this case was in good faith\" ([p. 385](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=386)). Asked about the team's meetings with Ohr, Moyer said her office's role \"is not to police the agents\" ([p. 404](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=405)). Somma denied holding anything back on purpose. Auten said he did not believe at the time that anything more had to go to the court ([p. 385](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=386)).",
+    "Page sued. Two courts ruled that he had waited too long. While he was asking the Supreme Court to step in, in April 2026, the government agreed to pay him $1.25 million, CBS News reported."
+   ]
+  },
+  {
+   "h": "What is new, and what isn't",
+   "paras": [
+    "News stories this month called the review secret, and for the most part it was. But parts of it were already public. Durham quoted it in May 2023 and dated it November 15, 2021. The \"Damn that's thin\" chat was in Durham's report too.",
+    "- **Already known in 2019:** the 17 errors, Steele's weak track record, the tapes of Page and Papadopoulos, and the changed email.",
+    "- **Already known in 2023:** the \"thin\" chat, the doubts in London, and the finding that the team tended to \"ignore or explain away\" facts that cut against its theory ([p. 33](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=34)).",
+    "- **New or barely reported:** the full list of names and charges, the gap marked in red, Heide's \"I do now,\" the clearance forms, the Stein tip, the handler kept in the dark, the hand-drawn chart, and the sworn story of the missing file."
+   ]
+  },
+  {
+   "h": "The other side of the story",
+   "paras": [
+    "This review is one office's view, and it argues hard. It has some errors of its own. For example, it prints 2017 for two events that took place in 2016 ([p. 164](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=165)) ([p. 395](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=396)). It also leaves things out.",
+    "In 2019, the inspector general reported that he found no documents or testimony showing that politics drove the main decisions. He also said he did not get good answers for all the mistakes. Durham later said it was \"highly likely\" that confirmation bias, the habit of seeing what you expect to see, \"played a significant role.\" In this review, one analyst who worked under Auten said she never saw a time when \"his decisions or logic was ever rooted in bias\" ([p. 19](https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=20)).",
+    "There were also real reasons to worry about Russia. In 2020, a Senate committee led by Republicans, in a report backed by both parties, called Manafort a \"grave counterintelligence threat.\" It said he had secretly tried to share inside campaign information with a man it called a Russian intelligence officer. Mueller found that the campaign expected to gain from the stolen emails.",
+    "Both things can be true. Russia did attack the election. And the FBI, chasing that threat, told a court less than it knew about an American who was never charged."
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "May 2016",
+   "event": "Papadopoulos talks with a foreign diplomat in London."
+  },
+  {
+   "date": "July 28, 2016",
+   "event": "The tip reaches FBI headquarters. An FBI note the same day says Steele is being paid to research Trump."
+  },
+  {
+   "date": "July 31, 2016",
+   "event": "The FBI opens Crossfire Hurricane."
+  },
+  {
+   "date": "August and September 2016",
+   "event": "On secret recordings, Page says he never met Manafort, and Papadopoulos denies any collusion."
+  },
+  {
+   "date": "September 19, 2016",
+   "event": "Steele's reports reach the team."
+  },
+  {
+   "date": "October 21, 2016",
+   "event": "The secret court approves the first order to monitor Page."
+  },
+  {
+   "date": "November 2016",
+   "event": "The FBI drops Steele as a source. Trump wins the election."
+  },
+  {
+   "date": "January 12, 2017",
+   "event": "The court renews the order for the first time."
+  },
+  {
+   "date": "January 24 to 26, 2017",
+   "event": "Danchenko tells the FBI there was \"zero\" corroboration for the claims he gave Steele."
+  },
+  {
+   "date": "April and June 2017",
+   "event": "The court renews the order twice more. It isn't told of Danchenko's doubts."
+  },
+  {
+   "date": "May 17, 2017",
+   "event": "Robert Mueller is named special counsel and takes over the case."
+  },
+  {
+   "date": "May 2018",
+   "event": "Somma rebuilds the missing proof file."
+  },
+  {
+   "date": "April 2019",
+   "event": "Mueller reports that he did not establish a conspiracy."
+  },
+  {
+   "date": "December 9, 2019",
+   "event": "The inspector general reports 17 major errors and omissions."
+  },
+  {
+   "date": "January 2020",
+   "event": "The court says the Justice Department now views two of the four orders as not valid."
+  },
+  {
+   "date": "November 15, 2021",
+   "event": "The FBI's internal review is finished."
+  },
+  {
+   "date": "May 2023",
+   "event": "Special counsel John Durham's report quotes parts of it."
+  },
+  {
+   "date": "December 9, 2026",
+   "event": "The White House releases the review, with names and passages blacked out."
+  }
+ ],
+ "limits": "The released file stops in the middle of its last section, with no conclusion, and it leaves out the attachments it mentions. Many names are blacked out. The review relies on the inspector general's 2019 facts and did not prove them again. Most of its witnesses were looking back four or five years. Being sent to the discipline office is not proof of wrongdoing.",
+ "seo_title": "Crossfire Hurricane: the doubts FBI agents wrote down",
+ "meta_description": "The FBI's own review of its Trump-Russia case shows agents writing down doubts about the evidence. The secret court was told little about most of them.",
+ "published": "2026-12-25",
+ "related_briefs": [
+  "marked-in-red",
+  "exculpatory-i-do-now",
+  "clearance-forms",
+  "stein-recount-tip",
+  "handler-in-the-dark",
+  "hand-drawn-chart",
+  "missing-proof-file",
+  "million-dollar-guess",
+  "hotel-swimming-pool",
+  "election-day-wrap-up",
+  "check-their-calendars"
+ ],
+ "source": {
+  "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+  "note": "447 PDF pages. Page numbers in this article are the ones printed on the page. The PDF count is one higher, and each page link opens at the right spot in most browsers."
+ },
+ "background": [
+  {
+   "label": "Mueller report, 2019",
+   "claim": "Russia interfered in the 2016 election; the investigation did not establish that the campaign conspired or coordinated with Russia; the campaign expected to benefit (Volume I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  },
+  {
+   "label": "Justice Department inspector general, December 2019",
+   "claim": "At least 17 significant errors or omissions; opening was allowed; no documentary or testimonial evidence of political bias in the main decisions; no satisfactory explanations (executive summary, pp. iii-xiii).",
+   "url": "https://oig.justice.gov/reports/2019/o20012.pdf"
+  },
+  {
+   "label": "Durham report, May 2023",
+   "claim": "The internal review is cited as finished on November 15, 2021 (p. 3, note 12) and quoted on pp. 59-61 and 305; on the opening, see pp. 52-54; \"Damn that's thin,\" pp. 60-61.",
+   "url": "https://www.justice.gov/storage/durhamreport.pdf"
+  },
+  {
+   "label": "NPR, October 18, 2022",
+   "claim": "Danchenko was found not guilty in October 2022.",
+   "url": "https://www.npr.org/2022/10/18/1129756772/steele-dossier-igor-danchenko-aquitted"
+  },
+  {
+   "label": "NPR, January 29, 2021",
+   "claim": "Clinesmith's guilty plea, the changed email and his sentence.",
+   "url": "https://www.npr.org/2021/01/29/962140325/ex-fbi-lawyer-sentenced-to-probation-for-actions-during-russia-investigation"
+  },
+  {
+   "label": "The Daily Beast on Yahoo, April 12, 2025",
+   "claim": "Auten's 30-day suspension, as reported by The New York Times.",
+   "url": "https://www.yahoo.com/news/kash-patel-suspends-fbi-analyst-200214420.html"
+  },
+  {
+   "label": "Courthouse News, August 18, 2020",
+   "claim": "The Senate committee's findings on Manafort.",
+   "url": "https://www.courthousenews.com/manafort-ties-to-russia-posed-grave-threat-senate-concludes/"
+  },
+  {
+   "label": "CBS News, April 22, 2026",
+   "claim": "Page's $1.25 million settlement; he was never charged.",
+   "url": "https://www.cbsnews.com/news/trump-administration-settlement-carter-page-ex-trump-adviser/"
+  },
+  {
+   "label": "NBC News",
+   "claim": "Clinton's campaign and the Democratic Party paid for Steele's research through the law firm Perkins Coie.",
+   "url": "https://www.nbcnews.com/politics/politics-news/clinton-campaign-dnc-helped-fund-research-became-infamous-trump-dossier-n814011"
+  },
+  {
+   "label": "Just the News, December 9, 2026",
+   "claim": "The December 2026 release.",
+   "url": "https://justthenews.com/accountability/political-ethics/emb6afbi-referred-agents-possible-misconduct-crossfire-hurricane"
+  },
+  {
+   "label": "NBC News, January 23, 2020",
+   "claim": "Two of the four orders on Page later viewed as not valid.",
+   "url": "https://www.nbcnews.com/politics/national-security/two-4-warrants-letting-fbi-spy-ex-trump-aide-carter-n1121406"
+  },
+  {
+   "label": "NPR, November 25, 2020",
+   "claim": "Flynn's guilty plea and pardon.",
+   "url": "https://www.npr.org/2020/11/25/823893821"
+  },
+  {
+   "label": "The American Presidency Project",
+   "claim": "Papadopoulos's pardon, December 2020.",
+   "url": "https://www.presidency.ucsb.edu/documents/statement-the-press-secretary-regarding-executive-grants-clemency-1"
+  },
+  {
+   "label": "Courthouse News, 2018",
+   "claim": "Strzok's statement that his politics never tainted his work.",
+   "url": "https://www.courthousenews.com/fbi-agent-to-tell-house-panel-politics-never-tainted-his-work/"
+  },
+  {
+   "label": "Power Line, January 2021",
+   "claim": "The rebuilt proof file: first reports in September 2020, and testimony released in January 2021.",
+   "url": "https://www.powerlineblog.com/archives/2021/01/woods-file-gone-missing.php"
+  }
+ ]
+}

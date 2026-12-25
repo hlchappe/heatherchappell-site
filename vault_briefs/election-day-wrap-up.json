@@ -1,0 +1,53 @@
+{
+ "slug": "election-day-wrap-up",
+ "headline": "On Election Day 2016, the FBI supervisor on the Trump-Russia case was planning to wrap it up",
+ "fact": [
+  "On November 8, 2016, FBI supervisor Joe Pientka told a teammate how he saw the next steps in the Trump-Russia case. Agents would go back to their home offices. One of the four main cases, on retired general Michael Flynn, would be closed. \"light at the end of the tunnel,\" the teammate wrote. Donald Trump won that night. The FBI's review says none of the cases were closed."
+ ],
+ "quote": "close razor",
+ "quote_by": "Joe Pientka, in an FBI office chat, November 8, 2016. Razor was the code name for the Flynn case",
+ "surprising": [
+  "The case went on for another two and a half years and led to a special counsel. This chat shows that on the day of the vote, the man running the team day to day was already packing up."
+ ],
+ "context": [
+  "Crossfire Hurricane was the FBI's 2016 investigation of possible ties between Donald Trump's campaign and Russia. Special counsel Robert Mueller later found that Russia meddled in the election, and did not establish that the campaign conspired with it.",
+  "Flynn became Trump's national security adviser. The FBI kept his case open in January 2017 after learning of his calls with Russia's ambassador. He pleaded guilty to lying to the FBI, later tried to take it back, and was pardoned in 2020."
+ ],
+ "big_picture": [
+  "The review sets the chat next to what came after, and suggests the win changed the plan. The page does not prove that. Pientka called it \"my goal or how i see it,\" before a meeting with a boss set for the next day."
+ ],
+ "source": [
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "234",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=235"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "444",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=445"
+  }
+ ],
+ "newness": "Doubts inside the Flynn case came out in 2020. ZeroHedge, a news and opinion site, quoted this chat on December 9, 2026, the day the review came out. We found no report of it before then.",
+ "limits": "The chat shows one supervisor's plan. It does not show what his bosses had decided.",
+ "seo_title": "The Election Day plan to close the Flynn case",
+ "meta_description": "On Election Day 2016, an FBI supervisor on the Trump-Russia case planned to send agents home and close the case on Michael Flynn.",
+ "doc_date": "November 8, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Russia interfered in 2016; the investigation did not establish a conspiracy with the campaign (Vol. I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  },
+  {
+   "claim": "Flynn's plea and November 2020 pardon.",
+   "url": "https://www.pbs.org/newshour/politics/ap-report-justice-department-settles-lawsuit-from-trump-ally-michael-flynn-for-1-2-million"
+  },
+  {
+   "claim": "ZeroHedge quoted the chat on December 9, 2026.",
+   "url": "https://www.zerohedge.com/political/damn-thats-thin-fbis-buried-internal-report-shows-what-agents-really-thought-russiagate"
+  }
+ ]
+}

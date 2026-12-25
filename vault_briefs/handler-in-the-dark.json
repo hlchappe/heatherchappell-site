@@ -1,0 +1,59 @@
+{
+ "slug": "handler-in-the-dark",
+ "headline": "The FBI agent handling Steele's main source was never told how the source's words were being used",
+ "fact": [
+  "In 2017, the FBI signed up the main source behind the Steele dossier as a paid informant. Court papers used the source's claims to keep monitoring Carter Page, a former Trump adviser. The informant's own FBI handler says no one told him. He also says he was not shown the full report of what the source had already told the FBI."
+ ],
+ "quote": "I had no idea they had a FISA and I was unaware my CHS' information was utilized for the FISA.",
+ "quote_by": "The handler, name blacked out, in a sworn statement. CHS means informant. FISA here means the secret court orders",
+ "surprising": [
+  "The handler is the person who knows an informant best and judges if the informant can be trusted. The handler says FBI policy called for the team to ask him for a review of his source, and that no one did. He asked to see the team's chart checking Steele's claims. The answer was \"No.\""
+ ],
+ "context": [
+  "Crossfire Hurricane was the FBI's 2016 investigation of possible ties between Donald Trump's campaign and Russia. Special counsel Robert Mueller later found that Russia meddled in the election, and did not establish that the campaign conspired with it.",
+  "The source, Igor Danchenko, had told the FBI in January 2017 that there was \"zero\" corroboration for his election claims. Two later requests to the court did not say so. In 2022, a jury found Danchenko not guilty of lying to the FBI."
+ ],
+ "big_picture": [
+  "The team knew the source had doubts. The handler knew the source. The handler said he did not get the full interview report until 2019."
+ ],
+ "source": [
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "346",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=347"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "342",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=343"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "343",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=344"
+  }
+ ],
+ "newness": "Danchenko's work as an informant came out in 2022. The handler also testified at Danchenko's 2022 trial that he did not have \"the full picture\" of the first interview. We found no earlier report of his sworn account to internal affairs.",
+ "limits": "This is the handler's side. The review blacks out his name and parts of his statement.",
+ "seo_title": "Steele source's FBI handler was kept in the dark",
+ "meta_description": "The FBI agent handling Steele's main source swore he had no idea the source's words were used in secret court orders on Carter Page.",
+ "doc_date": "Events of 2017 to 2019; statement from 2020 or 2021",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Russia interfered in 2016; the investigation did not establish a conspiracy with the campaign (Vol. I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  },
+  {
+   "claim": "Danchenko was found not guilty in October 2022.",
+   "url": "https://www.npr.org/2022/10/18/1129756772/steele-dossier-igor-danchenko-aquitted"
+  },
+  {
+   "claim": "The handler's trial testimony, October 13, 2022, p. 791 of the transcript.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.vaed.515692/gov.uscourts.vaed.515692.123.0.pdf"
+  }
+ ]
+}

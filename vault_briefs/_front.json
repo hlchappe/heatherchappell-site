@@ -262,11 +262,29 @@
      ],
      "bullets": [
       [
-       "check-their-calendars",
-       "Asked for records of a 2016 meeting about “Russia or Trump,” the FBI said it couldn’t search without knowing which of its people took part. It suggested checking three officials’ calendars."
+       "exculpatory-i-do-now",
+       "An FBI agent held tapes that helped the Trump campaign adviser he was investigating. He later swore, “I did not know then that it was exculpatory information; I do now.” Exculpatory means it points to innocence."
+      ],
+      [
+       "marked-in-red",
+       "A junior FBI staffer had nothing on whether past tips from Christopher Steele, the former spy behind the Trump dossier, had held up. She marked that gap in red. Her boss filled it in, and his words ended up in a request to a secret court."
+      ],
+      [
+       "clearance-forms",
+       "The FBI’s Trump-Russia team looked at security clearance forms, which ask people about their families, travel and foreign contacts."
+      ],
+      [
+       "missing-proof-file",
+       "The FBI lost its proof file for the surveillance of Trump adviser Carter Page, then rebuilt it 19 months later. The agent who rebuilt it swore that “it was not perfect.”"
+      ],
+      [
+       "handler-in-the-dark",
+       "The FBI signed up the main source behind the Steele dossier, a set of reports that tied Donald Trump to Russia, as a paid informant. His own FBI handler says no one told him that court papers were using the source’s claims."
       ]
      ],
-     "articles": []
+     "articles": [
+      "crossfire-hurricane-deep-dive"
+     ]
     }
    ]
   },
@@ -526,7 +544,8 @@
   "lewin-file": "Ted Lewin",
   "luciano-in-havana": "Lucky Luciano in Havana",
   "werbell-castro-plot": "The alleged Castro plot",
-  "stonehill-file": "Harry Stonehill"
+  "stonehill-file": "Harry Stonehill",
+  "crossfire-hurricane-deep-dive": "The doubts FBI agents wrote down"
  },
  "title": "Pick a case"
 }

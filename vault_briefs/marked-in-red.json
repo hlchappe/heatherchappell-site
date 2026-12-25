@@ -1,0 +1,55 @@
+{
+ "slug": "marked-in-red",
+ "headline": "A junior FBI staffer marked the hole in red. Her boss filled it in, and it went to a court",
+ "fact": [
+  "In September 2016, an FBI staffer wrote a memo about Christopher Steele, the former spy behind the Trump dossier. She had nothing on whether his past tips had held up. She marked that gap in red so her boss, lead analyst Brian Auten, would see it. Auten filled it in. The words he added about \"criminal proceedings\" ended up in a request to a secret court."
+ ],
+ "quote": "To ensure SIA Auten did not miss the required information, I highlighted the missing portion in red.",
+ "quote_by": "The staffer, name blacked out, in a sworn statement to FBI internal affairs",
+ "surprising": [
+  "It is natural to think a claim made to a judge about a source comes from that source's file. The review says no one on the team had opened Steele's file. Auten said he had been told, by Steele's handler or by a supervisor, that Steele's tips were used in a big soccer corruption case."
+ ],
+ "context": [
+  "Crossfire Hurricane was the FBI's 2016 investigation of possible ties between Donald Trump's campaign and Russia. Special counsel Robert Mueller later found that Russia meddled in the election, and did not establish that the campaign conspired with it.",
+  "The court let the FBI secretly monitor Carter Page, a former campaign adviser. It was told Steele's past work had been \"corroborated and used in criminal proceedings.\" Steele's own FBI handler said he disagreed with those words and had never been shown them. Page was never charged."
+ ],
+ "big_picture": [
+  "The inspector general said in 2019 that the line about Steele was overstated. The sworn statements in this review show how it got there: one person flagged a gap, and another filled it with something he had heard but had not checked. Auten said he got \"no push back\" on the wording from anyone."
+ ],
+ "source": [
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "161",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=162"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "162",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=163"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "158",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=159"
+  }
+ ],
+ "newness": "The overstated line has been public since 2019. We found no earlier report of the gap marked in red.",
+ "limits": "Auten says the memo was written to brief FBI leaders, not for the court.",
+ "seo_title": "The gap marked in red in the Steele memo",
+ "meta_description": "An FBI staffer marked a missing fact about Christopher Steele in red. Her boss filled it in, and the line reached a secret court.",
+ "doc_date": "Memo of September 20, 2016; statements from 2020 and 2021",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Russia interfered in 2016; the investigation did not establish a conspiracy with the campaign (Vol. I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  },
+  {
+   "claim": "The FBI overstated Steele's past reporting to the court (executive summary, p. viii-ix).",
+   "url": "https://oig.justice.gov/reports/2019/o20012.pdf"
+  }
+ ]
+}

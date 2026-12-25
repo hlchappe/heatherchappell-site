@@ -1,0 +1,61 @@
+{
+ "slug": "missing-proof-file",
+ "headline": "The FBI lost its proof file for the Carter Page surveillance, then rebuilt it 19 months later",
+ "fact": [
+  "To ask a secret court for surveillance, the FBI must keep a file with proof for every fact. The file behind the first request on Trump adviser Carter Page went missing. In May 2018, the special counsel's office called agent Stephen Somma to Washington to make it again. The first order had been approved in October 2016."
+ ],
+ "quote": "I did the best I could, but I could not find some of the documents, so it was not perfect.",
+ "quote_by": "Stephen Somma, in a sworn statement to FBI internal affairs",
+ "surprising": [
+  "In January 2019, inspector general staff showed a supervisor a proof file. \"Is this our Woods or your copy of the Woods?\" he asked. \"This is what you all provided us,\" he was told. He swore he learned only later, from internal affairs, that it was the rebuilt copy."
+ ],
+ "context": [
+  "Crossfire Hurricane was the FBI's 2016 investigation of possible ties between Donald Trump's campaign and Russia. Special counsel Robert Mueller later found that Russia meddled in the election, and did not establish that the campaign conspired with it.",
+  "The file is called a Woods file, after the FBI lawyer who set up the rules. Somma put a note in it saying he had made a clean version. David Archey, an FBI leader on the special counsel's staff, called the job \"administrative clean up.\" He said he did not recall thinking the file was lost, and that he told no one to make it look older."
+ ],
+ "big_picture": [
+  "The inspector general's count of errors in the first request drew on checking facts against a file. The review does not say how much the rebuilt file differed from the lost one."
+ ],
+ "source": [
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "392",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=393"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "393",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=394"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "394",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=395"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "391",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=392"
+  }
+ ],
+ "newness": "Word that the file had been rebuilt came out in September 2020, and Senate testimony about it was released in January 2021. We found no earlier report of these sworn accounts.",
+ "limits": "The review does not say how the file was lost. Somma guessed it happened in an office move.",
+ "seo_title": "The lost proof file in the Carter Page case",
+ "meta_description": "The FBI's proof file for its first Carter Page court request went missing. An agent swore he rebuilt it in May 2018 in about a day and a half.",
+ "doc_date": "May 2018 and January 2019; statements from 2020 and 2021",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Russia interfered in 2016; the investigation did not establish a conspiracy with the campaign (Vol. I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  },
+  {
+   "claim": "The rebuilt file was first reported in September 2020.",
+   "url": "https://www.bizpacreview.com/2020/09/02/just-revealed-to-senate-carter-pages-fisa-related-file-disappeared-and-had-to-be-recreated-by-the-fbi-967369/"
+  }
+ ]
+}

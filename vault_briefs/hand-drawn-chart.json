@@ -1,0 +1,51 @@
+{
+ "slug": "hand-drawn-chart",
+ "headline": "An FBI analyst drew Steele's sources by hand. Some of the \"different\" people looked like the same person",
+ "fact": [
+  "An FBI analyst on the special counsel's team had spare time. She drew a chart of the sources behind the Steele dossier, the set of reports that tied Donald Trump to Russia. In her view, some sources described as separate people were \"actually one and the same.\" She raised the chance that Russia was feeding false stories. The review found no sign that anyone followed up."
+ ],
+ "quote": "On my own I drew by hand a chart of Steele's sub-sources and explained why it did not make sense.",
+ "quote_by": "The analyst, name blacked out, in a sworn statement to FBI internal affairs",
+ "surprising": [
+  "When two people say the same thing, a claim looks stronger. If the two are really one, that support is gone. A big case had a team assigned to test these reports. This check came from someone who was not asked to do it."
+ ],
+ "context": [
+  "Crossfire Hurricane was the FBI's 2016 investigation of possible ties between Donald Trump's campaign and Russia. Special counsel Robert Mueller later found that Russia meddled in the election, and did not establish that the campaign conspired with it.",
+  "Christopher Steele, a former British spy, was paid by a firm working for Democrats. The FBI used his reports to get court orders on Carter Page, a former Trump adviser. The analyst joined only after special counsel Robert Mueller took over in May 2017. She said she took her worry about false stories to lawyers there, and that one agreed it was reasonable."
+ ],
+ "big_picture": [
+  "The review says she was the only person it found who saw possible disinformation on the face of the reports. She did not think Steele himself was making things up."
+ ],
+ "source": [
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "356",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=357"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "365",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=366"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "366",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=367"
+  }
+ ],
+ "newness": "Doubts about Steele's sources have been public since 2019. We found no earlier report of the hand-drawn chart.",
+ "limits": "She did not recall if she showed the chart to the lead analyst, and said time had dimmed her memory.",
+ "seo_title": "The hand-drawn chart of Steele's sources",
+ "meta_description": "An FBI analyst charted the Steele dossier's sources by hand and thought some \"separate\" people were the same person.",
+ "doc_date": "2017 to 2018; statement from 2020 or 2021",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Russia interfered in 2016; the investigation did not establish a conspiracy with the campaign (Vol. I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "slug": "stein-recount-tip",
+ "headline": "A tip said Russians were paying for Jill Stein's recount. The FBI's Russia team never looked into it",
+ "fact": [
+  "On November 28, 2016, an FBI supervisor sent agent Stephen Somma a tip by office chat. A source had heard from a reporter, who had heard from Russian contacts, that Russians were funding Green Party candidate Jill Stein's vote recount. The FBI's own review says the tip \"was never addressed.\" It is an unproven, thirdhand claim, and the page gives no evidence for it."
+ ],
+ "quote": "The information was never addressed.",
+ "quote_by": "FBI Internal Affairs Section review",
+ "surprising": [
+  "Somma worked on Crossfire Hurricane, a team looking at Russia and the 2016 election. A claim about Russian money in that same election landed on his screen and went no further. He wrote back that it was \"a bit outside of our lane, but it may get us some info.\""
+ ],
+ "context": [
+  "Crossfire Hurricane was the FBI's 2016 investigation of possible ties between Donald Trump's campaign and Russia. Special counsel Robert Mueller later found that Russia meddled in the election, and did not establish that the campaign conspired with it.",
+  "Stein raised millions of dollars from the public for recounts in three states that Trump had narrowly won. Asked years later, Somma said he did not recall the message. Moffa, who ran the analysts, said he had never heard of it, and that if it were true \"we should have been investigating.\""
+ ],
+ "big_picture": [
+  "The review uses the episode to argue that the team chased claims about Trump and let another Russia claim drop. The page can't show whether the tip had any truth in it. The review found no sign that this team checked."
+ ],
+ "source": [
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "64",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=65"
+  },
+  {
+   "file": "FBI Inspection Division, Internal Affairs Section, Crossfire Hurricane review (released December 9, 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf",
+   "page": "65",
+   "page_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/IAS_Report_Redacted.pdf#page=66"
+  }
+ ],
+ "newness": "We found two outlets, The Blaze and SFG Media, that reported this after the December 2026 release, and nothing before it.",
+ "limits": "Nothing here shows that Stein, her campaign or her donors took Russian money or knew of the claim.",
+ "seo_title": "The Stein recount tip the FBI never checked",
+ "meta_description": "A thirdhand tip in November 2016 said Russians were funding Jill Stein's recount. The FBI's own review says no one followed up.",
+ "doc_date": "November 28, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Russia interfered in 2016; the investigation did not establish a conspiracy with the campaign (Vol. I, pp. 1-2).",
+   "url": "https://www.justice.gov/storage/report.pdf"
+  },
+  {
+   "claim": "Stein raised money for recounts in three states.",
+   "url": "https://www.pbs.org/newshour/politics/leftover-funds-election-recount-efforts-donated-says-jill-stein"
+  }
+ ]
+}
