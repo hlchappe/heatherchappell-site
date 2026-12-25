@@ -1,0 +1,51 @@
+{
+ "slug": "bunch-of-nuts",
+ "headline": "An AI pioneer sent Epstein his own note calling the AGI crowd \"a bunch of nuts\"",
+ "fact": [
+  "On February 12, 2013, AI pioneer Roger Schank wrote to a fellow professor about a \"billionaire friend\" who wanted \"to build real AI.\" Schank did not think much of the experts his friend had found so far. That same day, he forwarded the whole chain to Epstein. Schank did not name his friend. That it was Epstein is our reading, based on who got the email."
+ ],
+ "quote": "unfortunately he has gotten together with AGI people, who look to me like a bunch of nuts",
+ "quote_by": "Roger Schank to a fellow professor, February 12, 2013",
+ "surprising": [
+  "Schank was in talks with Epstein about building a thinking machine, and here he let him see a blunt view of the company he kept. The rest of the note is warmer. Schank told his fellow professor that he kind of thought the plan made sense. He asked who else should come to a meeting to plan the machine."
+ ],
+ "context": [
+  "AGI means artificial general intelligence, a machine that could learn almost any task. Schank taught at Yale and Northwestern and was known for work on how computers might grasp stories and language. He died in 2023.",
+  "That same morning, he and Epstein were trading emails on what it would take. Schank guessed \"5 million to deliver a 3 year old,\" meaning a machine with a small child's mind that could then grow. Epstein asked if they should go to an AGI conference. Schank sent back a list of names from the field and wrote, \"this does not inspire confidence.\""
+ ],
+ "big_picture": [
+  "The emails show how one rich man's interest could set experts to judging each other. Schank spoke for himself, and others in his field saw it differently. Building AGI has since become a goal of some of the largest tech companies."
+ ],
+ "source": [
+  {
+   "file": "EFTA01904513, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01904513.pdf",
+   "page": "1 (stamped EFTA01904513)"
+  },
+  {
+   "file": "EFTA00954009, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00954009.pdf",
+   "page": "1 (stamped EFTA00954009)"
+  }
+ ],
+ "newness": "We found no earlier report of this. The Daily Northwestern reported on Schank's long friendship with Epstein in February 2026. Paywalled stories, social media and video could not be fully searched.",
+ "limits": "The line is one man's opinion of a field, and the emails do not show whether the meeting was held or paid for.",
+ "seo_title": "\"A bunch of nuts\": the 2013 AI email to Epstein",
+ "meta_description": "In 2013, AI pioneer Roger Schank said his billionaire friend had fallen in with AGI people who looked like \"a bunch of nuts.\"",
+ "doc_date": "February 12, 2013",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Schank: AI theorist, Yale and Northwestern professor, died January 29, 2023",
+   "url": "https://en.wikipedia.org/wiki/Roger_Schank"
+  },
+  {
+   "claim": "The Daily Northwestern, February 10, 2026, on his long ties to Epstein",
+   "url": "https://dailynorthwestern.com/2026/02/10/top-stories/late-northwestern-professor-maintained-long-term-relationship-with-epstein-released-government-files-show/"
+  },
+  {
+   "claim": "What AGI means, and the tech companies that now pursue it (AP, April 2024)",
+   "url": "https://www.securityweek.com/tech-companies-want-to-build-artificial-general-intelligence-but-who-decides-when-agi-is-attained/"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "harvard-fifty-thousand",
+ "headline": "Epstein tried to send $50,000 through Harvard years after it stopped taking his gifts",
+ "fact": [
+  "On December 28, 2015, Jeffrey Epstein told his accountant to send $50,000 to a Harvard program called PED. It was “to be paid” to an AI researcher, Joscha Bach. The program's head, Martin Nowak, replied that it “might not work via harvard.” The file does not show that Harvard got the money. Other emails show that the same sum reached Bach another way nine days later."
+ ],
+ "quote": "but cant you just give him a stipend to visit if i send yo= the money",
+ "quote_by": "Jeffrey Epstein to Martin Nowak, December 28, 2015 (typed as released)",
+ "surprising": [
+  "Harvard says it took no gifts from Epstein after his 2008 conviction. This email fits that. It also shows him still trying to use a Harvard program to pay someone in 2015. What stood in the way, in Nowak's reply, was payroll: Bach was not paid by Harvard."
+ ],
+ "context": [
+  "PED is the Program for Evolutionary Dynamics. Epstein's $6.5 million helped start it in 2003. Nowak also wrote that “everything that PED can do has to go via Harvard pay roll,” and that he would ask a colleague. Bach then worked at MIT. We found no public answer from Nowak about this email.",
+  "On January 6, 2016, Bach thanked the accountant: “the funds have arrived!” The accountant later told Epstein that $50,000 had gone to Bach that month “from enhanced,” an Epstein charity. In its 2020 report, Harvard said it never paid Bach or funded his research. Bach has written that Epstein paid for part of his work and “never influenced the topics or goals of my research.”"
+ ],
+ "big_picture": [
+  "The emails back up Harvard's account on one point, since they show the money going around the school. They also show a second path that needed no school at all: one of his own charities sent the same sum straight to the researcher."
+ ],
+ "source": [
+  {
+   "file": "EFTA02367547, Justice Department Epstein files, Data Set 11",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02367547.pdf",
+   "page": "1 (stamped EFTA02367547)"
+  },
+  {
+   "file": "EFTA00817593, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00817593.pdf",
+   "page": "1 (stamped EFTA00817593)"
+  }
+ ],
+ "newness": "We found no earlier report of this email. Epstein's support for Bach has been covered since 2020. Paywalled stories, social media and video could not be fully searched.",
+ "limits": "The emails do not show why the plan changed, and they do not show that any money reached Harvard.",
+ "seo_title": "Epstein's 2015 try to pay a researcher via Harvard",
+ "meta_description": "In December 2015, Epstein asked to send $50,000 to a Harvard program for an AI researcher. Emails show the money took another path.",
+ "doc_date": "December 28, 2015",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Harvard's 2020 report: \"Harvard accepted no gifts from Epstein after his 2008 conviction\"; Harvard never paid Bach or supported his research; the $6.5 million gift that started PED in 2003",
+   "url": "https://ogc.harvard.edu/file_url/208"
+  },
+  {
+   "claim": "Bach's statement of November 28, 2025: part of his work was funded by Epstein, who \"never influenced the topics or goals of my research\"",
+   "url": "https://joscha.substack.com/p/on-the-jeffrey-epstein-affair"
+  },
+  {
+   "claim": "Bach worked at the MIT Media Lab from April 2014 to October 2016",
+   "url": "https://www.bostonglobe.com/2025/11/21/metro/epstein-emails-mit-joscha-bach/"
+  },
+  {
+   "claim": "Epstein's 2008 guilty plea in Florida, his July 6, 2019 arrest and his death on August 10, 2019",
+   "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+  }
+ ]
+}

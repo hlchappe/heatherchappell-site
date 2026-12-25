@@ -1,0 +1,59 @@
+{
+ "slug": "judge-letter",
+ "headline": "In 2019 texts, Epstein showed off a future judge's 2008 letter against charging him",
+ "fact": [
+  "On May 19, 2019, Epstein's account texted a contact the Justice Department's file labels Steve Bannon about \"really great new documents.\" One came from a lawyer who had said that charging him was not warranted, he wrote, and she was now a federal appeals judge. He named her: Stephanie Thacker. She wrote it in 2008 as a private lawyer, four years before she joined the court. That was ordinary, lawful work for a client."
+ ],
+ "quote": "Woman lawyer. Saying prosecution not warranted. At all.   She is former doj head of sex crimes and no w judge on the fourth circuit court of appeals",
+ "quote_by": "Epstein's account, text message, May 19, 2019",
+ "surprising": [
+  "The texts labeled Bannon seemed to take it for a new ruling: \"has that been decided now!!!!!!\" Epstein set that straight. \"No it was an opinion that I found in the files,\" he wrote. The letter was 11 years old. After Epstein emailed the documents, the texts labeled Bannon called it \"BANK!\""
+ ],
+ "context": [
+  "Thacker had been a leader, though not the head, of the Justice Department's unit for child exploitation crimes. She left in 2006 for a law firm in West Virginia. In June 2008 she wrote to the department that a federal case against Epstein \"simply should not be countenanced.\" WBOY, a West Virginia TV station, reported that Epstein paid her firm $86,422 from 2008 to 2011. Her office told WBOY \"no comment.\"",
+  "Epstein pleaded guilty to Florida state charges later that month. The 2019 texts also talk about a film on Epstein. Bannon has said the messages were those of a filmmaker working \"to secure 50 hours of interviews from a reclusive subject.\""
+ ],
+ "big_picture": [
+  "Epstein was arrested on federal charges seven weeks after these texts. They show him holding up an old letter in his favor and pointing to the job its writer held later. The letter was one lawyer's argument for a client, and no court ruled on it."
+ ],
+ "source": [
+  {
+   "file": "EFTA01615855, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01615855.pdf",
+   "page": "2 to 4 (stamped EFTA01615856 to EFTA01615858)"
+  },
+  {
+   "file": "EFTA00507643, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00507643.pdf",
+   "page": "6 and 7 (stamped EFTA00507648 and EFTA00507649)"
+  }
+ ],
+ "newness": "We found little reporting on this. WBOY reported the letter and the \"bank\" remark in February 2026, and a Substack writer covered it at length. Paywalled stories, social media and video could not be searched.",
+ "limits": "The texts show what Epstein said about the letter. They show no contact between him and Thacker in 2019.",
+ "seo_title": "Epstein's 2019 texts about a future judge's letter",
+ "meta_description": "In 2019 Epstein texted about a 2008 letter against charging him. Its writer, then a private lawyer, had become a federal appeals judge.",
+ "doc_date": "May 19, 2019",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "WBOY via Yahoo News, February 3, 2026: the June 19, 2008 letter, payments to the firm, no comment, the texts",
+   "url": "https://www.yahoo.com/news/articles/where-west-virginia-mentioned-epstein-175748212.html"
+  },
+  {
+   "claim": "New York Times story via The Irish Times, February 17, 2026: Bannon's statement",
+   "url": "https://www.irishtimes.com/world/us/2026/02/17/steve-bannon-advised-epstein-on-handling-allegations-he-was-a-paedophile-files-show"
+  },
+  {
+   "claim": "Federal Judicial Center: Thacker's career; commission April 17, 2012",
+   "url": "https://www.fjc.gov/history/judges/thacker-stephanie-dawn"
+  },
+  {
+   "claim": "Unofficial text copy of the letter, EFTA00013785 (\"simply should not be countenanced\")",
+   "url": "https://epstein-data.com/api/corpus/document/EFTA00013785"
+  },
+  {
+   "claim": "Wikipedia: Jeffrey Epstein (June 30, 2008 plea; July 6, 2019 arrest)",
+   "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+  }
+ ]
+}

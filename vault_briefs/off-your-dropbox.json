@@ -1,0 +1,59 @@
+{
+ "slug": "off-your-dropbox",
+ "headline": "Promised a “totally confidential” crew, Epstein soon wanted his interview off Dropbox",
+ "fact": [
+  "Thirteen days separate two texts about the filming of Jeffrey Epstein. In the first, a contact the Justice Department's file labels Steve Bannon promised a two-camera shoot at Epstein's home. The crew would be “totally confidential.” In the second, on April 15, 2019, Epstein's account asked for the interview to be taken off a file-sharing site. The texts do not say why."
+ ],
+ "quote": "Hey.  Take the interview off your dropbox please",
+ "quote_by": "Epstein's account, to a contact the file labels Steve Bannon, April 15, 2019",
+ "surprising": [
+  "Epstein's brother has since asked to see the unreleased footage. In the spring of 2019, by these texts, an interview had been placed on an ordinary online storage service. The reply was brief: “Thought was off will check.”"
+ ],
+ "context": [
+  "The April 2 text called the shoot “media training.” The New York Times and NBC News have reported that line. Bannon told the Times in 2021 that he “never trained anyone” and had been filming a documentary. In 2026 his spokesperson said the training was “solely for the documentary.”",
+  "How much was filmed is still unclear. In 2021 Bannon spoke of more than 15 hours. His spokesperson now says about 12. The January 2026 release of files held about two hours. Epstein had pleaded guilty in Florida in 2008 to charges that included soliciting a minor for prostitution. He was arrested again in July 2019 and died in jail before trial."
+ ],
+ "big_picture": [
+  "The question of who had copies of the interviews still matters, because most of the footage has not been made public. The April 15 text shows that Epstein had a say, early on, in where one copy was kept."
+ ],
+ "source": [
+  {
+   "file": "EFTA01615754, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01615754.pdf",
+   "page": "2 (stamped EFTA01615755)"
+  },
+  {
+   "file": "EFTA01615703, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01615703.pdf",
+   "page": "1 (stamped EFTA01615703)"
+  }
+ ],
+ "newness": "We found no earlier report of the Dropbox text. The April 2 text on the “totally confidential” crew was reported by The New York Times and NBC News in February 2026. Paywalled stories, social media and video could not be fully searched.",
+ "limits": "The texts do not say who could open the file, how long it was there, or which interview it held.",
+ "seo_title": "Epstein asked Bannon to take interview off Dropbox",
+ "meta_description": "In April 2019 Epstein's account asked a contact labeled Steve Bannon to take his filmed interview off Dropbox, 13 days after a promise.",
+ "doc_date": "April 15, 2019",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Salon, Sept. 2021, on the Times report: “never trained anyone,” more than 15 hours",
+   "url": "https://www.salon.com/2021/09/13/steve-bannon-reportedly-coached-jeffrey-epstein-on-responses-to-sex-abuse-allegations/"
+  },
+  {
+   "claim": "New York Times story reprinted by GV Wire, Feb. 16, 2026: Bannon's statement, his spokesperson's answers, 12 hours of interviews",
+   "url": "https://gvwire.com/2026/02/16/despite-epsteins-toxicity-steve-bannon-stood-by-him-texts-indicate/"
+  },
+  {
+   "claim": "NBC News: the “media training” text",
+   "url": "https://www.nbcnews.com/tech/internet/epstein-files-steve-bannon-jeffrey-new-pdf-doj-trump-rcna258234"
+  },
+  {
+   "claim": "NBC News via Yahoo: Epstein's brother asks to see the footage",
+   "url": "https://www.yahoo.com/news/let-see-videotapes-mark-epstein-011538282.html"
+  },
+  {
+   "claim": "CBS New York: timeline of Epstein's 2008 plea, July 6, 2019 arrest and August 10, 2019 death",
+   "url": "https://www.cbsnews.com/newyork/news/timeline-of-the-life-and-crimes-of-jeffrey-epstein"
+  }
+ ]
+}

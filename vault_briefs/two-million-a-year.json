@@ -1,0 +1,54 @@
+{
+ "slug": "two-million-a-year",
+ "headline": "In 2017, the head of MIT's Media Lab asked Epstein for $2 million a year for his research",
+ "fact": [
+  "In an email at the end of March 2017, Joi Ito asked Jeffrey Epstein for “2M / yr if possible.” Ito ran the Media Lab at MIT. With it came a sample gift letter from his staff, “including language to remain anonymous.” The emails do not show that this money was ever paid, or whose money it would have been. Asking donors for gifts was part of Ito's job."
+ ],
+ "quote": "Also, any left over funds can roll forward without extra overhead. The funds will just be in an account that I control.",
+ "quote_by": "Joi Ito to Jeffrey Epstein, March 31, 2017",
+ "surprising": [
+  "MIT's own study says Epstein gave the school $850,000 in all, from 2002 to 2017. One year at the rate Ito asked for would have been more than twice that. Epstein's reply asked for just one thing, “a use of funds.” Ito sent a budget the same day."
+ ],
+ "context": [
+  "The budget was for five researchers, and Ito said he had three already. Money in an account that a lab head controls is not, on its own, a sign of misuse. The privacy was MIT's rule. School leaders had decided that Epstein's gifts must be anonymous, unpublicized and fairly small.",
+  "Weeks before, in February 2017, Ito had asked MIT how large a gift it would accept. In that email thread, one senior official was more at ease with “$1 or $2 million levels” than with larger sums. Ito resigned in September 2019. In March 2026 he wrote of his “deep regret” for the concern caused by coverage of his emails, and said that MIT's leaders had approved the gifts."
+ ],
+ "big_picture": [
+  "Epstein was a registered sex offender when this email was sent. MIT's report counts what he gave. This exchange adds a sum that was asked for, on a far larger scale, almost nine years after his guilty plea in Florida."
+ ],
+ "source": [
+  {
+   "file": "EFTA01050794, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01050794.pdf",
+   "page": "1 (stamped EFTA01050794)"
+  }
+ ],
+ "newness": "We found no earlier report of this request. Ito's fundraising from Epstein has been widely covered since 2019. Paywalled stories, social media and video could not be fully searched.",
+ "limits": "The emails show a request and a budget; they do not show a yes from Epstein, a payment or a named donor.",
+ "seo_title": "MIT lab chief's $2 million-a-year ask to Epstein",
+ "meta_description": "In March 2017, MIT Media Lab head Joi Ito asked Jeffrey Epstein for $2 million a year for research. The emails do not show it was paid.",
+ "doc_date": "March 31, 2017",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "MIT report (January 2020): 10 donations from Epstein to MIT, 2002 to 2017, totaling $850,000; a February 2017 email thread in which a senior official called anonymous gifts at \"$1 or $2 million levels\" more comfortable",
+   "url": "https://facultygovernance.mit.edu/sites/default/files/20200121GoodwinProcterReport.pdf"
+  },
+  {
+   "claim": "MIT leaders' conditions: gifts recorded as anonymous, no publicity (same report)",
+   "url": "https://facultygovernance.mit.edu/sites/default/files/20200121GoodwinProcterReport.pdf"
+  },
+  {
+   "claim": "Ito's March 3, 2026 statement: \"deep regret\", gifts approved by MIT's senior leadership, fundraising a core part of the job",
+   "url": "https://joi.ito.com/weblog/2026/03/03/statement-on-media-coverage.html"
+  },
+  {
+   "claim": "Ito resigned September 7, 2019",
+   "url": "https://www.technologyreview.com/2019/09/07/133122/joi-ito-mit-media-lab-resignation-jeffrey-epstein-sex-abuse-donation/"
+  },
+  {
+   "claim": "Epstein's 2008 guilty plea in Florida, his July 6, 2019 arrest and his death on August 10, 2019",
+   "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+  }
+ ]
+}
