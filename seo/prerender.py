@@ -8,7 +8,8 @@ view already rendered into the DOM and the body class set, so it shows with Java
   /deep-dives/                     archive (all briefings)            page_type dives_index
   /deep-dives/topic/<topic-slug>/  one topic's briefings              page_type topic
   /deep-dives/<slug>/              full briefing text                 page_type dive
-  /fbi-vault-surprises/            articles, Epstein texts, briefs    page_type vault_index
+  /fbi-vault-surprises/            FBI articles and briefs            page_type vault_index
+  /epstein-files/                  Epstein texts by date, then topics  page_type vault_index
   /fbi-vault-surprises/<slug>/     one brief (vault_briefs/*.json)    page_type vault_brief
                                    or article (vault_articles/*.json)  page_type vault_article
   /story/                          the short story, expanded          page_type story
@@ -1171,7 +1172,7 @@ def render_episode(e, eps, path, arts_by_slug, dv, DD):
             b += '<div class="chips">' + "".join(f"<span>{esc(x)}</span>" for x in e["topics"]) + "</div>"
     rel = [arts_by_slug[s] for s in e.get("related_articles") or [] if s in arts_by_slug]
     rdv = [s for s in e.get("related_dives") or [] if s in dv]
-    rbr = []  # AI articles in the FBI Vault and Epstein Files section, by slug
+    rbr = []  # AI articles in The Epstein Files, by slug
     for s in e.get("related_briefs") or []:
         f_ = pathlib.Path(__file__).resolve().parent.parent / "vault_articles" / f"{s}.json"
         if f_.exists():
@@ -1330,6 +1331,7 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
     vlt = vault.load(site_dir)
     if vlt:
         base_doc = fill(base_doc, "vaultcards", vault.frag_home(vlt))
+        base_doc = fill(base_doc, "epsteincards", vault.frag_epstein(vlt))
     written, images = [], {}
 
     def ctx_for(page_type, path, **kw):
@@ -1407,12 +1409,16 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
              {"title": f"{d.get('title') or md.get('title')} · Heather Chappell", "description": _desc(d.get("bottomLine")), "image": head_abs},
              divepage(render_dive(slug, d, DD, p)), f"dive:{slug}", "dive-on", og_type="article")
 
-    # The FBI Vault and Epstein Files: index + one page per brief (vault_briefs/*.json, rendered by seo/vault.py)
+    # The FBI Vault and The Epstein Files: two indexes + one page per brief and article (vault_briefs/*.json, rendered by seo/vault.py)
     if vlt:
         card_abs = _abs("assets/share-card.jpg")
         emit(vault.ROOT, "vault_index", ctx_for("vault_index", vault.ROOT),
              {"title": vault.smart(vlt["seo_title"]), "description": vault.smart(vlt["meta_description"]), "image": card_abs},
              divepage(vault.render_index(vlt)), "vault", "dive-on", head_extra=vault.ld_index(vlt))
+        ec = vlt["epstein"]
+        emit(vault.EROOT, "vault_index", ctx_for("vault_index", vault.EROOT),
+             {"title": vault.smart(ec["seo_title"]), "description": vault.smart(ec["meta_description"]), "image": card_abs},
+             divepage(vault.render_epstein(vlt)), "vault:epstein-files", "dive-on", head_extra=vault.ld_epstein(vlt))
         for b in vlt["all"]:
             p = vault.path(b)
             emit(p, "vault_brief", ctx_for("vault_brief", p),

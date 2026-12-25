@@ -28,12 +28,14 @@ Standing rules: Heather Chappell is a writer (never "novelist"), co-host of SIDE
     `id, slug, ep, title, date, summary` (one plain sentence, under 200 characters), `description` (the YouTube description with any CHAPTERS / timestamp block and hashtags removed), `chapters` ([{t, title}] parsed from the timestamp lines in the description, if any), `topics` (5–8 named people/events/things), `topic_groups` (1–2 of: Corporate Scandals, Science & Tech, Empires & War, Politics & Power, Media & Propaganda), `related_articles` (slugs from `issue1_articles/` that cover the same subject, else []), `related_dives` ([] unless a Deep Dive is clearly the same story), `duration` (ISO 8601, e.g. PT13M54S).
   - If a related magazine article exists, the cross-links are built automatically from `related_articles`.
 
-## The FBI Vault and Epstein Files (/fbi-vault-surprises/)
-- The section used to be called "FBI Vault Surprises", then for a few minutes "Surprises from the FBI and Epstein Files". The short pieces are still called surprises. The address stays the same so old links keep working.
-- Order on the page: articles, then Epstein episodes, then every brief by subject. Epstein episodes appear by themselves once an `epstein-*` episode has its JSON in `episodes/` and is in config.json.
+## The FBI Vault (/fbi-vault-surprises/) and The Epstein Files (/epstein-files/)
+- Two sections built from the same folders. Every brief and article of both keeps its address under `/fbi-vault-surprises/<slug>/`, because those links were already shared. Don't move them.
+- The FBI Vault page: articles, then every brief by subject.
+- The Epstein Files page: "The texts, parts 1 to 11" by date, then topics. A part appears by itself once its `epstein-texts-<n>` episode has its JSON in `episodes/` and is in config.json. To add its article, put the article's slug in that JSON's `related_briefs`. The dates come from the summary, so keep its wording: "... from <first date> to <last date>, shown word for word ...".
+- Topics are the subjects with `"group": "epstein"` in `_section.json`: `articles` first, then `briefs`, earliest first. Only name Steve Bannon where the file itself carries that label. People whose names are blacked out stay unnamed.
 - One JSON file per brief in `vault_briefs/`; section copy, subject order and the homepage article picks (`featured_articles`) are in `vault_briefs/_section.json`. Pages, homepage cards and search data are built by `seo/vault.py`.
 - To add a brief: copy an existing JSON, set a new slug, add the slug to a subject's `briefs` list, change `updated`, run `python3 build.py`. Every brief is labeled as written by AI and must link its FBI Vault file and page. Only add a brief that a second reader has checked against the FBI page. This section is not part of the twice-daily task.
-- Overview articles ("From the FBI Vault") are in `vault_articles/`, one JSON each, in the order of `articles` in `_section.json`. Write `[words](brief:<slug>)` to link a brief; the build stops if that brief doesn't exist. An article can't share a slug with a brief.
+- Overview articles are in `vault_articles/`, one JSON each, in the order of `articles` in `_section.json`. Write `[words](brief:<slug>)` to link a brief; the build stops if that brief doesn't exist. An article can't share a slug with a brief.
 
 ## 3. Build, check, publish
 Only if something was added:

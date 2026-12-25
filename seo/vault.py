@@ -1,14 +1,17 @@
-"""The FBI Vault and Epstein Files: /fbi-vault-surprises/ (index: articles, Epstein episodes, then every brief) and /fbi-vault-surprises/<slug>/ (one page per brief).
+"""The FBI Vault: /fbi-vault-surprises/ (index: articles, then every brief). The Epstein Files: /epstein-files/ (index: the texts by date, then topics).
+Every brief and article of both sections lives at /fbi-vault-surprises/<slug>/, so addresses that were already shared keep working.
 
 Data: vault_briefs/_section.json (section copy + the order of subjects and briefs) and vault_briefs/<slug>.json.
 To add a brief: drop its JSON in vault_briefs/, add its slug to a subject's "briefs" list in _section.json, run build.py.
 
 Overview articles: vault_articles/<slug>.json, listed in _section.json "articles"; "[words](brief:<slug>)" in the text links a brief.
-Epstein files: articles go in "epstein_articles" and their subjects carry "group": "epstein", so sources and labels say Justice Department, not FBI Vault.
+Epstein files: articles go in "epstein_articles" and in the "articles" list of their topic. Topics are the subjects with "group": "epstein"; section copy is under "epstein".
+The texts: each published episode named epstein-texts-<n> becomes a part by itself; its "related_briefs" names the article, and the dates come from its summary ("from ... , shown").
 
 load(site_dir)               -> section dict with "subjects": [{name, note, briefs: [brief, ...]}], "all": [brief, ...] and "arts": [article, ...]
 frag_home(sec)               -> homepage article and Epstein cards (filled into #vaultcards)
-render_index(sec)            -> inner HTML of #divepage for the index
+render_index(sec)            -> inner HTML of #divepage for the FBI Vault index
+frag_epstein(sec), render_epstein(sec), ld_epstein(sec) -> the same three for The Epstein Files
 render_brief(b, sec)         -> inner HTML of #divepage for one brief
 render_article(a, sec)       -> inner HTML of #divepage for one overview article
 ld_index(sec) / ld_brief(b) / ld_article(a) -> JSON-LD <script> strings
@@ -21,6 +24,7 @@ import re
 
 BASE = "https://heatherchappell.com"
 ROOT = "/fbi-vault-surprises/"
+EROOT = "/epstein-files/"
 EXT = 'target="_blank" rel="noopener"'
 
 
@@ -59,6 +63,10 @@ def path(b):
     return f"{ROOT}{b['slug']}/"
 
 
+def root(x):
+    return EROOT if x["_ep"] else ROOT
+
+
 def load(site_dir):
     d = pathlib.Path(site_dir) / "vault_briefs"
     f = d / "_section.json"
@@ -90,6 +98,25 @@ def load(site_dir):
     live = {e.get("id") for e in eps}
     pages = [json.loads(f_.read_text(encoding="utf-8")) for f_ in sorted((pathlib.Path(site_dir) / "episodes").glob("epstein-*.json"))]
     sec["eps"] = sorted((e for e in pages if e.get("id") in live), key=lambda e: e.get("date") or "")
+    arts = {a["slug"]: a for a in sec["arts"]}
+    sec["topics"] = [s for s in sec["subjects"] if s.get("group") == "epstein"]
+    for s in sec["topics"]:
+        s["arts"] = [arts[x] for x in s.get("articles") or []]
+        for a in s["arts"]:
+            a["_topic"] = s["name"]
+    sec["parts"] = []
+    for e in sec["eps"]:
+        m = re.fullmatch(r"epstein-texts-(\d+)", e["slug"])
+        if m:
+            c = re.search(r".* from (.+?), shown", e.get("summary") or "")
+            art = next((arts[x] for x in e.get("related_briefs") or [] if x in arts), None)
+            if art:
+                art["_topic"] = sec["epstein"]["texts_title"]
+            sec["parts"].append({"n": int(m.group(1)), "covers": c.group(1) if c else "", "ep": e, "art": art})
+    sec["parts"].sort(key=lambda x: x["n"])
+    for a in sec["arts"]:
+        if a["_ep"] and not a.get("_topic"):
+            raise ValueError(f"Epstein article {a['slug']} is in no topic and on no episode")
     return sec
 
 
@@ -101,16 +128,9 @@ def card(b, tag="h3"):
 
 def art_card(a, tag="h3"):
     n = len(a["_briefs"])
-    return (f'<article class="wkd-c vlt-c vlt-a"><div class="m"><b>{esc(a["subject"])}</b><span>{n} surprises linked</span></div>'
+    return (f'<article class="wkd-c vlt-c vlt-a"><div class="m"><b>{esc(a["subject"])}</b><span>{esc(a["covers"]) if a["_ep"] and a.get("covers") else f"{n} surprises linked"}</span></div>'
             f'<{tag}><a href="{path(a)}">{hl(a["title"])}</a></{tag}><p class="bl">{esc(a["dek"])}</p>'
             f'<a class="go" href="{path(a)}" aria-label="Read the article: {esc(a["title"])}">Read the article →</a></article>')
-
-
-def ep_card(e, tag="h3"):
-    u = f'/episodes/{e["slug"]}/'
-    return (f'<article class="wkd-c vlt-c"><div class="m"><b>SIDE EYE {esc(e.get("ep") or "episode")}</b><span>{fmt(e["date"])}</span></div>'
-            f'<{tag}><a href="{u}">{esc(e["title"])}</a></{tag}><p class="bl">{esc(e.get("summary"))}</p>'
-            f'<a class="go" href="{u}" aria-label="Open the episode: {esc(e["title"])}">Open the episode →</a></article>')
 
 
 def linked(p):
@@ -123,11 +143,59 @@ def frag_home(sec):
     by = {a["slug"]: a for a in sec["arts"]}
     h = (f'<h3 class="vlt-gl">{esc(sec["articles_title"])}</h3><div class="wkd-g">'
          + "".join(art_card(by[s], "h4") for s in sec["featured_articles"] if s in by) + "</div>")
-    ep_arts = [a for a in sec["arts"] if a["_ep"]]
-    if ep_arts or sec["eps"]:
-        h += (f'<h3 class="vlt-gl">{esc(sec["epstein_title"])}</h3><div class="wkd-g">{"".join(art_card(a, "h4") for a in ep_arts[:3])}'
-              f'{"".join(ep_card(e, "h4") for e in sec["eps"][-3:])}</div>')
     return h
+
+
+def part_card(x, tag="h3"):
+    """One part of the texts: article link first, then the video link. A part without an article shows its video alone."""
+    a, e = x["art"], x["ep"]
+    u = f'/episodes/{e["slug"]}/'
+    h = f'<article class="wkd-c vlt-c vlt-p"><div class="m"><b>Part {x["n"]}</b><span>{esc(x["covers"])}</span></div>'
+    if a:
+        h += (f'<{tag}><a href="{path(a)}">{hl(a["title"])}</a></{tag}><p class="bl">{esc(a["dek"])}</p>'
+              f'<a class="go" href="{path(a)}" aria-label="Read the article: {esc(a["title"])}">Read the article →</a>'
+              f'<div class="vlt-vid"><b>Video</b><a href="{u}">{esc(e["title"])}</a>')
+    else:
+        h += f'<{tag}><a href="{u}">{esc(e["title"])}</a></{tag}><p class="bl">{esc(e.get("summary"))}</p><div class="vlt-vid"><b>Video</b>'
+    return h + f'<a class="go" href="{u}" aria-label="Watch the video: {esc(e["title"])}">Watch the video →</a></div></article>'
+
+
+def frag_epstein(sec):
+    c = sec["epstein"]
+    h = f'<h3 class="vlt-gl">{esc(c["texts_title"])}</h3><div class="wkd-g">{"".join(part_card(x, "h4") for x in sec["parts"])}</div>'
+    arts = [a for s in sec["topics"] for a in s["arts"]]
+    return h + f'<h3 class="vlt-gl">{esc(c["topics_title"])}</h3><div class="wkd-g">{"".join(art_card(a, "h4") for a in arts)}</div>'
+
+
+def render_epstein(sec):
+    c = sec["epstein"]
+    briefs = [b for b in sec["all"] if b["_ep"]]
+    arts = [a for a in sec["arts"] if a["_ep"]]
+    i = slugify(c["texts_title"])
+    j = slugify(c["topics_title"])
+    nav = f'<a href="{EROOT}#{i}">{esc(c["texts_title"])} <small>{len(sec["parts"])}</small></a>' + "".join(
+        f'<a href="{EROOT}#{slugify(s["name"])}">{esc(s["name"])} <small>{len(s["arts"]) + len(s["briefs"])}</small></a>' for s in sec["topics"])
+    body = (f'<section class="wkd-wk" aria-labelledby="{i}"><h2 id="{i}">{esc(c["texts_title"])}<small>{len(sec["parts"])} parts so far</small></h2>'
+            f'<p class="vlt-note">{esc(c["texts_note"])}</p><div class="wkd-g">{"".join(part_card(x) for x in sec["parts"])}</div></section>'
+            f'<section class="wkd-wk vlt-all" aria-labelledby="{j}"><h2 id="{j}">{esc(c["topics_title"])}<small>{len(sec["topics"])} topics</small></h2>'
+            f'<p class="vlt-note">{esc(c["topics_note"])}</p></section>')
+    for s in sec["topics"]:
+        k = slugify(s["name"])
+        n, m = len(s["arts"]), len(s["briefs"])
+        cnt = ([f'{n} article{"" if n == 1 else "s"}'] if n else []) + [f'{m} surprise{"" if m == 1 else "s"}']
+        body += (f'<section class="wkd-wk" aria-labelledby="{k}"><h2 id="{k}">{esc(s["name"])}<small>{" · ".join(cnt)}</small></h2>'
+                 f'<p class="vlt-note">{esc(s["note"])}</p>'
+                 + (f'<h3 class="vlt-sub">{"Article" if n == 1 else "Articles"}</h3><div class="wkd-g">{"".join(art_card(a, "h4") for a in s["arts"])}</div>' if n else "")
+                 + f'<h3 class="vlt-sub">Surprises</h3><div class="wkd-g">{"".join(card(b, "h4") for b in s["briefs"])}</div>'
+                 f'<p class="vlt-up"><a href="{EROOT}#on-this-page">↑ Back to the topics</a></p></section>')
+    return (f'<header class="dv-top"><div class="wrap"><a class="dv-back" href="/#epstein-files">← Back to the site</a>'
+            f'<div class="dv-meta"><b>AI articles by Claude</b><span>{len(arts)} articles</span><span>{len(sec["parts"])} videos</span><span>{len(briefs)} surprises</span><span>Updated {fmt(sec["updated"])}</span></div>'
+            f'<h1>{esc(c["title"])}</h1>'
+            f'<p class="dv-from" style="text-transform:none;font:17px/1.55 var(--serif);color:#cfc6b8">{_lede(c)}</p></div></header>'
+            f'<div class="wrap wkd"><nav class="ddf vlt-nav" id="on-this-page" aria-label="On this page">{nav}</nav>'
+            f'<div class="dv-plain vlt-how" style="margin-top:26px"><strong>{esc(sec["how_title"])}</strong>{esc(c["how"])} '
+            f'<a href="#contact" data-topic="">{esc(sec["correct_cta"])}</a></div>{body}'
+            f'<p class="vlt-note" style="margin-top:44px">Looking for the FBI files? <a href="{ROOT}">The FBI Vault has its own page.</a></p></div>')
 
 
 def _lede(sec):
@@ -136,30 +204,24 @@ def _lede(sec):
 
 
 def render_index(sec):
-    n = len(sec["all"])
-    arts = f'<span>{len(sec["arts"])} articles</span>' if sec["arts"] else ""
-    chips = "".join(f'<a href="{ROOT}#{slugify(s["name"])}">{esc(s["name"])} <small>{len(s["briefs"])}</small></a>' for s in sec["subjects"])
+    subjects = [s for s in sec["subjects"] if s.get("group") != "epstein"]
+    n = sum(len(s["briefs"]) for s in subjects)
+    fbi = [a for a in sec["arts"] if not a["_ep"]]
+    arts = f'<span>{len(fbi)} articles</span>' if fbi else ""
+    chips = "".join(f'<a href="{ROOT}#{slugify(s["name"])}">{esc(s["name"])} <small>{len(s["briefs"])}</small></a>' for s in subjects)
     body = ""
     top = ""
-    fbi, ep_arts = [a for a in sec["arts"] if not a["_ep"]], [a for a in sec["arts"] if a["_ep"]]
     if fbi:
         i = slugify(sec["articles_title"])
         k = len(fbi)
         top = f'<a href="{ROOT}#{i}">{esc(sec["articles_title"])} <small>{k}</small></a>'
-        body = (f'<section class="wkd-wk" aria-labelledby="{i}"><h2 id="{i}">{esc(sec["articles_title"])}<small>{k} article{"" if k == 1 else "s"}</small></h2>'
+        body = (f'<section class="wkd-wk" aria-labelledby="{i}"><span id="from-the-fbi-vault"></span><h2 id="{i}">{esc(sec["articles_title"])}<small>{k} article{"" if k == 1 else "s"}</small></h2>'
                 f'<p class="vlt-note">{esc(sec["articles_note"])}</p><div class="wkd-g">{"".join(art_card(a) for a in fbi)}</div></section>')
-    if ep_arts or sec["eps"]:
-        i = slugify(sec["epstein_title"])
-        k, j = len(sec["eps"]), len(ep_arts)
-        cnt = " · ".join(([f'{j} article{"" if j == 1 else "s"}'] if j else []) + ([f'{k} episode{"" if k == 1 else "s"}'] if k else []))
-        top += f'<a href="{ROOT}#{i}">{esc(sec["epstein_title"])} <small>{j + k}</small></a>'
-        body += (f'<section class="wkd-wk" aria-labelledby="{i}"><h2 id="{i}">{esc(sec["epstein_title"])}<small>{cnt}</small></h2>'
-                 f'<p class="vlt-note">{esc(sec["epstein_note"])}</p><div class="wkd-g">{"".join(art_card(a) for a in ep_arts)}{"".join(ep_card(e) for e in sec["eps"])}</div></section>')
     i = slugify(sec["briefs_title"])
     top += f'<a href="{ROOT}#{i}">{esc(sec["briefs_title"])} <small>{n}</small></a>'
     body += (f'<section class="wkd-wk vlt-all" aria-labelledby="{i}"><h2 id="{i}">{esc(sec["briefs_title"])}<small>{n} briefs</small></h2>'
              f'<p class="vlt-note">{esc(sec["briefs_note"])}</p><nav class="ddf vlt-nav" aria-label="Surprises by subject">{chips}</nav></section>')
-    for s in sec["subjects"]:
+    for s in subjects:
         i = slugify(s["name"])
         body += (f'<section class="wkd-wk" aria-labelledby="{i}"><h2 id="{i}">{esc(s["name"])}'
                  f'<small>{len(s["briefs"])} brief{"" if len(s["briefs"]) == 1 else "s"}</small></h2>'
@@ -171,7 +233,9 @@ def render_index(sec):
             f'<p class="dv-from" style="text-transform:none;font:17px/1.55 var(--serif);color:#cfc6b8">{_lede(sec)}</p></div></header>'
             f'<div class="wrap wkd"><div class="dv-plain vlt-how"><strong>{esc(sec["how_title"])}</strong>{esc(sec["how"])} '
             f'<a href="#contact" data-topic="">{esc(sec["correct_cta"])}</a></div>'
-            f'<nav class="ddf vlt-nav" aria-label="On this page">{top}</nav>{body}</div>')
+            f'<nav class="ddf vlt-nav" aria-label="On this page">{top}<a href="{EROOT}">The Epstein Files →</a></nav>{body}'
+            f'<section class="wkd-wk"><h2 id="{sec["old_anchors"][0]}">The Epstein Files</h2>{"".join(f"<span id={chr(34)}{x}{chr(34)}></span>" for x in sec["old_anchors"][1:])}'
+            f'<p class="vlt-note">Jeffrey Epstein’s texts, articles and surprises now have their own page. <a href="{EROOT}">Open The Epstein Files →</a></p></section></div>')
 
 
 def _pages(labels):
@@ -224,7 +288,7 @@ def _where(b):
 
 
 def render_brief(b, sec):
-    every = sec["all"]
+    every = [x for x in sec["all"] if x["_ep"] == b["_ep"]]
     i = next(k for k, x in enumerate(every) if x["slug"] == b["slug"])
     prev, nxt = (every[i - 1] if i else None), (every[i + 1] if i < len(every) - 1 else None)
     toc = [("vb-fact", "The fact"), ("vb-why", "Why it’s surprising"), ("vb-story", "The story around it"),
@@ -248,15 +312,16 @@ def render_brief(b, sec):
     if nxt:
         nav += f'<a class="nx" href="{path(nxt)}"><span>Next →</span><b>{hl(nxt["headline"])}</b></a>'
     h += f'<nav class="dv-nav" aria-label="More briefs">{nav}</nav>'
-    return (f'<header class="dv-top"><div class="wrap"><a class="dv-back" href="{ROOT}">← All the surprises</a>'
-            f'<div class="dv-meta"><b>AI brief by Claude</b><a href="{ROOT}#{slugify(b["_subject"])}">{esc(b["_subject"])}</a>'
+    return (f'<header class="dv-top"><div class="wrap"><a class="dv-back" href="{root(b)}">← {"The Epstein Files" if b["_ep"] else "All the surprises"}</a>'
+            f'<div class="dv-meta"><b>AI brief by Claude</b><a href="{root(b)}#{slugify(b["_subject"])}">{esc(b["_subject"])}</a>'
             f'<span>{"File" if b["_ep"] else "FBI page"}: {esc(b["doc_date"])}</span></div><h1 class="vlt-h">{hl(b["headline"])}</h1></div></header>'
             f'<div class="wrap dv-grid"><div class="dv-body">{h}</div><aside class="dv-toc"><b>In this brief</b>'
             + "".join(f'<a href="{path(b)}#{k}" data-jump="{k}">{l}</a>' for k, l in toc) + "</aside></div>")
 
 
 def render_article(a, sec):
-    every = sec["arts"]
+    every = [x for x in sec["arts"] if x["_ep"] == a["_ep"]]
+    where = a["_topic"] if a["_ep"] else sec["articles_title"]
     i = next(k for k, x in enumerate(every) if x["slug"] == a["slug"])
     prev, nxt = (every[i - 1] if i else None), (every[i + 1] if i < len(every) - 1 else None)
     h, toc = "", []
@@ -280,8 +345,8 @@ def render_article(a, sec):
     if nxt:
         nav += f'<a class="nx" href="{path(nxt)}"><span>Next →</span><b>{hl(nxt["title"])}</b></a>'
     h += f'<nav class="dv-nav" aria-label="More articles">{nav}</nav>'
-    return (f'<header class="dv-top"><div class="wrap"><a class="dv-back" href="{ROOT}">← All the surprises</a>'
-            f'<div class="dv-meta"><b>AI article by Claude</b><a href="{ROOT}#{slugify(sec["epstein_title" if a["_ep"] else "articles_title"])}">{esc(sec["epstein_title" if a["_ep"] else "articles_title"])}</a>'
+    return (f'<header class="dv-top"><div class="wrap"><a class="dv-back" href="{root(a)}">← {"The Epstein Files" if a["_ep"] else "The FBI Vault"}</a>'
+            f'<div class="dv-meta"><b>AI article by Claude</b><a href="{root(a)}#{slugify(where)}">{esc(where if a["_ep"] else a["subject"])}</a>'
             f'<span>{len(a["_briefs"])} surprises linked</span></div><h1 class="vlt-h">{hl(a["title"])}</h1><p class="ia-dek">{esc(a["dek"])}</p></div></header>'
             f'<div class="wrap dv-grid"><div class="dv-body vlt-art">{h}</div><aside class="dv-toc"><b>In this article</b>'
             + "".join(f'<a href="{path(a)}#{k}" data-jump="{k}">{esc(l)}</a>' for k, l in toc) + "</aside></div>")
@@ -300,13 +365,23 @@ def _crumbs(*items):
         {"@type": "ListItem", "position": i, "name": smart(n), "item": u} for i, (n, u) in enumerate(items, 1)]}
 
 
-def ld_index(sec):
+def _home(x, sec):
+    return (sec["epstein"]["title"], BASE + EROOT) if x["_ep"] else (sec["title"], BASE + ROOT)
+
+
+def ld_epstein(sec):
+    return ld_index(sec, True)
+
+
+def ld_index(sec, ep=False):
+    c, r = (sec["epstein"], EROOT) if ep else (sec, ROOT)
+    items = [x for x in sec["arts"] + sec["all"] if x["_ep"] == ep]
     return _ld({"@context": "https://schema.org", "@graph": [
-        {"@type": "CollectionPage", "name": sec["title"], "url": BASE + ROOT, "description": smart(sec["meta_description"]),
+        {"@type": "CollectionPage", "name": c["title"], "url": BASE + r, "description": smart(c["meta_description"]),
          "dateModified": sec["updated"], "publisher": PUB,
-         "mainEntity": {"@type": "ItemList", "numberOfItems": len(sec["arts"] + sec["all"]), "itemListElement": [
-             {"@type": "ListItem", "position": i, "name": smart(b.get("title") or b["headline"]), "url": BASE + path(b)} for i, b in enumerate(sec["arts"] + sec["all"], 1)]}},
-        _crumbs(("Home", BASE + "/"), (sec["title"], BASE + ROOT))]})
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+             {"@type": "ListItem", "position": i, "name": smart(b.get("title") or b["headline"]), "url": BASE + path(b)} for i, b in enumerate(items, 1)]}},
+        _crumbs(("Home", BASE + "/"), (c["title"], BASE + r))]})
 
 
 def ld_brief(b, sec):
@@ -315,7 +390,7 @@ def ld_brief(b, sec):
         {"@type": "Article", "headline": smart(b["headline"]), "description": smart(b["meta_description"]), "url": BASE + path(b),
          "datePublished": b["published"], "dateModified": b["published"], "articleSection": b["_subject"], "isBasedOn": based,
          "creditText": "Written by AI (Claude) for Heather Chappell", "author": AI, "publisher": PUB, "image": BASE + "/assets/share-card.jpg"},
-        _crumbs(("Home", BASE + "/"), (sec["title"], BASE + ROOT), (b["headline"], BASE + path(b)))]})
+        _crumbs(("Home", BASE + "/"), _home(b, sec), (b["headline"], BASE + path(b)))]})
 
 
 def ld_article(a, sec):
@@ -324,4 +399,4 @@ def ld_article(a, sec):
          "datePublished": a["published"], "dateModified": a["published"], "articleSection": a["subject"],
          "mentions": [{"@type": "Article", "headline": smart(b["headline"]), "url": BASE + path(b)} for b in a["_briefs"]],
          "creditText": "Written by AI (Claude) for Heather Chappell", "author": AI, "publisher": PUB, "image": BASE + "/assets/share-card.jpg"},
-        _crumbs(("Home", BASE + "/"), (sec["title"], BASE + ROOT), (a["title"], BASE + path(a)))]})
+        _crumbs(("Home", BASE + "/"), _home(a, sec), (a["title"], BASE + path(a)))]})

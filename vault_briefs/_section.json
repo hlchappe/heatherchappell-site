@@ -1,15 +1,15 @@
 {
- "title": "The FBI Vault and Epstein Files",
- "seo_title": "The FBI Vault and Epstein Files · Heather Chappell",
- "meta_description": "Plain-language articles on little-reported facts in the FBI's public files and the Justice Department's Epstein files, from JFK to AI money.",
+ "title": "The FBI Vault",
+ "seo_title": "The FBI Vault: little-reported facts from FBI files · Heather Chappell",
+ "meta_description": "Plain-language articles on little-reported facts in the FBI's public files, from JFK and Watergate to the Mafia. Each links to its FBI file.",
  "updated": "2026-12-25",
  "kicker": "New · AI articles Claude writes for me",
- "intro": "The FBI posts scanned case files in an online reading room called the Vault. {Claude} reads them for me and writes articles on facts that have had little or no news coverage. Each article links to its surprises: short briefs on one fact, with the page it comes from. The Epstein section draws on files the Justice Department released, and it holds his texts, word for word, as SIDE EYE videos.",
+ "intro": "The FBI posts scanned case files in an online reading room called the Vault. {Claude} reads them for me and writes articles on facts that have had little or no news coverage. Each article links to its surprises: short briefs on one fact, with the page it comes from.",
  "home_cta": "Read all {n} articles",
  "how_title": "How to read these",
- "how": "These files hold tips, rumors and opinions along with facts, so each piece says who claimed what. Being named in a file is no sign of guilt. “We found no earlier report” means that web searches turned up nothing; older newspapers and books may have more. Claude wrote the articles and briefs. A separate AI check compared the briefs with saved pictures of the FBI pages, and the articles with the briefs. The Epstein briefs were checked against saved text of the released files. A few FBI dates rest on the first reader’s notes.",
+ "how": "These files hold tips, rumors and opinions along with facts, so each piece says who claimed what. Being named in a file is no sign of guilt. “We found no earlier report” means that web searches turned up nothing; older newspapers and books may have more. Claude wrote the articles and briefs. A separate AI check compared the briefs with saved pictures of the FBI pages, and the articles with the briefs. A few FBI dates rest on the first reader’s notes.",
  "correct_cta": "Spot a mistake? Tell me.",
- "articles_title": "From the FBI Vault",
+ "articles_title": "The articles",
  "articles_note": "Each article ties a set of surprises into one story and links to every one of them.",
  "articles": [
   "kennedy-doubts",
@@ -406,78 +406,87 @@
    ]
   },
   {
-   "name": "Epstein files: AI and science money",
+   "name": "Epstein and AI",
    "group": "epstein",
-   "note": "From the Justice Department’s Epstein Library. Being named in these files is no evidence of wrongdoing.",
+   "note": "Money, pitches and talk about artificial intelligence and science. Being named in these files is no evidence of wrongdoing.",
    "briefs": [
-    "visa-charity",
-    "minsky-wire",
-    "ai-website",
-    "name-is-enough",
-    "answer-giver",
-    "ay-instead-of-ai",
-    "black-letterhead",
-    "bunch-of-nuts",
-    "computer-has-no-soul",
-    "dna-invoice",
-    "edge-two-charities",
-    "eighty-million-plan",
-    "funding-windfall",
-    "harvard-fifty-thousand",
-    "machine-dominance",
-    "minsky-royal-society",
-    "outside-of-mit",
-    "southern-trust-mission",
     "symposium-to-prosecutors",
-    "two-million-a-year"
+    "minsky-wire",
+    "minsky-royal-society",
+    "machine-dominance",
+    "bunch-of-nuts",
+    "outside-of-mit",
+    "funding-windfall",
+    "eighty-million-plan",
+    "ai-website",
+    "black-letterhead",
+    "southern-trust-mission",
+    "dna-invoice",
+    "harvard-fifty-thousand",
+    "name-is-enough",
+    "visa-charity",
+    "two-million-a-year",
+    "edge-two-charities",
+    "ay-instead-of-ai",
+    "answer-giver",
+    "computer-has-no-soul"
+   ],
+   "articles": [
+    "epstein-ai-money"
    ]
   },
   {
-   "name": "Epstein files: The film about Epstein",
+   "name": "Epstein and Steve Bannon",
    "group": "epstein",
-   "note": "The name Steve Bannon on these texts is the Justice Department’s own label for the contact. Being named in these files is no evidence of wrongdoing.",
+   "note": "Texts about a film, a new image for Epstein and other plans. In each one, the other person carries the Justice Department’s own label, Steve Bannon. Texts with people whose names are blacked out are not in this group. Being named in these files is no evidence of wrongdoing.",
    "briefs": [
-    "documentary-day-one",
-    "government-control-press",
-    "hundred-thousand-invoice",
-    "netflix-surrogates",
-    "never-trafficked",
+    "media-empire-umbrella",
     "not-doing-the-book",
-    "off-your-dropbox",
+    "phones-not-secure",
+    "senate-fifty-names",
+    "documentary-day-one",
     "trafficking-center",
-    "working-title-cover"
+    "what-can-i-give-them",
+    "never-trafficked",
+    "netflix-surrogates",
+    "off-your-dropbox",
+    "working-title-cover",
+    "hundred-thousand-invoice",
+    "government-control-press"
+   ],
+   "articles": [
+    "the-private-film",
+    "eight-months-before-arrest"
    ]
   },
   {
-   "name": "Epstein files: Power and access",
+   "name": "Power and access",
    "group": "epstein",
    "note": "These messages show contact, advice and claims. Being named in these files is no evidence of wrongdoing.",
    "briefs": [
-    "berlin-meeting",
-    "job-if-he-quit",
-    "krauss-exit-line",
-    "media-empire-umbrella",
-    "miro-resignation",
     "not-advising-musk",
-    "phones-not-secure",
-    "senate-fifty-names",
+    "krauss-exit-line",
+    "job-if-he-quit",
+    "miro-resignation",
     "summers-ukraine",
-    "what-can-i-give-them"
+    "berlin-meeting"
+   ],
+   "articles": [
+    "man-in-the-middle"
    ]
   },
   {
-   "name": "Epstein files: The law and the release",
+   "name": "The law and the release",
    "group": "epstein",
-   "note": "Being named in these files is no evidence of wrongdoing.",
+   "note": "A letter from his first case, and a gap in what was released. Being named in these files is no evidence of wrongdoing.",
    "briefs": [
-    "judge-letter",
-    "missing-hundred"
-   ]
+    "missing-hundred",
+    "judge-letter"
+   ],
+   "articles": []
   }
  ],
  "home_cta2": "See all {n} surprises",
- "epstein_title": "From the Epstein files",
- "epstein_note": "Articles on Epstein’s AI money, the film about him and his powerful contacts, plus SIDE EYE episodes that show Jeffrey Epstein’s texts word for word, in the order they were sent, from the Justice Department’s Epstein Library.",
  "briefs_title": "All the surprises",
  "briefs_note": "Every brief, by subject. Each one covers a single fact and links to its file and page.",
  "featured_articles": [
@@ -494,5 +503,26 @@
   "eight-months-before-arrest",
   "man-in-the-middle",
   "epstein-texts-part-1-secrets"
+ ],
+ "epstein": {
+  "title": "The Epstein Files",
+  "seo_title": "The Epstein Files: his texts by date, and by topic · Heather Chappell",
+  "meta_description": "Jeffrey Epstein's texts in the order they were sent, with an article and a video for each part, plus little-reported facts by topic.",
+  "kicker": "New · AI articles and SIDE EYE videos",
+  "intro": "The Justice Department has released a library of Jeffrey Epstein’s files. SIDE EYE shows his texts word for word, in order, and {Claude} writes articles for me on what the files say. Start with the texts by date, or pick a topic.",
+  "how": "These files hold claims, jokes and boasts along with facts, so each piece says who wrote what. Being named in a file is no evidence of wrongdoing. Names that are blacked out in the files stay unnamed here. “We found no earlier report” means that web searches turned up nothing. Claude wrote the articles and briefs, and a separate AI check compared them with saved text of the released files.",
+  "texts_title": "The texts, parts 1 to 11",
+  "texts_note": "His texts in the order they were sent, earliest first. Each part has the article first and then the video. More parts are added as they come out.",
+  "topics_title": "By topic",
+  "topics_note": "Each topic has its articles first, then its surprises, earliest first. A surprise is a short brief on one fact, with the file it comes from.",
+  "home_cta": "Open The Epstein Files",
+  "home_cta2": "See all {n} Epstein surprises"
+ },
+ "old_anchors": [
+  "from-the-epstein-files",
+  "epstein-files-ai-and-science-money",
+  "epstein-files-the-film-about-epstein",
+  "epstein-files-power-and-access",
+  "epstein-files-the-law-and-the-release"
  ]
 }
