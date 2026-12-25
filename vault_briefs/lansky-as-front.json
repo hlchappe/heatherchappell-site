@@ -1,0 +1,47 @@
+{
+ "slug": "lansky-as-front",
+ "headline": "In 1952 the FBI’s Havana office guessed Meyer Lansky might be a front for Lucky Luciano",
+ "fact": [
+  "When Meyer Lansky bought into a Havana nightclub in 1952, the FBI’s office there wondered who was behind him. A November 20 memo floated a guess. Lansky might be standing in for Lucky Luciano, the mob boss Cuba had thrown out in 1947. The office offered no proof. It pointed to a pattern."
+ ],
+ "quote": "the possibility is suggested that LANSKY might be fronting for the subject",
+ "quote_by": "FBI memo from Havana, November 20, 1952 (“the subject” is Luciano)",
+ "surprising": [
+  "Histories of the mob in Cuba tend to show Lansky as his own man by the 1950s. In them, Luciano’s days as a power there ended when he was put on a ship to Europe. In late 1952, the FBI on the spot was not so sure."
+ ],
+ "context": [
+  "Lansky and Luciano had been partners in crime since their youth in New York. In 1947, before he was sent away, Luciano told a US Treasury man that he had planned to buy a share of the gambling at the national casino and the Oriental Park race track. Lansky had been one of his most frequent visitors.",
+  "Now Lansky had a share of the gambling at the Montmartre club, a source said, and wanted the race track too. General Fulgencio Batista had seized power that March. A source had heard that someone then tried to win official approval for Luciano to return. As far as that source knew, it never came. Other accounts say Batista brought Lansky in to clean up Cuba’s casinos."
+ ],
+ "big_picture": [
+  "Lansky became the best-known name in Havana gambling. The memo is a reminder that this was hard to read from up close. The FBI was matching one man’s moves to another man’s old plans, and it labeled the result a possibility."
+ ],
+ "source": [
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "",
+   "note": "Page numbers left out because one page has details about an FBI source, and another names a private person in an unproven claim."
+  }
+ ],
+ "newness": "Lansky’s role in Havana is well known. We found no earlier report of this 1952 guess or of the effort to get Luciano back in after Batista’s coup.",
+ "limits": "This is a guess by one FBI office, resting on an unnamed source, and nothing in the pages read confirms it.",
+ "seo_title": "Was Lansky a front for Luciano in Cuba?",
+ "meta_description": "In 1952 the FBI’s Havana office suggested that Meyer Lansky, new owner of a club share, might be fronting for the exiled Lucky Luciano. It was a guess.",
+ "doc_date": "November 20, 1952",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Batista took power in March 1952 and brought Lansky in; the Montmartre Club was Lansky's project",
+   "url": "https://www.cigaraficionado.com/article/the-batista-lansky-alliance-7197"
+  },
+  {
+   "claim": "Batista made Lansky an adviser on gambling reform; Lansky ran the Montmartre",
+   "url": "https://en.wikipedia.org/wiki/Meyer_Lansky"
+  },
+  {
+   "claim": "One history says Luciano's removal in 1947 ended his leading role in Cuba",
+   "url": "https://www.cigaraficionado.com/article/when-the-mob-ruled-havana"
+  }
+ ]
+}

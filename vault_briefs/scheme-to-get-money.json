@@ -1,0 +1,51 @@
+{
+ "slug": "scheme-to-get-money",
+ "headline": "The FBI wondered if a plot to kill Castro was just a way to raise cash",
+ "fact": [
+  "A plot to kill Fidel Castro might be nothing but a way to get money, an FBI memo said in February 1966. Mitchell WerBell, a Georgia arms dealer, was said to be seeking money for the job. He was also said to be deeply in debt. The memo pointed to what it called his “unsavory background” and said the plan might not be real."
+ ],
+ "quote": "it is possible that his plan has no basis in fact and is merely a scheme to obtain money for himself",
+ "quote_by": "FBI memo to William Sullivan, February 7, 1966",
+ "surprising": [
+  "Headquarters turned the doubt into an order. Two experienced agents were told to pin him down “to specifics.” They were to learn if there was a plan at all, or only a scheme to raise money for himself. They also had to keep him from learning who had talked."
+ ],
+ "context": [
+  "WerBell gave his answer at home in Georgia. He said he had no plan to kill Castro. He had not been asking for money for his own use, he said. He knew a little about one plan, but it belonged to a Cuban man who had died of a heart attack in December 1965. That plan likely died too, WerBell said, since only that man knew where the arms were stored in Cuba.",
+  "He added that he knew that, as an American citizen, he could not take part in such things. A later FBI summary says he admitted that he was in “dire financial plight.” No page read shows any charge against him over Castro."
+ ],
+ "big_picture": [
+  "The FBI never settled its own question on the pages read. What they leave is a claim passed on by others, a flat denial from the man himself, and an agency that took the story seriously enough to send two agents to ask."
+ ],
+ "source": [
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "34 of 330",
+   "note": "Page number left out because the page has details about an FBI source."
+  },
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "51 of 330",
+   "note": "Page number left out because the page has details about an FBI source."
+  },
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "301 of 330",
+   "note": "Page number left out because the page has details about an FBI source."
+  }
+ ],
+ "newness": "Books and websites have long linked WerBell to Castro plots. We found no earlier report of the FBI’s doubt that this plan was real, or of his full denial.",
+ "limits": "The memo states a possibility and offers no proof, and WerBell denied both the plan and the money claim.",
+ "seo_title": "A Castro plot, or a scheme to raise cash",
+ "meta_description": "In 1966 the FBI wondered if arms dealer Mitchell WerBell’s reported plan to kill Castro was only a scheme to get money. He denied it all.",
+ "doc_date": "February 7, 1966",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "WerBell served in the OSS, designed gun silencers, advised on the 1966 Haiti invasion plan, and died in December 1983",
+   "url": "https://en.wikipedia.org/wiki/Mitchell_WerBell_III"
+  }
+ ]
+}

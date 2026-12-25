@@ -1,0 +1,63 @@
+{
+ "slug": "army-asked-the-fbi",
+ "headline": "The Army had to ask the FBI if the Army had used Lucky Luciano in the war",
+ "fact": [
+  "In early 1947, a colonel in Army intelligence had a question for the FBI. Had the Army used mob boss Lucky Luciano during World War II? And had anyone in the Army helped get him out of prison? The colonel said he wanted the answer for Robert Patterson, the secretary of war. Patterson was the top civilian over the Army."
+ ],
+ "quote": "interested primarily in obtaining information for Secretary Patterson as to whether or not Luciano was used by the Army during the war",
+ "quote_by": "FBI memo on Colonel Carter W. Clarke, March 1, 1947",
+ "surprising": [
+  "One would expect the Army to know what the Army had done. Less than two years after the war, its own top civilian was asking another agency. The FBI had no firm answer either. It told the colonel about a Navy officer, and about rumors that Luciano may have had War Department visitors in prison."
+ ],
+ "context": [
+  "Luciano had gone to prison in 1936. During the war, Navy officers sought his help through his lawyer. They wanted tips from the docks and later from people who knew Sicily. New York let him out in 1946 and he was deported. By early 1947 he was in the news again, held in Cuba.",
+  "Who had used him was a sore point. Luciano’s lawyer claimed that both the Army and the Navy had come to him. The Navy told the FBI in 1946 that a search of its New York intelligence files showed no sign Luciano had given it anything. But in 1954 a New York state inquiry found that his help was sought and that he gave it. The Navy admitted the tie to that inquiry."
+ ],
+ "big_picture": [
+  "The page catches the government asking around about its own secret. It does not show the Army used Luciano. It shows that, in 1947, the people in charge were still asking."
+ ],
+ "source": [
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "247 of 530",
+   "note": "Page number left out because the page has details about an FBI source."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "242 of 530",
+   "note": "Page number left out because the page has details about an FBI source."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "444 of 530",
+   "note": "Page number left out because the page has details about an FBI source."
+  }
+ ],
+ "newness": "The Navy’s dealings with Luciano are well known. We found no earlier report that the secretary of war’s side asked the FBI about the Army’s role.",
+ "limits": "The pages do not show what Patterson was told or whether the Army had any dealings with Luciano.",
+ "seo_title": "The Army asked the FBI about Lucky Luciano",
+ "meta_description": "In 1947 an Army colonel asked the FBI whether the Army had used Lucky Luciano during World War II. The answer was for the secretary of war.",
+ "doc_date": "March 1, 1947",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Robert P. Patterson was secretary of war from September 1945 to July 1947",
+   "url": "https://en.wikipedia.org/wiki/Robert_P._Patterson"
+  },
+  {
+   "claim": "The 1954 state inquiry found that Luciano's aid was sought, that he cooperated and that it was valuable; the Navy had denied knowledge, then confirmed the relationship to the inquiry in July 1954",
+   "url": "https://ncisahistory.org/wp-content/uploads/2017/08/Naval-Intelligence-and-the-Mafia-in-World-War-II.pdf"
+  },
+  {
+   "claim": "The Navy's wartime approach to Luciano through his lawyer",
+   "url": "https://themobmuseum.org/blog/the-mystery-of-lucky-lucianos-invaluable-service-to-the-country/"
+  },
+  {
+   "claim": "Arrested in Cuba in late February 1947",
+   "url": "https://themobmuseum.org/blog/luciano-arrest-anniversary/"
+  }
+ ]
+}

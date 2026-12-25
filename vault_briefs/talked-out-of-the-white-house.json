@@ -1,0 +1,49 @@
+{
+ "slug": "talked-out-of-the-white-house",
+ "headline": "He was talked out of taking a Castro plot to the White House, a source told the FBI",
+ "fact": [
+  "Mitchell WerBell planned to take his plan to kill Fidel Castro to the White House, a source told the FBI in January 1966. A meeting with Bill Moyers, the press secretary, was to be set up. Then he was talked out of it. Those who did so felt it would embarrass the U.S. government."
+ ],
+ "quote": "[redacted] FINALLY TALKED WER BELL OUT OF SEEING MR. MOYERS AS THEY FELT THIS WOULD BE AN EMBARRASSING SITUATION FOR THE UNITED STATES GOVERNMENT.",
+ "quote_by": "FBI New York teletype on a source’s account, January 31, 1966",
+ "surprising": [
+  "He had already made it as far as the State Department. The source said WerBell spent two hours with someone in its Public Affairs Office, a person he had met in the Dominican Republic. The source’s impression was that this official tried to talk him out of the plot too."
+ ],
+ "context": [
+  "WerBell was a Georgia arms dealer and a veteran of the OSS, the U.S. spy service of World War II. The source laid out the plan as he understood it. Six Cuban exiles would slip into Cuba in teams of two. WerBell would stay outside and direct them. He was said to have the men, the boats and the silencers. He was also said to be deep in debt and looking for money.",
+  "Moyers knew of the story by then. He had been told of it, and had sent it to the FBI. Agents spoke to WerBell on February 10. He said he had no plan to kill Castro, and no page read shows that he was ever charged over it."
+ ],
+ "big_picture": [
+  "If the source was right, the man at the center of the story was pitching a killing like a business deal. The pages show one official who heard him out. They do not show any who helped."
+ ],
+ "source": [
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "51 of 330",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  },
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "301 of 330",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  }
+ ],
+ "newness": "WerBell’s talk of Castro plots has been in print for decades. We found no earlier report of the State Department meeting or the dropped White House visit.",
+ "limits": "It rests on one source’s account and impressions, and the pages hold nothing from the State Department official.",
+ "seo_title": "The Castro plot pitch that never reached LBJ’s aide",
+ "meta_description": "A source told the FBI in 1966 that arms dealer Mitchell WerBell was talked out of taking a Castro plot to the White House. He denied having a plan.",
+ "doc_date": "January 31, 1966",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "WerBell served in the OSS, designed gun silencers, advised on the 1966 Haiti invasion plan, and died in December 1983",
+   "url": "https://en.wikipedia.org/wiki/Mitchell_WerBell_III"
+  },
+  {
+   "claim": "Bill Moyers was President Johnson's press secretary and died in 2025 at 91",
+   "url": "https://www.pbs.org/newshour/nation/bill-moyers-former-white-house-press-secretary-turned-acclaimed-public-tv-journalist-dies-at-91"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "bundle-waiting",
+ "headline": "An FBI report says a “bundle” awaited Jack Molinas after prison, a reward for his silence",
+ "fact": [
+  "Jack Molinas went to prison for fixing college basketball games. A 1972 report by the FBI’s Los Angeles office says his silence paid. It says a mob partner rewarded Molinas for keeping quiet about the bribery case. When he got out, the reward was waiting. The report calls it a “bundle” and gives no amount."
+ ],
+ "quote": "MOLINAS’ mob partner rewarded him for his silence in connection with his sports bribery conviction and when MOLINAS got out of prison, there was a “bundle” waiting for him.",
+ "quote_by": "FBI Los Angeles report, 1972",
+ "surprising": [
+  "The same report says Molinas was about to tell all. He would soon publish a book on the New York mob and sports bribery, called “The House That Jack Built.” So the man said to have been paid for silence was now said to be selling his story. No book by that name seems to have come out. Molinas had been working on a manuscript before he died, and writer Charley Rosen later drew on it for a biography."
+ ],
+ "context": [
+  "Molinas was a Columbia star whom the NBA banned in 1954 for betting. In 1963 he was found guilty of bribing players to shave points. He served about five years. He then moved into the sex film trade in Los Angeles.",
+  "The report has one more story. In December 1971, it says, Robert DiBernardo came west to ask about a missing $48,000. DiBernardo was later known as a figure in the Gambino crime family. Molinas had the money. He convinced DiBernardo that he had not misused it. The next day he handed it all back anyway, which impressed DiBernardo."
+ ],
+ "big_picture": [
+  "Accounts of Molinas’s life stress how much he owed to mob figures. He was shot dead in August 1975. This page has a different picture, as the FBI heard it. Money came in, and a mob figure was impressed by how he handled it."
+ ],
+ "source": [
+  {
+   "file": "Jacob Molinas (Final)",
+   "url": "https://vault.fbi.gov/jacob-molinas/jacob-molinas-final/view",
+   "page": "",
+   "note": "Page number left out because the page names private people in unproven claims."
+  }
+ ],
+ "newness": "Molinas’s mob ties are well known, and Charley Rosen’s biography drew on Molinas’s own manuscript. We found no earlier report of the “bundle” or the $48,000, but the full text of Rosen’s book could not be searched and may tell part of this.",
+ "limits": "The page, as released, does not show who told the “bundle” story, and it names no mob partner and shows no payment.",
+ "seo_title": "The mob “bundle” said to await Jack Molinas",
+ "meta_description": "A 1972 FBI report says a mob partner had a “bundle” waiting when basketball fixer Jack Molinas left prison, a reward for his silence.",
+ "doc_date": "1972",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Convicted 1963, sentenced to 10 to 15 years, paroled 1968 after about five years; killed August 3, 1975",
+   "url": "https://en.wikipedia.org/wiki/Jack_Molinas"
+  },
+  {
+   "claim": "Banned from the NBA in January 1954",
+   "url": "https://www.jewsinsports.org/basketball_ID_376.html"
+  },
+  {
+   "claim": "Robert DiBernardo (1937-1986), a Gambino family captain, murdered in June 1986",
+   "url": "https://en.wikipedia.org/wiki/Robert_DiBernardo"
+  },
+  {
+   "claim": "Rosen's The Wizard of Odds was based partly on a manuscript Molinas was working on before his death",
+   "url": "https://vault.si.com/vault/2002/02/18/the-bad-old-guy-from-the-good-old-days"
+  }
+ ]
+}

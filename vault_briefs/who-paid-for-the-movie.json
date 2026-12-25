@@ -1,0 +1,56 @@
+{
+ "slug": "who-paid-for-the-movie",
+ "headline": "J. Edgar Hoover sent an urgent order: find out who was paying for a Lucky Luciano movie",
+ "fact": [
+  "On November 19, 1952, J. Edgar Hoover sent an urgent message to the FBI in Los Angeles about a movie. A man named Philip Tucker, listed with a firm called Lea-Tuck Telefilms, was linked to a film on mob boss Lucky Luciano. Hoover wanted to know who was backing it, where it was being made, and whether it was for television or theaters."
+ ],
+ "quote": "DESIRE YOU ASCERTAIN FULL DETAILS REGARDING BACKING GIVEN TUCKER ON LUCIANO PICTURE; WHETHER PICTURE WILL BE RELEASED THROUGH TELEVISION OR THEATRE",
+ "quote_by": "J. Edgar Hoover, message to the FBI’s Los Angeles office, November 19, 1952",
+ "surprising": [
+  "This appears to be Phil Tucker, who made Robot Monster the next year. The FBI page does not say so, but the name, the city and the date fit. That film, with a space alien in a gorilla suit, is often called one of the worst ever made. A short biography of the director says he was reportedly offered $300,000 in 1952 for a sympathetic film about Luciano."
+ ],
+ "context": [
+  "Luciano had been deported from the United States in 1946 and was living in Italy. News of a movie got around that fall. On November 25, a Havana paper ran a front page editorial about him called “The Honorable Lucky.” The FBI’s man there said it was sarcastic. It mocked reports that Luciano would spend $300,000 to make a movie of his life.",
+  "The FBI had a second worry that week. It had a tip, never backed up, that Luciano had slipped back into the United States. Hoover’s movie message also asked if there was a script, and which film industry code the picture would follow. Those codes set rules on how crime could be shown."
+ ],
+ "big_picture": [
+  "If this is the same Tucker, the two reports differ on the money. In one, he is offered it. In the other, Luciano is spending it. Hoover’s question went to that very point. The director’s listed credits show no Luciano film."
+ ],
+ "source": [
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "421 of 530"
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "428 of 530"
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "422 of 530"
+  }
+ ],
+ "newness": "The $300,000 offer appears in a short online biography of Tucker. We found no earlier report that Hoover ordered an inquiry into it.",
+ "limits": "The page shows the order, and no answer from Los Angeles is in the pages read; that this is the Robot Monster director is our inference.",
+ "seo_title": "Hoover asked who was backing a Luciano movie",
+ "meta_description": "In 1952 J. Edgar Hoover told FBI agents to find out who was paying for a movie about Lucky Luciano, tied to a filmmaker named Philip Tucker.",
+ "doc_date": "November 19, 1952",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Phil Tucker (1927-1985) was reportedly offered $300,000 in 1952 to make a sympathetic film about Lucky Luciano; his credits list no Luciano film",
+   "url": "https://en.wikipedia.org/wiki/Phil_Tucker"
+  },
+  {
+   "claim": "Robot Monster, June 1953, directed by Phil Tucker, its alien played by an actor in a gorilla suit, often called one of the worst films ever made",
+   "url": "https://en.wikipedia.org/wiki/Robot_Monster"
+  },
+  {
+   "claim": "Luciano lived in Italy after 1947",
+   "url": "https://en.wikipedia.org/wiki/Lucky_Luciano"
+  }
+ ]
+}

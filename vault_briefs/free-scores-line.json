@@ -1,0 +1,51 @@
+{
+ "slug": "free-scores-line",
+ "headline": "A man banned from the NBA for betting told the FBI he might give out free scores by phone",
+ "fact": [
+  "Jack Molinas had an idea for sports fans. On September 20, 1971, he shared it with the FBI. He would lease 100 long-distance phone lines. Anyone with the number could call for free and hear the final scores. First they would hear a 10 or 20 second ad. The ads would pay for it all."
+ ],
+ "quote": "leasing 100 Watts lines to give final scores free to anyone who knew the number to call",
+ "quote_by": "FBI account of an interview with Jack Molinas, September 20, 1971",
+ "surprising": [
+  "The man with the plan had been thrown out of pro basketball for betting and had gone to prison for fixing college games. He told agents he was not sure the plan was free of legal trouble, and that he had not made up his mind. He had talked with two other men, he said, and wanted none of the “headaches” that came with what they ran."
+ ],
+ "context": [
+  "Molinas played for the Fort Wayne Pistons until the NBA banned him in 1954. He became a lawyer. In 1963 he was convicted of bribing college players, and he was paroled in 1968. By 1971 he was in Los Angeles, and the FBI was asking him about the sex film trade there. The score line came up in the same talk.",
+  "The idea was in the air. In November 1972, a New York phone company worker launched Sports Phone. Callers paid a dime for a minute of scores with short ads mixed in. The ads did not bring in enough. It lived on for years off a cut of the call fees."
+ ],
+ "big_picture": [
+  "Molinas saw the demand early. No page shows that he ever leased a line, or that Sports Phone had any tie to him. When score lines caught on, ESPN has reported, many of the callers were gamblers."
+ ],
+ "source": [
+  {
+   "file": "Jacob Molinas (Final)",
+   "url": "https://vault.fbi.gov/jacob-molinas/jacob-molinas-final/view",
+   "page": "",
+   "note": "Page numbers left out because the pages name private people and their business ties, with no charge shown."
+  }
+ ],
+ "newness": "Sports Phone’s history is well told. We found no earlier report that Molinas had pitched a free score line.",
+ "limits": "The page records an idea in one interview, with nothing to show that it went further.",
+ "seo_title": "The basketball fixer’s plan for free phone scores",
+ "meta_description": "In 1971 Jack Molinas, banned from the NBA for betting, told the FBI he might lease 100 phone lines to give fans free final scores, paid for by ads.",
+ "doc_date": "September 20, 1971",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Sports Phone began November 1, 1972 in New York; ten cents a call, two short ads; the ad model failed; later paid from call fees",
+   "url": "https://en.wikipedia.org/wiki/Sports_Phone"
+  },
+  {
+   "claim": "Many calls to later score lines came from gamblers",
+   "url": "https://www.espn.com/chalk/story/_/id/13423573/the-rise-dial-sports-pre-internet-american-sports-betting-chalk"
+  },
+  {
+   "claim": "Banned January 1954 after betting on his Fort Wayne team",
+   "url": "https://www.jewsinsports.org/basketball_ID_376.html"
+  },
+  {
+   "claim": "Convicted 1963, paroled 1968",
+   "url": "https://en.wikipedia.org/wiki/Jack_Molinas"
+  }
+ ]
+}

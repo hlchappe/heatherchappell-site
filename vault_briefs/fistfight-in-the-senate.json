@@ -1,0 +1,51 @@
+{
+ "slug": "fistfight-in-the-senate",
+ "headline": "A radio charge about Lucky Luciano set off a fistfight in Cuba’s Senate, an FBI report says",
+ "fact": [
+  "In early 1947, mob boss Lucky Luciano became a weapon in Cuban politics. Senator Eduardo Chibás went on the radio and accused another senator, Francisco Prío Socarrás, of protecting him. The next day, an FBI report says, the two men fought with their fists on the floor of the Senate. Friends were trying to make peace."
+ ],
+ "quote": "If this is impossible, a Cuban duel will undoubtedly be arranged so the honor of both individuals will be satisfied.",
+ "quote_by": "FBI report from Havana, March 22, 1947",
+ "surprising": [
+  "Luciano’s stay in Cuba is mostly told as a story of mob meetings and casinos. In the FBI’s report it is also a “political football.” The United States wanted him out. Cuban politicians used him to hit each other."
+ ],
+ "context": [
+  "Luciano had come to Cuba in October 1946, months after the United States sent him to Italy. Cuba arrested him in February under US pressure. Prío’s brother was the prime minister. Chibás was a popular radio voice against corruption. The FBI report offers no proof for his charge. It says press and radio reports had linked at least 20 top Cuban officials to Luciano, and it calls those reports “unsubstantiated.”",
+  "Luciano also drew help he did not ask for. A lawyer who belonged to Cuba’s Communist Party went to court to have him brought before a judge. The petition blamed a “vicious prosecution by pro-Nazi elements in the United States.” Luciano said it was filed without his consent. The courts ordered a hearing, but the interior minister refused to bring him."
+ ],
+ "big_picture": [
+  "The duel seems to have taken place. A later account, citing a history of the Cuban drug trade, says the senators fought with swords and both had minor wounds. Luciano did not stay for the rest of the quarrel. Cuba put him on a ship on March 20."
+ ],
+ "source": [
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "251 of 530",
+   "note": "Page numbers left out because one page has details about a person who spoke to the FBI, and another gives a private person’s politics."
+  }
+ ],
+ "newness": "Tim Newark’s book Boardwalk Gangster already tells of the radio charge, the fistfight and the talk of a duel, and Cuban histories tell of the feud. We found little reporting in English on the Communist lawyer’s petition or its “pro-Nazi” claim.",
+ "limits": "The report gives no date for the fight and offers no proof that Prío protected Luciano.",
+ "seo_title": "Lucky Luciano and the fistfight in Cuba’s Senate",
+ "meta_description": "In 1947 a Cuban senator accused another on the radio of protecting Lucky Luciano. An FBI report says it led to a fistfight and talk of a duel.",
+ "doc_date": "March 22, 1947",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Chibás accused Prío over Luciano; the two fought with swords and had minor wounds (citing Sáenz Rovner, The Cuban Connection)",
+   "url": "https://en.wikipedia.org/wiki/Francisco_Pr%C3%ADo"
+  },
+  {
+   "claim": "Prío's brother Carlos later became president",
+   "url": "https://en.wikipedia.org/wiki/Francisco_Pr%C3%ADo"
+  },
+  {
+   "claim": "Chibás broadcast weekly and campaigned against corruption",
+   "url": "https://en.wikipedia.org/wiki/Eduardo_Chib%C3%A1s"
+  },
+  {
+   "claim": "Arrest in February 1947, departure on March 20",
+   "url": "https://themobmuseum.org/blog/luciano-arrest-anniversary/"
+  }
+ ]
+}

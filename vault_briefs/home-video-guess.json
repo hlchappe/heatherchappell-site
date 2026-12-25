@@ -1,0 +1,51 @@
+{
+ "slug": "home-video-guess",
+ "headline": "In 1971 a basketball fixer told the FBI that home video would start out mostly as sex tapes",
+ "fact": [
+  "Before most homes had seen a video recorder, Jack Molinas told the FBI where the business was headed. Molinas was a former pro basketball player who went to prison for fixing college games. In an interview on September 20, 1971, he cited a recent market survey. It said that when people first bought tapes to watch at home, seven in ten would be sex tapes."
+ ],
+ "quote": "during the initial phase of home video tape use, 70% of the market will be for sex-oriented tapes",
+ "quote_by": "FBI account of an interview with Jack Molinas, September 20, 1971",
+ "surprising": [
+  "Sony’s Betamax did not reach stores until 1975, and VHS came a year later. Molinas was talking about a market that barely existed. He also said the boom would fade fast, though sex tapes would still be a good-sized business. Later history went much the same way."
+ ],
+ "context": [
+  "Molinas had starred at Columbia. The NBA threw him out in 1954 for betting on his own team. In 1963 he was found guilty of bribing college players. He was paroled in 1968 and moved to Los Angeles, where he got into the sex film trade.",
+  "The FBI was looking into that trade. Molinas told agents that a film company he knew was buying up video rights to as many sex films as it could afford. The firm thought the market would be large within two years. He had seen its tape machines running. He said he might put in some money himself."
+ ],
+ "big_picture": [
+  "American Heritage magazine says sex tapes reached stores in 1977 and soon made up more than half of all recorded tapes sold. By the middle of the 1980s, their share was under a quarter. The FBI page shows people in the trade betting on that years ahead."
+ ],
+ "source": [
+  {
+   "file": "Jacob Molinas (Final)",
+   "url": "https://vault.fbi.gov/jacob-molinas/jacob-molinas-final/view",
+   "page": "",
+   "note": "Page numbers left out because the pages name private people in the film trade, with no charge shown."
+  }
+ ],
+ "newness": "The link between sex films and early home video is well known. We found no earlier report of this 1971 forecast.",
+ "limits": "Molinas was passing on a survey he did not name, and the page does not say who ran it.",
+ "seo_title": "A 1971 forecast on home video, told to the FBI",
+ "meta_description": "In 1971 Jack Molinas, a former NBA player jailed for fixing games, told the FBI that sex films would make up 70% of early home video sales.",
+ "doc_date": "September 20, 1971",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Betamax appeared in 1975 and VHS in 1976; earlier home machines failed with consumers",
+   "url": "https://spectrum.ieee.org/revisiting-the-vcrs-origins"
+  },
+  {
+   "claim": "Sex tapes in stores in 1977; more than half of recorded tapes sold in the next years; below a quarter by the mid-1980s",
+   "url": "https://americanheritage.com/when-sex-drives-technological-innovation"
+  },
+  {
+   "claim": "Banned from the NBA in January 1954 for betting on his own team",
+   "url": "https://www.jewsinsports.org/basketball_ID_376.html"
+  },
+  {
+   "claim": "Convicted 1963, sentenced to 10 to 15 years, paroled 1968",
+   "url": "https://en.wikipedia.org/wiki/Jack_Molinas"
+  }
+ ]
+}

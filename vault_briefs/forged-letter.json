@@ -1,0 +1,59 @@
+{
+ "slug": "forged-letter",
+ "headline": "A letter to a dead mayor, branded a forgery, was used against the man leading a graft case",
+ "fact": [
+  "The letter seemed to come from Jose Diokno, the justice secretary of the Philippines. It was addressed to the mayor of Manila, who had just died. In it, Diokno seemed to gloat over the troubles of Harry Stonehill, the American tycoon he was trying to deport. It was “immediately branded a forgery,” the FBI’s man in Manila wrote."
+ ],
+ "quote": "This letter was mailed by STONEHILL's attorney to the Congressional Committee just as it was to consider ratification of DIOKNO's appointment to his Cabinet post.",
+ "quote_by": "FBI Manila memo, May 24, 1962",
+ "surprising": [
+  "It did not work. The committee confirmed Diokno on May 18, 1962. The very next day the president of the Philippines let him go anyway. Diokno got a letter that praised his work and accepted his resignation. It came without warning, the memo says."
+ ],
+ "context": [
+  "Diokno had led the case against Stonehill, whose companies were raided in March. The FBI man described a campaign in Stonehill’s publications and in Congress to “embarrass” him. He saw the letter as the peak of it. The mayor it was sent to, Arsenio Lacson, had died on April 15, so he could not say if he had ever received it.",
+  "President Diosdado Macapagal’s side said the exit had nothing to do with the case. Every paper in Manila but Stonehill’s was shocked, the memo says. Diokno won a Senate seat the next year. Stonehill was deported in August 1962."
+ ],
+ "big_picture": [
+  "Diokno’s firing is a famous moment in Philippine politics. The forged letter is a smaller piece of it. The memo does not say who wrote the letter, or what the lawyer who mailed it knew about it."
+ ],
+ "source": [
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "73 of 317"
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "74 of 317"
+  }
+ ],
+ "newness": "Diokno’s removal is well known in the Philippines. We found no earlier report of the forged letter, though Manila papers of the day may have covered it.",
+ "limits": "The memo is the FBI man’s summary, the letter itself is not on the pages read, and no forger is named.",
+ "seo_title": "The forged letter to a dead mayor of Manila",
+ "meta_description": "In May 1962 a letter branded a forgery reached lawmakers as they weighed the job of Philippine Justice Secretary Jose Diokno, an FBI memo says.",
+ "doc_date": "May 24, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stonehill was an American who built a business empire in the Philippines, was raided in March 1962 and deported in August 1962, and died in 2002",
+   "url": "https://en.wikipedia.org/wiki/Stonehill_scandal"
+  },
+  {
+   "claim": "About 200 agents of the Philippine National Bureau of Investigation raided some 17 Stonehill companies on March 3, 1962",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "Mayor Arsenio Lacson died on April 15, 1962",
+   "url": "https://en.wikipedia.org/wiki/Arsenio_Lacson"
+  },
+  {
+   "claim": "The dismissal letter of May 19, the administration's statement, and Diokno's account that he never offered to resign",
+   "url": "https://opinion.inquirer.net/?p=61495"
+  },
+  {
+   "claim": "Diokno won a Senate seat in 1963",
+   "url": "https://en.wikipedia.org/wiki/Stonehill_scandal"
+  }
+ ]
+}

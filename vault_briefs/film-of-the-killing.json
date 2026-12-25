@@ -1,0 +1,49 @@
+{
+ "slug": "film-of-the-killing",
+ "headline": "An arms man offered film of Castro’s killing to the highest bidder, the FBI was told",
+ "fact": [
+  "Fidel Castro would be dead in two to three weeks, Mitchell WerBell is said to have claimed in January 1966. Someone would go into Cuba and film it. The FBI was told that he wanted $500 up front, just for a chance at the film. If someone else bid more, all the money would buy was “an accounting.”"
+ ],
+ "quote": "He asked [redacted] if the [redacted] would put up $500 on the chance that it would be the highest bidder for the [redacted] film.",
+ "quote_by": "FBI memo on what a source said, January 26, 1966",
+ "surprising": [
+  "Secret plots are supposed to stay secret. In this account, the plotter was taking bids before the deed was done. He was also said to have shown off photos of Havana and of fast boats, along with a gun silencer."
+ ],
+ "context": [
+  "WerBell was a Georgia arms dealer who had served in the OSS, the U.S. spy service of World War II. He designed gun silencers. He told people he would run the plan from outside Cuba, the source said. A person quoted in the memo called him a “nut” who felt it was his mission to bring about Castro’s death.",
+  "Two weeks later he told FBI agents that he had no plan to kill Castro. No page read shows that he was ever charged over it. The FBI itself wondered if the whole plan was only a way for him to raise money. Castro lived until 2016, when he died at the age of 90."
+ ],
+ "big_picture": [
+  "WerBell’s name has come up in Castro stories for decades. This memo adds an odd detail: an offer to sell the pictures of a killing that had not happened yet. The pages read do not show that anyone paid, and none shows that any film was made. What’s left is one source’s account and WerBell’s own denial."
+ ],
+ "source": [
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "17 of 330",
+   "note": "Page number left out because the page has details about an FBI source."
+  },
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "51 of 330",
+   "note": "Page number left out because the page has details about an FBI source."
+  }
+ ],
+ "newness": "WerBell’s name has long been tied to Castro plots. We found no earlier report of this offer to sell film of the killing. The memo carries a 1996 release stamp, so it may have been public for years.",
+ "limits": "This is a source’s account of what WerBell said. He denied having a plan, and names are blacked out.",
+ "seo_title": "He offered film of Castro’s killing for sale",
+ "meta_description": "In 1966 the FBI was told that arms dealer Mitchell WerBell offered film of Fidel Castro’s killing to the highest bidder. He denied any plan.",
+ "doc_date": "January 26, 1966",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "WerBell served in the OSS and designed gun silencers",
+   "url": "https://en.wikipedia.org/wiki/Mitchell_WerBell_III"
+  },
+  {
+   "claim": "Fidel Castro died November 25, 2016",
+   "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
+  }
+ ]
+}

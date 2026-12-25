@@ -1,0 +1,71 @@
+{
+ "slug": "kennedy-in-tokyo",
+ "headline": "The FBI rushed a memo to Robert Kennedy in Tokyo before a man with a story could reach him",
+ "fact": [
+  "Robert Kennedy landed in Tokyo on February 4, 1962, on a world tour. That same day the FBI’s man there wrote him a memo on an American tycoon in Manila, Harry Stonehill. The rush had a cause. Someone in Manila planned to fly to Japan in three days and tell Kennedy the story himself."
+ ],
+ "quote": "FBI Headquarters has instructed that you be furnished this information",
+ "quote_by": "FBI attache in Tokyo to the attorney general, February 4, 1962",
+ "surprising": [
+  "The order had come from Washington in an urgent coded cable. The memo was meant to help the attorney general decide if he should see the visitor at all. The man said he had friends who could get him in. His name is blacked out, and the cable says he may have had reasons of his own to talk."
+ ],
+ "context": [
+  "Stonehill had made a fortune in tobacco and glass in the Philippines. The memo passed on claims that his cigarette company ran on stolen tobacco, smuggled tax stamps and bribes. It said the U.S. tax agency had the details and was expected to look into them.",
+  "A month later Philippine agents raided his companies. By August he had been thrown out of the country. In May, with the case in the headlines, the FBI’s man in Manila wrote that “great care” was being taken to keep the Bureau out of it."
+ ],
+ "big_picture": [
+  "The Stonehill case is often told as a Philippine scandal. This memo puts it in front of the top law officer of the United States four weeks before the raids. A later cable says Kennedy was briefed that same day. No page read shows that the visitor ever reached him."
+ ],
+ "source": [
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "30 of 317",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "22 of 317",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "33 of 317",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "39 of 317",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "75 of 317",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  }
+ ],
+ "newness": "The Stonehill scandal is well known in the Philippines, and a 2011 U.S. court ruling covers Kennedy’s trip and other FBI messages. We found no earlier report of this memo to him in Tokyo.",
+ "limits": "The memo repeats one source’s claims, and nothing on these pages shows how Kennedy replied.",
+ "seo_title": "The FBI memo that met Robert Kennedy in Tokyo",
+ "meta_description": "In February 1962 the FBI rushed Robert Kennedy a memo in Tokyo on Manila tycoon Harry Stonehill, because a man with a story was on his way.",
+ "doc_date": "February 4, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stonehill was an American who built a business empire in the Philippines, was raided in March 1962 and deported in August 1962, and died in 2002",
+   "url": "https://en.wikipedia.org/wiki/Stonehill_scandal"
+  },
+  {
+   "claim": "About 200 agents of the Philippine National Bureau of Investigation raided some 17 Stonehill companies on March 3, 1962",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "Kennedy arrived in Tokyo on February 4, 1962",
+   "url": "https://www.realtime1960s.com/post/attorney-general-kennedy-is-welcomed-to-tokyo"
+  }
+ ]
+}

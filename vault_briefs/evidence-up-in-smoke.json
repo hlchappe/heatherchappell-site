@@ -1,0 +1,55 @@
+{
+ "slug": "evidence-up-in-smoke",
+ "headline": "Two weeks before a huge raid, a key tobacco plant burned down and arson was suspected",
+ "fact": [
+  "The main plant and warehouse of a Philippine tobacco company burned to the ground on the night of February 15, 1962. The FBI’s man in Manila cabled Washington the next day. Arson was “strongly suspected,” he wrote. He thought the fire had wiped out much of the proof in the case against Harry Stonehill."
+ ],
+ "quote": "FIRE PROBABLY DESTROYED LARGE PORTION O[F] EVIDENCE OF ILLEGAL TOBACCO DEALING.",
+ "quote_by": "FBI Manila cable, February 16, 1962",
+ "surprising": [
+  "The plant did not belong to Stonehill. The cable says it was a government company that he ran under a contract. It also calls the plant the main source of the illegal tobacco in the case. So the fire hit public property and the case against him in one night."
+ ],
+ "context": [
+  "Stonehill was an American who had built a tobacco and glass empire in Manila. Philippine agents were getting ready to raid his companies. A 2011 U.S. court ruling tells what came next. The head of the Philippine investigation bureau took the fire as a sign that Stonehill knew they were coming. He moved to raid on February 24, then put it off.",
+  "About 200 agents went in on March 3. They still carried away a huge haul of papers. Stonehill was deported that August. The cable, as released, names no one as having set the fire, though lines after it are blacked out, and no page read shows that anyone was charged with it."
+ ],
+ "big_picture": [
+  "The fire helps explain why the raid was planned in a hurry. The cable records a strong suspicion the morning after, and no more. These pages hold no finding on how the blaze began."
+ ],
+ "source": [
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "40 of 317"
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "41 of 317"
+  }
+ ],
+ "newness": "The 2011 court ruling describes the fire and quotes this cable. We found no mention of it in the popular accounts we checked.",
+ "limits": "Arson was a suspicion on the day after the fire, and the page does not say who might have set it.",
+ "seo_title": "The Manila tobacco fire before the big raid",
+ "meta_description": "In February 1962 a tobacco plant in the Harry Stonehill case burned down two weeks before the raids. The FBI’s man in Manila said arson was suspected.",
+ "doc_date": "February 16, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stonehill was an American who built a business empire in the Philippines, was raided in March 1962 and deported in August 1962, and died in 2002",
+   "url": "https://en.wikipedia.org/wiki/Stonehill_scandal"
+  },
+  {
+   "claim": "About 200 agents of the Philippine National Bureau of Investigation raided some 17 Stonehill companies on March 3, 1962",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "The cable, the February 24 plan, the delay, and Lukban's view that the fire meant Stonehill knew of the inquiry",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "Raiders took six army trucks of documents",
+   "url": "https://en.wikipedia.org/wiki/Stonehill_scandal"
+  }
+ ]
+}

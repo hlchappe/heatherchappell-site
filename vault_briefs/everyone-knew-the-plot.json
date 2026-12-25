@@ -1,0 +1,45 @@
+{
+ "slug": "everyone-knew-the-plot",
+ "headline": "So many people had heard of the Castro plot that Castro must know too, a source said",
+ "fact": [
+  "The plan to kill Fidel Castro had one large problem, a source told the FBI in Miami on February 4, 1966. Mitchell WerBell had told too many people. The source said he could not understand the plan. He wondered if the whole point was to let word get out, just to harass Castro."
+ ],
+ "quote": "Wer Bell has contacted so many people that the operation is no longer secret, and even Fidel Castro and his intelligence service must have heard of it.",
+ "quote_by": "FBI Miami memo on what a source said, February 7, 1966",
+ "surprising": [
+  "The claims were huge for a secret so poorly kept. WerBell was said to claim that his group had about 500 men, and that most were already in Cuba. They would rise up as soon as Castro was dead. The group called itself “SO,” for Special Operations."
+ ],
+ "context": [
+  "WerBell was a Georgia arms dealer who designed gun silencers. The source said he kept guns on a sport fishing boat in Miami. One had a silencer so good that when it was fired into the air over the bay, fishermen nearby did not notice.",
+  "The FBI could check one small part. The memo says the boat was seen that same day, right where the source said it was. It says nothing about finding guns or soldiers. Six days later WerBell told agents that he had no plan to kill Castro. No page read shows that he was ever charged over it. He did say that some members of another man’s team were already in Cuba, though he did not know who they were."
+ ],
+ "big_picture": [
+  "The numbers in the file do not match. One source spoke of six men, and another heard 500. No page read shows that the larger force was real."
+ ],
+ "source": [
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "51 of 330",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  },
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "301 of 330",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  }
+ ],
+ "newness": "WerBell’s silencers and his talk of Castro plots are well known. We found no earlier report of the 500-man claim or the source’s view that Castro must have heard.",
+ "limits": "Both the 500 men and the test of the gun come from one unnamed source, and WerBell denied having a plan.",
+ "seo_title": "The Castro plot that was no longer a secret",
+ "meta_description": "An FBI source said in 1966 that Mitchell WerBell had told so many people of a plot to kill Castro that Castro himself must have heard of it.",
+ "doc_date": "February 7, 1966",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "WerBell served in the OSS, designed gun silencers, advised on the 1966 Haiti invasion plan, and died in December 1983",
+   "url": "https://en.wikipedia.org/wiki/Mitchell_WerBell_III"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "slug": "embargo-that-never-was",
+ "headline": "The drug cutoff that forced Luciano out of Cuba was never put in place, the embassy said",
+ "fact": [
+  "In February 1947, US drug officials said Cuba would get no more medical narcotics until it got rid of Lucky Luciano. Cuba arrested him within days. On February 27 its president signed the order to deport him. The US Embassy in Havana was told that day. It then told Cuba, an FBI report says, that no embargo had actually been placed."
+ ],
+ "quote": "no actual embargo had been placed on shipments of narcotics to Cuba, despite the statements to the contrary made by United States Narcotic Bureau officials",
+ "quote_by": "FBI report from Havana, March 22, 1947",
+ "surprising": [
+  "Popular accounts say the United States did cut off the drugs. One Luciano biography reports the embassy’s words, but the story is still mostly told the other way. People on the spot believed in the cutoff too. A drug company’s man in Havana had been told by his home office that shipments would stop. So had the US Treasury’s man at the embassy."
+ ],
+ "context": [
+  "Luciano, a deported New York mob boss, had slipped into Cuba in October 1946. Harry Anslinger, who ran the US Bureau of Narcotics, wanted him out. His bureau tied Luciano to the drug trade.",
+  "The FBI’s Havana office wrote that it had no evidence of that. The Treasury man there said the same. But a second Treasury man, who flew in on February 23, said in confidence that “definite proof” of drug smuggling existed. The FBI pages do not say what it was. Meanwhile a Cuban congressman hit back in public. He would ask Cuba’s president to halt sugar sales to the United States until all its black market sugar dealers were in jail."
+ ],
+ "big_picture": [
+  "The words alone were enough. The FBI called the arrest a “direct result” of the announcement. Luciano sailed on March 20. Cuba had given way to a ban that, by the embassy’s account, was never in force."
+ ],
+ "source": [
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "281 of 530",
+   "note": "Page numbers left out because the pages have details about people who spoke to the FBI."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "234 of 530",
+   "note": "Page numbers left out because the pages have details about people who spoke to the FBI."
+  }
+ ],
+ "newness": "The threat is well known, and Tim Newark’s book Boardwalk Gangster already reports the embassy’s statement, the FBI’s lack of evidence, the “definite proof” claim and the sugar plan. We found little other reporting of the embassy’s statement. The Mob Museum and other accounts say drugs were cut off.",
+ "limits": "The page gives the embassy’s word through the FBI and does not show whether any single shipment was held back.",
+ "seo_title": "The Cuba drug embargo over Luciano that wasn’t",
+ "meta_description": "The US said Cuba would get no medical narcotics while Lucky Luciano stayed. After Cuba gave in, the embassy said no embargo had been placed.",
+ "doc_date": "March 22, 1947",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Anslinger's announcement of February 21, 1947 that the US would block narcotic prescription drugs while Luciano stayed",
+   "url": "https://en.wikipedia.org/wiki/Lucky_Luciano"
+  },
+  {
+   "claim": "Arrest in late February, deportation order at the end of the month, departure March 20, 1947; article says the US halted a shipment of medicine",
+   "url": "https://themobmuseum.org/blog/luciano-arrest-anniversary/"
+  },
+  {
+   "claim": "Another account that says the US halted all shipments of medical supplies",
+   "url": "https://en.wikipedia.org/wiki/Havana_Conference"
+  }
+ ]
+}

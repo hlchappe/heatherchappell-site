@@ -1,0 +1,55 @@
+{
+ "slug": "caught-kennedy-in-hong-kong",
+ "headline": "A justice secretary flew to Hong Kong to see Robert Kennedy. He met an aide instead",
+ "fact": [
+  "Jose Diokno, the justice secretary of the Philippines, had a case he wanted Robert Kennedy to hear about. On February 9, 1962, the FBI’s man in Manila cabled Washington. Diokno would land in Hong Kong the next day, less than two hours after Kennedy was due there."
+ ],
+ "quote": "JUSTICE SECRETARY DIOKNO WILL ARRIVE HONG KONG VIA AIRPLANE 1715 O'CLOCK FEBRUARY 10 FOR PURPOSE OF SEEING ATTORNEY GENERAL.",
+ "quote_by": "FBI Manila cable, February 9, 1962",
+ "surprising": [
+  "Diokno went even though he had been told no. A U.S. court ruling from 2011 says the FBI man in Manila told him Kennedy’s schedule was full, on the ambassador’s orders. In Hong Kong he met Kennedy’s aide John Seigenthaler. The FBI’s Tokyo office had already briefed Kennedy on the case."
+ ],
+ "context": [
+  "The case was Harry Stonehill, an American who had built a tobacco and glass empire in Manila. Diokno asked Seigenthaler for two American tobacco experts, the ruling says. He did not want to use the usual government channels. Stonehill, he claimed, controlled a cabinet minister and others close to the top.",
+  "Three weeks later, on March 3, about 200 Philippine agents raided Stonehill’s companies. The court said the papers held no evidence that any U.S. official acted on what Diokno asked for. In May the Philippine president dropped Diokno from the Cabinet. Stonehill was deported in August."
+ ],
+ "big_picture": [
+  "The cable shows how far a member of the Philippine Cabinet would go to put the case before Kennedy in person. If the court’s account is right, he also wanted to go around his own government to do it."
+ ],
+ "source": [
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "42 of 317"
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "39 of 317"
+  }
+ ],
+ "newness": "The 2011 court ruling tells of the trip and the meeting with Seigenthaler. We found little other reporting on it, and none on these two cables.",
+ "limits": "The cables show the plan to fly, and the account of what happened in Hong Kong comes from the court ruling.",
+ "seo_title": "He flew to Hong Kong to see Robert Kennedy",
+ "meta_description": "In February 1962 Philippine Justice Secretary Jose Diokno flew to Hong Kong to tell Robert Kennedy about tycoon Harry Stonehill. He met an aide.",
+ "doc_date": "February 9, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stonehill was an American who built a business empire in the Philippines, was raided in March 1962 and deported in August 1962, and died in 2002",
+   "url": "https://en.wikipedia.org/wiki/Stonehill_scandal"
+  },
+  {
+   "claim": "About 200 agents of the Philippine National Bureau of Investigation raided some 17 Stonehill companies on March 3, 1962",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "Diokno asked to see Kennedy; was told the schedule was full at the ambassador's instruction; met John Seigenthaler on February 11; asked for two tobacco experts; said Stonehill controlled a cabinet minister and others; no evidence any U.S. official acted on the requests",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "Macapagal dismissed Diokno in May 1962",
+   "url": "https://opinion.inquirer.net/?p=61495"
+  }
+ ]
+}

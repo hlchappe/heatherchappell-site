@@ -1,0 +1,55 @@
+{
+ "slug": "christmas-cards",
+ "headline": "The FBI hunted Lucky Luciano in four US cities in 1952. His Christmas cards came from Italy",
+ "fact": [
+  "In November 1952, the FBI got a tip that deported mob boss Lucky Luciano had flown from Cuba to Philadelphia. FBI offices in Philadelphia, New York, Newark, Miami and Havana checked or kept watch. They found no sign of him. In January, the FBI’s man in Havana was still weighing the case. One clue was a Christmas card from Luciano with a Naples postmark."
+ ],
+ "quote": "It is recognized that the mere fact that one of subject’s cards was mailed from Italy does not necessarily mean that subject is in Italy",
+ "quote_by": "FBI memo from Havana, January 19, 1953",
+ "surprising": [
+  "A news story did what the search could not. On November 30, the Miami Herald ran an Associated Press report from Naples. It said Luciano was there, under constant watch by Italian police, and had been interviewed the day before. The FBI’s Miami office read it and closed its part of the hunt."
+ ],
+ "context": [
+  "Luciano had been forced out of the United States in 1946. He turned up in Cuba later that year and was sent back to Italy in 1947. After that, any whisper of a return got the FBI’s attention.",
+  "Havana was not well set up for the job. Its only photo of Luciano was from 1936. It asked for a newer one. Then came the holidays. The memo says, secondhand, that the Naples card was postmarked December 15. A US immigration officer had also heard that several people got cards from Luciano in Italy. That was hearsay, but it fit. The officer had found no sign of Luciano in the city."
+ ],
+ "big_picture": [
+  "The file shows a wide search set off by a tip that nothing backed up. In the end, the best evidence in the pages read was a news story and the mail."
+ ],
+ "source": [
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "422 of 530",
+   "note": "Page number left out because the page names private people."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "426 of 530",
+   "note": "Page number left out because the page names private people."
+  },
+  {
+   "file": "Charles (Lucky) Luciano / Salvatore Lucania Part 01",
+   "url": "https://vault.fbi.gov/charles-lucky-luciano-salvatore-lucania/Charles%20%28Lucky%29%20Luciano%20-%20Salvatore%20Lucania%20Part%2001/view",
+   "page": "428 of 530",
+   "note": "Page number left out because the page names private people."
+  }
+ ],
+ "newness": "We found no earlier report of this search or the Christmas cards.",
+ "limits": "The memo passes on what others said about the cards, and the pages do not prove where Luciano was every day.",
+ "seo_title": "The Christmas cards that placed Luciano in Italy",
+ "meta_description": "In 1952 a tip said Lucky Luciano was back in the US. The FBI searched four cities and Havana. His Christmas cards came from Naples.",
+ "doc_date": "November 1952 to January 19, 1953",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Deported to Italy in 1946; in Cuba from October 1946; sent back in March 1947",
+   "url": "https://themobmuseum.org/blog/luciano-arrest-anniversary/"
+  },
+  {
+   "claim": "Living in Italy in 1952, when his passport was revoked",
+   "url": "https://en.wikipedia.org/wiki/Lucky_Luciano"
+  }
+ ]
+}

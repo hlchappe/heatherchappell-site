@@ -1,0 +1,67 @@
+{
+ "slug": "no-virginia-leaf",
+ "headline": "Kent and Old Gold made in Manila had no imported Virginia leaf, a source told the FBI",
+ "fact": [
+  "Kent, Old Gold and Newport were American cigarette names. In the Philippines they were made by a company controlled by Harry Stonehill, an American tycoon. A source told the FBI that Stonehill’s firm used no imported Virginia leaf in them. It paid the brands’ U.S. owner $29,000 a month for the names, the source said."
+ ],
+ "quote": "P. LORILLARD receives 87,000 pesos ($29,000) a month for the use of these brand names by U. S. TOBACCO CORPORATION, although that corporation uses no imported Virginia leaf in manufacturing their cigarettes.",
+ "quote_by": "FBI memo on a source’s claims, February 4, 1962",
+ "surprising": [
+  "The source said the firm made about 60 percent of all cigarettes produced in the country. He claimed illegal acts ran through every part of the business. Tax stamps printed in Japan were smuggled in, he said, and bribes went to officials “from the lowest level to the highest.” He put the income from illegal sales at about $33,000 a day."
+ ],
+ "context": [
+  "The memo gives no reason for the missing leaf. One possible cause, which no page confirms, is the law: in the 1950s the Philippines cut back imports of foreign tobacco. The memo does not say that smokers were misled. It makes no finding against P. Lorillard, the U.S. owner of the brands.",
+  "Philippine agents raided Stonehill’s companies on March 3, 1962, and he was deported in August. The president’s order named the same monthly sum, 87,000 pesos, as royalties. It said Stonehill’s firm sent them abroad unlawfully, at a time when dollar payments needed a license."
+ ],
+ "big_picture": [
+  "The memo is a list of claims, and the FBI made no finding on them on the pages read. The president’s order backs up the monthly payment. It also says the firm made and sold cigarettes illegally on a large scale. It says nothing about the leaf."
+ ],
+ "source": [
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "32 of 317",
+   "note": "Page number left out because the page has details about an FBI source."
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "32 of 317",
+   "note": "Page number left out because the page has details about an FBI source."
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "87 of 317",
+   "note": "Page number left out because the page has details about an FBI source."
+  }
+ ],
+ "newness": "The Philippine president’s 1962 order made the royalty payments public. We found no earlier report of the claim about the leaf.",
+ "limits": "These are one source’s claims about real companies, and no finding was made on these pages.",
+ "seo_title": "What a source said was missing from Manila’s Kents",
+ "meta_description": "In 1962 a source told the FBI that Kent and Old Gold cigarettes made in the Philippines used no imported Virginia leaf. No finding was made.",
+ "doc_date": "February 4, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stonehill was an American who built a business empire in the Philippines, was raided in March 1962 and deported in August 1962, and died in 2002",
+   "url": "https://en.wikipedia.org/wiki/Stonehill_scandal"
+  },
+  {
+   "claim": "About 200 agents of the Philippine National Bureau of Investigation raided some 17 Stonehill companies on March 3, 1962",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "U.S. Tobacco Corporation remitted 87,000 pesos a month to P. Lorillard as royalties during exchange controls",
+   "url": "https://www.lawphil.net/executive/ao/ao1962/ao_19_1962.html"
+  },
+  {
+   "claim": "1952 law cut foreign leaf imports in steps",
+   "url": "https://www.chanrobles.com/republicacts/republicactno698.html"
+  },
+  {
+   "claim": "1954 law cut them further, and from 1956 allowed imports only if local supply was short; later repealed",
+   "url": "https://chanrobles.com/republicacts/republicactno1194.html"
+  }
+ ]
+}

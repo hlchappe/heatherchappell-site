@@ -1,0 +1,63 @@
+{
+ "slug": "thanks-for-the-bugs",
+ "headline": "A tycoon’s newspaper said the FBI gave spy gear to the lawman chasing him",
+ "fact": [
+  "Harry Stonehill’s own newspaper went after the lawman on his trail, and it pulled the FBI into the story. On May 17, 1962, The Evening News of Manila claimed that the FBI had supplied the Philippine investigation bureau with recorders of all sizes, tiny radio transmitters and tiny cameras. The thanks were a jab."
+ ],
+ "quote": "Unfortunately, the U.S. agency did not forsee the uses to which they would be put by Lukban.",
+ "quote_by": "The Evening News, as copied in an FBI memo, May 18, 1962",
+ "surprising": [
+  "The FBI’s man in Manila sent the articles to Washington “as a matter of interest.” His memo does not say if the claim was true or false. The series was called “Lukban, the Man.” The first two parts opened with the same passage about the Soviet dictator Joseph Stalin and his love of power."
+ ],
+ "context": [
+  "Stonehill was an American who had built an empire in tobacco and glass. In March 1962 agents of the National Bureau of Investigation, led by Director Jose Lukban, raided his companies. His paper then grew “more and more strident,” the FBI man wrote. A rival paper’s columnist said it was “all-out to smear” the men on the case.",
+  "There was some American help with gear. A 2011 U.S. court ruling cites a 1966 tax office memo. In it, a CIA man said that U.S. equipment, wiretap gear included, had been made available to the Philippine bureau. He said that he had no part in tapping Stonehill. Raiders said they found wiretap gear at Stonehill’s office, too."
+ ],
+ "big_picture": [
+  "The paper had a clear motive, since its owner was facing deportation. Its claim about the FBI is not backed up on the pages read. By the CIA man’s account in the court ruling, though, some American gear did reach the bureau."
+ ],
+ "source": [
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "69 of 317",
+   "note": "Page number left out because the page names agency staff who were dismissed or moved."
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "68 of 317",
+   "note": "Page number left out because the page names agency staff who were dismissed or moved."
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "71 of 317",
+   "note": "Page number left out because the page names agency staff who were dismissed or moved."
+  }
+ ],
+ "newness": "The court ruling covers U.S. wiretap gear given to the Philippine bureau. We found no earlier report of the newspaper’s jab at the FBI or of the FBI man’s memo on it.",
+ "limits": "The claim about FBI gear comes from a paper Stonehill controlled, and the memo neither confirms nor denies it.",
+ "seo_title": "The newspaper that “thanked” the FBI for its bugs",
+ "meta_description": "In May 1962 tycoon Harry Stonehill’s Manila newspaper claimed the FBI had given spy gear to the Philippine agency that raided him.",
+ "doc_date": "May 18, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stonehill was an American who built a business empire in the Philippines, was raided in March 1962 and deported in August 1962, and died in 2002",
+   "url": "https://en.wikipedia.org/wiki/Stonehill_scandal"
+  },
+  {
+   "claim": "About 200 agents of the Philippine National Bureau of Investigation raided some 17 Stonehill companies on March 3, 1962",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "A 1966 IRS memo quotes CIA official McGee that U.S. equipment, including wiretap equipment, was made available to the N.B.I.; he denied any part in tapping Stonehill",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "Agents said they found working telephone tapping gear at Stonehill's office in the former Cuban Embassy",
+   "url": "https://opinion.inquirer.net/?p=60963"
+  }
+ ]
+}

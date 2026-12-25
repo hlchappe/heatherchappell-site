@@ -1,0 +1,56 @@
+{
+ "slug": "two-names-withheld",
+ "headline": "A president said two of his Cabinet were in a tycoon’s files, and kept their names secret",
+ "fact": [
+  "Four members of the Philippine Cabinet turned up in the seized files of Harry Stonehill, an American tycoon. President Diosdado Macapagal said so in the order that threw Stonehill out in August 1962. Two of the four had left the Cabinet. The other two stayed. The public was told that they existed, but was not told who they were."
+ ],
+ "quote": "the resignations of two were accepted but the other two have been retained in the Cabinet and their names withheld.",
+ "quote_by": "President Macapagal’s deportation order, August 3, 1962, from a clipping in the FBI file",
+ "surprising": [
+  "The president said all four were “innocent of any act of corruption.” He accepted the resignations of two anyway. The files showed a plan by Stonehill to use them for favors, he wrote, and both had past professional dealings with him. Cabinet members, “like Caesar’s wife,” must be “above suspicion.”"
+ ],
+ "context": [
+  "The two who stayed had no past dealings with Stonehill, the order said, and there was no sign of a plan to use them. Seeing their names in his papers gave no “plausible ground for suspicion.”",
+  "Stonehill had built an empire in tobacco and glass. Philippine agents raided it in March 1962. The justice secretary who led the case, Jose Diokno, was himself dropped in May. Nothing on these pages says he was one of the four. The order told his successor to keep looking into officials named in the papers, and to give out the names of any who faced action."
+ ],
+ "big_picture": [
+  "The order cleared the two who stayed and hid their names in the same breath. A reader in 1962 could not check the claim. The pages read here do not name them either, and nothing on them shows wrongdoing by any of the four."
+ ],
+ "source": [
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "89 of 317"
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "88 of 317"
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "73 of 317"
+  }
+ ],
+ "newness": "The order has been public since 1962 and is online in full. We found little reporting on the two whose names were held back.",
+ "limits": "The pages do not say who the two were, or what the files said about them.",
+ "seo_title": "Two Cabinet names a president kept secret",
+ "meta_description": "In 1962 the Philippine president said two sitting Cabinet members were named in tycoon Harry Stonehill’s files. He cleared them but hid their names.",
+ "doc_date": "August 3, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stonehill was an American who built a business empire in the Philippines, was raided in March 1962 and deported in August 1962, and died in 2002",
+   "url": "https://en.wikipedia.org/wiki/Stonehill_scandal"
+  },
+  {
+   "claim": "About 200 agents of the Philippine National Bureau of Investigation raided some 17 Stonehill companies on March 3, 1962",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "Administrative Order No. 19, August 3, 1962, full text",
+   "url": "https://www.lawphil.net/executive/ao/ao1962/ao_19_1962.html"
+  }
+ ]
+}

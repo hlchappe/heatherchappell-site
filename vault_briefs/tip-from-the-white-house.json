@@ -1,0 +1,53 @@
+{
+ "slug": "tip-from-the-white-house",
+ "headline": "The White House tipped off the FBI about an alleged plot to kill Castro",
+ "fact": [
+  "A White House aide put the FBI on the trail of an alleged plot to kill Fidel Castro. Bill Moyers, an aide to President Lyndon Johnson, had been told of it on January 25, 1966. He asked the FBI to talk to the person who told him. An agent did so that same evening. The next day the FBI wrote back to Moyers with what it had learned."
+ ],
+ "quote": "Information in this matter was initially brought to our attention by Mr. Bill D. Moyers at the White House who requested that we interview [redacted]",
+ "quote_by": "FBI memo to William Sullivan, February 7, 1966",
+ "surprising": [
+  "Tips about plots often move up, from field agents to the president’s staff. This one came down. Moyers only passed it on. Nothing on these pages suggests that he backed the plan or had any part in it."
+ ],
+ "context": [
+  "The plot was said to belong to Mitchell WerBell, a Georgia arms dealer and World War II spy service veteran. The FBI picked a section chief who knew Cuban matters to do the interview. Copies of the report were to go to the attorney general and the State Department. A handwritten note adds the Army, Navy and Air Force.",
+  "Agents then went to see WerBell. He said he had no plan to kill Castro, and no page read shows that he was ever charged over it. On February 15 the FBI sent the White House that answer. It was the third letter on the subject in three weeks."
+ ],
+ "big_picture": [
+  "In 1975 a Senate committee reported that the CIA had been part of real plots against Castro. These letters show a White House aide handling talk of a private plot by sending it to the FBI. The pages do not say what the White House did next."
+ ],
+ "source": [
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "52 of 330",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  },
+  {
+   "file": "Mitchell WerBell III Part 01 (Final)",
+   "url": "https://vault.fbi.gov/mitchell-werbell-iii/Mitchell%20WerBell%20III%20Part%2001%20%28Final%29/view",
+   "page": "51 of 330",
+   "note": "Page numbers left out because the pages have details about an FBI source."
+  }
+ ],
+ "newness": "We found no earlier report that the tip came through Moyers. Some of these pages carry 1996 release stamps, so they may have been public for years.",
+ "limits": "The name of the person who told Moyers is blacked out, and the pages do not show what Moyers thought of the story.",
+ "seo_title": "A Castro plot tip came from the White House",
+ "meta_description": "In January 1966, White House aide Bill Moyers asked the FBI to look into a tip about a plot to kill Fidel Castro. The man named denied it.",
+ "doc_date": "February 7, 1966",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Bill Moyers was President Johnson's press secretary and died in 2025 at 91",
+   "url": "https://www.pbs.org/newshour/nation/bill-moyers-former-white-house-press-secretary-turned-acclaimed-public-tv-journalist-dies-at-91"
+  },
+  {
+   "claim": "WerBell served in the OSS, designed gun silencers, advised on the 1966 Haiti invasion plan, and died in December 1983",
+   "url": "https://en.wikipedia.org/wiki/Mitchell_WerBell_III"
+  },
+  {
+   "claim": "The Senate's 1975 report on alleged assassination plots found CIA involvement in plots against Castro",
+   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2025-11-20/cia-assassination-plots-church-committee-report-50-years"
+  }
+ ]
+}

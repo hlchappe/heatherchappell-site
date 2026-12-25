@@ -1,0 +1,65 @@
+{
+ "slug": "fake-news-service",
+ "headline": "A tycoon liked a plan to use a news service to gather secrets, a president’s order said",
+ "fact": [
+  "It was to be called the Manila Press Service. One job of its staff, a 1962 Philippine order said, would be to get hold of papers from government and private offices “under the guise of press freedom.” Harry Stonehill, an American tycoon, wrote on the plan that he liked it, the order said."
+ ],
+ "quote": "I think it's an excellent idea and should be done earliest.",
+ "quote_by": "Stonehill’s handwritten note, as quoted in the deportation order of August 3, 1962",
+ "surprising": [
+  "The plan was not shy about its goal. It spoke of an “economic intelligence and counter-intelligence office.” One aim was early word on what sensitive offices, such as the Central Bank, were about to do. For a man with interests in tobacco, glass and trade, that sort of news could be worth a lot."
+ ],
+ "context": [
+  "The plan was dated February 27, 1962. Four days later Philippine agents raided Stonehill’s companies. The order cites testimony that they found electronic gadgets and phone-tapping gear at his hideout in the former Cuban Embassy. President Diosdado Macapagal then used the papers to deport him.",
+  "Stonehill already controlled a real newspaper, The Evening News, the FBI’s man in Manila wrote that May. No page read shows that the press service ever opened. Stonehill dropped his fight in August and asked to leave, and no page read shows a court ruling on the plan."
+ ],
+ "big_picture": [
+  "A press copy of the order went into the FBI’s files. It gives the government’s case against him, and these pages hold no answer from Stonehill. Still, the note is quoted as his own words, in his own hand."
+ ],
+ "source": [
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "87 of 317"
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "87 of 317"
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "85 of 317"
+  },
+  {
+   "file": "Harry S. Stonehill Part 02",
+   "url": "https://vault.fbi.gov/harry-s.-stonehill/harry-s.-stonehill-part-02/view",
+   "page": "68 of 317"
+  }
+ ],
+ "newness": "The order has been public since 1962, and the bugging gear has been reported in the Philippine press. We found little reporting on the press service plan.",
+ "limits": "The order quotes the plan and the note, but neither one is on the pages read.",
+ "seo_title": "A “press service” meant to gather secrets",
+ "meta_description": "A 1962 order in the FBI’s files says tycoon Harry Stonehill backed a “Manila Press Service” meant to gather secrets under cover of the press.",
+ "doc_date": "August 3, 1962",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stonehill was an American who built a business empire in the Philippines, was raided in March 1962 and deported in August 1962, and died in 2002",
+   "url": "https://en.wikipedia.org/wiki/Stonehill_scandal"
+  },
+  {
+   "claim": "About 200 agents of the Philippine National Bureau of Investigation raided some 17 Stonehill companies on March 3, 1962",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca9-10-35789/pdf/USCOURTS-ca9-10-35789-0.pdf"
+  },
+  {
+   "claim": "Administrative Order No. 19, August 3, 1962, full text",
+   "url": "https://www.lawphil.net/executive/ao/ao1962/ao_19_1962.html"
+  },
+  {
+   "claim": "Agents found working phone-tapping gear at Stonehill's office in the former Cuban Embassy",
+   "url": "https://opinion.inquirer.net/?p=60963"
+  }
+ ]
+}
