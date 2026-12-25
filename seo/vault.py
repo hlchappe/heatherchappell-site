@@ -49,6 +49,11 @@ def hl(s):
     return re.sub(r"\d+-year-old", lambda m: f'<span style="white-space:nowrap">{m.group(0)}</span>', esc(s))
 
 
+def bold(s):
+    """Escaped text with **bold** parts."""
+    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", esc(s))
+
+
 def paras(p):
     return "".join(f"<p>{esc(x)}</p>" for x in ([p] if isinstance(p, str) else p or []))
 
@@ -185,7 +190,7 @@ def part_card(x, tag="h3"):
     u = f'/episodes/{e["slug"]}/'
     h = f'<article class="wkd-c vlt-c vlt-p"><div class="m"><b>Part {x["n"]}</b><span>{esc(x["covers"])}</span></div>'
     if a:
-        h += (f'<{tag}><a href="{path(a)}">{hl(a["title"])}</a></{tag}><p class="bl">{esc(a["dek"])}</p>'
+        h += (f'<{tag}><a href="{path(a)}">{hl(a["title"])}</a></{tag}><p class="bl{" sum" if a.get("short_summary") else ""}">{bold(a.get("short_summary") or a["dek"])}</p>'
               f'<a class="go" href="{path(a)}" aria-label="Read the article: {esc(a["title"])}">Read the article →</a>'
               f'<div class="vlt-vid"><b>Video</b><a href="{u}">{esc(e["title"])}</a>')
     else:
@@ -204,6 +209,7 @@ def frag_epstein(sec):
         li += (f'<li><a class="im" href="{u}" tabindex="-1" aria-hidden="true"><img src="{img}" alt="" width="160" height="90" loading="lazy" decoding="async"></a>'
                f'<div><b>Part {x["n"]} · {esc(x["covers"])}</b>'
                + (f'<a href="{path(a)}"><i>Article</i>{hl(a["title"])}</a>' if a else "")
+               + (f'<p class="sum">{bold(a["short_summary"])}</p>' if a and a.get("short_summary") else "")
                + f'<a href="{u}"><i>Video</i>{esc(v)}</a></div></li>')
     arts = [a for s in sec["topics"] for a in s["arts"]]
     return (f'<ul class="vlt-hp">{li}</ul><h3 class="vlt-sub">More articles</h3><ul class="vlt-src vlt-list vlt-ha">'

@@ -26,6 +26,7 @@ Standing rules: Heather Chappell is a writer (never "novelist"), co-host of SIDE
   - Append to `config.json` → `youtube.episodes` (newest goes LAST): `{id, ep: "EP0n" (next number), title, date (YYYY-MM-DD of published, Central time), thumb, runtime ("m:ss")}`.
   - Write `episodes/<slug>.json` following `episodes/napoleon.json` as the model:
     `id, slug, ep, title, date, summary` (one plain sentence, under 200 characters), `description` (the YouTube description with any CHAPTERS / timestamp block and hashtags removed), `chapters` ([{t, title}] parsed from the timestamp lines in the description, if any), `topics` (5–8 named people/events/things), `topic_groups` (1–2 of: Corporate Scandals, Science & Tech, Empires & War, Politics & Power, Media & Propaganda), `related_articles` (slugs from `issue1_articles/` that cover the same subject, else []), `related_dives` ([] unless a Deep Dive is clearly the same story), `duration` (ISO 8601, e.g. PT13M54S).
+  - An Epstein texts article can carry `short_summary` (a few sentences, **bold** allowed). It shows under the article link on the homepage and on /epstein-files/. Heather approves the wording first.
   - Don't touch `youtube.homepage` in config.json. The homepage shows only those three videos, picked by Heather; a new episode goes to /episodes/ (and a new Epstein texts part to the Epstein section) by itself.
   - If a related magazine article exists, the cross-links are built automatically from `related_articles`.
 
