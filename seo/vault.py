@@ -121,7 +121,8 @@ def _pages(labels):
     return f'Page{"s" if many else ""} {txt}' + (f" of {total}" if total else "")
 
 
-FILE_NOTES = {"100-HQ-442529": "“Communist Influence in Racial Matters”"}
+FILE_NOTES = {"100-HQ-442529": "“Communist Influence in Racial Matters”",
+              "FBI Vault file on a 1970s Chicago case": "The file is titled with one man’s name. Being named in a file is no sign of guilt."}
 
 
 def _sources(b):
@@ -139,8 +140,6 @@ def _sources(b):
         link = f'<a href="{_html.escape(k[1], quote=True)}" {EXT}>{name}</a>' if k[1].startswith("https://vault.fbi.gov/") else name
         note = next((f"<i>{v}</i>" for f_, v in FILE_NOTES.items() if k[0].startswith(f_)), "")
         out += f'<li><b>{link}{note}</b><span>{_pages(seen[k])}</span></li>'
-    if any(not k[1] for k in files):
-        out += "<li><i>The file’s name and link are left out because its title names a private person.</i></li>"
     return f'<ul class="vlt-src">{out}</ul>'
 
 
