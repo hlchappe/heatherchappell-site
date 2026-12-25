@@ -26,7 +26,7 @@ if _wc:
     t = t.replace('<!--__WORKCONTENT__-->', '<section class="ideas band" id="ideas" aria-labelledby="ih"><div class="wrap wcont"><div class="wcont-h"><div><span class="kick">Work · articles &amp; handouts</span><h2 id="ih">Ideas for people who lead people</h2></div>'
                   '<p>Research-backed briefings and handouts on marketing, teams and leadership. Free to use and share.</p></div>'
                   f'<div class="wcards">{_cards}</div></div></section>')
-# Surprises from the FBI and Epstein Files: homepage band (section copy from vault_briefs/_section.json; cards filled in seo/prerender.py)
+# The FBI Vault and Epstein Files: homepage band (section copy from vault_briefs/_section.json; cards filled in seo/prerender.py)
 if (D/'vault_briefs'/'_section.json').exists():
     from seo.vault import load as _vload, _lede as _vlede, smart as _vsmart
     _v = _vload(D)

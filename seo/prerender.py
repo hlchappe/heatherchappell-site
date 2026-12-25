@@ -1399,7 +1399,7 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
              {"title": f"{d.get('title') or md.get('title')} · Heather Chappell", "description": _desc(d.get("bottomLine")), "image": head_abs},
              divepage(render_dive(slug, d, DD, p)), f"dive:{slug}", "dive-on", og_type="article")
 
-    # Surprises from the FBI and Epstein Files: index + one page per brief (vault_briefs/*.json, rendered by seo/vault.py)
+    # The FBI Vault and Epstein Files: index + one page per brief (vault_briefs/*.json, rendered by seo/vault.py)
     if vlt:
         card_abs = _abs("assets/share-card.jpg")
         emit(vault.ROOT, "vault_index", ctx_for("vault_index", vault.ROOT),

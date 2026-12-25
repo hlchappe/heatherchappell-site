@@ -1,4 +1,4 @@
-"""Surprises from the FBI and Epstein Files: /fbi-vault-surprises/ (index: articles, Epstein episodes, then every brief) and /fbi-vault-surprises/<slug>/ (one page per brief).
+"""The FBI Vault and Epstein Files: /fbi-vault-surprises/ (index: articles, Epstein episodes, then every brief) and /fbi-vault-surprises/<slug>/ (one page per brief).
 
 Data: vault_briefs/_section.json (section copy + the order of subjects and briefs) and vault_briefs/<slug>.json.
 To add a brief: drop its JSON in vault_briefs/, add its slug to a subject's "briefs" list in _section.json, run build.py.
