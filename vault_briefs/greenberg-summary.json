@@ -1,0 +1,50 @@
+{
+ "slug": "greenberg-summary",
+ "headline": "FBI asked for any “subversive information” on the lawyer who succeeded Thurgood Marshall",
+ "fact": [
+  "J. Edgar Hoover's office wrote to the FBI in New York on January 6, 1965, about a civil rights lawyer named Jack Greenberg. It said his name came up often in messages about Martin Luther King Jr. and about Communist influence in “racial matters.” It asked for a short summary of what New York's files held on him. The stress was to be on “any subversive information” and on background facts."
+ ],
+ "quote": "Furnish the Bureau a brief summary of information available from your files concerning Greenberg with emphasis on any subversive information and background data",
+ "quote_by": "Office of the FBI Director, in a letter to the New York office, January 6, 1965",
+ "surprising": [
+  "Greenberg had an open reason to turn up in talk of King. In 1963, King had called on Greenberg and the NAACP Legal Defense Fund to handle his group's demonstration cases. The letter does not mention that. It gives him no title beyond “an attorney” for the NAACP, though he had run the fund, a separate group by then, for more than three years."
+ ],
+ "context": [
+  "Greenberg grew up in New York and was one of the lawyers in Brown v. Board of Education, the case that struck down segregated schools in 1954. Thurgood Marshall, who later joined the Supreme Court, led the fund first. Greenberg took over in 1961 and stayed until 1984.",
+  "On the question of Communist ties, he had taken a hard line himself. The National Lawyers Guild, which critics called a Communist front, offered to help civil rights workers in Mississippi in 1964. Greenberg threatened to pull out of the state if the student activists there kept working with it."
+ ],
+ "big_picture": [
+  "The letter accuses Greenberg of nothing. It asks for a look at files already on hand, ahead of “a further check” of headquarters' own index. The only background it gives is that his name kept appearing. The page shows headquarters seeking “subversive” facts on a lawyer at the center of the movement's court cases."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "37 of 421"
+  }
+ ],
+ "newness": "We found no earlier report of this letter. The page may have been public for years.",
+ "limits": "The page does not show what New York sent back, or that anything was found against Greenberg.",
+ "seo_title": "FBI sought “subversive” facts on Jack Greenberg",
+ "meta_description": "In January 1965, FBI headquarters asked New York for a file summary on civil rights lawyer Jack Greenberg, stressing “any subversive information.”",
+ "doc_date": "January 6, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "NAACP Legal Defense Fund: Jack Greenberg",
+   "url": "https://naacpldf.org/about-us/history/jack-greenberg/"
+  },
+  {
+   "claim": "Wikipedia: Jack Greenberg",
+   "url": "https://en.wikipedia.org/wiki/Jack_Greenberg"
+  },
+  {
+   "claim": "Wikipedia: NAACP Legal Defense and Educational Fund",
+   "url": "https://en.wikipedia.org/wiki/NAACP_Legal_Defense_and_Educational_Fund"
+  },
+  {
+   "claim": "SNCC Digital Gateway: National Lawyers Guild",
+   "url": "https://snccdigital.org/inside-sncc/alliances-relationships/national-lawyers-guild/"
+  }
+ ]
+}

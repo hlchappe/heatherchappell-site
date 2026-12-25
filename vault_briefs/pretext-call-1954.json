@@ -1,0 +1,52 @@
+{
+ "slug": "pretext-call-1954",
+ "headline": "The FBI made a “pretext call” to a Senate office in 1954 to check on Robert Kennedy",
+ "fact": [
+  "In August 1954, the FBI’s Washington office sent J. Edgar Hoover a message about Robert Francis Kennedy. Ten lines are blacked out. The rest says a “pretext call,” one that hides the caller’s real purpose, was made to the Senate’s pay office. It showed that the only Robert F. Kennedy there worked for the Committee on Government Operations. A city directory listed him as an assistant to Senator Joseph McCarthy."
+ ],
+ "quote": "PRETEXT CALL TO SENATE DISBURSING OFFICE DISCLOSES ONLY ONE ROBERT F. KENNEDY AT SENATE WHO IS EMPLOYED ON THE COMMITTEE ON GOVERNMENT OPERATION.",
+ "quote_by": "The FBI’s Washington office, in a message to J. Edgar Hoover, August 1954",
+ "surprising": [
+  "The FBI already had a file on Kennedy. It had checked his background in 1951, when he applied to be a Justice Department lawyer. That check found nothing bad, and people who knew him “recommended highly.” Three years later, the FBI used a cover story to pin down which Robert Kennedy this was."
+ ],
+ "context": [
+  "Kennedy was 28 and the son of a former ambassador. He had worked for McCarthy’s Senate panel in 1953, then came back in 1954 as a lawyer for its Democrats. The FBI passed data to the Justice Department in three memos that year, dated August 30, November 29 and December 22.",
+  "In February 1955, the Pentagon asked the FBI for any investigation of Kennedy since 1951. He might be shown top secret papers. The FBI replied that it had done none “pertinent to your inquiry.” A memo written inside the FBI the same day lists the three 1954 memos, below a large blacked-out block."
+ ],
+ "big_picture": [
+  "The FBI’s answer to the Pentagon did not mention the 1954 memos. The words “pertinent to your inquiry” leave room for a reason, and the pages do not give one. From that reply alone, the Pentagon would not have known the memos existed. What can be read on these pages accuses Kennedy of nothing."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 01",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2001/view",
+   "page": "39 of 59"
+  },
+  {
+   "file": "Robert F. Kennedy Part 01",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2001/view",
+   "page": "52 of 59"
+  },
+  {
+   "file": "Robert F. Kennedy Part 01",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2001/view",
+   "page": "54 of 59"
+  }
+ ],
+ "newness": "We found no earlier report of the call. Books on Kennedy and Hoover were not searched, and the file may have been public for years.",
+ "limits": "The pages do not say who made the call, what story was used, why the FBI was interested, or whether the Pentagon was later told more.",
+ "seo_title": "FBI made a “pretext call” about Robert Kennedy in 1954",
+ "meta_description": "In 1954 the FBI used a pretext call to the Senate’s pay office to check on Robert Kennedy. The reason is still blacked out.",
+ "doc_date": "August 1954",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "JFK Library: Robert F. Kennedy",
+   "url": "https://www.jfklibrary.org/learn/about-jfk/the-kennedy-family/robert-f-kennedy/fast-facts-robert-f-kennedy"
+  },
+  {
+   "claim": "Justice Department: Robert F. Kennedy",
+   "url": "https://www.justice.gov/ag/bio/kennedy-robert-francis"
+  }
+ ]
+}

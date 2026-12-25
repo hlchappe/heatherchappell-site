@@ -1,0 +1,53 @@
+{
+ "slug": "veiled-threats",
+ "headline": "The FBI tested a hate letter about the Kennedys for prints and chose not to tell RFK",
+ "fact": [
+  "In March 1961, J. Edgar Hoover sent Attorney General Robert Kennedy a copy of an unsigned letter that attacked the Kennedy family. A note typed on the FBI’s own copy records something Hoover’s letter left out. It says Kennedy was “not being advised” of fingerprint tests on the letter and a cover note sent with it. He was to be told of “any positive results.”"
+ ],
+ "quote": "The Attorney General is not being advised of fingerprint examinations made on the letters. He should be advised of any positive results.",
+ "quote_by": "Note on the FBI’s own copy of Hoover’s letter to Robert Kennedy, March 28, 1961",
+ "surprising": [
+  "Kennedy was a target of the letter, and he was also the FBI’s boss. The FBI’s Los Angeles chief had seen “some veiled threats” in it. On orders from headquarters, he did not take it to the local Secret Service. He sent a copy to Washington so that the FBI could decide who should be told."
+ ],
+ "context": [
+  "The five-page letter was addressed to Jack Warner, the head of Warner Bros. It said the studio should not make a film about John F. Kennedy’s Navy service in World War II. The film, “PT 109,” came out in 1963.",
+  "Hoover told Robert Kennedy that the FBI was sharing the letter with no one else. A month later, an FBI memo said the lab had found 12 unknown fingerprints. Four were traced to a person whose name is blacked out. Eight were not. The memo saw no apparent break of the extortion law. Finding the writer, it said, would take an open investigation, and it advised against one."
+ ],
+ "big_picture": [
+  "The pages show the FBI making two quiet choices about a letter on the president’s family. It held the letter back from the local Secret Service, and it held back a detail from the attorney general. They do not show that anyone was in danger, or that Kennedy objected."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 03",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2003/view",
+   "page": "22 of 93"
+  },
+  {
+   "file": "Robert F. Kennedy Part 03",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2003/view",
+   "page": "26 of 93"
+  },
+  {
+   "file": "Robert F. Kennedy Part 03",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2003/view",
+   "page": "27 of 93"
+  },
+  {
+   "file": "Robert F. Kennedy Part 03",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2003/view",
+   "page": "43 of 93"
+  }
+ ],
+ "newness": "We found no earlier report of these pages. Books on Kennedy and Hoover were not searched, and the file may have been public for years.",
+ "limits": "The pages do not say why Kennedy was not told about the tests, who wrote the letter, or whether the Secret Service or Kennedy learned more by some other route.",
+ "seo_title": "FBI kept fingerprint tests on a hate letter from RFK",
+ "meta_description": "In 1961 the FBI sent Robert Kennedy a hate letter about his family. A note on its own copy says he was not told of fingerprint tests.",
+ "doc_date": "March 28, 1961",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "American Film Institute: PT 109",
+   "url": "https://catalog.afi.com/Film/22736-PT-109"
+  }
+ ]
+}

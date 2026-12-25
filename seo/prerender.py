@@ -8,8 +8,9 @@ view already rendered into the DOM and the body class set, so it shows with Java
   /deep-dives/                     archive (all briefings)            page_type dives_index
   /deep-dives/topic/<topic-slug>/  one topic's briefings              page_type topic
   /deep-dives/<slug>/              full briefing text                 page_type dive
-  /fbi-vault-surprises/            AI briefs on FBI Vault files       page_type vault_index
+  /fbi-vault-surprises/            articles, Epstein texts, briefs    page_type vault_index
   /fbi-vault-surprises/<slug>/     one brief (vault_briefs/*.json)    page_type vault_brief
+                                   or article (vault_articles/*.json)  page_type vault_article
   /story/                          the short story, expanded          page_type story
   /episodes/                       every SIDE EYE episode             page_type episodes
   /side-eye/                       magazine + show sections           page_type side_eye
@@ -1252,7 +1253,7 @@ def _hook(modname, fn):
 
 
 def _call(f, page_type, ctx):
-    if not f or page_type in ("work_article", "vault_index", "vault_brief"):  # built here / in seo/vault.py; meta.py and jsonld.py don't know these types
+    if not f or page_type in ("work_article", "vault_index", "vault_brief", "vault_article"):  # built here / in seo/vault.py; meta.py and jsonld.py don't know these types
         return None
     try:
         return f(page_type, ctx)
@@ -1398,7 +1399,7 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
              {"title": f"{d.get('title') or md.get('title')} · Heather Chappell", "description": _desc(d.get("bottomLine")), "image": head_abs},
              divepage(render_dive(slug, d, DD, p)), f"dive:{slug}", "dive-on", og_type="article")
 
-    # FBI Vault Surprises: index + one page per brief (vault_briefs/*.json, rendered by seo/vault.py)
+    # Surprises from the FBI and Epstein Files: index + one page per brief (vault_briefs/*.json, rendered by seo/vault.py)
     if vlt:
         card_abs = _abs("assets/share-card.jpg")
         emit(vault.ROOT, "vault_index", ctx_for("vault_index", vault.ROOT),
@@ -1409,6 +1410,11 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
             emit(p, "vault_brief", ctx_for("vault_brief", p),
                  {"title": vault.smart(b["seo_title"]), "description": vault.smart(b["meta_description"]), "image": card_abs},
                  divepage(vault.render_brief(b, vlt)), f"vault:{b['slug']}", "dive-on", og_type="article", head_extra=vault.ld_brief(b, vlt))
+        for a in vlt["arts"]:
+            p = vault.path(a)
+            emit(p, "vault_article", ctx_for("vault_article", p),
+                 {"title": vault.smart(a["seo_title"]), "description": vault.smart(a["meta_description"]), "image": card_abs},
+                 divepage(vault.render_article(a, vlt)), f"vault:{a['slug']}", "dive-on", og_type="article", head_extra=vault.ld_article(a, vlt))
 
     # story
     if 'id="story"' in base_doc:

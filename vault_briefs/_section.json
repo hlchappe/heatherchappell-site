@@ -1,21 +1,30 @@
 {
- "title": "FBI Vault Surprises",
- "seo_title": "FBI Vault Surprises: Little-Known Facts in FBI Files",
- "meta_description": "Short, plain-language briefs on little-reported facts in the FBI's public files, from JFK and MLK to Jack Ruby. Written by AI, with a link to each FBI file.",
+ "title": "Surprises from the FBI and Epstein Files",
+ "seo_title": "Surprises from the FBI and Epstein Files · Heather Chappell",
+ "meta_description": "Plain-language articles on little-reported facts in the FBI's public files, from JFK to the Clinton emails, plus Jeffrey Epstein's texts, word for word.",
  "updated": "2026-12-25",
- "kicker": "New · AI briefs Claude writes for me",
- "intro": "The FBI posts scanned case files in an online reading room called the Vault. I have {Claude} read them and write a short brief on each fact that has had little or no news coverage: what the page says, why it's surprising, and what it means.",
- "home_cta": "Read all {n} briefs",
+ "kicker": "New · AI articles Claude writes for me",
+ "intro": "The FBI posts scanned case files in an online reading room called the Vault. {Claude} reads them for me and writes articles on facts that have had little or no news coverage. Each article links to its surprises: short briefs on one fact, with the FBI page it comes from. The Epstein section holds his texts, word for word, as SIDE EYE videos.",
+ "home_cta": "Read all {n} articles",
  "how_title": "How to read these",
- "how": "FBI files hold tips, rumors and opinions along with facts, so each brief says who claimed what. Being named in a file is no sign of guilt. “We found no earlier report” means that web searches turned up nothing; older newspapers and books may have more. Claude wrote each brief, and a separate AI check compared it with saved pictures of the FBI pages. A few dates rest on the first reader’s notes.",
+ "how": "FBI files hold tips, rumors and opinions along with facts, so each piece says who claimed what. Being named in a file is no sign of guilt. “We found no earlier report” means that web searches turned up nothing; older newspapers and books may have more. Claude wrote the articles and briefs. A separate AI check compared the briefs with saved pictures of the FBI pages, and the articles with the briefs. A few dates rest on the first reader’s notes.",
  "correct_cta": "Spot a mistake? Tell me.",
- "featured": [
-  "jfk-jr-fbi-revolver",
-  "nothing-on-paper-lbj",
-  "lawyers-asked-for-protection",
-  "jack-ruby-film-claim",
-  "senator-reporting-to-fbi",
-  "ray-wanted-king-files"
+ "articles_title": "From the FBI Vault",
+ "articles_note": "Each article ties a set of surprises into one story and links to every one of them.",
+ "articles": [
+  "kennedy-doubts",
+  "bugging-feud",
+  "file-on-the-boss",
+  "kings-1964",
+  "ray-after-the-plea",
+  "still-looking",
+  "who-got-logged",
+  "cover-stories",
+  "no-protection",
+  "email-case",
+  "clinton-pages",
+  "the-one-who-got-away",
+  "crime-files"
  ],
  "subjects": [
   {
@@ -28,7 +37,9 @@
     "sixth-floor-window-film",
     "hoover-against-secrecy",
     "tampa-fair-play",
-    "lynd-on-kennedy"
+    "lynd-on-kennedy",
+    "was-the-cia-in-dallas",
+    "seven-weeks-of-mail"
    ]
   },
   {
@@ -60,7 +71,15 @@
     "not-guarded",
     "own-office-fingerprints",
     "limits-for-the-boss",
-    "rash-request"
+    "rash-request",
+    "empty-shells",
+    "veiled-threats",
+    "no-public-indication",
+    "pretext-call-1954",
+    "training-flight",
+    "absolutely-no-part",
+    "inept-questioning",
+    "check-the-professor"
    ]
   },
   {
@@ -95,7 +114,13 @@
     "horrified-at-the-proposal",
     "no-dissemination",
     "for-use-of-president",
-    "another-ruby"
+    "another-ruby",
+    "skeleton-in-closet",
+    "our-south-your-south-africa",
+    "new-situation",
+    "bimini-rest",
+    "dictated-letter",
+    "eleven-oclock-news"
    ]
   },
   {
@@ -144,7 +169,18 @@
     "carfare",
     "rustin-tips",
     "rustin-passport",
-    "nothing-to-report"
+    "nothing-to-report",
+    "catch-all",
+    "naacp-not-significant",
+    "party-admitted",
+    "rehash",
+    "one-in-nine-hundred",
+    "half-an-hour",
+    "black-like-me",
+    "citizens-council",
+    "greenberg-summary",
+    "langford-entry",
+    "rose-parade"
    ]
   },
   {
@@ -176,7 +212,8 @@
     "haiti-airport",
     "thirty-one-of-sixty-five",
     "five-signed-forms",
-    "told-to-me"
+    "told-to-me",
+    "due-the-next-day"
    ]
   },
   {
@@ -197,7 +234,10 @@
     "wrong-birth-year",
     "girl-scouts-said-no",
     "closed-despite-the-names",
-    "seize-two-million"
+    "seize-two-million",
+    "plea-before-surrender",
+    "where-is-he-now",
+    "trial-in-france"
    ]
   },
   {
@@ -212,5 +252,18 @@
     "no-interviews-allowed"
    ]
   }
+ ],
+ "home_cta2": "See all {n} surprises",
+ "epstein_title": "From the Epstein files",
+ "epstein_note": "SIDE EYE episodes that show Jeffrey Epstein’s texts word for word, in the order they were sent, from the Justice Department’s Epstein Library.",
+ "briefs_title": "All the surprises",
+ "briefs_note": "Every FBI Vault brief, by subject. Each one covers a single fact and links to its FBI file and page.",
+ "featured_articles": [
+  "kennedy-doubts",
+  "bugging-feud",
+  "kings-1964",
+  "ray-after-the-plea",
+  "still-looking",
+  "email-case"
  ]
 }

@@ -1,0 +1,59 @@
+{
+ "slug": "dictated-letter",
+ "headline": "FBI report: a letter over King's name nearly matched one dictated by an aide he let go",
+ "fact": [
+  "An FBI report from January 1965 looks back at a letter from the year before. The letter was on the letterhead of Martin Luther King Jr.'s group, with his “purported signature.” The report says it was the same, “except for minor changes,” as one that Jack O'Dell had dictated on February 3, 1964. King had asked O'Dell to leave his staff the summer before. The report cites two coded sources and does not say how they knew."
+ ],
+ "quote": "shows that except for minor changes it is identical to the above mentioned letter which was dictated by O'DELL.",
+ "quote_by": "FBI Atlanta office, report of January 8, 1965, citing a coded source and the date April 2, 1964",
+ "surprising": [
+  "O'Dell's 1963 exit is well known. This report has him back at work on a King letter about seven months later. Slater King, who led the movement in Albany, Georgia, had praised O'Dell's “wonderful suggestion” and asked for a draft. Days later, Slater King reportedly told O'Dell that Martin Luther King had read the letter, “approved it generally” and wanted to add more."
+ ],
+ "context": [
+  "O'Dell ran voter sign-up work for King's group and had once been a Communist Party member. In June 1963, the Kennedy White House told King that keeping O'Dell was a risk. King asked O'Dell to resign, and called it “a significant sacrifice.”",
+  "The letter was about a court case. In August 1963, a federal grand jury had charged Slater King and other Albany leaders. The letter asked people to urge the attorney general to drop the charges. Martin Luther King had already written a newspaper column titled “Albany Justice” that January."
+ ],
+ "big_picture": [
+  "The FBI kept this in a file called “Communist Influence in Racial Matters.” The letter asks for something ordinary: mail to a public official about a court case. The same report has a King staff secretary telling O'Dell, in December 1963, that King said he “might as well still have” him. The people who had bothered King about it still did. That remark is third hand."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "96 of 421"
+  },
+  {
+   "file": "100-HQ-442529 Part 35",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view",
+   "page": "95 of 421"
+  }
+ ],
+ "newness": "We found no earlier report of the matching letters. That O'Dell stayed in touch with King's circle after 1963 is known, and the pages may have been public for years.",
+ "limits": "The pages do not include either letter, and they do not show that O'Dell steered King's views or acted for the Communist Party.",
+ "seo_title": "Jack O'Dell and a 1964 letter over King's name",
+ "meta_description": "An FBI report says a 1964 letter over King's name was nearly identical to one dictated by Jack O'Dell, who had left King's staff.",
+ "doc_date": "January 8, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Stanford King Institute: Jack O’Dell",
+   "url": "https://kinginstitute.stanford.edu/odell-hunter-pitts-jack"
+  },
+  {
+   "claim": "Wikipedia: Jack O'Dell",
+   "url": "https://en.wikipedia.org/wiki/Jack_O%27Dell"
+  },
+  {
+   "claim": "SNCC Digital Gateway: 1964 leaflet on the Albany case",
+   "url": "https://snccdigital.org/wp-content/uploads/digitalcollections/64_scef_albany-case.pdf"
+  },
+  {
+   "claim": "New Georgia Encyclopedia: Slater King",
+   "url": "https://www.georgiaencyclopedia.org/articles/history-archaeology/slater-king-1927-1969/"
+  },
+  {
+   "claim": "Stanford King Institute: “Albany Justice,” January 1964",
+   "url": "https://okra.stanford.edu/link/document640118-000"
+  }
+ ]
+}

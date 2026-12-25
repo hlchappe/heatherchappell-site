@@ -1,0 +1,51 @@
+{
+ "slug": "eleven-oclock-news",
+ "headline": "A pastor told TV news he would protest King’s arrest. The FBI told police and the Army",
+ "fact": [
+  "Rev. Thomas Kilgore went on the 11 p.m. news in Los Angeles on February 1, 1965. He said he would lead a protest at City Hall the next day over the arrest of Martin Luther King Jr. An urgent FBI message marked 1:15 a.m. says the bureau had already told the city police and the Army. It adds that “racial sources” were being alerted."
+ ],
+ "quote": "RACIAL SOURCES BEING ALERTED.",
+ "quote_by": "FBI Los Angeles office, urgent teletype to J. Edgar Hoover, February 2, 1965",
+ "surprising": [
+  "Kilgore’s plan was no secret, since he had announced it on TV. The message gives no sign that the FBI expected trouble. It says the protest would be aimed at the Justice Department, which the FBI is part of. “Racial sources” likely meant people who gave the FBI news about civil rights groups."
+ ],
+ "context": [
+  "King had been arrested that day in Selma, Alabama. He was leading more than 250 people to the courthouse to register to vote. All were charged with parading without a permit.",
+  "Kilgore was pastor of Second Baptist Church in Los Angeles and had known King’s family since his college days. He set up the Los Angeles branch of King’s group, the Southern Christian Leadership Conference. The message was filed under “Communist Influence in Racial Matters.” Later that day, headquarters wrote back that it did “not appear to pertain” to that subject. It told Los Angeles to use a plain title on its full report. It did not question the calls to the police and the Army."
+ ],
+ "big_picture": [
+  "A handwritten note on the message appears to say that a government lawyer was told on February 2 and did not ask for an investigation. By then the word was out to the police, the Army and the FBI’s sources. The page gives a clear view of how fast the bureau moved on news of a planned protest."
+ ],
+ "source": [
+  {
+   "file": "100-HQ-442529 Part 37",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-37/view",
+   "page": "212 of 296"
+  },
+  {
+   "file": "100-HQ-442529 Part 37",
+   "url": "https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-37/view",
+   "page": "211 of 296"
+  }
+ ],
+ "newness": "We found no earlier report of this message. The page may have been public for years.",
+ "limits": "The pages do not say why the alert went out, whether the protest took place or what the police and Army did with the news.",
+ "seo_title": "An 11 p.m. TV interview and an FBI alert on King",
+ "meta_description": "In 1965 a Los Angeles pastor said on TV he would protest King’s arrest in Selma. The FBI told police and the Army and alerted its sources.",
+ "doc_date": "February 2, 1965",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Equal Justice Initiative: February 1, 1965",
+   "url": "https://calendar.eji.org/racial-injustice/feb/1"
+  },
+  {
+   "claim": "Wikipedia: Thomas Kilgore Jr.",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Kilgore_Jr."
+  },
+  {
+   "claim": "USC: Martin Luther King Jr. in Los Angeles",
+   "url": "https://today.usc.edu/martin-luther-king-usc-los-angeles-moments-and-mission/"
+  }
+ ]
+}

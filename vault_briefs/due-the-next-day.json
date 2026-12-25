@@ -1,0 +1,62 @@
+{
+ "slug": "due-the-next-day",
+ "headline": "The FBI asked for rulings on 17 Clinton case emails by the next day. They took 20 days",
+ "fact": [
+  "On May 19, 2016, the FBI asked the State Department to rule on how secret 17 emails were, and to finish by May 20. The emails were part of the inquiry into Hillary Clinton’s private email. State had been handed 16 of them on May 16. An FBI list shows that 13 of the 17 had first gone to State in November 2015. State’s answers are dated June 8."
+ ],
+ "quote": "these documents have since been determined to be relevant to current investigative activities. It is therefore requested that they are prioritized over other pending classification review requests from the FBI.",
+ "quote_by": "Peter Strzok, an FBI section chief, letter to Gregory Starr of the State Department, May 19, 2016",
+ "surprising": [
+  "The case closed less than two months later. Yet here the FBI was still asking for rulings, most of them on papers State had held for six months. The letter gives no reason for the short deadline. It does not say what the “current investigative activities” were."
+ ],
+ "context": [
+  "Clinton used private email for work when she was secretary of state. The FBI wanted to know if secret material had been mishandled. So it mattered how secret each email was on the day it was sent. Many of the 17 were about calls with foreign officials.",
+  "Starr ran security for State. He rated one email Secret and two Confidential when sent. He rated the other 14 as not classified. Yet State’s own review for public release had marked two of those 14 Confidential. The two reviews had different purposes, and the chart does not explain the gap.",
+  "The FBI interviewed Clinton on July 2. The case closed that month with no charges. No page here ties the deadline to either date."
+ ],
+ "big_picture": [
+  "The FBI could ask for a fast answer, but it had to wait for State’s rulings. The chart gives both sides of the argument something. Three emails were judged classified when sent, and 14 were not."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 53",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2053/view",
+   "page": "108 of 110"
+  },
+  {
+   "file": "Hillary R. Clinton Part 53",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2053/view",
+   "page": "110 of 110"
+  },
+  {
+   "file": "Hillary R. Clinton Part 55",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2055/view",
+   "page": "97 of 146"
+  },
+  {
+   "file": "Hillary R. Clinton Part 55",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2055/view",
+   "page": "102 of 146"
+  }
+ ],
+ "newness": "We found no earlier report of this deadline. Stamps on the pages are dated January 2017, so they may have been public for years.",
+ "limits": "The counts come from adding up lines in two charts, and the pages do not say why the FBI was in a hurry or whether it pressed State again.",
+ "seo_title": "FBI wanted Clinton email rulings by the next day",
+ "meta_description": "On May 19, 2016, the FBI asked State to rule on 17 Clinton case emails by the next day. The answers came on June 8.",
+ "doc_date": "May 19, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Fortune: Clinton’s FBI interview",
+   "url": "https://fortune.com/2016/07/02/fbi-clinton-email-interview/"
+  },
+  {
+   "claim": "PBS NewsHour: case closed with no charges",
+   "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  },
+  {
+   "claim": "State Department, Office of the Historian: Gregory B. Starr",
+   "url": "https://history.state.gov/departmenthistory/people/starr-gregory-b"
+  }
+ ]
+}

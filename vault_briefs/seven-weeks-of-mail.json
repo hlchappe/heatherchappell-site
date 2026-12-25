@@ -1,0 +1,58 @@
+{
+ "slug": "seven-weeks-of-mail",
+ "headline": "The State Department logged a future JFK critic’s mail for seven weeks, then fired him",
+ "fact": [
+  "Harold Weisberg became known for attacking the official story of the Kennedy assassination. Sixteen years before Dallas, the government was studying him. An FBI memo of November 20, 1947, says the State Department, where he worked, put a “mail cover” on him that April 14. It ran until June 2. On June 23, he was dismissed. A mail cover is a log of what is on the outside of a person’s mail."
+ ],
+ "quote": "It was also noted that on April 14, 1947, the State Department placed a mail cover on Weisberg. This coverage was discontinued on June 2, 1947.",
+ "quote_by": "FBI memo on its review of the State Department’s file, November 20, 1947",
+ "surprising": [
+  "The early case, as the memo tells it, rested on little. On December 5, 1946, State asked the FBI to check Weisberg’s name. The answer was “No information.” On December 20, State got a tip that he was a friend of people “active in Gregory case.” The memo says the source of that tip was not stated."
+ ],
+ "context": [
+  "“Gregory” was the FBI’s code name for Elizabeth Bentley, a former courier for Soviet spies who named dozens of people. In March 1947, President Truman had ordered loyalty checks on federal workers. That June, State fired ten workers as security risks, Weisberg among them. They got no hearing. By that November, State had let all ten resign “without prejudice,” meaning with no mark against them.",
+  "Weisberg became a poultry farmer in Maryland. In 1965 he put out “Whitewash,” one of the first books to attack the Warren Commission. That panel had found that Lee Harvey Oswald killed President Kennedy and acted alone."
+ ],
+ "big_picture": [
+  "The memo says State never asked the FBI to help investigate. State did the work itself: it checked with neighbors, references and the police, and it logged his mail. The page gives no reason for the firing. It does not say that the mail turned up anything."
+ ],
+ "source": [
+  {
+   "file": "Harold Weisberg Part 01 (Final)",
+   "url": "https://vault.fbi.gov/harold-weisberg/Harold%20Weisberg%20Part%2001%20%28Final%29/view",
+   "page": "11 of 178"
+  }
+ ],
+ "newness": "We found no earlier report of the mail watch. The 1947 firings are well known, and Weisberg got many of his own FBI records years ago, so specialists may have seen this page.",
+ "limits": "The page does not say why Weisberg was dismissed, what the mail watch found, or whether the two were linked.",
+ "seo_title": "State Department logged a future JFK critic’s mail",
+ "meta_description": "A 1947 FBI memo says the State Department logged Harold Weisberg’s mail for seven weeks. Three weeks later it dismissed him.",
+ "doc_date": "November 20, 1947",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Wikipedia: Harold Weisberg",
+   "url": "https://en.wikipedia.org/wiki/Harold_Weisberg"
+  },
+  {
+   "claim": "Time: The Administration Reversal",
+   "url": "https://time.com/archive/6775859/the-administration-reversal/"
+  },
+  {
+   "claim": "Wikipedia: Elizabeth Bentley",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Bentley"
+  },
+  {
+   "claim": "Wikipedia: Executive Order 9835",
+   "url": "https://en.wikipedia.org/wiki/Executive_Order_9835"
+  },
+  {
+   "claim": "Wikipedia: Mail cover",
+   "url": "https://en.wikipedia.org/wiki/Mail_cover"
+  },
+  {
+   "claim": "Lawrence Journal-World, 2002: Harold Weisberg",
+   "url": "https://www2.ljworld.com/news/2002/feb/23/warren_commission_critic/"
+  }
+ ]
+}

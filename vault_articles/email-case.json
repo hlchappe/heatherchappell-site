@@ -1,0 +1,87 @@
+{
+ "slug": "email-case",
+ "subject": "The Clintons",
+ "title": "The FBI ran the Clinton email case, but other people held many of the answers",
+ "dek": "Pages from the FBI's file show agents asking the CIA, the State Department and others for help. Some answers came late, some were disputed, and some were nearly empty.",
+ "sections": [
+  {
+   "h": "",
+   "paras": [
+    "The FBI opened its Hillary Clinton email case on July 10, 2015. That same day, someone at the bureau wrote a short question by hand: [\"Can we put on hold?\"](brief:first-day-notes)",
+    "The question sits in a list of things to ask the watchdog office of the U.S. spy agencies. The line above it asks if public records requests would \"still be processed and reviewed.\" A judge had ordered the State Department to release Clinton's emails every 30 days. No answer to the question is written on the page. The page does not show that the FBI ever formally asked for a pause. The next batch of emails came out on July 31.",
+    "Clinton was secretary of state from 2009 to early 2013. She used a private email account for work, on a server at her home in New York. The FBI looked at whether secret information had been mishandled. Papers from the case are now in its online reading room, the Vault. In the pages covered here, the FBI runs the case, yet it often has to ask someone else for the answer. Some replies were plain. Others came back late, disputed, hedged or nearly empty."
+   ]
+  },
+  {
+   "h": "The owner of a secret gets the last word",
+   "paras": [
+    "Much of the case turned on how secret each email was on the day it was sent. For the FBI's count, the agencies that owned the information had the final say.",
+    "That gave those agencies a voice in the FBI's own plans. In February 2016, the FBI had more emails that held CIA information. It planned to use them in witness interviews before the CIA had checked them. [The CIA objected](brief:cia-objected). Its memo to the FBI director reads, \"CIA non-concurs with this plan.\" It offered to help quickly. The page does not show how the dispute ended.",
+    "State's ratings could take longer than the FBI wanted. On May 19, 2016, the FBI asked the State Department to rate 17 emails [by the next day](brief:due-the-next-day). The letter gave no reason for the rush. An FBI list shows that 13 of the 17 had first gone to State in November 2015. State's answers are dated June 8.",
+    "The answers did not all point one way. Gregory Starr, who ran security for State, rated three of those 17 emails classified when sent. Starr rated the other 14 as not classified. On June 24, Starr sent the FBI ratings for 65 emails that State had marked Secret when it made them public. [Starr called 34 of them classified when sent](brief:thirty-one-of-sixty-five) and 31 not, by a count of the lines on the charts. The two State reviews had different purposes, and the charts give no reasons.",
+    "In October 2015, State's security officers were asked for records on 35 people, to help an FBI inquiry. They found records for 16. Their memo says they were \"only able to find\" [five signed secrecy forms](brief:five-signed-forms) from one group. The names are blacked out, and the pages do not say how many people the five were measured against. A form that was not found may still have been signed."
+   ]
+  },
+  {
+   "h": "Two searches, almost nothing found",
+   "paras": [
+    "The FBI also asked other agencies to look through their own email for Clinton's private domain, the part of an address after the @ sign.",
+    "The Defense Intelligence Agency, a Pentagon spy agency, searched three systems. Two of them carry secret and top secret traffic. The first search found 87 emails that mentioned the domain. [All were news items or links to news stories](brief:eighty-seven-mentions). A second search found no records.",
+    "The Justice Department, which is the FBI's parent agency, was asked about [39 of its own accounts](brief:fbi-asks-its-own-boss), and then for a wider search. It reported no emails to or from Clinton's domain. That answer had a limit. The department's main email log kept only two years of data, so the search of it began in February 2014. Clinton had left office a year before. Two offices with longer records found nothing either."
+   ]
+  },
+  {
+   "h": "Logins with no clear owner",
+   "paras": [
+    "In August 2016, weeks after the case closed, the FBI's Washington office wrote a memo on logins.",
+    "Some logins to Clinton's server came from U.S. Air Force internet addresses. The FBI saw a plain cause as likely. [Clinton's iPads may have joined the wireless network](brief:air-force-logins) on the Air Force plane that flew her on official trips. The dates lined up with her travel, but the memo does not prove it.",
+    "Other tries were aimed at an iCloud account tied to her email address. They began [the day after The New York Times reported on her private email](brief:day-after-the-news) in March 2015, and they failed. The FBI traced some of them to a company. Its chief executive thought a client had probably made them, but could not verify that, and the company kept no logs of past client searches.",
+    "A man under FBI investigation gave another piece. He [admitted trying to get into many celebrities' iCloud accounts](brief:celebrity-hacker-claim), including the one tied to Clinton. He said he never got into hers. The FBI thought he was likely behind some of the tries. His name is hidden, and the page does not say if he was charged.",
+    "One claim came from outside the government. A private report said that someone got into Clinton's server on May 22, 2009. Judicial Watch, a conservative group suing for email records, had paid for the search behind it. The FBI spoke with a man who worked on the report. By an agent's handwritten notes, he was \"not sure about where this came from.\" In the margin is a quote: [\"It was told to me.\"](brief:told-to-me) The notes do not settle whether the server was ever broken into."
+   ]
+  },
+  {
+   "h": "When a few words carry the weight",
+   "paras": [
+    "In an email from August 2011, a Clinton aide wrote that a State tech official had heard [\"the chapp server is down.\"](brief:the-chapp-server) \"Chapp\" probably means Chappaqua, the New York town where Clinton had a home, but the page does not say so. It is one aide's account of a phone call, and it does not show whether the official knew whose server it was. His lawyer wrote that he told House investigators in 2015 he had \"no memory or knowledge\" of the server. A 2018 watchdog report says FBI agents showed him papers that suggested he knew of it. He said he learned from the news that she used personal email for work. Prosecutors said that, as far as they knew, he faced no criminal exposure.",
+    "The FBI's own records could disagree. Agents interviewed Huma Abedin, a longtime Clinton aide, in January 2017. The typed report says she \"did have the credentials or passcode\" to Clinton's BlackBerry or email account. The handwritten notes say she \"did not have credentials.\" The likeliest reason is [a dropped \"not\"](brief:one-missing-word) in the typed copy. That is an inference. It does not suggest that Abedin did wrong. Both records have her never logging in to Clinton's account.",
+    "Four months later, FBI Director James Comey testified to senators about Clinton emails found on the laptop of a former congressman, Anthony Weiner. That same day, a worker in the FBI's legal office [flagged a possible misstatement](brief:comey-misstatement), \"just in case.\" Comey had spoken of emails going to Weiner, the note said, and \"did not say Weiner's computer.\" The writer was unsure. Six days later, the FBI told the Senate in a letter that most of the emails had likely reached the laptop through backups, and few were forwarded by hand. The page does not show that Comey was told of the note."
+   ]
+  },
+  {
+   "h": "What the case did settle",
+   "paras": [
+    "The FBI did get firm answers on its central question. In July 2016, Comey said the agencies had found that 110 emails, in 52 chains, held information that was classified when sent or received. Eight of those chains held Top Secret information. Comey said Clinton and her colleagues were \"extremely careless.\" In 2019, a State Department review blamed 38 people for 91 security violations and said secret information that had ended up on the private system ran a higher risk of getting out. Clinton's critics can point to all of that.",
+    "Her defenders can point to the same sources. Comey also said the FBI \"did not find clear evidence\" that she or her colleagues meant to break the law, and that \"no reasonable prosecutor would bring such a case.\" The FBI found no direct evidence that her email domain was hacked, though it called a break-in possible. The 2019 State review found \"no persuasive evidence of systemic, deliberate mishandling of classified information.\"",
+    "The Justice Department closed the case in July 2016, and no one was charged. A second look that fall changed nothing. In 2018, the department's inspector general faulted some of Comey's choices and some FBI staff texts. The report found no evidence that bias affected the prosecutors' conclusions.",
+    "Even then, one more question went from office to office. In April 2018, the FBI's New York office sent Washington new details from a related investigation. What they were is blacked out. On one point, the squad said it was \"not in a position to assess.\" The memo's result was [no further action](brief:nothing-more-to-do-2018), and it left any other step up to New York."
+   ]
+  }
+ ],
+ "limits": "These pages are a small selection from a file that runs to dozens of parts, chosen because we found little or no earlier news coverage of them. They do not show the whole case, and many names and reasons are blacked out. A reply that found nothing covers only what that agency searched. Being named in an FBI file is no sign of guilt.",
+ "seo_title": "Inside the FBI's Clinton email case: who had answers",
+ "meta_description": "Pages from the FBI's Clinton email file show agents waiting on the CIA, the State Department and others. No one was charged.",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "CNN: key dates in the FBI's Clinton email case",
+   "url": "https://amp.cnn.com/cnn/2018/06/14/politics/key-dates-fbi-hillary-clinton-emails"
+  },
+  {
+   "claim": "FBI: Statement by Director James B. Comey, July 5, 2016",
+   "url": "https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b.-comey-on-the-investigation-of-secretary-hillary-clintons-use-of-a-personal-e-mail-system"
+  },
+  {
+   "claim": "PBS NewsHour: case closed with no charges",
+   "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  },
+  {
+   "claim": "UPI: State Department review of the emails, October 2019",
+   "url": "https://www.upi.com/Top_News/US/2019/10/18/State-Department-finds-violations-in-Clinton-email-probe-but-no-deliberate-mishandling/8111571436591/"
+  },
+  {
+   "claim": "Justice Department inspector general: June 2018 report announcement",
+   "url": "https://oig.justice.gov/news/doj-oig-releases-report-various-actions-federal-bureau-investigation-and-department-justice"
+  }
+ ]
+}

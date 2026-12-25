@@ -1,0 +1,51 @@
+{
+ "slug": "check-the-professor",
+ "headline": "A professor protested a film to the White House. An FBI man suggested a file check on him",
+ "fact": [
+  "In February 1961, a Colorado professor wrote to the White House. He objected to the Defense Department’s use of a film called “Operation Abolition.” The letter reached Robert Kennedy’s press chief, who did not know what to do with it. Over lunch, an FBI office chief suggested that the FBI check the professor in its files. Then it could draft a “noncommittal” reply."
+ ],
+ "quote": "check the professor through our files (as it is quite obvious from the content of the letter that we would have a record on him), then send a noncommittal form for replying",
+ "quote_by": "FBI office chief Auerbach, in a memo to J. Edgar Hoover, February 20, 1961",
+ "surprising": [
+  "The professor had complained to the president’s office about a film. The FBI man thought it was “quite obvious” from the letter alone that the FBI would have a record on its writer. His memo also says the matter “obviously did not concern” the Justice Department and should be answered by the White House."
+ ],
+ "context": [
+  "“Operation Abolition” was made for the House Un-American Activities Committee, which looked for Communists. It showed students protesting the committee in San Francisco in May 1960, and police arresting 64 people. The film said Communists were behind it. Critics, among them church leaders and the ACLU’s Northern California branch, called it unfair or misleading. Hoover praised it.",
+  "The armed forces bought copies, and the Army alone had 30 prints. Other people wrote in to protest as well. By September 1961, Defense Secretary Robert McNamara had taken the film off the approved list and barred the military from using it at public events."
+ ],
+ "big_picture": [
+  "The press chief, Edwin Guthman, was weeks into his job. He said he would talk to the FBI official who handled such things. The memo shows how quickly a letter of complaint could lead to talk of a file check, even when the FBI man himself saw no role for the Justice Department."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 02",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2002/view",
+   "page": "82 of 94"
+  },
+  {
+   "file": "Robert F. Kennedy Part 02",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2002/view",
+   "page": "83 of 94"
+  }
+ ],
+ "newness": "We found no earlier report of this memo. The fight over the film was widely covered at the time. Books on Kennedy and Hoover were not searched, and the file may have been public for years.",
+ "limits": "The memo does not name the professor or show that the check was made, that any record existed, or what reply was sent.",
+ "seo_title": "FBI man on a professor’s protest: check our files",
+ "meta_description": "In 1961 a professor protested a film to the White House. An FBI office chief suggested checking him in FBI files before a reply was sent.",
+ "doc_date": "February 20, 1961",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Princeton University Archives: Operation Abolition",
+   "url": "https://universityarchives.princeton.edu/2010/10/operation-abolition-and-operation-correction"
+  },
+  {
+   "claim": "Time, on Operation Abolition",
+   "url": "https://content.time.com/time/subscriber/article/0,33009,894425,00.html"
+  },
+  {
+   "claim": "The Nation, September 1961: The Brass Trumpet",
+   "url": "https://www.stanleymeisler.com/article/the-brass-trumpet"
+  }
+ ]
+}

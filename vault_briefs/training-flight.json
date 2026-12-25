@@ -1,0 +1,50 @@
+{
+ "slug": "training-flight",
+ "headline": "Robert Kennedy’s 1961 flight to New York was listed as a “training flight,” FBI memo says",
+ "fact": [
+  "An FBI memo of April 18, 1961, says Attorney General Robert Kennedy was about to fly from Washington to New York on a military plane. He had asked, through a White House staff member, for an FBI man and car to meet him. He did not say why he was going. The staff member thought it was urgent and private, because the flight was listed as a “training flight.” The memo does not mention Cuba, where the Bay of Pigs landing had begun the day before."
+ ],
+ "quote": "it is apparently a matter of urgency and of a confidential nature, as the flight is being listed as a “training flight.”",
+ "quote_by": "A White House staff member’s view, as reported by J. A. Sizoo of the FBI, April 18, 1961",
+ "surprising": [
+  "The FBI worked under Kennedy, yet it was not told the purpose of his trip. The memo records no further questions. The FBI agreed, and told its New York chief to have a car and driver meet the plane and “take him wherever he needs to go.”"
+ ],
+ "context": [
+  "The date is what stands out. On April 17, about 1,400 Cuban exiles trained by the CIA had landed at the Bay of Pigs to try to bring down Fidel Castro. The invasion was crushed on April 19.",
+  "On April 19, Kennedy sent his brother, President John F. Kennedy, a memo on what to do next about Cuba. On April 22 he sat on the board that began to study what had gone wrong."
+ ],
+ "big_picture": [
+  "The memo was written before takeoff, so it shows a plan and leaves the trip itself unproved. It does show how a top official’s travel could be listed as something else, with the FBI told little more than when to send a car. No page read links the trip to Cuba."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 03",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2003/view",
+   "page": "45 of 93"
+  }
+ ],
+ "newness": "We found no earlier report of this memo. Books on Kennedy and Hoover were not searched, and the file may have been public for years.",
+ "limits": "The memo does not say why Kennedy was going, whom he planned to see, who chose the “training flight” label, or whether the plane left.",
+ "seo_title": "RFK’s 1961 “training flight” to New York",
+ "meta_description": "On April 18, 1961, an FBI memo said Robert Kennedy’s urgent flight to New York was listed as a “training flight.” It gives no reason.",
+ "doc_date": "April 18, 1961",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "JFK Library: The Bay of Pigs",
+   "url": "https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/the-bay-of-pigs"
+  },
+  {
+   "claim": "Wikipedia: Bay of Pigs Invasion",
+   "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+  },
+  {
+   "claim": "State Department: Robert Kennedy’s memo on Cuba, April 19, 1961",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v10/d157"
+  },
+  {
+   "claim": "State Department: the Cuba Study Group, April 22, 1961",
+   "url": "https://history.state.gov/historicaldocuments/frus1961-63v10/d169"
+  }
+ ]
+}
