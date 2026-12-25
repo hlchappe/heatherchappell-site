@@ -235,7 +235,7 @@ def render_brief(b, sec):
          f'<h2 id="vb-story">The story around it</h2>{paras(b["context"])}'
          f'<h2 id="vb-big">The big picture</h2>{paras(b["big_picture"])}'
          f'<h2 id="vb-src">Where it comes from</h2><p>{_where(b)}</p>{_sources(b)}'
-         f'<div class="dv-ctx vlt-two"><div><b>How new is it?</b>{esc(b["newness"])}</div>'
+         f'<div class="dv-ctx vlt-two"><div><b>How new is it?</b>{linked(b["newness"])}</div>'
          f'<div><b>What the page doesn’t show</b>{esc(b["limits"])}</div></div>')
     bg = [x for x in b.get("background") or [] if not x.get("url") or x["url"].startswith("http")]
     if bg:

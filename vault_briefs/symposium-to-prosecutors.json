@@ -19,8 +19,9 @@
  "source": [
   {
    "file": "EFTA00176507, Justice Department Epstein files, Data Set 9",
-   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00176507.pdf",
-   "page": "54 (stamped EFTA00176560), 61 (stamped EFTA00176567) and 62 (stamped EFTA00176568); the letter's lines on his giving are on pages 19 to 23"
+   "url": "",
+   "page": "54 (stamped EFTA00176560), 61 (stamped EFTA00176567) and 62 (stamped EFTA00176568); the letter's lines on his giving are on pages 19 to 23",
+   "note": "Not linked for now, while the file is checked for private details about other people."
   },
   {
    "file": "EFTA00729687, Justice Department Epstein files, Data Set 9",
@@ -53,7 +54,7 @@
   },
   {
    "claim": "The letter's praise of his giving, and its line on attached articles (Tab E), read in an unofficial text copy of the same file, pages 19 to 23",
-   "url": "https://epstein-data.com/api/corpus/document/EFTA00176507"
+   "url": ""
   },
   {
    "claim": "June 30, 2008 guilty plea",
