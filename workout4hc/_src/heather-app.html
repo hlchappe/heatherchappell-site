@@ -103,13 +103,17 @@ const ADD0='2026-12-14';
    deadlift (BB2), bent-over row (BB3), curl (BB4). Bar moves stay below chest height, so a slipping band stays away from the face and neck. BALT is
    what each one goes back to when the bar is switched off: the move it shares its place with. The bar row and the bar Romanian deadlift both lean on
    the low back, so the lists keep them in different weeks. */
+/* Dec 25 (Heather's words): "Add ballerina Bulgarian single leg and half split Bulgarian with dumbbell or kb for both". Two one-leg holds join the l3 lists
+   from Dec 28, inside the same 54 sets. LU8, the Bulgarian ballerina (shin and knee flat on the couch, front foot turned out), every other week, with the
+   split squat (LU1) and the ATG split squat (LU2) taking the weeks between; the reverse lunge keeps its turn in BAND2. HA8, the half split (back foot up,
+   front leg long, hinge forward), one week in four, in one of the two turns the wall single-leg RDL (HA1) had. */
 const BAR0='2026-12-28',BALT={BB1:'HB7:weights',BB2:'HA6:weights',BB3:'PL12:band',BB4:'PL5:band'};
 const ADD={1:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:2,CF:4,PLB:3},2:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:3,CF:5,PLB:3},3:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:3,CF:5,PLB:3}};
 const STD=[
  {s:'PA',g:'U',l:['PU7:door']},{s:'CH',g:'U',l:['PU8:door'],l2:['PU11:band'],from:ADD0},{s:'PB',g:'U',l:['PU5:band','PU10'],l2:['PU10:band']},{s:'TR',g:'U',l:['PU6:weights','PU5:band'],l2:['PU5:band','PU9:door'],from:ADD0},{s:'SH',g:'U',l:['PU10','PL8:weights'],l2:['PL6:band','PL6:weights'],from:ADD0},
  {s:'PLA',g:'U',l:['PL12'],l2:['PL12','PL9:door'],l3:['PL9:door','BB3:bar']},{s:'PLB',g:'U',l:['PL11:door']},{s:'LT',g:'U',l:['PL4:weights'],from:ADD0},{s:'BI',g:'U',l:['PL5:band'],l3:['BB4:bar','PL5:band'],from:ADD0},{s:'LB',g:'U',l:['HA4:weights'],from:ADD0},
- {s:'SQ',g:'L',l:['SQ7:weights']},{s:'HA',g:'L',l:['HA1:weights','HA6:weights','HA7:weights'],l3:['BB2:bar','HA1:weights','HA7:weights','HA1:weights']},{s:'HB',g:'L',l:['HB7:weights','HB2','HB8:weights'],l2:['HB7:weights','HB2','HB7:weights','HB8:weights'],l3:['HB7:weights','BB1:bar','HB2','BB1:bar']},
- {s:'LU',g:'L',l:['LU1','LU7:band'],l2:['LU4:band','LU1','LU2:weights']},{s:'SD',g:'L',l:['LU5','SD1','LU5','SD2']},{s:'TE',g:'L',l:['SQ4:weights']},{s:'WS',g:'L',l:['WS1']},{s:'SW',g:'L',l:['SW1:weights'],from:ADD0},{s:'CF',g:'L',l:['LL1'],from:ADD0},{s:'LL',g:'L',l:['LL1','LL5','LL2'],l2:['LL5','LL2']},
+ {s:'SQ',g:'L',l:['SQ7:weights']},{s:'HA',g:'L',l:['HA1:weights','HA6:weights','HA7:weights'],l3:['BB2:bar','HA1:weights','HA7:weights','HA8:weights']},{s:'HB',g:'L',l:['HB7:weights','HB2','HB8:weights'],l2:['HB7:weights','HB2','HB7:weights','HB8:weights'],l3:['HB7:weights','BB1:bar','HB2','BB1:bar']},
+ {s:'LU',g:'L',l:['LU1','LU7:band'],l2:['LU4:band','LU1','LU2:weights'],l3:['LU1','LU8:weights','LU2:weights','LU8:weights']},{s:'SD',g:'L',l:['LU5','SD1','LU5','SD2']},{s:'TE',g:'L',l:['SQ4:weights']},{s:'WS',g:'L',l:['WS1']},{s:'SW',g:'L',l:['SW1:weights'],from:ADD0},{s:'CF',g:'L',l:['LL1'],from:ADD0},{s:'LL',g:'L',l:['LL1','LL5','LL2'],l2:['LL5','LL2']},
  {s:'CA',g:'C',l:['CA1:weights']},{s:'RO',g:'C',l:['RO5:door']},{s:'AR',g:'C',l:['AR6:door'],l2:['AR3:weights','AR2:weights']},{s:'MO',g:'C',l:['MO10']}];
 /* Band moves: two per area, a new pair each week (all holds). Each one takes one set
    from the standard move of the same pattern (>slot), so the weekly total stays the
@@ -144,7 +148,7 @@ const TGT={1:{SQ:3,HA:3,HB:3,LU:3,PA:2,PB:2,PLA:2,PLB:2,CA:2,RO:2,AR:2},2:{SQ:4,
 const WIN={1:[30,45],2:[40,60],3:[40,60]};
 const SLOTG={CH:'U',TR:'U',SH:'U',LT:'U',BI:'U',LB:'U',CF:'L',PA:'U',PB:'U',PLA:'U',PLB:'U',BU:'U',SQ:'L',HA:'L',HB:'L',LU:'L',SD:'L',TE:'L',WS:'L',LL:'L',BL:'L',CA:'C',RO:'C',AR:'C',MO:'C',BC:'C'};
 const RF=new Set(['HB7']);
-const SIDED=new Set(['SQ4','HA1','LU1','LU2','LU3','LU4','LU5','LU6','PL6','PL8','CA1','RO1','RO5','AR1','AR2','AR6','LL4','TE2','HB4','HB5','HA7','HB8','HB7','SD1','SD2','LL5']);
+const SIDED=new Set(['SQ4','HA1','LU1','LU2','LU3','LU4','LU5','LU6','LU8','HA8','PL6','PL8','CA1','RO1','RO5','AR1','AR2','AR6','LL4','TE2','HB4','HB5','HA7','HB8','HB7','SD1','SD2','LL5']);
 const VERN={work:'At work',band:'Band',door:'Door anchor band',bar:'Band bar',trx:'TRX',weights:'Weights',body:'No equipment'};
 const ROT0='2026-12-07';let ME='H';
 
@@ -239,7 +243,7 @@ const WK={BB1:['HB7','Drink crate on the working hip, upper back on a chair'],BB
  HA1:['HA1','A full bottle or the crate in the opposite hand'],HA6:['HA6',CR],HA7:['HA7',CR],HA5:['HA6',CR],HA2:['HA2','Hold the drink crate against your chest'],HA3:['HA3','Sit on the front of a chair, feet wide. Bodyweight, or a full bottle held between your legs'],
  HB7:['HB7','Drink crate on the working hip, upper back on a chair'],HB8:['HB8','Bodyweight, upper back on a chair'],HB2:['HB2','Bodyweight, heels on a chair'],
  HB4:['HB8','Bodyweight, upper back on a chair'],HB5:['HB8','Bodyweight, upper back on a chair'],HB6:['HB1','Sit on a chair, dig one heel into the floor and pull it back toward the chair as hard as you can, then switch legs'],HB1:['HB1','Sit on a chair, dig one heel into the floor and pull it back toward the chair as hard as you can, then switch legs'],
- LU1:['LU1','Rear foot on a chair; hold the drink crate for more'],LU7:['LU4','Hold the drink crate, or bodyweight'],LU4:['LU4','Hold the drink crate, or bodyweight'],
+ LU1:['LU1','Rear foot on a chair; hold the drink crate for more'],LU8:['LU8','Shin on a steady chair with no wheels, a desk in reach. Bodyweight, or a full bottle in one hand'],HA8:['HA8','Back foot on a steady chair with no wheels, a desk in reach. Bodyweight, or a full bottle in one hand'],LU7:['LU4','Hold the drink crate, or bodyweight'],LU4:['LU4','Hold the drink crate, or bodyweight'],
  LL1:['LL1','On a step or the floor; hold the crate for more'],LL2:['LL2','Back against the wall; feet further out = harder'],SW1:['SW1','No kettlebell at work: hinge at the hips and pick up the drink crate by its handles, stand tall with a hard glute squeeze, lower it back down. Same 6 rounds of 30 s on, 30 s off']};
 const WKN={PU11:'Push-up hold, halfway down',SQ7:'Goblet squat hold',SQ5:'Wall sit',HA6:'RDL hold, two legs',HA7:'Kickstand RDL hold',HB7:'Hip thrust hold, one leg at a time',HB8:'Single-leg hip thrust hold',PL1:'Crate row hold',PL4:'Crate pullover hold',SW1:'Crate deadlift, 6 × 30 s'};
 const isWork=()=>ME==='E'&&!!ls.get('work_E',false);
@@ -249,7 +253,7 @@ const isWork=()=>ME==='E'&&!!ls.get('work_E',false);
    "I don't like the spanish squat, just remove": SQ2 and TE1 never come back. */
 const GEARS=[['trx','TRX'],['band','Bands'],['bar','Band bar'],['db','Dumbbells'],['kb','Kettlebells']];
 const GONE=new Set(['SQ2','TE1']);
-const WREQ={SQ1:'kb',SQ3:'any',SQ5:'kb',SQ6:'any',SQ7:'kb',HA1:'any',HA2:'any',HA3:'any',HA6:'kb',HA7:'kb',HB7:'any',LU1:'db',LU4:'db',
+const WREQ={SQ1:'kb',SQ3:'any',SQ5:'kb',SQ6:'any',SQ7:'kb',HA1:'any',HA2:'any',HA3:'any',HA6:'kb',HA7:'kb',HA8:'any',HB7:'any',LU8:'any',LU1:'db',LU4:'db',
  PU3:'any',PU5:'any',PU6:'db',PU10:'db',PL1:'any',PL12:'any',PL4:'any',PL5:'any',PL6:'db',PL8:'db',CA1:'any',CA2:'any',CA3:'any',CA4:'kb',RO2:'any',RO3:'any',SW1:'kb'};
 const GALT={PA:['PU7:door','PU1:weights','PU11:band','PU1:trx'],CH:['PU11:band','PU1:weights','PU1:trx'],
  PB:['PU10:band','PU10:weights','PU3:weights','PU3:band','PU3:trx','PU4:weights'],TR:['PU5:band','PU9:door','PU5:weights','PU6:weights','PU6:trx','PU5:trx','PU6:body'],
@@ -287,8 +291,8 @@ function gearBar(){const G=gearOn(),none=!Object.values(G).some(Boolean);
 /* Dec 22 (Heather's words): "I want to see the body part that goes to failure in the iso hold highlighted in a color coded tag for each exercise".
    The muscle that usually gives out first in the hold, judged from each move's mechanics. Mobility moves have none. */
 const FAIL={SQ1:'Quads',SQ3:'Quads',SQ4:'Quads',SQ5:'Quads',SQ6:'Quads',SQ7:'Quads',WS1:'Quads',LU1:'Quads',LU2:'Quads',LU4:'Quads',LU5:'Quads',LU6:'Quads',LL3:'Quads',LL4:'Quads',
- LU3:'Inner thighs',HA5:'Glutes',HB4:'Glutes',HB5:'Glutes',HB7:'Glutes',BB1:'Glutes',HB8:'Glutes',SD1:'Glutes',SD2:'Glutes',LU7:'Glutes',SW1:'Glutes',
- HA1:'Hamstrings',HA2:'Hamstrings',HA6:'Hamstrings',BB2:'Hamstrings',HA7:'Hamstrings',HB1:'Hamstrings',HB2:'Hamstrings',HB3:'Hamstrings',HB6:'Hamstrings',
+ LU3:'Inner thighs',LU8:'Glutes',HA5:'Glutes',HB4:'Glutes',HB5:'Glutes',HB7:'Glutes',BB1:'Glutes',HB8:'Glutes',SD1:'Glutes',SD2:'Glutes',LU7:'Glutes',SW1:'Glutes',
+ HA1:'Hamstrings',HA2:'Hamstrings',HA6:'Hamstrings',BB2:'Hamstrings',HA7:'Hamstrings',HA8:'Hamstrings',HB1:'Hamstrings',HB2:'Hamstrings',HB3:'Hamstrings',HB6:'Hamstrings',
  HA3:'Low back',HA4:'Low back',LL1:'Calves',LL5:'Calves',TE2:'Calves',LL2:'Shins',
  PU7:'Chest',PU8:'Chest',PU1:'Chest',PU2:'Chest',PU11:'Chest',PU3:'Shoulders',PU4:'Shoulders',PU10:'Shoulders',PU9:'Triceps',PU5:'Triceps',PU6:'Triceps',
  PL9:'Back',PL1:'Back',PL11:'Back',PL12:'Back',BB3:'Back',PL3:'Back',PL4:'Back',PL10:'Upper back',PL2:'Upper back',PL7:'Upper back',PL8:'Upper back',PL5:'Biceps',BB4:'Biceps',PL6:'Rotator cuff',
@@ -310,7 +314,7 @@ const MOBP={MO1:'Calves',MO2:'Calves',MO3:'Hamstrings',MO4:'Hips',MO5:'Hips',MO6
 const HELP={PU7:{Triceps:1,Shoulders:1},PU1:{Triceps:1,Shoulders:1},PU11:{Triceps:1,Shoulders:1},PU3:{Triceps:1},PU4:{Triceps:1},
  PL9:{Biceps:1},PL1:{Biceps:1},PL12:{Biceps:1},BB3:{Biceps:1},PL11:{Biceps:1},PL3:{Biceps:1},
  SQ1:{Glutes:1},SQ3:{Glutes:1},SQ4:{Glutes:1},SQ5:{Glutes:1},SQ6:{Glutes:1},SQ7:{Glutes:1},LU1:{Glutes:1},LU2:{Glutes:1},LU4:{Glutes:1},
- HA1:{Glutes:1},HA3:{Glutes:1},HA6:{Glutes:1},BB2:{Glutes:1},HA7:{Glutes:1},HB2:{Glutes:1},SW1:{Hamstrings:1}};
+ HA1:{Glutes:1},HA3:{Glutes:1},HA6:{Glutes:1},BB2:{Glutes:1},HA7:{Glutes:1},HA8:{Glutes:1},LU8:{Quads:1},HB2:{Glutes:1},SW1:{Hamstrings:1}};
 const bpOf=(ex,slot)=>(slot==='MO'&&MOBP[ex])||TAG2BP[FAIL[ex]]||MOBP[ex]||null;
 function bpWeek(ws){const plan={},done={},mob={};for(const b of BP){plan[b]=0;done[b]=0;mob[b]=0}
   for(const it of wplan(ws).items){const b=bpOf(it.ex,it.slot);if(!b)continue;plan[b]+=it.n;if(it.slot==='MO')mob[b]+=it.n;for(const [h,c] of Object.entries(HELP[it.ex]||{}))plan[h]+=it.n*c}
