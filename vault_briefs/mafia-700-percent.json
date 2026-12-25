@@ -28,7 +28,7 @@
    "page": "56 of 96"
   }
  ],
- "newness": "We found no earlier report of this FBI check, though the rise in convictions itself is widely quoted. The file may have been public for years.",
+ "newness": "We found no earlier report of this FBI check, though the rise in convictions itself is widely quoted. A 1972 review in The New York Review of Books had already argued that, without the gambling cases, there was “not much” to Kennedy’s organized crime record. The file may have been public for years.",
  "limits": "The page does not show how many of those convicted were in the Mafia, and it does not say Kennedy meant to mislead anyone.",
  "seo_title": "The FBI checked RFK’s 700 percent mob conviction claim",
  "meta_description": "In 1964, Hoover asked if RFK’s 700 percent rise in convictions was right. An FBI memo said the count took in any gambling conviction.",
@@ -54,6 +54,10 @@
   {
    "claim": "JFK Library: Rfkoh Cae 01",
    "url": "https://jfklibrary.org/asset-viewer/archives/rfkoh-cae-01"
+  },
+  {
+   "claim": "The New York Review of Books",
+   "url": "https://www.nybooks.com/articles/1972/06/29/reconsidering-rfk/"
   }
  ]
 }

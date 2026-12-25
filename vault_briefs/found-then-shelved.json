@@ -2,7 +2,7 @@
  "slug": "found-then-shelved",
  "headline": "The FBI had a fugitive millionaire’s Dutch address. It put his case on hold for six months",
  "fact": [
-  "Francis Shelden, a wealthy Michigan man, was on the run from a state sex crime charge. An FBI report from Detroit, apparently from October 1978, said his home in Bloemendaal, a Dutch town, had been verified. It gave his street address and said he had applied for permanent residency. On May 11, 1979, the Detroit office put the case on hold for six months, saying there was no treaty to extradite him."
+  "Francis Shelden, a wealthy Michigan man, was on the run from a state sex crime charge. An FBI report from Detroit, dated October 12, 1978, said his home in Bloemendaal, a Dutch town, had been verified. It gave his street address and said he had applied for permanent residency. On May 11, 1979, the Detroit office put the case on hold for six months, saying there was no treaty to extradite him."
  ],
  "quote": "subject has been located and is currently residing in the Netherlands, as previously reported, and there is no treaty at present with the Netherlands for extradition of subject",
  "quote_by": "FBI Detroit office, in a report dated May 11, 1979",
@@ -14,9 +14,14 @@
   "In May 1978, the State Department told the FBI that no treaty with Holland covered his charge. That July, a county prosecutor said his office was willing to extradite him from abroad. In April 1979, a State Department official told the FBI his department had once tried to get him back from Holland, without success."
  ],
  "big_picture": [
-  "The FBI did not close the case. Its May 1979 report said to reopen it after six months. Alerts were in place with U.S. Customs. In January 1980, Detroit was again trying to learn where Shelden was. The pages point to treaty limits as one reason a man the FBI had found was not brought back."
+  "The FBI did not close the case. A new treaty covering such crimes took effect in 1983. In April 1987, the Dutch were asked to arrest him, but he had become Dutch. Washington withdrew its request that June. The FBI’s Bonn office said in August that the Dutch had refused. A formal refusal came in 1988."
  ],
  "source": [
+  {
+   "file": "Francis Shelden Part 03",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-03/view",
+   "page": "349 of 411"
+  },
   {
    "file": "Francis Shelden Part 03",
    "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-03/view",
@@ -66,13 +71,48 @@
    "file": "Francis Shelden Part 03",
    "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-03/view",
    "page": "10 of 411"
+  },
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "166 of 343"
+  },
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "264 of 343"
+  },
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "268 of 343"
+  },
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "270 of 343"
+  },
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "278 of 343"
+  },
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "314 of 343"
+  },
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "315 of 343"
   }
  ],
- "newness": "We found no earlier report of the verified home, his report to an aliens office or the decision to put the case on hold. The treaty problem is well known, and so is his life in the Netherlands. Parts 03 and 04 of the file appear to have been posted in fall 2026, and their pages carry a 2025 court case number. Other pages from the FBI’s file on Shelden have been public since at least 2022.",
- "limits": "The pages cited do not show who checked the address, what became of his residency request, or when the State Department tried to extradite him. The page with the address has no date on it. October 1978 is our reading, because the May 1979 report cites a Detroit report dated October 12.",
+ "newness": "We found no earlier report of the verified home, his report to an aliens office, the decision to put the case on hold, the April 1987 arrest request or the June 1987 withdrawal. The treaty problem, his life in the Netherlands, his Dutch citizenship and the Dutch refusal were already known. Parts 03 and 04 of the file appear to have been posted in fall 2026, and their pages carry a 2025 court case number. Other pages from the FBI’s file on Shelden have been public since at least 2022.",
+ "limits": "The pages cited do not show who checked the address, what became of his residency request, or when the State Department made its earlier try to extradite him. The FBI’s 1987 word on the Dutch refusal came through U.S. Customs, with no date for it and no Dutch document cited. The name of the sender of the 1988 letter is blacked out.",
  "seo_title": "FBI had fugitive Francis Shelden’s address in 1978",
  "meta_description": "In 1978, the FBI had fugitive Francis Shelden’s address in the Netherlands. In May 1979 it put his case on hold for six months, citing no treaty.",
- "doc_date": "About October 1978, and May 11, 1979",
+ "doc_date": "October 12, 1978, and May 11, 1979",
  "published": "2026-12-25",
  "background": [
   {
@@ -80,8 +120,24 @@
    "url": "https://en.wikipedia.org/wiki/Brother_Paul%27s_Children%27s_Mission"
   },
   {
+   "claim": "Michigan Advance: Before Epstein’s island, power and privilege shielded abuse on Michigan’s North Fox Island",
+   "url": "https://michiganadvance.com/2026/02/20/before-epsteins-island-power-and-privilege-shielded-abuse-on-michigans-north-fox-island/"
+  },
+  {
+   "claim": "Federal court ruling, Law.Resource.Org",
+   "url": "https://law.resource.org/pub/us/case/reporter/F2/730/730.F2d.421.82-1905.82-1737.html"
+  },
+  {
    "claim": "Yahoo News",
    "url": "https://www.yahoo.com/news/articles/original-epstein-fbi-holding-thousands-141029857.html"
+  },
+  {
+   "claim": "Dutch government treaty database",
+   "url": "https://treatydatabase.overheid.nl/en/Treaty/Details/000652"
+  },
+  {
+   "claim": "CourtListener: Farquhar v. Shelden",
+   "url": "https://www.courtlistener.com/opinion/9032036/farquhar-v-shelden/"
   }
  ]
 }

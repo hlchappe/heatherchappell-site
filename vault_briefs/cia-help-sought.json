@@ -1,0 +1,64 @@
+{
+ "slug": "cia-help-sought",
+ "headline": "In 2001, FBI agents sought CIA help in their probe of Bill Clinton's pardons",
+ "fact": [
+  "FBI agents in New York asked for the CIA's help in a memo dated July 13, 2001. It went to three offices at FBI headquarters. One was asked to pass it on to the CIA. Agents wanted all the intelligence it had on a person whose name is blacked out, \"or any other non-U.S. citizen,\" to help their case. That wording does not cover Clinton himself. The memo says the information would be used for leads only."
+ ],
+ "quote": "To request all available intelligence information and analyses from Central Intelligence Agency (CIA) [redacted] concerning subject [redacted] (non-U.S. citizen) or any other non-U.S. citizen in furtherance of captioned investigation.",
+ "quote_by": "FBI New York memo to FBI headquarters, July 13, 2001",
+ "surprising": [
+  "Early news stories on the case told of bank records, phone records and gifts to Clinton causes. This memo shows that agents also hoped to learn from CIA files. The squad that wrote it handled public corruption."
+ ],
+ "context": [
+  "On January 20, 2001, his last day in office, President Bill Clinton issued pardons that included two oil traders, Marc Rich and Pincus Green. Both had stayed out of the country since 1983, when they were charged with tax crimes and fraud. The FBI looked into whether illegal payments were made to get the pardons. The memo calls that a question under study and gives no finding.",
+  "In 2002, a Republican-led House committee printed a CIA statement on Rich. It said foreign services and U.S. agencies had made \"inquiries\" about him for criminal investigations. Clinton has denied any trade for the pardon, and his spokeswoman said the House report held \"no proof of any wrongdoing by the president.\" The FBI moved to close its case in December 2004. No one was charged."
+ ],
+ "big_picture": [
+  "The memo shows how far agents looked for facts in a case tied to a former president. The request proves nothing about the people named. The FBI's closing memo in 2004 also mentions asking the CIA for help, but the next words are blacked out. The pages checked do not show what the CIA answered."
+ ],
+ "source": [
+  {
+   "file": "William J. Clinton Foundation Part 05 (Final)",
+   "url": "https://vault.fbi.gov/william-j.-clinton-foundation/william-j.-clinton-foundation-part-05-final/view",
+   "page": "2 and 3 of 62"
+  },
+  {
+   "file": "William J. Clinton Foundation Part 05 (Final)",
+   "url": "https://vault.fbi.gov/william-j.-clinton-foundation/william-j.-clinton-foundation-part-05-final/view",
+   "page": "6 and 7 of 62"
+  },
+  {
+   "file": "William J. Clinton Foundation Part 05 (Final)",
+   "url": "https://vault.fbi.gov/william-j.-clinton-foundation/william-j.-clinton-foundation-part-05-final/view",
+   "page": "30 and 34 of 62"
+  }
+ ],
+ "newness": "We found no earlier report of this request to the CIA. The pardon case itself has been widely covered since 2001, and part of what the CIA held on Rich was made public in 2002.",
+ "limits": "The pages checked do not show who the blacked-out person is, what the CIA sent back, or that anyone paid for a pardon. Two pages of the memo, 4 and 5 of the file, were not checked.",
+ "seo_title": "FBI sought CIA help in the Clinton pardon probe",
+ "meta_description": "A July 2001 FBI memo asked for CIA intelligence on non-U.S. citizens to help its probe of President Clinton's pardons. No one was charged.",
+ "doc_date": "July 13, 2001",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/CRPT-107hrpt454/html/CRPT-107hrpt454-vol1.htm"
+  },
+  {
+   "claim": "CBS News: Clinton Pardons Panned in Report",
+   "url": "https://www.cbsnews.com/news/clinton-pardons-panned-in-report"
+  },
+  {
+   "claim": "CBS News: Clinton Defends Rich Pardon",
+   "url": "https://www.cbsnews.com/news/clinton-defends-rich-pardon"
+  },
+  {
+   "claim": "NPR: More Surprises FBI Releases Files on Bill Clinton’s Pardon of Marc Rich",
+   "url": "https://www.npr.org/2016/11/01/500297580/more-surprises-fbi-releases-files-on-bill-clintons-pardon-of-marc-rich"
+  },
+  {
+   "claim": "UPI",
+   "url": "https://www.upi.com/Top_News/2002/03/14/Report-criticizes-Clinton-over-pardons/45561016150138/"
+  }
+ ]
+}

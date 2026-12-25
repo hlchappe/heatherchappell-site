@@ -1,0 +1,66 @@
+{
+ "slug": "griffin-bell-instruction",
+ "headline": "At the attorney general's instruction, a Black FBI agent questioned a Black escapee about Ray",
+ "fact": [
+  "James Earl Ray was still on the run on June 11, 1977, when the FBI questioned a recaptured prisoner from the same breakout. A report from the FBI's Knoxville office says a Black agent spoke with the man, who was also Black, on instructions from Attorney General Griffin Bell. The agent appealed to him as a fellow Black man to help catch King's killer."
+ ],
+ "quote": "The first prisoner arrested, [redacted], a black male, was interviewed by a black FBI Agent pursuant to instructions of U. S. Attorney General GRIFFIN BELL.",
+ "quote_by": "FBI Knoxville office, report on the escape; page undated, interview notes typed June 23, 1977",
+ "surprising": [
+  "An attorney general runs the whole Justice Department. Few people would expect one to give instructions about a single prison interview. The report also puts the appeal to race in plain words. The man said he knew Ray was convicted of killing King, but he had nothing to tell."
+ ],
+ "context": [
+  "Ray pleaded guilty in 1969 to killing Martin Luther King Jr. and was serving 99 years. On June 10, 1977, he and other inmates climbed over a wall at Brushy Mountain prison in Tennessee. Guards and bloodhounds caught Ray on June 13.",
+  "The man in this interview said he had no part in the plan. He was jogging in the yard when he saw men going up a ladder, and he chose to follow. The pages cited do not dispute his account. Bell was President Carter's attorney general. A Justice Department source told Time magazine that Bell and Carter feared a guard or deputy might kill Ray."
+ ],
+ "big_picture": [
+  "The FBI had few Black agents then. Its 1978 yearly report counted 185 out of 7,924, up from 135 a year before. News reports said Carter or Bell had ordered the FBI to take over the search. The FBI's man in charge told officials at the scene that was wrong. Yet this report says Bell did give instructions on at least one interview."
+ ],
+ "source": [
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "230 of 473"
+  },
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "231 of 473"
+  },
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "232 of 473"
+  },
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "233 of 473"
+  },
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "437 of 473"
+  }
+ ],
+ "newness": "We found no earlier report of this instruction. The file may have been public for years, and we could not search daily papers from 1977 in full.",
+ "limits": "The file gives no reason for the instruction and does not quote Bell's own words. It does not spell out whether he asked for a Black agent, and the fear Time reported does not explain it.",
+ "seo_title": "Griffin Bell's instruction in the James Earl Ray hunt",
+ "meta_description": "A 1977 FBI report says a Black agent questioned a Black escapee about James Earl Ray on instructions from Attorney General Griffin Bell.",
+ "doc_date": "June 1977 (interview June 11, notes typed June 23)",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "CBS News: James Earl Ray Timeline",
+   "url": "https://www.cbsnews.com/news/james-earl-ray-timeline"
+  },
+  {
+   "claim": "Miller Center",
+   "url": "https://millercenter.org/node/1145"
+  },
+  {
+   "claim": "Office of Justice Programs",
+   "url": "https://www.ojp.gov/pdffiles1/Digitization/60566NCJRS.pdf"
+  }
+ ]
+}

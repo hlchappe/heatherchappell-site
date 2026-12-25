@@ -24,7 +24,9 @@
     "jfk-jr-fbi-revolver",
     "hoover-connally-target",
     "hoover-condolence-letter",
-    "sixth-floor-window-film"
+    "jack-kennedy-business-card",
+    "sixth-floor-window-film",
+    "hoover-against-secrecy"
    ]
   },
   {
@@ -43,7 +45,8 @@
     "reporter-like-the-plague",
     "cleared-with-the-white-house",
     "black-publisher-scolded",
-    "mafia-700-percent"
+    "mafia-700-percent",
+    "hoover-gold-badge"
    ]
   },
   {
@@ -59,7 +62,14 @@
     "nothing-to-report",
     "using-a-lawyers-past",
     "take-out-the-doubt",
-    "told-to-keep-looking"
+    "told-to-keep-looking",
+    "twenty-three-minutes",
+    "king-avoiding-the-press",
+    "ray-letter-to-webster",
+    "ride-to-ohare",
+    "griffin-bell-instruction",
+    "governors-staff-probe",
+    "ray-escape-warning"
    ]
   },
   {
@@ -76,7 +86,12 @@
     "whats-yours-is-theirs",
     "eighty-seven-mentions",
     "fbi-asks-its-own-boss",
-    "foster-note-rumors"
+    "foster-note-rumors",
+    "air-force-logins",
+    "day-after-the-news",
+    "celebrity-hacker-claim",
+    "cia-help-sought",
+    "nothing-more-to-do-2018"
    ]
   },
   {
@@ -90,6 +105,11 @@
    "note": "These files are about crimes against children. The briefs leave out graphic detail and say nothing that could point to a victim.",
    "briefs": [
     "found-then-shelved",
+    "sri-lanka-plan",
+    "request-withdrawn",
+    "consulate-wrote-to-fugitive",
+    "wrong-birth-year",
+    "girl-scouts-said-no",
     "closed-despite-the-names"
    ]
   }

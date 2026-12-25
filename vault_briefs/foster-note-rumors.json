@@ -14,7 +14,7 @@
   "On July 26, a White House lawyer found a torn note in Foster’s briefcase. Police got it the next day. The Justice Department then had the FBI look into how it was handled. The man who changed the locks said a guard told him that FBI agents had removed some materials. The two guards interviewed did not recall that talk. Neither saw anyone take anything while on duty at the door."
  ],
  "big_picture": [
-  "Foster’s death has drawn rumors for decades, and many turn on who knew what, and when. By the memo’s account, one began with a morning news show and another with one man’s assumption. It settles nothing beyond those two. The White House’s delay in handing over the note is a separate matter that has been widely reported."
+  "Foster’s death has drawn rumors for decades. The memo offers explanations for only two of them. A later independent counsel report cites an unnamed witness who reported hearing a man at the White House say on July 20 that a note was found. All five people the witness named as present denied it. The White House’s delay in handing over the note is a separate matter."
  ],
  "source": [
   {
@@ -46,6 +46,10 @@
   {
    "claim": "Encyclopedia of Arkansas",
    "url": "https://encyclopediaofarkansas.net/entries/vincent-walker-5117/"
+  },
+  {
+   "claim": "Independent counsel report on the Foster documents, GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/GPO-ICREPORT-MADISON/pdf/GPO-ICREPORT-MADISON-3-3.pdf"
   }
  ]
 }

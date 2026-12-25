@@ -15,7 +15,7 @@
   "That year, the FBI said it had no direct proof that Clinton’s account was hacked, but that it was possible. It advised against charges, and none were brought."
  ],
  "big_picture": [
-  "The email shows how plainly the staff was warned about phones in Russia, and the later note shows a plan to act on it. Warnings about the phones went on. In November 2010, another State Department email listed the dangers of using Bluetooth on a BlackBerry. One was that an attacker could “turn the phone into a listening device.”"
+  "The email shows how plainly the staff was warned about phones in Russia, and the later note shows a plan that fits the advice. Warnings about the phones went on. In November 2010, another State Department email listed the dangers of using Bluetooth on a BlackBerry. One was that an attacker could “turn the phone into a listening device.”"
  ],
  "source": [
   {
@@ -29,7 +29,7 @@
    "page": "210"
   }
  ],
- "newness": "We found no earlier report of the “what’s yours is theirs” email. Security worries about Clinton’s BlackBerry have been widely reported, and this file may have been public for years.",
+ "newness": "We found no earlier report of the “what’s yours is theirs” email. An FBI summary released in 2016 already said that Clinton and her immediate staff were warned about digital threats on foreign trips. This email adds the blunt wording. Security worries about Clinton’s BlackBerry have been widely reported, and this file may have been public for years.",
  "limits": "The email says Clinton should be briefed on the secure phones in her suite, but the pages do not show whether she saw the warning, whether everyone followed it, or that any device was broken into.",
  "seo_title": "Clinton aides’ Moscow warning: “what’s yours is theirs”",
  "meta_description": "In 2009, Hillary Clinton’s senior aides were warned about spying on phones and laptops in Moscow. The email summed it up: “what’s yours is theirs.”",
@@ -45,7 +45,7 @@
    "url": "https://digital-release.thehill.com/?p=293779"
   },
   {
-   "claim": "FBI: Statement by FBI Director James B. Comey on the Investigation of Secretary Hillary Clinton’s Use of a Personal E Mail System",
+   "claim": "FBI: Statement by Director James B. Comey, July 5, 2016",
    "url": "https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b.-comey-on-the-investigation-of-secretary-hillary-clintons-use-of-a-personal-e-mail-system"
   },
   {
@@ -55,6 +55,18 @@
   {
    "claim": "PBS: Justice Department Closes Clinton Email Investigation With No Charges",
    "url": "https://www.pbs.org/newshour/politics/justice-department-closes-clinton-email-investigation-with-no-charges"
+  },
+  {
+   "claim": "National Security Archive",
+   "url": "https://nsarchive.gwu.edu/media/22001/ocr"
+  },
+  {
+   "claim": "FBI: FBI Releases Documents in Hillary Clinton E-Mail Investigation",
+   "url": "https://www.fbi.gov/news/pressrel/press-releases/fbi-releases-documents-in-hillary-clinton-e-mail-investigation"
+  },
+  {
+   "claim": "WJLA: FBI report on Clinton email investigation: key revelations",
+   "url": "https://wjla.com/news/nation-world/fbi-report-on-clinton-email-investigation-key-revelations"
   }
  ]
 }

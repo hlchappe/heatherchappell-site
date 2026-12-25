@@ -1,0 +1,61 @@
+{
+ "slug": "wrong-birth-year",
+ "headline": "A slip in the FBI’s national wanted file made a fugitive 27 years too old",
+ "fact": [
+  "Francis Shelden was born in 1928. For a time, the FBI’s national crime computer said 1901. On April 10, 1980, the FBI’s Detroit office told its San Juan office about the slip. A change to Shelden’s entry had altered his birth date by mistake. Detroit said it had fixed the error. It also said the federal warrant for him still stood."
+ ],
+ "quote": "A modification of the entry in NCIC caused an inadvertent change of SHELDON's date of birth from 9/5/28 to 8/6/01. This has been corrected by Detroit.",
+ "quote_by": "FBI Detroit office, in a letter to San Juan, April 10, 1980 (the letter spells his name Sheldon)",
+ "surprising": [
+  "A national wanted entry is meant to help police know the right person when they meet him. This one had the age wrong by 27 years. When Detroit wrote, he was 51. The computer’s date would have made him 78. The letter does not say how long the error lasted, or that it ever caused police to miss him."
+ ],
+ "context": [
+  "Shelden was a wealthy Michigan man and an owner of North Fox Island. He was charged in 1976 with a sex crime under state law, after a ring that abused boys was exposed. He had already left the state by then. A federal warrant came in February 1977.",
+  "San Juan had written because of a suggestion that he might come to Puerto Rico to give sworn testimony. A federal court there later wrote that he had refused to be questioned on U.S. soil. The 1901 date had come up before. In May 1978, a federal prosecutor’s office wrote that his passport might show either date."
+ ],
+ "big_picture": [
+  "The FBI’s computer, called NCIC, lets police across the country check for wanted people. The letter shows that an update could change a key fact by accident. No page cited here ties this error to his years of freedom. Shelden was living abroad, and he died in the Netherlands in 1996 without being tried."
+ ],
+ "source": [
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "19 of 343"
+  },
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "17 of 343"
+  },
+  {
+   "file": "Francis Shelden Part 03",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-03/view",
+   "page": "42 of 411"
+  },
+  {
+   "file": "Francis Shelden Part 03",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-03/view",
+   "page": "10 of 411"
+  }
+ ],
+ "newness": "We found no earlier report of this error. Part 04 of the file appears to have been posted in fall 2026, and its pages carry a 2025 court case number.",
+ "limits": "The pages cited do not show when the wrong date went in, where it came from, or whether it had any effect on the search. His ages are worked out from the two dates in the letter.",
+ "seo_title": "FBI wanted entry had the wrong age for a fugitive",
+ "meta_description": "In 1980 an FBI office wrote that the national wanted entry for fugitive Francis Shelden had given his birth year as 1901. He was born in 1928.",
+ "doc_date": "April 10, 1980",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FBI: NCIC Turns 50",
+   "url": "https://www.fbi.gov/news/stories/ncic-turns-50"
+  },
+  {
+   "claim": "CourtListener: Shelden v. Trust Co. of the Virgin Islands",
+   "url": "https://www.courtlistener.com/opinion/8891701/shelden-v-trust-co-of-the-virgin-islands-ltd/"
+  },
+  {
+   "claim": "Wikipedia: Brother Paul's Children's Mission",
+   "url": "https://en.wikipedia.org/wiki/Brother_Paul%27s_Children%27s_Mission"
+  }
+ ]
+}

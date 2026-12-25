@@ -1,0 +1,54 @@
+{
+ "slug": "hoover-against-secrecy",
+ "headline": "In 1964, Hoover said talk of holding back JFK information was feeding rumors",
+ "fact": [
+  "The Warren Commission was still at work when FBI Director J. Edgar Hoover met with author William Manchester on June 4, 1964. An FBI memo records their private talk about President Kennedy’s murder. Hoover said the statement that some of the information might be withheld had led to more rumor. He added that “excessive precautions of security is unwise.”"
+ ],
+ "quote": "The Director told Manchester that the statement that some of the information may be withheld by the Warren Commission naturally gave rise to further rumor.",
+ "quote_by": "C. D. DeLoach, FBI memo on Hoover’s talk with William Manchester, June 4, 1964",
+ "surprising": [
+  "Hoover is known for the secret files he kept in his office. In this talk he was the one who spoke against too much secrecy. Manchester saw a case for limits, since not just anyone should view classified papers. Hoover was no friend of leaks, though. He went on to complain about them."
+ ],
+ "context": [
+  "President Lyndon Johnson set up the Warren Commission to study the murder. Chief Justice Earl Warren led it. In February 1964, a reporter asked Warren if testimony would be made public. Yes, he said, “but it might not be in your lifetime.” That caused an uproar. The memo shows Manchester bringing up “the Chief Justice’s statement,” though it does not quote it.",
+  "Manchester was writing a book at the request of the president’s widow, Jacqueline Kennedy. It came out in 1967. Hoover told him that rumors of a plot would go on “for many years.” He also said the case “will never be closed,” since the FBI would keep getting leads."
+ ],
+ "big_picture": [
+  "The FBI’s own Dallas office had kept something back. An agent there had destroyed a note, apparently from Lee Harvey Oswald. A House committee later said the Warren Commission was not told. The story came out in 1975. This memo says nothing about the note, and it is not known whether Hoover was aware of it in 1964."
+ ],
+ "source": [
+  {
+   "file": "Robert F. Kennedy Part 09",
+   "url": "https://vault.fbi.gov/Robert%20F.%20Kennedy%20/Robert%20F.%20Kennedy%20Part%2009/view",
+   "page": "61 of 96"
+  }
+ ],
+ "newness": "We found no earlier report of this private remark. Worry that held-back material would feed rumors was already public in 1964, and this file may have been public for years.",
+ "limits": "Hoover called too much security unwise in general; the page does not show him telling the Warren Commission to release anything, or name the exact statement he meant.",
+ "seo_title": "Hoover on secrecy and JFK rumors, 1964 FBI memo",
+ "meta_description": "In June 1964, J. Edgar Hoover told author William Manchester that talk of withheld information had led to more rumor about JFK’s murder.",
+ "doc_date": "June 4, 1964",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "National Archives",
+   "url": "https://www.archives.gov/research/jfk/warren-commission-report/intro"
+  },
+  {
+   "claim": "Wikipedia: The Death of a President",
+   "url": "https://en.wikipedia.org/wiki/The_Death_of_a_President"
+  },
+  {
+   "claim": "National Archives",
+   "url": "https://www.archives.gov/research/jfk/select-committee-report/part-1d.html"
+  },
+  {
+   "claim": "Wikipedia: James P. Hosty",
+   "url": "https://en.wikipedia.org/wiki/James_P._Hosty"
+  },
+  {
+   "claim": "History: J Edgar Hoover",
+   "url": "https://www.history.com/articles/j-edgar-hoover"
+  }
+ ]
+}

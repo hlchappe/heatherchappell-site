@@ -1,0 +1,60 @@
+{
+ "slug": "air-force-logins",
+ "headline": "Clinton's iPads on her official plane likely explain Air Force logins, an FBI memo said",
+ "fact": [
+  "Hillary Clinton's iPads may have joined the wireless network on the Air Force plane that flew her on official trips. An FBI memo dated August 17, 2016, called that the likely reason some logins to her private email server came from U.S. Air Force internet addresses. The login dates lined up with her overseas travel schedule."
+ ],
+ "quote": "A possible explanation, however, is that CLINTON's iPad devices perhaps connected to the wireless network aboard the C-32 airplane she traveled on when on official business, which was a USAF-operated aircraft.",
+ "quote_by": "FBI Washington Field Office memo, August 17, 2016",
+ "surprising": [
+  "Military addresses in the logs of a private server can sound alarming. The FBI saw an everyday cause as likely: a tablet went online aboard a plane, and the plane belonged to the Air Force. The memo still said it was \"unclear\" why her account would have connected that way."
+ ],
+ "context": [
+  "Clinton was secretary of state from 2009 to early 2013 and used a private email account for work. The server the memo studied was set up in her New York home in March 2009. The C-32 is a Boeing 757 the Air Force uses to fly top U.S. leaders.",
+  "The FBI studied logins from April 2009 to June 2013. Some came from State Department addresses. The memo said her aides, who were allowed into the account, likely made those. In July 2016 the FBI advised against charges in the email case. It said it had no direct evidence that her email domain was hacked, but that a break-in was possible."
+ ],
+ "big_picture": [
+  "The memo shows how an odd line in a computer log can have an everyday cause. If the FBI is right, a private account was used over a military plane's network. The FBI's answer rests on matching dates, so it remains a likely reason and falls short of proof."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "9 of 19"
+  },
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "8 of 19"
+  },
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "2 of 19"
+  }
+ ],
+ "newness": "We found no earlier report of the Air Force logins or the iPad explanation. The memo carries a May 2023 review stamp, so the page may have been public for some time.",
+ "limits": "The number of Air Force addresses is blacked out, and the memo does not prove which device or person made the logins.",
+ "seo_title": "FBI memo: iPads likely explain Clinton Air Force logins",
+ "meta_description": "Air Force addresses showed up in logins to Clinton's private server. An FBI memo said her iPads on her official plane were a likely reason.",
+ "doc_date": "August 17, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "U.S. Air Force",
+   "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104518/c-32/"
+  },
+  {
+   "claim": "Fox News: Timeline of Clinton Email Server Setup",
+   "url": "https://www.foxnews.com/politics/timeline-of-clinton-email-server-setup"
+  },
+  {
+   "claim": "NPR: Hillary Clinton Formally Resigns As Secretary of State",
+   "url": "https://www.npr.org/sections/thetwo-way/2013/02/01/170868624/hillary-clinton-formally-resigns-as-secretary-of-state"
+  },
+  {
+   "claim": "FBI: Statement by Director James B. Comey, July 5, 2016",
+   "url": "https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b.-comey-on-the-investigation-of-secretary-hillary-clintons-use-of-a-personal-e-mail-system"
+  }
+ ]
+}

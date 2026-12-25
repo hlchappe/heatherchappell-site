@@ -1,0 +1,51 @@
+{
+ "slug": "nothing-more-to-do-2018",
+ "headline": "“No further action”: how a 2018 FBI check in the Clinton email case ended",
+ "fact": [
+  "FBI agents in Washington saw no need to do more after a check in the Hillary Clinton email case in April 2018. Their April 10 memo says the FBI's New York office had sent over details a week earlier. The information came out of a related investigation. An agent reviewed it to see if it held anything new. On one point, now blacked out, the squad said it was \"not in a position to assess.\" It left any other step up to New York."
+ ],
+ "quote": "Based on this review, no further action regarding [redacted] and the captioned matter is warranted by WFO CI-13 at this time.",
+ "quote_by": "FBI Washington Field Office memo, April 10, 2018. \"WFO CI-13\" is a squad in that office. The \"captioned matter\" is the email case.",
+ "surprising": [
+  "Most people think of the email case as over by Election Day 2016. The memo shows that information was still being checked for that file about 17 months later. The check took about a week. It led to no further action in Washington."
+ ],
+ "context": [
+  "Clinton used a private email server while she was secretary of state. The FBI opened its case in July 2015 and gave it the code name \"Midyear Exam.\" That name is on this memo. Agents looked at whether classified information had been mishandled.",
+  "In July 2016, FBI Director James Comey said no charges were appropriate. That October, the FBI looked at more emails found on a laptop in another case. Two days before the election, Comey said its view had not changed. Clinton was not charged. In June 2018, the Justice Department's inspector general found no evidence that bias affected the prosecutors' decision, though his report faulted some of Comey's choices and some FBI staff texts."
+ ],
+ "big_picture": [
+  "The memo is a small example of what can happen after a big case ends. One office gets information, sends it to another, and an agent writes down the result. What New York sent, and who gave it to New York, is blacked out. No line that can be read says that anyone did anything wrong."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 30",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2030/view",
+   "page": "46 of 75"
+  },
+  {
+   "file": "Hillary R. Clinton Part 30",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2030/view",
+   "page": "44 and 45 of 75"
+  }
+ ],
+ "newness": "We found no earlier report of this 2018 check. The memo is stamped as declassified in February 2019, so it may have been public for years with little notice.",
+ "limits": "The pages do not show what the information was, who gave it, what the squad could not assess, or whether New York did anything more with it.",
+ "seo_title": "A 2018 FBI check in the Clinton email case",
+ "meta_description": "In April 2018, FBI agents checked information from New York in the Clinton email case and decided no further action was needed on their side.",
+ "doc_date": "April 10, 2018",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Justice Department inspector general",
+   "url": "https://live-doj.oversight.gov/sites/default/files/2019-12/2018-06-14.pdf"
+  },
+  {
+   "claim": "FBI: Statement by Director James B. Comey, July 5, 2016",
+   "url": "https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b.-comey-on-the-investigation-of-secretary-hillary-clintons-use-of-a-personal-e-mail-system"
+  },
+  {
+   "claim": "Justice Department inspector general: June 2018 report announcement",
+   "url": "https://oig.justice.gov/news/doj-oig-releases-report-various-actions-federal-bureau-investigation-and-department-justice"
+  }
+ ]
+}

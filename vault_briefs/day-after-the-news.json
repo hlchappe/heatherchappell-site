@@ -1,0 +1,61 @@
+{
+ "slug": "day-after-the-news",
+ "headline": "The day after Clinton's email made news, failed logins hit an iCloud account tied to her",
+ "fact": [
+  "Someone tried to log in to an iCloud account tied to Hillary Clinton's email address from March 3 to 6, 2015, and failed. The tries came from a company's internet addresses, and its chief executive told the FBI that a client had probably made them. An FBI memo from August 17, 2016, says they began a day after The New York Times reported on her private email. All came during business hours."
+ ],
+ "quote": "At this time, no additional information has been identified to explain the [redacted] login attempts",
+ "quote_by": "FBI Washington Field Office memo, August 17, 2016",
+ "surprising": [
+  "Talk of threats to Clinton's email often centered on foreign spies and her home server. These tries were aimed at an Apple account, and the FBI traced them to a company's addresses. Even with that lead, the readable part of the memo gives no firm answer on who made them."
+ ],
+ "context": [
+  "Clinton was secretary of state from 2009 to early 2013 and used a private email account for work. The FBI later looked into whether classified information was mishandled.",
+  "The FBI's record of its talk with the chief executive is dated March 23, 2016. In it, the executive thought a client had likely used the firm's search tool to size up what was tied to the address on social media. The executive could not verify that. The memo says the company kept no logs of past client searches. In July 2016 the FBI advised against charges in the email case. It said it had no direct evidence that her email domain was hacked, but that a break-in was possible."
+ ],
+ "big_picture": [
+  "The memo calls the timing significant. It also shows the limits of tracing a login. An internet address can lead to a company and still not name the person who used it. The page accuses no one."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "15 and 16 of 19"
+  },
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "14 of 19"
+  },
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "17 of 19"
+  },
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "2 of 19"
+  }
+ ],
+ "newness": "We found no news report about the company's part in this. The FBI's record of the interview has been online for years, and the FBI said in 2016 that login tries rose after the story and that all of them failed.",
+ "limits": "The company's name, its location and the number of tries are blacked out, and the memo does not say who made them or why.",
+ "seo_title": "Failed logins hit a Clinton iCloud account in 2015",
+ "meta_description": "A day after Clinton's private email made news in 2015, someone tried and failed to log in to an iCloud account tied to her. The FBI could not say who.",
+ "doc_date": "August 17, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FactCheck.org: A Guide to Clinton’s Emails",
+   "url": "https://www.factcheck.org/2016/07/a-guide-to-clintons-emails"
+  },
+  {
+   "claim": "NPR: Hillary Clinton Formally Resigns As Secretary of State",
+   "url": "https://www.npr.org/sections/thetwo-way/2013/02/01/170868624/hillary-clinton-formally-resigns-as-secretary-of-state"
+  },
+  {
+   "claim": "FBI: Statement by Director James B. Comey, July 5, 2016",
+   "url": "https://www.fbi.gov/news/pressrel/press-releases/statement-by-fbi-director-james-b.-comey-on-the-investigation-of-secretary-hillary-clintons-use-of-a-personal-e-mail-system"
+  }
+ ]
+}

@@ -33,7 +33,7 @@
    "page": "28 of 62"
   }
  ],
- "newness": "We found no earlier report of this statement by the FBI. The suspicion of a trade has been widely reported since 2001. The memo's first page has a review stamp dated July 9, 2025, so this version was released after that.",
+ "newness": "We found no earlier report of the closing memo's line about what Rich himself intended. The suspicion of a trade has been widely reported since 2001. In 2016, Newsweek quoted other FBI papers that said donations \"may have been intended to influence\" the pardon. The memo's first page has a review stamp dated July 9, 2025, so this version was released after that.",
  "limits": "The memo does not show what the evidence was, and no readable line says that Clinton knew of an offer, agreed to one or was paid.",
  "seo_title": "FBI memo on Marc Rich, the library and a pardon",
  "meta_description": "A 2004 FBI closing memo says agents had evidence Marc Rich meant to give money to the Clinton library for a pardon. No one was charged.",
@@ -63,6 +63,10 @@
   {
    "claim": "NPR: More Surprises FBI Releases Files on Bill Clinton’s Pardon of Marc Rich",
    "url": "https://www.npr.org/2016/11/01/500297580/more-surprises-fbi-releases-files-on-bill-clintons-pardon-of-marc-rich"
+  },
+  {
+   "claim": "Newsweek",
+   "url": "https://www.newsweek.com/fbi-releasing-documents-clinton-marc-rich-515921"
   }
  ]
 }

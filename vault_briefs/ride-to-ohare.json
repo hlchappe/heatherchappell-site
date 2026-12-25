@@ -1,0 +1,61 @@
+{
+ "slug": "ride-to-ohare",
+ "headline": "James Earl Ray’s brother was under FBI watch. An FBI car drove him to the airport.",
+ "fact": [
+  "The FBI’s Chicago office was keeping a constant watch on Jerry Ray in June 1977. His brother, James Earl Ray, had just broken out of prison. Before 6 a.m. on June 12, Jerry set out for O’Hare Airport. His car broke down on the way. An FBI car took him the rest of the way."
+ ],
+ "quote": "EN ROUTE RAYS CAR BROKE DOWN AND HE WAS THEN GIVEN A RIDE TO O'HARE AIRPORT BY BUCAR. RAY WAS PREVIOUSLY AWARE OF SURVEILLANCE.",
+ "quote_by": "FBI Chicago, teletype to headquarters, Boston and Knoxville, June 12, 1977 (“bucar” is short for bureau car)",
+ "surprising": [
+  "A tail is usually meant to stay hidden. Chicago’s message says Jerry already knew he was being watched. It also passes on the plans he gave: a short business meeting at the Boston airport, then straight home. He boarded a flight just before 7 a.m., using the name Jerry Ryan."
+ ],
+ "context": [
+  "James Earl Ray pleaded guilty in 1969 to killing Martin Luther King Jr. and got 99 years. He tried to take the plea back three days later. On June 10, 1977, he and other inmates escaped from Brushy Mountain prison in Tennessee. The FBI put him on its “Ten Most Wanted” list.",
+  "Chicago sent Jerry’s photo to Boston, where agents were to keep up the watch. Boston’s report says he spent about two hours behind closed doors in an airline lounge. Then he spoke to a local TV station about the escape and left with news crews. Searchers caught James in Tennessee on June 13."
+ ],
+ "big_picture": [
+  "The man convicted of killing King was loose, and the FBI had his brother under constant watch. This small scene shows how open that watch could be. The pages cited here do not accuse Jerry of helping with the escape."
+ ],
+ "source": [
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "100 of 473"
+  },
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "101 of 473"
+  },
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "134 of 473"
+  },
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "135 of 473"
+  }
+ ],
+ "newness": "Retired FBI agent Thomas Burg told the story of the ride in an oral history recorded on September 13, 2006. He said the watch team lost Jerry in Boston, while the FBI’s own report has Boston agents tracking him until he left the airport with news crews. We found no earlier report of the FBI messages themselves, though the file may have been public for years and we could not search newspapers from 1977.",
+ "limits": "The page says only that he rode in a bureau car; it does not say who drove, who offered the ride, or what was said.",
+ "seo_title": "James Earl Ray’s brother got an FBI ride to O’Hare",
+ "meta_description": "During James Earl Ray’s 1977 prison escape, his brother Jerry’s car broke down with the FBI watching. A bureau car took him to the airport.",
+ "doc_date": "June 12, 1977",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Wikipedia: James Earl Ray",
+   "url": "https://en.wikipedia.org/wiki/James_Earl_Ray"
+  },
+  {
+   "claim": "FBI",
+   "url": "https://www.fbi.gov/wanted/topten/topten-history/hires_images/FBI-351-JamesEarlRay.jpg/view"
+  },
+  {
+   "claim": "Society of Former Special Agents of the FBI: Thomas Burg oral history",
+   "url": "https://socxfbi.org/Common/Uploaded%20files/OralHistory/Burg%20Transcript.pdf"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "celebrity-hacker-claim",
+ "headline": "A man who admitted targeting celebrity iClouds said he tried one tied to Clinton and failed",
+ "fact": [
+  "A man under FBI investigation admitted he tried to get into many celebrities' iCloud accounts. One was tied to Hillary Clinton's private email address. He denied getting into that one. He judged that it was an older account that likely held little of value. An FBI memo dated August 17, 2016, recorded his claims. His name is blacked out."
+ ],
+ "quote": "[redacted] admitted that he attempted to access many celebrities' ICLOUD accounts, including the one associated with HDR22@CLINTONEMAIL.COM.",
+ "quote_by": "FBI Washington Field Office memo, August 17, 2016, on the man's statements",
+ "surprising": [
+  "Talk of hackers and Clinton's email often turned to foreign spies. This memo adds a man who said he went after famous people. By his own account, this was one try among many. The FBI thought he was likely behind some of the login attempts."
+ ],
+ "context": [
+  "Clinton was secretary of state from 2009 to early 2013 and used a private email account for work. The New York Times reported on that account on March 2, 2015. iCloud is Apple's online storage service. The memo says tries to log in to the iCloud account began the next day and ran into December.",
+  "Not all the attempts were linked to this man. The FBI also traced some to a company whose name is blacked out. In September 2016 the FBI made public a summary of the case. It said suspicious iCloud attempts had gone up and that all of them failed."
+ ],
+ "big_picture": [
+  "The memo adds another kind of would-be intruder to a well-known story. It also shows the limits of the file. The FBI had the man's own words and called him a likely source of some attempts. It also said it had no more evidence to back up a point that is now blacked out."
+ ],
+ "source": [
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "16 of 19"
+  },
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "17 of 19"
+  },
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "14 and 15 of 19"
+  },
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "7 of 19"
+  },
+  {
+   "file": "Hillary R. Clinton Part 56",
+   "url": "https://vault.fbi.gov/hillary-r.-clinton/Hillary%20R.%20Clinton%20Part%2056/view",
+   "page": "2 of 19"
+  }
+ ],
+ "newness": "We found no earlier report of this man or his admission. The failed iCloud attempts were made public in 2016. The memo carries a May 2023 review stamp, so the page may have been public for some time.",
+ "limits": "The page does not show who the man was, what he was being investigated for or whether he was charged, and it does not prove whose iCloud account it was.",
+ "seo_title": "Man said he tried an iCloud account tied to Clinton",
+ "meta_description": "An FBI memo says a man admitted trying to get into celebrities' iCloud accounts, including one tied to Hillary Clinton's email. He denied getting in.",
+ "doc_date": "August 17, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FactCheck.org: A Guide to Clinton’s Emails",
+   "url": "https://www.factcheck.org/2016/07/a-guide-to-clintons-emails"
+  },
+  {
+   "claim": "PBS: FBI Releases Documents from Clinton Email Investigation",
+   "url": "https://www.pbs.org/newshour/politics/fbi-releases-documents-from-clinton-email-investigation"
+  },
+  {
+   "claim": "NPR: Hillary Clinton Formally Resigns As Secretary of State",
+   "url": "https://www.npr.org/sections/thetwo-way/2013/02/01/170868624/hillary-clinton-formally-resigns-as-secretary-of-state"
+  }
+ ]
+}

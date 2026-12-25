@@ -1,0 +1,73 @@
+{
+ "slug": "ray-escape-warning",
+ "headline": "The FBI was warned of a new James Earl Ray escape plan and called it a state case",
+ "fact": [
+  "In May 1978, a House committee studying King's murder told the FBI that James Earl Ray might be planning to escape from prison again. The committee had an informant who was “familiar with” Ray and his brother Jerry. Along with Tennessee's safety chief, it asked the FBI to help follow Jerry Ray. The FBI said the case was outside its powers and pointed them to state investigators."
+ ],
+ "quote": "However, the Bureau had advised this committee that the attempted escape was not a violation falling within the investigative purview of the FBI.",
+ "quote_by": "Head of the FBI's Memphis office, memo to the FBI director, May 4, 1978",
+ "surprising": [
+  "Ray had broken out of the same prison just 11 months before. That time the FBI put him on its “Ten Most Wanted” list and sent agents and two planes to help hunt for him. This time it gave a legal reason to leave the case to Tennessee."
+ ],
+ "context": [
+  "Ray pleaded guilty in 1969 to killing Martin Luther King Jr. and got 99 years. On June 10, 1977, he went over the wall at Brushy Mountain prison in Tennessee. He was caught on June 13.",
+  "The new tip was thin. It dealt with the days before a prison visit that Jerry Ray had planned for May 15, but the source did not know who was in on the plan or exactly when it would happen. The FBI did put the committee in touch with Tennessee officials. A federal law on fleeing prison covers people who cross state lines, though the memo does not cite it. In August 1978, reports that the committee had used an informant close to Jerry Ray became public; the memo does not identify its source."
+ ],
+ "big_picture": [
+  "News timelines list no breakout by Ray in 1978. He did try again on November 9, 1979, and was caught that day. The memo shows how a warning about one of the best-known prisoners in the country could pass from Congress to the FBI and then to the state within three days."
+ ],
+ "source": [
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "50 of 473"
+  },
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "51 of 473"
+  },
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "52 of 473"
+  },
+  {
+   "file": "James Ray Part 01",
+   "url": "https://vault.fbi.gov/james-ray/James%20Ray%20Part%2001/view",
+   "page": "225 of 473"
+  }
+ ],
+ "newness": "We found no earlier report of this warning. We could not search daily papers from 1978. The file may have been public for years, and other copies may sit in the National Archives' King files.",
+ "limits": "The pages do not name the informant, show whether the tip was true, or report any charge against Jerry Ray over it.",
+ "seo_title": "The 1978 warning of a new James Earl Ray escape plan",
+ "meta_description": "In May 1978 House investigators told the FBI of a reported new escape plan for James Earl Ray. The FBI said it was a matter for Tennessee.",
+ "doc_date": "May 4, 1978",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "CBS News: James Earl Ray Timeline",
+   "url": "https://www.cbsnews.com/news/james-earl-ray-timeline"
+  },
+  {
+   "claim": "UPI",
+   "url": "https://www.upi.com/Archives/1981/06/09/Four-years-ago-James-Earl-Ray-was-trying-to/3157360907200/"
+  },
+  {
+   "claim": "Wikipedia: FBI Ten Most Wanted Fugitives, 1970s",
+   "url": "https://en.wikipedia.org/wiki/FBI_Ten_Most_Wanted_Fugitives,_1970s"
+  },
+  {
+   "claim": "National Archives",
+   "url": "https://www.archives.gov/research/jfk/select-committee-report/summary"
+  },
+  {
+   "claim": "Cornell Law School",
+   "url": "https://www.law.cornell.edu/uscode/text/18/1073"
+  },
+  {
+   "claim": "Illinois Times",
+   "url": "https://www.illinoistimes.com/news/the-assassins-brother-11441736/"
+  }
+ ]
+}

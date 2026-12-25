@@ -7,14 +7,14 @@
  "quote": "He said that he heard that the chapp server is down.",
  "quote_by": "An aide to Hillary Clinton, in an email to a second aide, August 30, 2011. The writer was describing a call from the tech official.",
  "surprising": [
-  "Most people first heard of Clinton's private email in March 2015. This message is more than three years older, and it mentions a server in passing, as part of a chat about a phone. \"Chapp\" probably means Chappaqua, the New York town where Clinton had a home and kept the server. That is an inference. The email does not spell it out."
+  "Most people first heard of Clinton's private email in March 2015. This message is more than three years older. \"Chapp\" probably means Chappaqua, the New York town where Clinton had a home and kept the server. That is an inference."
  ],
  "context": [
-  "Clinton led the State Department from 2009 to early 2013. She used a private account for work. Another State official also wrote on August 30, 2011, that her \"personal email server is down.\" That email made news in 2016.",
-  "What State's tech staff knew about the server came up in later inquiries. The tech official's lawyer wrote that his client told House investigators in 2015 he had \"no memory or knowledge\" of it. The 2011 email is secondhand, one aide's account of a call. It does not say he knew whose server was down, or that it was a private one. In July 2016 the FBI advised against charges in the case."
+  "Clinton led the State Department from 2009 to early 2013. She used a private account for work. Another State official also wrote that day that her \"personal email server is down.\" An FBI summary tied a late August outage to Hurricane Irene.",
+  "The tech official's lawyer wrote that his client told House investigators in 2015 he had \"no memory or knowledge\" of the server. In 2016, the State inspector general reported that two staff members said they took concerns about Clinton's personal email to him in late 2010. A 2018 Justice Department watchdog report says FBI agents showed him papers that suggested he knew of the private server. He denied that anyone had raised concerns with him. He said he learned from the news that she used personal email for work. Prosecutors said that, as far as they knew, he faced no criminal exposure. The 2011 email is secondhand, one aide's account of a call. It does not say he knew whose server was down, or that it was a private one."
  ],
  "big_picture": [
-  "The email adds a small, dated detail to the question of who at State had heard about a server problem, and when. It leaves the larger question open. A short note between two aides cannot show what the tech official understood from what he had heard."
+  "The email adds a small, dated detail on who at State had heard about a server problem. A short note between two aides cannot show what the tech official understood."
  ],
  "source": [
   {
@@ -31,10 +31,6 @@
  "published": "2026-12-25",
  "background": [
   {
-   "claim": "Yahoo News",
-   "url": "https://www.yahoo.com/news/senate-sleuths-focus-ex-state-000000777.html"
-  },
-  {
    "claim": "FactCheck.org: A Guide to Clinton’s Emails",
    "url": "https://www.factcheck.org/2016/07/a-guide-to-clintons-emails"
   },
@@ -49,6 +45,22 @@
   {
    "claim": "NPR: Hillary Clinton Formally Resigns As Secretary of State",
    "url": "https://www.npr.org/sections/thetwo-way/2013/02/01/170868624/hillary-clinton-formally-resigns-as-secretary-of-state"
+  },
+  {
+   "claim": "National Security Archive",
+   "url": "https://nsarchive.gwu.edu/media/22001/ocr"
+  },
+  {
+   "claim": "FBI: FBI Releases Documents in Hillary Clinton E-Mail Investigation",
+   "url": "https://www.fbi.gov/news/pressrel/press-releases/fbi-releases-documents-in-hillary-clinton-e-mail-investigation"
+  },
+  {
+   "claim": "Computerworld: State Dept. IT staff told to keep quiet about Clinton’s server",
+   "url": "https://www.computerworld.com/article/3075347/state-dept-it-staff-told-to-keep-quiet-about-clinton-s-server.html"
+  },
+  {
+   "claim": "Justice Department inspector general: 2018 report on the Clinton email case",
+   "url": "https://oig.justice.gov/sites/default/files/reports/18-04.pdf"
   }
  ]
 }
