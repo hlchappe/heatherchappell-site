@@ -1,13 +1,13 @@
 {
  "title": "The FBI Vault and Epstein Files",
  "seo_title": "The FBI Vault and Epstein Files · Heather Chappell",
- "meta_description": "Plain-language articles on little-reported facts in the FBI's public files, from JFK to the Clinton emails, plus Jeffrey Epstein's texts, word for word.",
+ "meta_description": "Plain-language articles on little-reported facts in the FBI's public files and the Justice Department's Epstein files, from JFK to AI money.",
  "updated": "2026-12-25",
  "kicker": "New · AI articles Claude writes for me",
- "intro": "The FBI posts scanned case files in an online reading room called the Vault. {Claude} reads them for me and writes articles on facts that have had little or no news coverage. Each article links to its surprises: short briefs on one fact, with the FBI page it comes from. The Epstein section holds his texts, word for word, as SIDE EYE videos.",
+ "intro": "The FBI posts scanned case files in an online reading room called the Vault. {Claude} reads them for me and writes articles on facts that have had little or no news coverage. Each article links to its surprises: short briefs on one fact, with the page it comes from. The Epstein section draws on files the Justice Department released, and it holds his texts, word for word, as SIDE EYE videos.",
  "home_cta": "Read all {n} articles",
  "how_title": "How to read these",
- "how": "FBI files hold tips, rumors and opinions along with facts, so each piece says who claimed what. Being named in a file is no sign of guilt. “We found no earlier report” means that web searches turned up nothing; older newspapers and books may have more. Claude wrote the articles and briefs. A separate AI check compared the briefs with saved pictures of the FBI pages, and the articles with the briefs. A few dates rest on the first reader’s notes.",
+ "how": "These files hold tips, rumors and opinions along with facts, so each piece says who claimed what. Being named in a file is no sign of guilt. “We found no earlier report” means that web searches turned up nothing; older newspapers and books may have more. Claude wrote the articles and briefs. A separate AI check compared the briefs with saved pictures of the FBI pages, and the articles with the briefs. The Epstein briefs were checked against saved text of the released files. A few FBI dates rest on the first reader’s notes.",
  "correct_cta": "Spot a mistake? Tell me.",
  "articles_title": "From the FBI Vault",
  "articles_note": "Each article ties a set of surprises into one story and links to every one of them.",
@@ -261,13 +261,25 @@
     "home-movie",
     "no-interviews-allowed"
    ]
+  },
+  {
+   "name": "Epstein files: AI and science money",
+   "group": "epstein",
+   "note": "From the Justice Department’s Epstein Library. Being named in these files is no evidence of wrongdoing.",
+   "briefs": [
+    "visa-charity",
+    "minsky-wire",
+    "ai-website",
+    "name-is-enough",
+    "answer-giver"
+   ]
   }
  ],
  "home_cta2": "See all {n} surprises",
  "epstein_title": "From the Epstein files",
- "epstein_note": "SIDE EYE episodes that show Jeffrey Epstein’s texts word for word, in the order they were sent, from the Justice Department’s Epstein Library.",
+ "epstein_note": "An article on Epstein’s money for AI research, plus SIDE EYE episodes that show Jeffrey Epstein’s texts word for word, in the order they were sent, from the Justice Department’s Epstein Library.",
  "briefs_title": "All the surprises",
- "briefs_note": "Every FBI Vault brief, by subject. Each one covers a single fact and links to its FBI file and page.",
+ "briefs_note": "Every brief, by subject. Each one covers a single fact and links to its file and page.",
  "featured_articles": [
   "kennedy-doubts",
   "bugging-feud",
@@ -275,5 +287,8 @@
   "ray-after-the-plea",
   "still-looking",
   "email-case"
+ ],
+ "epstein_articles": [
+  "epstein-ai-money"
  ]
 }

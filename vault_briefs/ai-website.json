@@ -1,0 +1,51 @@
+{
+ "slug": "ai-website",
+ "headline": "A contractor pitched AI news on Epstein's site as a way to get “free” Google News spots",
+ "fact": [
+  "In July 2014, a contractor told Jeffrey Epstein that a new website, jeffreyepstein.net, had gone live. The site was about artificial intelligence, or AI. The contractor was “exploring” getting it into Google News and running “other important AI news” through it. That, the contractor wrote, would bring free spots when they were needed. The emails do not show that Google News ever took the site."
+ ],
+ "quote": "I'm also exploring if we can get this new site included in Google News and maybe syndicate other important AI news through it... would give us free google news spots when we need them..",
+ "quote_by": "A search contractor, in an email to Epstein's team, July 16, 2014",
+ "surprising": [
+  "Epstein's drive to clean up his search results is well known. This email shows a part for AI news in that work. As we read it, science stories could help his own site pass as a news source. An undated draft for an Epstein AI site gives another tip: “Remove Jeffrey's photo from front page.”"
+ ],
+ "context": [
+  "Epstein had pleaded guilty in Florida in 2008 to state charges that included soliciting a minor for prostitution. Years later, news of that case still came up when people searched his name. The same email counts three “negatives” that day and calls that “3 too many.” Epstein's reply was short: “Results still very bad.”",
+  "The draft says his site “sponsors” AI researchers, among them Marvin Minsky at MIT, Ben Goertzel in Hong Kong and Joscha Bach in Berlin. Nothing in the draft shows that they saw it or agreed to be named. Goertzel has since written that he regrets ever taking Epstein's money."
+ ],
+ "big_picture": [
+  "Epstein did give money to AI research. The email shows how the subject could also serve his image. AI news could fill a site with his name on it and help that site rise in Google."
+ ],
+ "source": [
+  {
+   "file": "EFTA01919163, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01919163.pdf",
+   "page": "1 and 2 (stamped EFTA01919163 and EFTA01919164)"
+  },
+  {
+   "file": "EFTA00584307, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00584307.pdf",
+   "page": "1 and 4 (stamped EFTA00584307 and EFTA00584310)"
+  }
+ ],
+ "newness": "We found little reporting on this. Forbes covered the website and the wider search clean-up in February 2026, but we found no news report on the plan for AI news and Google News. Social media posts, video and some paywalled stories could not be searched.",
+ "limits": "The email shows an idea the contractor was exploring; it does not show that the site got into Google News or that any AI news was run for that purpose.",
+ "seo_title": "Epstein's AI website and the Google News plan",
+ "meta_description": "In 2014 a contractor told Epstein that AI news on his new website could bring free Google News spots and help push down bad press.",
+ "doc_date": "July 16, 2014",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Forbes: a contractor created jeffreyepstein.net in 2014 as part of the search clean-up",
+   "url": "https://www.forbes.com/sites/the-wiretap/2026/02/10/jeffrey-epstein-manipulated-google-search/"
+  },
+  {
+   "claim": "Ben Goertzel, February 20, 2026: he regrets ever taking money from Epstein",
+   "url": "https://bengoertzel.substack.com/p/goertzel-vs-epstein?open=false"
+  },
+  {
+   "claim": "Epstein's 2008 guilty plea in Florida, his July 6, 2019 arrest and his death on August 10, 2019",
+   "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+  }
+ ]
+}

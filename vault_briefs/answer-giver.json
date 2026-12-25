@@ -1,0 +1,56 @@
+{
+ "slug": "answer-giver",
+ "headline": "Epstein said he was “creating an answer giver” and wanted a face people would trust",
+ "fact": [
+  "Asked by text on March 17, 2019, whether he had any “good science,” Jeffrey Epstein said he was “creating an answer giver.” Then he asked for help picking a face for it. Good-looking men had failed so far, he wrote, because women found them “attractive but untrustworthy.” The other person's name is blacked out. Nothing in the texts shows that a product was ever built."
+ ],
+ "quote": "Find me some faces that you would take advice from.",
+ "quote_by": "Jeffrey Epstein, in a text to a person whose name is blacked out, March 17, 2019",
+ "surprising": [
+  "This was more than three years before ChatGPT came out. In another chat, two weeks earlier, Epstein had floated an “AI generated placebo.” The other person could not “even wrap head around” it. Epstein said to think of a “personalize guru,” and asked, “What face voice to you personally trust.”"
+ ],
+ "context": [
+  "A placebo is a fake pill that can make people feel better because they expect it to. The reply to the placebo idea was warm: “Cheaper than medicine,” with “less side effects.” Neither chat says that the “answer giver” ran on AI, or that the two ideas were one project. The timing and the talk of trusted faces make them look alike.",
+  "On March 27, the “answer giver” chat picked up again. The best one, the other person wrote, “is someone like C Everett Koop.” Koop was the bearded U.S. surgeon general of the 1980s, known for blunt advice on smoking and AIDS."
+ ],
+ "big_picture": [
+  "Epstein was arrested on federal sex-trafficking charges less than four months later. These texts show what was on his mind that spring: a machine or a character that people would take advice from, and how looks shape trust. They are only talk."
+ ],
+ "source": [
+  {
+   "file": "EFTA00509466, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00509466.pdf",
+   "page": "9 (stamped EFTA00509474)"
+  },
+  {
+   "file": "EFTA00509384, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00509384.pdf",
+   "page": "5 and 6 (stamped EFTA00509388 and EFTA00509389)"
+  },
+  {
+   "file": "EFTA01613338, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01613338.pdf",
+   "page": "2 (stamped EFTA01613339)"
+  }
+ ],
+ "newness": "We found little reporting on this. A volunteer-run wiki has summed up one of the chats, but we found no news story. Social media posts, video and some paywalled stories could not be searched.",
+ "limits": "The texts do not show what the “answer giver” was, who worked on it, or whether it went past the idea stage.",
+ "seo_title": "Epstein's 2019 “answer giver” and “AI placebo”",
+ "meta_description": "In March 2019 texts, Epstein said he was “creating an answer giver,” wanted a face people would trust, and floated an “AI generated placebo.”",
+ "doc_date": "March 17, 2019",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "C. Everett Koop, surgeon general in the 1980s, known for his work on smoking and AIDS",
+   "url": "https://www.npr.org/sections/thetwo-way/2013/02/25/172907525/c-everett-koop-surgeon-general-who-fought-against-smoking-aids-dies"
+  },
+  {
+   "claim": "ChatGPT was released November 30, 2022",
+   "url": "https://en.wikipedia.org/wiki/ChatGPT"
+  },
+  {
+   "claim": "Epstein's 2008 guilty plea in Florida, his July 6, 2019 arrest and his death on August 10, 2019",
+   "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+  }
+ ]
+}

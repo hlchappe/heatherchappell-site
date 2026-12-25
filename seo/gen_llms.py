@@ -39,7 +39,7 @@ f'- [SIDE EYE]({B}/side-eye/): The funny history magazine and YouTube show Heath
 f'- [SIDE EYE Vol. 1 online]({B}/side-eye/vol-1/): The Losers Issue, free to read online, one page per article',
 f'- [SIDE EYE episodes]({B}/episodes/): Every SIDE EYE YouTube episode with its topic',
 f'- [Deep Dives]({B}/deep-dives/): Heather\'s news briefings: what is confirmed, what is not, and what it means',
-f'- [The FBI Vault and Epstein Files]({B}/fbi-vault-surprises/): Articles and short briefs, written by AI (Claude) for Heather, on little-reported facts in the FBI\'s public files, each linked to its FBI file, plus the SIDE EYE episodes of Jeffrey Epstein\'s texts',
+f'- [The FBI Vault and Epstein Files]({B}/fbi-vault-surprises/): Articles and short briefs, written by AI (Claude) for Heather, on little-reported facts in the FBI\'s public files and the Justice Department\'s Epstein files, each linked to its source file, plus the SIDE EYE episodes of Jeffrey Epstein\'s texts',
 f'- [Work]({B}/work/): Heather\'s B2B demand generation and growth marketing career',
 f'- [Ms. Halprin\'s Overly Familiar Cloud]({B}/story/): Heather\'s satirical short story','']
 if arts:

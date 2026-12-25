@@ -1,0 +1,73 @@
+{
+ "slug": "visa-charity",
+ "headline": "A charity with about $5,000 was picked to sponsor an AI expert's visa. Epstein would pay",
+ "fact": [
+  "In August 2016, lawyers were working on a US visa for Joscha Bach, a German AI researcher. He told them a small nonprofit, Humanity+, would sponsor it and the money would come from Jeffrey Epstein. A board member of the group warned that it had \"probably closer to $5000\" in the bank. We know of no finding that anyone broke a law."
+ ],
+ "quote": "H+ will also be your official retainer, while the funds come from Jeffrey Epstein",
+ "quote_by": "Joscha Bach, email to immigration lawyers, August 24, 2016. \"H+\" is Humanity+.",
+ "surprising": [
+  "You might expect a university or a big company to sponsor a scientist. This sponsor was a small group that promotes future technology. It ran on dues and gifts and had no employees. A lawyer asked it for a bank statement showing about $500,000. Epstein set the pay himself: \"50k per yer and fund with 150.\""
+ ],
+ "context": [
+  "The visa was an O-1, for people with extraordinary ability in fields such as science. By his own account, Bach had done Epstein-funded work at MIT and Harvard. The board member was Ben Goertzel, another AI researcher Epstein had paid.",
+  "A lawyer asked if Epstein could deposit $300,000 to $400,000. Goertzel said a real gift for AI work was welcome. Taking money and handing some back later would \"look too fishy,\" he wrote, though no one had asked for that. In September, Epstein's accountant wrote that $150,000 had been sent, along with the immigration lawyer's fee.",
+  "Bach has since written that Epstein \"never influenced the topics or goals of my research.\" Goertzel has said he did not know of Epstein's crimes."
+ ],
+ "big_picture": [
+  "Epstein had pleaded guilty in Florida in 2008 to charges that included soliciting a minor for prostitution. Eight years later, his money was behind a plan to get a scientist a work visa. In that plan, the charity's name would be on the forms and the cash would be his."
+ ],
+ "source": [
+  {
+   "file": "EFTA00630075, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00630075.pdf",
+   "page": "8 (stamped EFTA00630082)"
+  },
+  {
+   "file": "EFTA00630075, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00630075.pdf",
+   "page": "4 to 7 (stamped EFTA00630078 to EFTA00630081)"
+  },
+  {
+   "file": "EFTA00817593, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00817593.pdf",
+   "page": "1 (stamped EFTA00817593)"
+  }
+ ],
+ "newness": "We found little reporting on this. German news outlets have covered Epstein's support for Bach, and a volunteer wiki describes these emails. We found no news story on the visa plan. Paywalled stories, social media and video could not be searched.",
+ "limits": "These emails do not show whether this visa was granted; Bach said in 2026 that he later got an \"O visa,\" without naming a sponsor. A 2018 list by the accountant puts the total sent to Humanity+ that month at $157,500.",
+ "seo_title": "A tiny charity, an AI expert's visa and Epstein's money",
+ "meta_description": "In 2016 a nonprofit with about $5,000 was picked to sponsor AI researcher Joscha Bach's US visa. Emails say the money would come from Epstein.",
+ "doc_date": "August 24 to September 21, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "ZDF: Epstein funded German AI researcher Bach at MIT and Harvard",
+   "url": "https://www.zdfheute.de/politik/ausland/epstein-deutscher-forscher-foerderung-100.html"
+  },
+  {
+   "claim": "USCIS: O-1 visas are for people with extraordinary ability; an employer or agent files",
+   "url": "https://uscis.gov/o-1"
+  },
+  {
+   "claim": "Joscha Bach: On the Jeffrey Epstein Affair, November 28, 2025 (funding 2013 to 2017; his quote)",
+   "url": "https://joscha.substack.com/p/on-the-jeffrey-epstein-affair"
+  },
+  {
+   "claim": "Ben Goertzel: Goertzel vs Epstein, February 20, 2026",
+   "url": "https://bengoertzel.substack.com/p/goertzel-vs-epstein"
+  },
+  {
+   "claim": "Wikipedia: Humanity+ (formerly World Transhumanist Association)",
+   "url": "https://en.wikipedia.org/wiki/Humanity%2B"
+  },
+  {
+   "claim": "Wikipedia: Jeffrey Epstein (2008 plea)",
+   "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+  },
+  {
+   "claim": "Joscha Bach, interview dated February 12, 2026: he later obtained an O visa and took a job in San Francisco",
+   "url": "https://joscha.substack.com/p/i-had-a-feeling-that-epstein-had"
+  }
+ ]
+}

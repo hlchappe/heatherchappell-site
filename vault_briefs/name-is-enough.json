@@ -1,0 +1,55 @@
+{
+ "slug": "name-is-enough",
+ "headline": "Asked how to credit him for an AI conference in 2016, Epstein chose his own name",
+ "fact": [
+  "In July 2016, AI researcher Ben Goertzel asked Epstein which group to list as a sponsor of a New York conference. He suggested Enhanced Education, one of Epstein's foundations. Epstein's answer was short: his own name would do. Goertzel wrote back, \"All good, thanks so much for the help!\" The gift was small, to pay for snacks and drinks."
+ ],
+ "quote": "no jeffrey epstein . is enough",
+ "quote_by": "Jeffrey Epstein to Ben Goertzel, July 11, 2016",
+ "surprising": [
+  "By then Epstein had a criminal record. He had pleaded guilty in Florida in 2008 to charges that included soliciting a minor for prostitution. He was offered a less known name for the credit, and he turned it down. An earlier email in the thread had also offered to keep the gift quiet."
+ ],
+ "context": [
+  "AGI stands for artificial general intelligence, a machine that could learn almost any task. The AGI-16 conference met at the New School that July. Goertzel, who helped run it, had asked for $3,000.",
+  "The emails do not show whether the credit ever appeared. A sponsor page still online lists six AGI sponsors without his name, but it is dated March 15, 2016, almost four months before this exchange. In February 2026, Goertzel wrote that he got about $360,000 from Epstein over the years. He said he had not known of \"his horrible crimes\" and wrote, \"I deeply regret having engaged with him.\""
+ ],
+ "big_picture": [
+  "Epstein's gifts to MIT's Media Lab were recorded as anonymous. School leaders made that a condition, along with no publicity. Here the question went to Epstein himself, and he picked the name that people were most likely to know."
+ ],
+ "source": [
+  {
+   "file": "EFTA00667729, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00667729.pdf",
+   "page": "1 (stamped EFTA00667729) and 2 (stamped EFTA00667730)"
+  },
+  {
+   "file": "EFTA00667729, Justice Department Epstein files, Data Set 9",
+   "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00667729.pdf",
+   "page": "9 (stamped EFTA00667737)"
+  }
+ ],
+ "newness": "We found little reporting on this. A volunteer-run wiki on the files mentions the exchange. Paywalled stories, social media and video could not be fully searched.",
+ "limits": "The emails do not show how the gift was credited at the event. The sponsor page still online was posted before Epstein gave his answer, so it cannot settle that.",
+ "seo_title": "Epstein asked for his own name on an AI event",
+ "meta_description": "In July 2016, an AI conference organizer asked Epstein which foundation to list as sponsor. He said his own name was enough.",
+ "doc_date": "July 11, 2016",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "AGI 2016 sponsor list, posted March 15, 2016: The New School, CTM, Vicarious, Demiurge Technology, OpenCog, Hanson Robotics; no Epstein",
+   "url": "https://agi-conf.org/hlai2016/?p=104"
+  },
+  {
+   "claim": "Goertzel, February 20, 2026: about $360K in all, a $3k sponsorship of drinks and snacks in 2016, 'I deeply regret having engaged with him', not in the know about 'his horrible crimes'",
+   "url": "https://bengoertzel.substack.com/p/goertzel-vs-epstein"
+  },
+  {
+   "claim": "2008 guilty plea",
+   "url": "https://www.wusf.org/2025-07-25/jeffrey-epstein-files-tracing-the-legal-cases-that-led-to-sex-trafficking-charges"
+  },
+  {
+   "claim": "MIT report: post-conviction gifts from Epstein were to be recorded as anonymous and not publicized",
+   "url": "https://facultygovernance.mit.edu/sites/default/files/20200121GoodwinProcterReport.pdf"
+  }
+ ]
+}

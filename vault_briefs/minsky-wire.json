@@ -1,0 +1,46 @@
+{
+ "slug": "minsky-wire",
+ "headline": "Epstein told his bank to wire $50,000 to AI pioneer Marvin Minsky's own account",
+ "fact": [
+  "A one-page memo faxed on December 21, 2007, asks JP Morgan to send $50,000 to an account at Brookline Bank in the name of Marvin Minsky. It came from Jeffrey Epstein and his C.O.U.Q. Foundation. No reason is given. The memo is an order to pay. It does not show that the money arrived, and it accuses no one of anything."
+ ],
+ "quote": "Please wire Fifty Thousand Dollars ($50,000) from the above account to:",
+ "quote_by": "Memo from Jeffrey Epstein and the C.O.U.Q. Foundation to JP Morgan, December 21, 2007. The account name typed below it is Marvin Minsky.",
+ "surprising": [
+  "The best-known gift went through a school. In 2002, Epstein gave MIT $100,000 for Minsky's research. A law firm hired by MIT later found no sign of other gifts to the school for him. This memo names a different path: a foundation's money, meant for a bank account in Minsky's own name."
+ ],
+ "context": [
+  "Minsky helped found MIT's Artificial Intelligence Laboratory in 1959. He won the Turing Award, the top prize in computer science, in 1969. He died in 2016.",
+  "The memo comes from the middle of Epstein's Florida case. In July 2007, his lawyers were meeting with federal prosecutors about a deal. He pleaded guilty to state charges in June 2008, including soliciting a minor for prostitution. The memo falls between those two dates. Nothing in it mentions the case."
+ ],
+ "big_picture": [
+  "The law firm's report for MIT came out in January 2020. Its count covers gifts to MIT, though it did find one personal gift to another professor. Money sent straight to a person would not show up in a school's gift records. This memo is a payment order that sat outside that count."
+ ],
+ "source": [
+  {
+   "file": "EFTA01587572, Justice Department Epstein files, Data Set 10",
+   "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01587572.pdf",
+   "page": "1 (stamped EFTA01587572)"
+  }
+ ],
+ "newness": "We found no earlier report of this memo. Some paywalled stories, social media posts and videos could not be searched.",
+ "limits": "The memo does not say what the money was for, and it does not show that the bank sent it.",
+ "seo_title": "Epstein's 2007 wire order for Marvin Minsky",
+ "meta_description": "A December 2007 memo tells JP Morgan to wire $50,000 from Epstein's foundation to an account in AI pioneer Marvin Minsky's own name.",
+ "doc_date": "December 21, 2007",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "MIT report: a $100,000 gift in 2002 for Minsky's research; no evidence found of other donations to MIT to support him; it also describes a $60,000 personal gift to another professor",
+   "url": "https://facultygovernance.mit.edu/sites/default/files/20200121GoodwinProcterReport.pdf"
+  },
+  {
+   "claim": "MIT News obituary: AI lab co-founded 1959, Turing Award 1969, died January 24, 2016",
+   "url": "https://news.mit.edu/2016/marvin-minsky-obituary-0125"
+  },
+  {
+   "claim": "WUSF/NPR timeline: July 2007 plea talks, June 30, 2008 guilty plea",
+   "url": "https://www.wusf.org/2025-07-25/jeffrey-epstein-files-tracing-the-legal-cases-that-led-to-sex-trafficking-charges"
+  }
+ ]
+}
