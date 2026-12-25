@@ -125,7 +125,7 @@ def frag_home(sec):
          + "".join(art_card(by[s], "h4") for s in sec["featured_articles"] if s in by) + "</div>")
     ep_arts = [a for a in sec["arts"] if a["_ep"]]
     if ep_arts or sec["eps"]:
-        h += (f'<h3 class="vlt-gl">{esc(sec["epstein_title"])}</h3><div class="wkd-g">{"".join(art_card(a, "h4") for a in ep_arts[:3])}'
+        h += (f'<h3 class="vlt-gl">{esc(sec["epstein_title"])}</h3><div class="wkd-g">{"".join(art_card(a, "h4") for a in ep_arts)}'
               f'{"".join(ep_card(e, "h4") for e in sec["eps"][-3:])}</div>')
     return h
 
@@ -178,7 +178,7 @@ def _pages(labels):
     """["74 of 409", "24 of 40 (also 20 and 25)"] -> "Pages 20, 24, 25 and 74 of 409". Stamped page labels are kept word for word."""
     if any("stamped" in x for x in labels):
         labels = sorted(labels, key=lambda x: int(re.search(r"\d+", x).group(0)))
-        return "<br>".join(f'Page{"s" if re.search(r" (and|to) |, ", re.sub(r"[(][^)]*[)]", "", x) + " ") else ""} {esc(x)}' for x in labels)
+        return "<br>".join(f'Page{"s" if re.search(r" (and|to) ", re.sub(r"[(][^)]*[)]", "", x) + " ") else ""} {esc(x)}' for x in labels)
     labels = [re.sub(r"(\d+) to (\d+)", r"\1–\2", x) for x in labels]
     total = next((m.group(1) for x in labels for m in [re.search(r"\bof (\d+)", x)] if m), "")
     nums = []
@@ -189,9 +189,6 @@ def _pages(labels):
     txt = nums[0] if len(nums) == 1 else ", ".join(nums[:-1]) + " and " + nums[-1]
     return f'Page{"s" if many else ""} {txt}' + (f" of {total}" if total else "")
 
-
-# The third is the House Oversight Committee's public release folder of Epstein estate records
-SOURCE_SITES = ("https://vault.fbi.gov/", "https://www.justice.gov/epstein/", "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/")
 
 FILE_NOTES = {"100-HQ-442529": "“Communist Influence in Racial Matters”",
               "FBI Vault file on a 1970s Chicago case": "The file is titled with one man’s name. Being named in a file is no sign of guilt."}
@@ -210,7 +207,7 @@ def _sources(b):
     out = ""
     for k in files:
         name = esc(k[0])
-        link = f'<a href="{_html.escape(k[1], quote=True)}" {EXT}>{name}</a>' if k[1].startswith(SOURCE_SITES) else name
+        link = f'<a href="{_html.escape(k[1], quote=True)}" {EXT}>{name}</a>' if k[1].startswith(("https://vault.fbi.gov/", "https://www.justice.gov/epstein/")) else name
         note = next((f"<i>{v}</i>" for f_, v in FILE_NOTES.items() if k[0].startswith(f_)), "") or (f"<i>{esc(why[k[0]])}</i>" if why[k[0]] else "")
         out += f'<li><b>{link}{note}</b>{f"<span>{_pages(seen[k])}</span>" if any(seen[k]) else ""}</li>'
     return f'<ul class="vlt-src">{out}</ul>'

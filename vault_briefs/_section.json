@@ -390,70 +390,13 @@
     "minsky-wire",
     "ai-website",
     "name-is-enough",
-    "answer-giver",
-    "ay-instead-of-ai",
-    "black-letterhead",
-    "bunch-of-nuts",
-    "computer-has-no-soul",
-    "dna-invoice",
-    "edge-two-charities",
-    "eighty-million-plan",
-    "funding-windfall",
-    "harvard-fifty-thousand",
-    "machine-dominance",
-    "minsky-royal-society",
-    "outside-of-mit",
-    "southern-trust-mission",
-    "symposium-to-prosecutors",
-    "two-million-a-year"
-   ]
-  },
-  {
-   "name": "Epstein files: The film about Epstein",
-   "group": "epstein",
-   "note": "The name Steve Bannon on these texts is the Justice Department’s own label for the contact. Being named in these files is no evidence of wrongdoing.",
-   "briefs": [
-    "documentary-day-one",
-    "government-control-press",
-    "hundred-thousand-invoice",
-    "netflix-surrogates",
-    "never-trafficked",
-    "not-doing-the-book",
-    "off-your-dropbox",
-    "trafficking-center",
-    "working-title-cover"
-   ]
-  },
-  {
-   "name": "Epstein files: Power and access",
-   "group": "epstein",
-   "note": "These messages show contact, advice and claims. Being named in these files is no evidence of wrongdoing.",
-   "briefs": [
-    "berlin-meeting",
-    "job-if-he-quit",
-    "krauss-exit-line",
-    "media-empire-umbrella",
-    "miro-resignation",
-    "not-advising-musk",
-    "phones-not-secure",
-    "senate-fifty-names",
-    "summers-ukraine",
-    "what-can-i-give-them"
-   ]
-  },
-  {
-   "name": "Epstein files: The law and the release",
-   "group": "epstein",
-   "note": "Being named in these files is no evidence of wrongdoing.",
-   "briefs": [
-    "judge-letter",
-    "missing-hundred"
+    "answer-giver"
    ]
   }
  ],
  "home_cta2": "See all {n} surprises",
  "epstein_title": "From the Epstein files",
- "epstein_note": "Articles on Epstein’s AI money, the film about him and his powerful contacts, plus SIDE EYE episodes that show Jeffrey Epstein’s texts word for word, in the order they were sent, from the Justice Department’s Epstein Library.",
+ "epstein_note": "An article on Epstein’s money for AI research, plus SIDE EYE episodes that show Jeffrey Epstein’s texts word for word, in the order they were sent, from the Justice Department’s Epstein Library.",
  "briefs_title": "All the surprises",
  "briefs_note": "Every brief, by subject. Each one covers a single fact and links to its file and page.",
  "featured_articles": [
@@ -465,9 +408,6 @@
   "email-case"
  ],
  "epstein_articles": [
-  "epstein-ai-money",
-  "the-private-film",
-  "eight-months-before-arrest",
-  "man-in-the-middle"
+  "epstein-ai-money"
  ]
 }
