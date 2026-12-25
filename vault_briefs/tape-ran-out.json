@@ -1,0 +1,69 @@
+{
+ "slug": "tape-ran-out",
+ "headline": "The FBI secretly taped Olympics hero Richard Jewell, and the recorder ran out of tape",
+ "fact": [
+  "Richard Jewell was the guard who found the Olympic Park bomb and helped move people away. The FBI wrongly suspected him, and he was cleared in October 1996. On the night of July 29, 1996, a state agent took an FBI recorder to Jewell’s home. When the agent came back at about 1 a.m., an FBI agent opened the device and saw that “the tape had run out.”"
+ ],
+ "quote": "Upon opening the nagra, writer observed that the tape had run out and there was no tape remaining to record any further conversation.",
+ "quote_by": "FBI agent’s report on the visit of July 29, 1996 (a Nagra is a small tape recorder)",
+ "surprising": [
+  "The hidden recorder is a well-known part of Jewell’s story. The published accounts we could open do not say that its tape ran out. The state agent had left the FBI office at about 10:05 p.m., a gap of close to three hours. The report does not say when the tape stopped, or whether any talk was missed."
+ ],
+ "context": [
+  "A bomb went off in Atlanta’s Centennial Olympic Park on July 27, 1996. It killed a woman and hurt more than 100 people. When Jewell gave a statement that day, an interviewer thanked him and said more people would have been hurt if he had not cleared the area.",
+  "Two days later, a state agent phoned Jewell twice from the FBI office, at about 8:10 and 9:10 p.m. The caller agreed to have both calls recorded. Then came the visit. The next day, an Atlanta newspaper named Jewell as the FBI’s focus. Eric Rudolph pleaded guilty to the bombing in 2005. Jewell died in 2007."
+ ],
+ "big_picture": [
+  "These pages set out one evening in the case, step by step: two taped calls, then a visit with a hidden recorder. They also show a limit on that evidence. The tape may not hold all that Jewell said. Nobody can tell from these pages whether anything that mattered was missed."
+ ],
+ "source": [
+  {
+   "file": "Richard Jewell Part 01 (Final)",
+   "url": "https://vault.fbi.gov/richard-jewell/Richard%20Jewell%20Part%2001%20%28Final%29/view",
+   "page": "26 of 39"
+  },
+  {
+   "file": "Richard Jewell Part 01 (Final)",
+   "url": "https://vault.fbi.gov/richard-jewell/Richard%20Jewell%20Part%2001%20%28Final%29/view",
+   "page": "30 of 39"
+  },
+  {
+   "file": "Richard Jewell Part 01 (Final)",
+   "url": "https://vault.fbi.gov/richard-jewell/Richard%20Jewell%20Part%2001%20%28Final%29/view",
+   "page": "25 of 39"
+  },
+  {
+   "file": "Richard Jewell Part 01 (Final)",
+   "url": "https://vault.fbi.gov/richard-jewell/Richard%20Jewell%20Part%2001%20%28Final%29/view",
+   "page": "9 of 39"
+  }
+ ],
+ "newness": "We found no earlier report that the tape ran out or that the two calls were recorded, though Atlanta magazine has told of a call at about 8 p.m. and of the hidden recorder. The 2019 book The Suspect (beyond a published excerpt), the original Vanity Fair story, the full Justice Department report and the July 1996 press interviews could not be read.",
+ "limits": "The pages black out the state agent’s name and do not say what was said, how much of the visit was recorded, or when the tape ended; one page types the visit’s date as July 30, but the dates on its form point to the night of July 29.",
+ "seo_title": "FBI’s hidden recorder ran out of tape on Richard Jewell",
+ "meta_description": "The FBI wrongly suspected Olympics guard Richard Jewell and secretly taped him at home. Its own report says the recorder ran out of tape.",
+ "doc_date": "July 29, 1996",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Spokesman-Review, October 27, 1996: Jewell cleared",
+   "url": "https://www.spokesman.com/stories/1996/oct/27/feds-let-jewell-off-hook-three-month-nightmare/"
+  },
+  {
+   "claim": "Atlanta magazine: an oral history of the bombing",
+   "url": "https://www.atlantamagazine.com/great-reads/olympic-park-bombing-oral-history/"
+  },
+  {
+   "claim": "Justice Department, April 2005: Rudolph’s guilty pleas",
+   "url": "https://www.justice.gov/archive/opa/pr/2005/April/05_crm_176.htm"
+  },
+  {
+   "claim": "Time: The Strange Saga of Richard Jewell",
+   "url": "https://time.com/archive/6729968/the-strange-saga-of-richard-jewell/"
+  },
+  {
+   "claim": "Columbia Journalism School: the Jewell case",
+   "url": "https://www.columbia.edu/itc/journalism/j6075/edit/readings/jewell.html"
+  }
+ ]
+}

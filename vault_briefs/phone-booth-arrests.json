@@ -1,0 +1,55 @@
+{
+ "slug": "phone-booth-arrests",
+ "headline": "The FBI’s Olympic Park team checked a 1993 phone booth blast and found two arrests on file",
+ "fact": [
+  "Two people were arrested and charged after a blast tore apart a phone booth in Demorest, Georgia, in December 1993. An FBI agent wrote that down on August 1, 1996, five days after the Olympic Park bombing in Atlanta. The charges were criminal damage to property and criminal possession of an incendiary, meaning something made to start a fire. The names are blacked out."
+ ],
+ "quote": "Two arrests were made for this bombing. [redacted] and [redacted] were arrested and charged with Criminal Damage to Property and Criminal Possession of an Incendiary.",
+ "quote_by": "FBI agent’s report, Atlanta, August 1, 1996",
+ "surprising": [
+  "The page is in the FBI’s file on Richard Jewell, the guard who found the Olympic Park bag and helped move people away. He was wrongly suspected, then cleared in October 1996. Eric Rudolph later pleaded guilty to the bombing. In October 1996, CNN listed the government’s reasons for having suspected Jewell, taken from a court filing. The list did not mention the phone booths or the two arrests."
+ ],
+ "context": [
+  "Demorest is a small town in northeast Georgia. It had two phone booth blasts in December 1993. The first did little damage, and the sheriff’s office had no report on it. The second blew apart all four walls and the roof. A dispatcher sent Jewell, then a county deputy and part-time Demorest officer, to the booth, and two people were arrested and charged in that blast.",
+  "The agent took the arrests from county and state police reports. That was two days after a deputy who had once worked with Jewell mentioned the blasts to the FBI by phone. The notes of that call do not say the deputy blamed Jewell."
+ ],
+ "big_picture": [
+  "The page shows that, less than a week after the Olympic Park bombing, the FBI had the two arrests on paper. The arrest reports and radio logs went into the main case file. The page draws no conclusion about Jewell. He died in 2007."
+ ],
+ "source": [
+  {
+   "file": "Richard Jewell Part 01 (Final)",
+   "url": "https://vault.fbi.gov/richard-jewell/Richard%20Jewell%20Part%2001%20%28Final%29/view",
+   "page": "24 of 39"
+  },
+  {
+   "file": "Richard Jewell Part 01 (Final)",
+   "url": "https://vault.fbi.gov/richard-jewell/Richard%20Jewell%20Part%2001%20%28Final%29/view",
+   "page": "12 of 39"
+  }
+ ],
+ "newness": "We found no earlier report of this page or of the phone booth check. We could not read the 2019 book “The Suspect” beyond a published excerpt, the original Vanity Fair story, the full Justice Department report, or the July 1996 press interviews.",
+ "limits": "The page gives no outcome for the two arrests and no arrests for the first blast; it says December 1993 but types the year as 1996 in two places, and it does not state outright that the two blacked-out names are not Jewell’s, though it prints his name openly.",
+ "seo_title": "FBI’s Olympics file notes two 1993 bombing arrests",
+ "meta_description": "Days after the 1996 Olympic Park bombing, the FBI noted that two people had been arrested and charged in a 1993 phone booth blast in Georgia.",
+ "doc_date": "August 1, 1996",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Georgia Court of Appeals: ruling in Jewell’s newspaper lawsuit",
+   "url": "https://caselaw.findlaw.com/court/ga-court-of-appeals/1574097.html"
+  },
+  {
+   "claim": "CBS News, 2007: Richard Jewell dead at 44",
+   "url": "https://www.cbsnews.com/news/richard-jewell-dead-at-44"
+  },
+  {
+   "claim": "CNN, October 1996: why the FBI suspected Jewell",
+   "url": "https://www.cnn.com/US/9610/28/jewell.suspect/index.html"
+  },
+  {
+   "claim": "UPI, July 31, 1996: search of Jewell’s home",
+   "url": "https://www.upi.com/Archives/1996/07/31/Feds-search-Atlanta-heros-home/7800838785600/"
+  }
+ ]
+}

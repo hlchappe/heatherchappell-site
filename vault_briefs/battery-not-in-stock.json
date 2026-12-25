@@ -1,0 +1,64 @@
+{
+ "slug": "battery-not-in-stock",
+ "headline": "Chasing the wrong man, the FBI asked his Radio Shack about a battery it didn’t carry",
+ "fact": [
+  "Richard Jewell, the guard who found the Olympic Park bomb and helped move people away, was wrongly suspected of planting it. He was cleared in October 1996. On July 31, 1996, FBI agents went to a Radio Shack in Cornelia, Georgia, where he had shopped. They asked if it carried a 6-volt Eveready lantern battery. It did not. The store could special-order one in 7 to 10 days."
+ ],
+ "quote": "After surveying his stock, [redacted] advised that he did not carry this particular battery and that if a customer requested this item it would have to be special ordered.",
+ "quote_by": "FBI report on an interview with a man at the store, July 31, 1996",
+ "surprising": [
+  "The news had named Jewell only the day before. Agents were already going through what he had bought at a small-town store. They were even given a copy of a store worker’s calendar note about a refund on a chess game. The two reports list no order from Jewell for the battery they asked about."
+ ],
+ "context": [
+  "The bomb went off in Atlanta’s Centennial Olympic Park on July 27, 1996. It killed a woman and hurt more than 100 people. Jewell was first praised as a hero. Then, on July 30, the press named him as the FBI’s focus.",
+  "Bills from April 1995, fifteen months before the bombing, showed that he had bought CB radio speakers and a microphone, along with its battery and some wire. The man at the store said he knew nothing about Jewell except that he was a customer. Eric Rudolph pleaded guilty to the bombing in 2005. Jewell died in 2007."
+ ],
+ "big_picture": [
+  "These pages show how an innocent man’s small purchases became leads. The work on batteries went on without him. On September 20, 1996, CNN reported that the FBI had traced a 12-volt battery “likely used” to set off the bomb to a chain of hardware stores in Florida. A later Atlanta magazine history gives a different type, a 6-volt lantern battery, and ties it to Rudolph."
+ ],
+ "source": [
+  {
+   "file": "Richard Jewell Part 01 (Final)",
+   "url": "https://vault.fbi.gov/richard-jewell/Richard%20Jewell%20Part%2001%20%28Final%29/view",
+   "page": "32 of 39"
+  },
+  {
+   "file": "Richard Jewell Part 01 (Final)",
+   "url": "https://vault.fbi.gov/richard-jewell/Richard%20Jewell%20Part%2001%20%28Final%29/view",
+   "page": "33 of 39"
+  },
+  {
+   "file": "Richard Jewell Part 01 (Final)",
+   "url": "https://vault.fbi.gov/richard-jewell/Richard%20Jewell%20Part%2001%20%28Final%29/view",
+   "page": "35 of 39"
+  }
+ ],
+ "newness": "We found no earlier report of this store visit. The 2019 book The Suspect (beyond a published excerpt), the original Vanity Fair story, the full Justice Department report and the July 1996 press interviews could not be read.",
+ "limits": "The pages do not say why agents asked about that battery, and accounts of the bomb’s own battery differ: CNN said 12 volts in 1996, while a later Atlanta magazine history says Rudolph’s bomb used a 6-volt Eveready lantern battery.",
+ "seo_title": "Wrongly suspected: Richard Jewell and the Radio Shack check",
+ "meta_description": "FBI agents asked a Georgia Radio Shack about a lantern battery while wrongly suspecting Richard Jewell. The store did not carry it.",
+ "doc_date": "July 31, 1996",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The Spokesman-Review, October 27, 1996: Jewell cleared",
+   "url": "https://www.spokesman.com/stories/1996/oct/27/feds-let-jewell-off-hook-three-month-nightmare/"
+  },
+  {
+   "claim": "Atlanta magazine: an oral history of the bombing",
+   "url": "https://www.atlantamagazine.com/great-reads/olympic-park-bombing-oral-history/"
+  },
+  {
+   "claim": "Justice Department, April 2005: Rudolph’s guilty pleas",
+   "url": "https://www.justice.gov/archive/opa/pr/2005/April/05_crm_176.htm"
+  },
+  {
+   "claim": "CNN, September 20, 1996: a battery traced to Florida stores",
+   "url": "https://www.cnn.com/US/9609/20/olympic.park/index.html"
+  },
+  {
+   "claim": "Columbia Journalism School: the Jewell case",
+   "url": "https://www.columbia.edu/itc/journalism/j6075/edit/readings/jewell.html"
+  }
+ ]
+}
