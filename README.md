@@ -32,8 +32,10 @@ Every message arrives from Web3Forms with the subject `[heatherchappell.com] <to
 3. Add an entry to `config.json` → `work.content`: `slug, date, kind, title, dek, md, image`, and optionally `handout: {pdf, title, pages:[…]}`.
 4. Run `python3 build.py` and push. The card appears under Work on the homepage and /work/, and the article gets its own page at /work/<slug>/.
 
-## Edwin Galloway's games site (/edwingalloway/)
-To add a game:
+## Edwin Galloway's games site: moved to https://edwingalloway.com (Dec 25, 2026)
+His page and ten games live on their own site now, with its files in its own folder on DreamHost, not in this repo. The old addresses here (`/edwingalloway/`, `/innercave/` and the other nine) forward there through `.htaccess`, so don't add games here. The files below are kept as the old copy.
+
+How the old copy was built:
 1. Put the playable build at `<slug>/play/index.html` (one folder per game, e.g. `innercave/play/`).
 2. Add a 1600×1056 screenshot at `edwingalloway/img/<slug>.jpg` (a `.webp` is made automatically).
 3. Add an entry at the TOP of `seo/edwin_games.json` → `games` (copy an existing one: slug, title, category, card, how, how_short, description, intro, image, image_alt, question).

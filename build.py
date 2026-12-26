@@ -155,7 +155,8 @@ import seo.prerender as _pr
 from seo.edwin import build as _edwin
 _EDWIN = _edwin(D)
 print('edwin games pages:', len(_EDWIN))
-write_sitemaps(D, sorted(set(['/'] + _EDWIN + list(PRERENDERED))), json.loads(cfg), dv, images=getattr(_pr, 'LAST_IMAGES', {}))
+# Edwin's games live at https://edwingalloway.com now (.htaccess forwards the old addresses), so they stay out of this sitemap
+write_sitemaps(D, sorted(set(['/'] + list(PRERENDERED))), json.loads(cfg), dv, images=getattr(_pr, 'LAST_IMAGES', {}))
 import subprocess, sys
 subprocess.run([sys.executable, '-I', str(D / 'seo' / 'gen_llms.py')], check=True)
 print('sitemap + llms files written')
