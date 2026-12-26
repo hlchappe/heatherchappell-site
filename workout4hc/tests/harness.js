@@ -12,7 +12,7 @@ function load(app, opts = {}) {
   let code = html.slice(start + 8, end);
   const close = code.lastIndexOf('}');
   code = code.slice(0, close) +
-    `;globalThis.__T={plan,gplan,wplan,bpWeek,bpPartView,flexTotals,info,wkStart,addD,diffD,today,banterFor,pzIdx,pzInfo,puzzleOpen,isSun,BANTER,PICS,FIX,BP,EXM,memo,ls,GEARS,isWork,FLEX,fdays,S,HELP,bpOf,itemTicks,weekTicks,progress,avail,gearOn,GONE,FAIL,applyHow:typeof applyHow!=='undefined'?applyHow:null,TAG2BP,MOBP,SLOTG,settingsView:typeof settingsView!=='undefined'?settingsView:null,fixStats:typeof fixStats!=='undefined'?fixStats:null,fixWarn:typeof fixWarn!=='undefined'?fixWarn:null,pfApply:typeof pfApply!=='undefined'?pfApply:()=>{},get PF(){return typeof PF!=='undefined'?PF:null},setME(v){ME=v;memo.clear()},get ME(){return ME}};\n` +
+    `;globalThis.__T={plan,gplan,wplan,bpWeek,bpPartView,flexTotals,info,wkStart,addD,diffD,today,banterFor,pzIdx,pzInfo,puzzleOpen,isSun,BANTER,PICS,FIX,BP,EXM,memo,ls,GEARS,isWork,FLEX,fdays,S,HELP,bpOf,itemTicks,weekTicks,progress,avail,gearOn,GONE,FAIL,TAG2BP,MOBP,SLOTG,settingsView:typeof settingsView!=='undefined'?settingsView:null,fixStats:typeof fixStats!=='undefined'?fixStats:null,fixWarn:typeof fixWarn!=='undefined'?fixWarn:null,pfApply:typeof pfApply!=='undefined'?pfApply:()=>{},get PF(){return typeof PF!=='undefined'?PF:null},setME(v){ME=v;memo.clear()},get ME(){return ME}};\n` +
     code.slice(close);
 
   let now = opts.now || Date.UTC(2026, 11, 23, 18);

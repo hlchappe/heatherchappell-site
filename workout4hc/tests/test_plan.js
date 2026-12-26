@@ -105,16 +105,13 @@ check('1. Rotation and totals: U21 / L25 / C8 / Mobility 28, no duplicate cards,
   check('1d. Bulgarian holds: ballerina every other week and half split one week in four from Dec 28; a dumbbell or a kettlebell is enough, no weight with both off', p, `card weeks ${JSON.stringify(n)}, sets ${JSON.stringify(sets)} (3 app views)`);
 }
 
-/* ---------- 1e. the reel's cues are in Heather's app only ---------- */
+/* ---------- 1e. the reel's cues are in both apps ---------- */
 {
-  const p = [], H = load('hc').T, E = load('eg').T, raw = { ...E.EXM.LU1 };
-  H.applyHow(); H.applyHow();
-  if (!/facebook\.com\/reel\//.test(H.EXM.LU1.video) || !/heels landed/.test(H.EXM.LU1.setup) || !/diagonal/.test(H.EXM.LU1.hold)) p.push('LU1 cues missing in Heather\u2019s app');
-  for (const id of ['LU8', 'HA8']) { const w = H.EXM[id].watch, a = w.slice(E.EXM[id].watch.length);
-    if (!w.startsWith(E.EXM[id].watch) || !a || a.length > 90) p.push(id + ': cue missing or added twice'); if (H.EXM[id].video !== E.EXM[id].video) p.push(id + ': video changed'); }
-  if (E.applyHow || E.EXM.LU1.video !== raw.video || /heels landed/.test(E.EXM.LU1.setup)) p.push('Edwin\u2019s app changed');
-  for (const id in H.EXM) if (!['LU1', 'LU8', 'HA8'].includes(id) && JSON.stringify(H.EXM[id]) !== JSON.stringify(E.EXM[id])) p.push(id + ': differs');
-  check('1e. The reel\u2019s cues are on LU1, LU8 and HA8 in Heather\u2019s app; Edwin\u2019s text is unchanged', p, 'video link on LU1');
+  const p = [];
+  for (const app of ['hc', 'eg']) { const X = load(app).T.EXM;
+    if (!/facebook\.com\/reel\//.test(X.LU1.video) || !/heels landed/.test(X.LU1.setup) || !/diagonal/.test(X.LU1.hold)) p.push(app + ': LU1 cues missing');
+    for (const id of ['LU8', 'HA8']) if ((X[id].watch.match(/soft/g) || []).length !== 1 || !/youtube/.test(X[id].video)) p.push(app + ': ' + id + ' cue or video wrong'); }
+  check('1e. The reel\u2019s cues are on LU1, LU8 and HA8 in both apps', p, 'video link on LU1');
 }
 
 /* body-part links: the linked view lists exactly the plan items that count for the part; logging there counts once */
