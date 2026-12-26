@@ -522,6 +522,23 @@
   }
  },
  {
+  "id": "LU9",
+  "name": "Raised-foot reverse lunge hold, leaning forward",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/watch?v=BDtm4dYSY_s",
+  "setup": "Put one foot flat on a low, steady step that won’t slide, about 4 inches high. With the band bar: hook a band onto both ends of the bar, pin the middle of the band under the arch of that foot, and stand tall with the bar against your thighs, arms straight. Double the band so it’s already tight when the bar is at your knee.",
+  "hold": "Step the other foot far back and rest only its toes on the floor. Push your hips back and lean forward with a flat back until the bar is just below your front knee and that glute stretches. Hold there, nearly all your weight on the front foot. Drive through the front heel to stand.",
+  "watch": "Learn it with no band and a wall or chair in reach. Keep the bar low and close to your shin, never up on your back or shoulders. Front knee points over the toes. Come up a little if you wobble or your low back takes over. Check the band for nicks first, seat both ends fully on the bar, and let the tension off before you step off. The video uses dumbbells and shows reps; you hold near the bottom.",
+  "slot": "LU",
+  "thumb": "thumbs/LU9.jpg",
+  "v": {
+   "bar": "Band under the front foot, bar hanging just below the knee",
+   "weights": "Dumbbells or a kettlebell hanging by the front leg",
+   "body": "No weight, a hand on a chair or the wall"
+  }
+ },
+ {
   "id": "PU7",
   "name": "Door chest press, stretched hold",
   "star": true,

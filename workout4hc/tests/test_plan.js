@@ -82,27 +82,33 @@ check('1. Rotation and totals: U21 / L25 / C8 / Mobility 28, no duplicate cards,
   check('1c. Band bar: from Dec 28 only, every week has one, same body-part counts with it off, needs bands', p, `weeks per move (both apps): ${JSON.stringify(used)}; bar sets a week ${Math.min(...sets)}-${Math.max(...sets)}`);
 }
 
-/* ---------- 1d. the two Bulgarian holds (from Dec 28) ---------- */
+/* ---------- 1d. the two Bulgarian holds and the raised-foot reverse lunge (from Dec 28) ---------- */
 {
-  const p = [], n = { LU8: 0, HA8: 0 }, sets = { LU8: 0, HA8: 0 };
+  const p = [], n = { LU8: 0, HA8: 0, LU9: 0 }, sets = { LU8: 0, HA8: 0, LU9: 0 };
   for (const [app, me, work] of runs) {
     const { T } = load(app); T.setME(me); T.ls.set('work_E', work);
     for (const ws of WEEKS) {
-      const i = Math.round(T.diffD(ws, '2026-12-28') / 7), want = { LU8: i >= 0 && i % 2 === 0, HA8: i >= 0 && i % 4 === 0 };
+      const i = Math.round(T.diffD(ws, '2026-12-28') / 7), want = { LU8: i >= 0 && (i % 4 === 2 || i % 3 === 1), HA8: i >= 0 && i % 4 === 0, LU9: i >= 0 && i % 4 === 0 };
       for (const [db, kb] of [[true, true], [true, false], [false, true], [false, false]]) {
         T.ls.set('gear_' + me, { trx: true, band: true, bar: true, db, kb }); T.memo.clear();
         const items = T.wplan(ws).items;
-        for (const id of ['LU8', 'HA8']) {
+        if (i >= 0 && items.some(x => x.ex === 'LU4')) p.push(`${app}/${me} ${ws}: the plain reverse lunge is still in the plan`);
+        for (const id of ['LU8', 'HA8', 'LU9']) {
           const it = items.find(x => x.ex === id), tag = `${app}/${me}${work ? '/work' : ''} ${ws} db ${db} kb ${kb} ${id}`;
           if (!!it !== want[id]) p.push(`${tag}: ${it ? 'shown' : 'missing'}`);
-          if (it && it.ver !== (work ? 'work' : db || kb ? 'weights' : 'body')) p.push(`${tag}: version ${it.ver}`);
+          if (it && it.ver !== (work ? 'work' : id === 'LU9' ? 'bar' : db || kb ? 'weights' : 'body')) p.push(`${tag}: version ${it.ver}`);
           if (it && db && kb && !work) { n[id]++; sets[id] += it.n; }
         }
       }
+      if (want.LU9 && !work) for (const [db, kb] of [[true, false], [false, true], [false, false]]) {
+        T.ls.set('gear_' + me, { trx: true, band: true, bar: false, db, kb }); T.memo.clear();
+        const it = T.wplan(ws).items.find(x => x.ex === 'LU9');
+        if (!it || it.ver !== (db || kb ? 'weights' : 'body')) p.push(`${app}/${me} ${ws} bar off db ${db} kb ${kb}: LU9 ${it ? it.ver : 'missing'}`);
+      }
     }
-    for (const id of ['LU8', 'HA8']) if (!T.FAIL[id] || !T.EXM[id].video || !T.EXM[id].thumb) p.push(`${id}: no tag, video or picture`);
+    for (const id of ['LU8', 'HA8', 'LU9']) if (!T.FAIL[id] || !T.EXM[id].video || !T.EXM[id].thumb) p.push(`${id}: no tag, video or picture`);
   }
-  check('1d. Bulgarian holds: ballerina every other week and half split one week in four from Dec 28; a dumbbell or a kettlebell is enough, no weight with both off', p, `card weeks ${JSON.stringify(n)}, sets ${JSON.stringify(sets)} (3 app views)`);
+  check('1d. From Dec 28: raised-foot reverse lunge and half split one week in four, ballerina one week in four plus single holds one week in three, no plain reverse lunge; bar, then weights, then no weight', p, `card weeks ${JSON.stringify(n)}, sets ${JSON.stringify(sets)} (3 app views)`);
 }
 
 /* ---------- 1e. the reel's cues are in both apps ---------- */
