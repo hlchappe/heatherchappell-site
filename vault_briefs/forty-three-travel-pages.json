@@ -1,0 +1,42 @@
+{
+ "slug": "forty-three-travel-pages",
+ "headline": "The FBI holds 43 pages behind a sheet marked \"Border crossings.\" They're missing from the release.",
+ "fact": [
+  "When the FBI looked up Jean-Luc Brunel in 2001, it asked for his border crossings. The records center reported \"numerous entries\" that \"dated back to 1987 to France.\" In the file the FBI put online, a hand-lettered cover sheet announces the travel records. The next 43 pages are gone. The FBI's list says they were referred to ICE, the immigration and customs agency."
+ ],
+ "quote": "Border crossings / archived & current travel",
+ "quote_by": "Hand-printed cover sheet in the FBI's file on Brunel, 2001",
+ "surprising": [
+  "The gap is easy to miss. The FBI's list of missing pages runs from 13 to 55. The border crossings sheet is page 12 of that section. So the missing pages start right after it."
+ ],
+ "context": [
+  "Jean-Luc Brunel was a French modeling agent and a close friend of Jeffrey Epstein. Women accused him of rape. He denied it and was never tried. He died in a Paris jail in 2022.",
+  "Flight logs put Brunel on Epstein's planes at least 25 times between 1998 and 2005. These pages most likely cover his trips in and out of the United States up to January 2001."
+ ],
+ "big_picture": [
+  "Travel dates could be matched with other records from those years. The pages exist, and ICE can still decide to release them."
+ ],
+ "source": [
+  {
+   "file": "Jean-Luc Brunel (Final), posted December 9, 2026",
+   "url": "https://vault.fbi.gov/jean-luc-brunel/jean-luc-brunel-final/view",
+   "page": "11 and 23"
+  }
+ ],
+ "newness": "We found no news report of this as of December 25, 2026. The FBI posted the file on December 9.",
+ "limits": "The missing pages are not described, so what they hold is a fair guess from where they sit. Sending records to the agency they came from is normal. It does not mean ICE investigated Brunel.",
+ "seo_title": "43 missing travel pages in the Brunel file",
+ "meta_description": "The FBI's file on Epstein's model scout has a sheet marked \"Border crossings.\" The 43 pages behind it were sent to ICE and left out.",
+ "doc_date": "2001; released December 9, 2026",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "At least 25 flights on Epstein's planes, 1998 to 2005",
+   "url": "https://www.foxnews.com/us/jeffrey-epstein-french-modeling-agent-accused-procurer-disappears"
+  },
+  {
+   "claim": "How agencies refer each other's records",
+   "url": "https://www.justice.gov/oip/blog/foia-guidance-13"
+  }
+ ]
+}

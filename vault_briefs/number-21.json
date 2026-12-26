@@ -1,0 +1,39 @@
+{
+ "slug": "number-21",
+ "headline": "Epstein's model scout was number 21 on a phone list in an FBI case coded for the Mafia and drugs",
+ "fact": [
+  "In April 2000, the phone company BellSouth answered an FBI subpoena in a Miami case with customer names and addresses. Number 21 on its list was Jean-Luc Brunel's unlisted home line in Miami Beach. The case also carries the code 281A. The Justice Department's inspector general says that code covers drug cases on the American Mafia and Italian crime groups."
+ ],
+ "quote": "OC/DI – LCN and Italian Organizations",
+ "quote_by": "Meaning of FBI code 281A, in a 2004 inspector general report. LCN is La Cosa Nostra, the American Mafia",
+ "surprising": [
+  "Brunel was known for modeling, and later for Epstein. No earlier report we found puts his name in an FBI organized crime case."
+ ],
+ "context": [
+  "Jean-Luc Brunel was a French modeling agent and a close friend of Jeffrey Epstein. Women accused him of rape. He denied it and was never tried. He died in a Paris jail in 2022.",
+  "Nine months after the phone list, a Miami agent asked for Brunel's birth date and border crossings under the same case number. The answer was numbered 607 in the case file, which points to a large case."
+ ],
+ "big_picture": [
+  "Agents often collect the numbers a person calls, then ask who owns them. That may be how Brunel's line got on the list. Even then, it would show only that a call linked his home phone to another number. It would not show who called, or why."
+ ],
+ "source": [
+  {
+   "file": "Jean-Luc Brunel (Final), posted December 9, 2026",
+   "url": "https://vault.fbi.gov/jean-luc-brunel/jean-luc-brunel-final/view",
+   "page": "14",
+   "note": "Page 14 is for the case code and squad. The phone company page number is left out because it shows private contact details."
+  }
+ ],
+ "newness": "We found no news report of this as of December 25, 2026. The FBI posted the file on December 9.",
+ "limits": "The code describes the case, and says nothing about Brunel's role. The file does not name the target or accuse Brunel of a crime. It does not show any calls.",
+ "seo_title": "Epstein scout's phone in an FBI Mafia drug case",
+ "meta_description": "An FBI Miami case on organized crime and drugs asked who owned a list of phone lines in 2000. Number 21 was Jean-Luc Brunel's.",
+ "doc_date": "April 2000 and January 2001",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "Meaning of code 281A, p. 42",
+   "url": "https://oig.justice.gov/sites/default/files/legacy/reports/FBI/a0439/final.pdf"
+  }
+ ]
+}

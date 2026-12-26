@@ -1,0 +1,50 @@
+{
+ "slug": "no-current-lead-value",
+ "headline": "Weeks after Epstein died, a tip named his model scout. The FBI closed it.",
+ "fact": [
+  "On September 3, 2019, someone used the FBI's website to send in possible addresses for a wanted fugitive. That name is blacked out. The same tip also gave a Miami address for Jean-Luc Brunel. Six days later the FBI wrote it up, marked it closed and said to take no action on it alone."
+ ],
+ "quote": "No investigative action should be taken with regard to this information alone.",
+ "quote_by": "FBI write-up of the tip, September 9, 2019",
+ "surprising": [
+  "An FBI paper from the month before had listed Brunel as a co-conspirator of Epstein's. France had just opened a case of its own, and news stories said no one knew where Brunel was. The FBI knew more than the public did. In July, agents had left a grand jury subpoena at his Miami office and reached him by phone in Paris, according to the newsletter Epstein Exposed, which has gone through the Justice Department's Epstein records."
+ ],
+ "context": [
+  "Jean-Luc Brunel was a French modeling agent and a close friend of Jeffrey Epstein. Women accused him of rape. He denied it and was never tried. He died in a Paris jail in 2022.",
+  "Epstein died in a New York jail on August 10, 2019. French police did not stop Brunel until December 2020, when he was about to fly out of Paris."
+ ],
+ "big_picture": [
+  "Closing this tip did not mean the FBI had dropped Brunel. It meant this address, on its own, was not worth chasing. It is a reminder that many tips are thin."
+ ],
+ "source": [
+  {
+   "file": "Jean-Luc Brunel (Final), posted December 9, 2026",
+   "url": "https://vault.fbi.gov/jean-luc-brunel/jean-luc-brunel-final/view",
+   "page": "2, 5, 6 and 8"
+  }
+ ],
+ "newness": "We found no news report of this as of December 25, 2026. The FBI posted the file on December 9.",
+ "limits": "The tip's title and case number are about the other person, though the FBI's summary form lists Brunel as its \"Main\" subject. Parts of the write-up are blacked out, along with seven full pages, so any wider follow-up would not show here.",
+ "seo_title": "FBI closed a 2019 tip naming Epstein's scout",
+ "meta_description": "A September 2019 tip gave the FBI an address for Jean-Luc Brunel. The FBI said it had \"no current lead value\" and closed it.",
+ "doc_date": "September 3 to 9, 2019",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "FBI paper of August 2019 listing Brunel",
+   "url": "https://www.nbcnews.com/politics/justice-department/doj-names-3-people-fbi-once-called-jeffrey-epstein-co-conspirators-rcna258335"
+  },
+  {
+   "claim": "Reporters looking for Brunel, August 2019",
+   "url": "https://www.foxnews.com/us/jeffrey-epstein-french-modeling-agent-accused-procurer-disappears"
+  },
+  {
+   "claim": "The July 2019 subpoena and phone call",
+   "url": "https://epsteinexposedofficial.substack.com/p/fbi-told-underage-girls-epstein-apartments"
+  },
+  {
+   "claim": "Brunel stopped in Paris, December 2020",
+   "url": "https://www.nbcnews.com/news/world/modeling-agent-jean-luc-brunel-charged-rape-minor-jeffrey-epstein-n1251804"
+  }
+ ]
+}

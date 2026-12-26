@@ -24,6 +24,7 @@
   "clinton-pages",
   "crossfire-hurricane-deep-dive",
   "north-fox-island-deep-dive",
+  "jean-luc-brunel-deep-dive",
   "crime-files",
   "the-net-after-oklahoma-city",
   "what-the-fbi-knew-about-watergate",
@@ -272,6 +273,16 @@
     "plea-before-surrender",
     "where-is-he-now",
     "trial-in-france"
+   ]
+  },
+  {
+   "name": "Jean-Luc Brunel",
+   "briefs": [
+    "dead-persons-number",
+    "forty-three-travel-pages",
+    "number-21",
+    "house-in-a-company-name",
+    "no-current-lead-value"
    ]
   },
   {

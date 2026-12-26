@@ -491,6 +491,41 @@
      ]
     },
     {
+     "subject": "Jean-Luc Brunel",
+     "name": "Jean-Luc Brunel",
+     "nav": "Jean-Luc Brunel",
+     "kicker": "Jeffrey Epstein’s model scout, in an FBI file from 2001",
+     "summary": [
+      "Jean-Luc Brunel was a French modeling agent and a close friend of Jeffrey Epstein, the rich financier who sexually abused girls and young women. Women accused Brunel of drugging and sexual abuse as far back as 1988, and at least one said he raped her. He died in a Paris jail in 2022 while under investigation for rape. He always said he was innocent, and he never stood trial.",
+      "On December 9, 2026, the FBI put a 24-page file on him online. It shows that a Miami agent asked for a check on Brunel in January 2001. The case number carries the FBI’s code for drug cases tied to the American Mafia and Italian crime groups. The file does not say Brunel was a target, and it never mentions Epstein."
+     ],
+     "bullets": [
+      [
+       "dead-persons-number",
+       "In January 2001, an FBI agent in Miami asked for a records check on Brunel. It tied his name to a Social Security number issued to someone who had died. This does not prove fraud."
+      ],
+      [
+       "number-21",
+       "In April 2000, Brunel’s unlisted home line was number 21 on a phone list in an FBI case coded for organized crime and drugs. The file does not accuse him of a crime."
+      ],
+      [
+       "forty-three-travel-pages",
+       "A hand-lettered sheet in the file announces his border crossings. The next 43 pages are gone. The FBI’s list says they were referred to ICE, the immigration and customs agency."
+      ],
+      [
+       "house-in-a-company-name",
+       "The owner on record of the Miami Beach house where Brunel lived was a company, Wingate International Inc. The file does not say who ran it."
+      ],
+      [
+       "no-current-lead-value",
+       "Weeks after Epstein died in 2019, someone sent the FBI a Miami address for Brunel. Six days later the FBI wrote it up and marked it closed."
+      ]
+     ],
+     "articles": [
+      "jean-luc-brunel-deep-dive"
+     ]
+    },
+    {
      "subject": "More from the Vault",
      "name": "More from the Vault",
      "nav": "More",
@@ -545,7 +580,8 @@
   "luciano-in-havana": "Lucky Luciano in Havana",
   "werbell-castro-plot": "The alleged Castro plot",
   "stonehill-file": "Harry Stonehill",
-  "crossfire-hurricane-deep-dive": "The doubts FBI agents wrote down"
+  "crossfire-hurricane-deep-dive": "The doubts FBI agents wrote down",
+  "jean-luc-brunel-deep-dive": "Who Brunel was, and what the file shows"
  },
  "title": "Pick a case"
 }

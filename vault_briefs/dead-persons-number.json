@@ -1,0 +1,39 @@
+{
+ "slug": "dead-persons-number",
+ "headline": "The FBI checked Epstein's model scout in 2001. The ID number tied to his name belonged to a dead person.",
+ "fact": [
+  "In January 2001, an FBI agent in Miami asked for a records check on Jean-Luc Brunel. The search tied his name and address to a Social Security number. That number had been issued to someone whose death was recorded as 1980. The database gave five possible reasons. Four did not involve fraud, such as a typing error. The fifth was a person who \"intentionally created new identity.\""
+ ],
+ "quote": "Social Security Number is invalid because the person to whom it was assigned has been reported deceased.",
+ "quote_by": "Database printout sent to the FBI's Miami office, January 11, 2001",
+ "surprising": [
+  "A Social Security number belongs to one person for life. This one sat in credit records under Brunel's name from 1994. It also appeared, at the same address, under a shortened form of the name of the company that owned his house."
+ ],
+ "context": [
+  "Jean-Luc Brunel was a French modeling agent and a close friend of Jeffrey Epstein. Women accused him of rape. He denied it and was never tried. He died in a Paris jail in 2022.",
+  "The check was part of a Miami case with the FBI's code for organized crime and drugs. The file does not say why Brunel's name came up. It never mentions Epstein."
+ ],
+ "big_picture": [
+  "Agents had this answer more than five years before the FBI opened its Epstein case. The file does not show whether anyone asked Brunel about it."
+ ],
+ "source": [
+  {
+   "file": "Jean-Luc Brunel (Final), posted December 9, 2026",
+   "url": "https://vault.fbi.gov/jean-luc-brunel/jean-luc-brunel-final/view",
+   "page": "",
+   "note": "Page number left out because the page shows private ID numbers."
+  }
+ ],
+ "newness": "We found no news report of this as of December 25, 2026. The FBI posted the file on December 9.",
+ "limits": "This does not prove fraud. The printout says its data must be checked before anyone uses it, and another database in the file listed Brunel as a woman. The file does not say who entered the number or why.",
+ "seo_title": "Epstein scout tied to a dead person's ID number",
+ "meta_description": "In 2001 the FBI ran a check on Jean-Luc Brunel. The Social Security number tied to his name belonged to someone who had died.",
+ "doc_date": "January 11, 2001",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The first federal Epstein case opened in 2006",
+   "url": "https://www.justice.gov/opr/page/file/1336471/dl"
+  }
+ ]
+}
