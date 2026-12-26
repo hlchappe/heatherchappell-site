@@ -570,11 +570,20 @@ addEventListener('online',flush);setInterval(flush,20000);
 let lastDay=today();setInterval(()=>{if(today()!==lastDay){lastDay=today();memo.clear();render()}},60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(today()!==lastDay){lastDay=today();memo.clear()}render()}});
 
+/* Dec 25 (Heather's words): "Capture those instructions in my app", about a Bulgarian split squat reel by Misscarriejune. Heather's app only: the exercise
+   list (data/ex.json) is shared with Edwin's app, so these go on top of it here. LU1 is the move in the reel. The ballerina (LU8) and the half split (HA8)
+   keep their own form and video and get only the cues that fit them. */
+const HOW={LU1:{video:'https://www.facebook.com/reel/1894800061868888',
+  setup:'Find your spot first: sit on the edge of the bench or stool, stretch your legs straight out, and stand up where your heels landed. That is where your front foot goes. Then lay the top of your other foot on the bench behind you and keep that foot soft.',
+  hold:'Shift all your weight onto the front leg. Lean forward with a straight back and sink back and down on a diagonal, not straight up and down, until the back knee nearly touches the floor. Hold there.',
+  watch:'The back foot only rests, so don\u2019t push off it. Front knee over the toes is fine. Hand on the rail or straps for balance. The video shows reps; you hold at the bottom.'}},
+ HOWADD={LU8:'Keep the leg on the bench soft, with all your weight on the standing leg.',HA8:'Keep the back foot soft; it only rests there.'};
+const applyHow=()=>{for(const id in HOW)if(EXM[id])Object.assign(EXM[id],HOW[id]);for(const id in HOWADD)if(EXM[id]&&!EXM[id].watch.includes(HOWADD[id]))EXM[id].watch+=' '+HOWADD[id]};
 /* ---------- boot ---------- */
 (async()=>{
   try{const ex=await fetch('data/ex.json').then(r=>r.json());for(const e of ex)EXM[e.id]=e}
   catch(e){$('#app').innerHTML='<p class="sub">The exercise list didn’t load. Reload the page to try again.</p>';return}
-  applyQueued();tab=parseHash();render();
+  applyHow();applyQueued();tab=parseHash();render();
   try{db=await window.claude?.use('db')}catch(e){db=null}
   ready=true;if(!db){render();return}
   const cut=addD(today(),-70);
