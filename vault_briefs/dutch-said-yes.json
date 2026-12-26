@@ -1,0 +1,38 @@
+{
+ "slug": "dutch-said-yes",
+ "headline": "In 1985, a Michigan county was told the Dutch would send its fugitive home. He never came",
+ "fact": [
+  "On April 29, 1985, an investigator for the St. Clair County prosecutor passed news to the FBI. A State Department official had told him the Dutch had agreed to hand over Francis Shelden. The county began filling out papers to have him arrested."
+ ],
+ "quote": "the Dutch government has agreed to the extradition of SHELDEN",
+ "quote_by": "FBI Detroit memo, May 7, 1985",
+ "surprising": [
+  "The usual story is that no treaty reached him. By 1985, a new treaty had been in force for a year and a half."
+ ],
+ "context": [
+  "Francis Shelden was a Michigan millionaire who owned North Fox Island in Lake Michigan. In 1976, police said a charity camp there was a front for a ring that abused boys. He was charged that November, left the country and died in Amsterdam in 1996 without a trial.",
+  "The county sent its papers to Washington that May. Two months later, it had heard nothing back. In 1987, the FBI learned that Shelden had become a Dutch citizen, and its Bonn office reported that the Dutch had refused."
+ ],
+ "big_picture": [
+  "For a short time, the hard part seemed done. The file shows how a case can slip away after the answer is yes, while offices wait on each other."
+ ],
+ "source": [
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "202 and 215 to 217"
+  }
+ ],
+ "newness": "We found no earlier report of this. The FBI posted this part of the file on September 30, 2026.",
+ "limits": "The yes may have been a first opinion. Eighteen days earlier, the United States had asked the Dutch only for a \"preliminary determination\" (page 202). The news is also third hand. The Dutch told the State Department, which told the county, which told the FBI. No Dutch paper is in the pages we read.",
+ "seo_title": "The Dutch agreed to return Shelden in 1985",
+ "meta_description": "In April 1985 a Michigan county heard that the Dutch had agreed to hand over fugitive Francis Shelden. He was never sent back.",
+ "doc_date": "May 7, 1985",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The new treaty took effect September 15, 1983",
+   "url": "https://verdragenbank.overheid.nl/en/Treaty/Details/000652"
+  }
+ ]
+}

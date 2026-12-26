@@ -1,0 +1,38 @@
+{
+ "slug": "sat-on-the-file",
+ "headline": "An FBI agent put it in writing: a prosecutor \"sat on\" the file, and a fugitive slipped away",
+ "fact": [
+  "In July 1987, an FBI agent in Detroit wrote a memo on why Francis Shelden would never be sent home. Shelden had become a Dutch citizen. The agent blamed the county. Its prosecutor had known since January 1984 that he could be brought back, the memo said, and let more than a year go by."
+ ],
+ "quote": "acted in a timely manner in this matter, SHELDEN could have been extradicted from the Netherlands",
+ "quote_by": "FBI Detroit memo, July 1, 1987 (the spelling is the agent's)",
+ "surprising": [
+  "The FBI put the blame on another office in plain words. The memo went on to suggest dropping the federal charge \"based on failure\" of the county to act in time."
+ ],
+ "context": [
+  "Francis Shelden was a Michigan millionaire who owned North Fox Island in Lake Michigan. In 1976, police said a charity camp there was a front for a ring that abused boys. He was charged that November, left the country and died in Amsterdam in 1996 without a trial.",
+  "The FBI's own file shows other causes. A main witness had died. The State Department was slow. Customs asked for a delay. The FBI's Detroit office had lost weeks while its agent was on leave."
+ ],
+ "big_picture": [
+  "Federal prosecutors dropped the flight charge that October, with a magistrate's approval. Everyone had a piece of the case, and no one was in charge of all of it."
+ ],
+ "source": [
+  {
+   "file": "Francis Shelden Part 04",
+   "url": "https://vault.fbi.gov/francis-shelden/francis-shelden-part-04/view",
+   "page": "274"
+  }
+ ],
+ "newness": "A 1988 state police memo, already public, said the county \"missed the window of opportunity.\" We found no earlier report of the FBI's own memo.",
+ "limits": "This is one agent's view. The prosecutor's name is blacked out, and the memo does not include that person's answer.",
+ "seo_title": "FBI memo: a prosecutor \"sat on\" the Shelden file",
+ "meta_description": "A 1987 FBI memo says a Michigan prosecutor waited more than a year on Francis Shelden's file. By then he was a Dutch citizen.",
+ "doc_date": "July 1, 1987",
+ "published": "2026-12-25",
+ "background": [
+  {
+   "claim": "The 1988 state police memo",
+   "url": "https://clutchjustice.com/2026/10/18/francis-shelden-fled-michigan-never-disappeared/"
+  }
+ ]
+}

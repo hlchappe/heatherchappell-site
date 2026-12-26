@@ -8,7 +8,7 @@ To add an FBI article: also list its slug in its topic's "articles" and give it 
 
 Overview articles: vault_articles/<slug>.json, listed in _section.json "articles"; "[words](brief:<slug>)" in the text links a brief.
 Epstein files: articles go in "epstein_articles" and in the "articles" list of their topic. Topics are the subjects with "group": "epstein"; section copy is under "epstein".
-An article can also have "summary" (the short version), "people" [{name, who}], "timeline" [{date, event}], "source" {file, url, note} and "related_briefs"; paragraphs that start "- " become a list.
+An article can also have "summary" (the short version), "people" [{name, who}], "timeline" [{date, event}], "source" {file, url, note} (one file or a list) and "related_briefs"; paragraphs that start "- " become a list.
 A source with "page_url" links its page number straight to that page of the PDF.
 The texts: each published episode named epstein-texts-<n> becomes a part by itself; its "related_briefs" names the article, and the dates come from its summary ("from ... , shown").
 
@@ -475,11 +475,11 @@ def render_article(a, sec):
           + "".join(f'<li><a href="{path(b)}">{hl(b["headline"])}</a></li>' for b in a["_briefs"]) + "</ul>"
           f'<div class="dv-ctx vlt-one"><div><b>What these pages don’t show</b>{esc(a["limits"])}</div></div>')
     if a.get("source"):
-        x = a["source"]
+        files = a["source"] if isinstance(a["source"], list) else [a["source"]]
         toc.append(("va-src", "Sources"))
-        h += (f'<h2 id="va-src">Sources</h2><ul class="vlt-src"><li><b><a href="{_html.escape(x["url"], quote=True)}" {EXT}>{esc(x["file"])}</a><i>{esc(x["note"])}</i></b></li></ul>'
+        h += (f'<h2 id="va-src">Sources</h2><ul class="vlt-src">' + "".join(f'<li><b><a href="{_html.escape(x["url"], quote=True)}" {EXT}>{esc(x["file"])}</a><i>{esc(x["note"])}</i></b></li>' for x in files) + "</ul>"
               '<details class="dv-src vlt-bg"><summary>Other sources · show list</summary><ol>'
-              + "".join(f'<li><a href="{_html.escape(y["url"], quote=True)}" {EXT}>{esc(y["label"])}</a>. {esc(y["claim"])}</li>' for y in a["background"]) + "</ol></details>")
+              + "".join((f'<li><a href="{_html.escape(y["url"], quote=True)}" {EXT}>{esc(y["label"])}</a>. {esc(y["claim"])}</li>' if y.get("url") else f'<li>{esc(y["claim"])}</li>') for y in a["background"]) + "</ol></details>")
     elif a.get("background"):
         h += ('<details class="dv-src vlt-bg"><summary>' + ("Sources" if a["_ep"] else "Background sources") + ' · show list</summary><p>'
               + ("Every file and page this article cites:" if a["_ep"] else "The FBI pages are listed on each brief. The rest comes from:") + '</p><ol>'
