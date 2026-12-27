@@ -363,7 +363,7 @@ def _pages(labels):
 
 # The third is the House Oversight Committee's public release folder of Epstein estate records, the fourth has the FBI review of Crossfire Hurricane
 SOURCE_SITES = ("https://vault.fbi.gov/", "https://www.justice.gov/epstein/", "https://www.dropbox.com/scl/fo/9bq6uj0pnycpa4gxqiuzs/",
-                "https://www.whitehouse.gov/")
+                "https://www.whitehouse.gov/", "https://archive.org/details/Watergate")
 
 FILE_NOTES = {"100-HQ-442529": "“Communist Influence in Racial Matters”",
               "FBI Vault file on a 1970s Chicago case": "The file is titled with one man’s name. Being named in a file is no sign of guilt."}
@@ -411,6 +411,8 @@ def _where(b):
     if any(s.get("url", "").startswith("https://www.whitehouse.gov/") for s in b["source"]):
         return "In the FBI’s own review of the case, released by the White House:"
     if not b["_ep"]:
+        if any("//archive.org/" in s.get("url", "") for s in b["source"]):
+            return "In the FBI Vault, the bureau’s public reading room, and on the Internet Archive:"
         return "In the FBI Vault, the bureau’s public reading room:"
     doj = all("Justice Department" in s["file"] or not s.get("url") for s in b["source"])
     return "In the Justice Department’s public Epstein Library:" if doj else "In the publicly released Epstein files:"
