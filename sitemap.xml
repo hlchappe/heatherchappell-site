@@ -298,7 +298,7 @@
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <video:video>
       <video:thumbnail_loc>https://heatherchappell.com/assets/ep-emu.jpg</video:thumbnail_loc>
       <video:title>How Rupert Murdoch's dad + Emu Wars changed today's media</video:title>
@@ -383,6 +383,15 @@
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.youtube.com/@SideEyeMag">Side Eye Magazine</video:uploader>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://heatherchappell.com/assets/ep-epstein-texts-4.jpg</video:thumbnail_loc>
+      <video:title>ALL of the Epstein Texts, Pt 4 of 11: Midterms, a Missing Journalist and Dinner With Woody</video:title>
+      <video:description>SIDE EYE EP10: ALL of the Epstein Texts, Pt 4 of 11: Midterms, a Missing Journalist and Dinner With Woody. A history show from Heather Chappell and Edwin for people who suspected the story they were told was incomplete.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/E3lL_2WcXrg</video:player_loc>
+      <video:publication_date>2026-12-26</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@SideEyeMag">Side Eye Magazine</video:uploader>
+    </video:video>
   </url>
   <url>
     <loc>https://heatherchappell.com/episodes/emu-war/</loc>
@@ -410,6 +419,13 @@
     <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://heatherchappell.com/assets/ep-epstein-texts-3.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://heatherchappell.com/episodes/epstein-texts-4/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://heatherchappell.com/assets/ep-epstein-texts-4.jpg</image:loc>
     </image:image>
   </url>
   <url>
@@ -2310,6 +2326,15 @@
       <video:description>SIDE EYE EP09: ALL of the Epstein Texts, Pt 3 of 11: Davos, Woody Allen and Trump's Taxes. A history show from Heather Chappell and Edwin for people who suspected the story they were told was incomplete.</video:description>
       <video:player_loc>https://www.youtube.com/embed/McClOv6bkFg</video:player_loc>
       <video:publication_date>2026-12-23</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@SideEyeMag">Side Eye Magazine</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://heatherchappell.com/assets/ep-epstein-texts-4.jpg</video:thumbnail_loc>
+      <video:title>ALL of the Epstein Texts, Pt 4 of 11: Midterms, a Missing Journalist and Dinner With Woody</video:title>
+      <video:description>SIDE EYE EP10: ALL of the Epstein Texts, Pt 4 of 11: Midterms, a Missing Journalist and Dinner With Woody. A history show from Heather Chappell and Edwin for people who suspected the story they were told was incomplete.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/E3lL_2WcXrg</video:player_loc>
+      <video:publication_date>2026-12-26</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.youtube.com/@SideEyeMag">Side Eye Magazine</video:uploader>
     </video:video>
