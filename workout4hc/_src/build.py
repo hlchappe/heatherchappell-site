@@ -62,8 +62,7 @@ def build(app, c):
     s = rep(s, f"set(k,v){{try{{localStorage.setItem('{p}'+k,JSON.stringify(v))}}catch(e){{}}}}}};",
             f"set(k,v){{try{{localStorage.setItem('{p}'+k,JSON.stringify(v))}}catch(e){{}};if(typeof prefLS==='function')prefLS(k,v)}}}};", "ls hook")
     # Settings hooks into the plan (the plan itself is unchanged)
-    fx = "fixOf(ws)" if app == "hc" else "FIX"  # Heather's app: her side raise from Dec 28 (fixOf); Edwin's keeps FIX
-    s = rep(s, "if(add)t={..." + fx + "};", "if(add)t={..." + fx + ",...PF.fix};", "fix hook")
+    s = rep(s, "if(add)t={...fixOf(ws)};", "if(add)t={...fixOf(ws),...PF.fix};", "fix hook")
     s = rep(s, "rot((ws>=BAR0&&d.l3)||(add&&d.l2)||d.l,ws).split(':')]", "swp(rot((ws>=BAR0&&d.l3)||(add&&d.l2)||d.l,ws)).split(':')]", "swap hook std")
     s = rep(s, "const [ev,from]=e.split('>');const [ex,v]=ev.split(':');", "const [ev,from]=e.split('>');const [ex,v]=swp(ev).split(':');", "swap hook band")
     s = rep(s, "const TABS={upper:'upper',lower:'lower',core:'core',splits:'splits',puzzle:'puzzle'};",

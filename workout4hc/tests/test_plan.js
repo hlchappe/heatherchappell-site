@@ -120,7 +120,7 @@ check('1. Rotation and totals: U21 / L25 / C8 / Mobility 28, no duplicate cards,
   check('1e. The reel\u2019s cues are on LU1, LU8 and HA8 in both apps', p, 'video link on LU1');
 }
 
-/* ---------- 1f. the side raise, in Heather's plan only, from Dec 28 ---------- */
+/* ---------- 1f. the side raise, in both plans, from Dec 28 ---------- */
 {
   const p = [], sets = {};
   for (const [app, me, work] of runs) {
@@ -128,18 +128,18 @@ check('1. Rotation and totals: U21 / L25 / C8 / Mobility 28, no duplicate cards,
     for (const ws of WEEKS) for (const [db, band] of [[true, true], [true, false], [false, true]]) {
       T.ls.set('gear_' + me, { trx: true, band, bar: band, db, kb: true }); T.memo.clear();
       const items = T.wplan(ws).items, it = items.find(x => x.ex === 'PU10'), tag = `${app}/${me} ${ws} db ${db} band ${band}`;
-      if (me !== 'H' || ws < '2026-12-28') { if (it && db && band) p.push(`${tag}: raise shown`); continue; }
+      if (ws < '2026-12-28') { if (it && db && band) p.push(`${tag}: raise shown`); continue; }
       if (!it) { p.push(`${tag}: no raise`); continue; }
-      if (it.ver !== (db ? 'weights' : 'band')) p.push(`${tag}: version ${it.ver}`);
+      if (it.ver !== (work ? 'work' : db ? 'weights' : 'band')) p.push(`${tag}: version ${it.ver}`);
       if (it.n !== 2 && it.n !== 1) p.push(`${tag}: ${it.n} sets`);
       if (!T.raiseOn(ws) || items.some(x => x.ex === 'PL6')) p.push(`${tag}: rotator cuff hold still there`);
-      if (db && band) {
+      if (db && band && !work) {
         sets[it.n] = (sets[it.n] || 0) + 1;
         if ((it.n === 1) !== items.some(x => x.ex === 'PL2')) p.push(`${tag}: ${it.n} raise sets, reverse fly ${items.some(x => x.ex === 'PL2')}`);
       }
     }
   }
-  check('1f. Side raise in Heather\u2019s plan every week from Dec 28 (2 sets, 1 in reverse fly weeks), dumbbell or band; not in Edwin\u2019s or in earlier weeks', p, 'weeks by sets ' + JSON.stringify(sets));
+  check('1f. Side raise in both plans every week from Dec 28 (2 sets, 1 in reverse fly weeks), dumbbell, band or At work version; not in earlier weeks', p, 'weeks by sets ' + JSON.stringify(sets));
 }
 
 /* body-part links: the linked view lists exactly the plan items that count for the part; logging there counts once */
