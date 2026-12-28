@@ -114,10 +114,15 @@ const ADD0='2026-12-14';
 /* Dec 27 (Heather's words), with a Conor Harris short: "Add this exercise to the apps". LU10, a split squat hold leaning forward with one hand on a door
    frame, weight in the other hand if any. It takes over the ballerina's (LU8) single holds in BAND3, so it comes up one week in three from Jan 4; the
    ballerina keeps its own turn, one week in four from Jan 11. The week of Dec 28 is unchanged. */
+/* Dec 28 (Heather's words): "I need shoulder raise dumbbell or band added". The side raise (PU10, slot PB) is back in her week from Monday Dec 28, still
+   54 sets: 2 holds, 1 in the weeks the reverse fly (PL2) has the row's turn. The room comes from the rotator cuff hold (SH, 1 set; it stays a swap)
+   and one of the two curl holds. A reverse fly works no biceps, so in those weeks the second curl hold stays, which keeps biceps at 8. Her plan only:
+   Edwin's view and earlier weeks use FIX0. */
+const RAISE0='2026-12-28',FIX0={PB:0,SH:1,BI:2};
 const BAR0='2026-12-28',BALT={BB1:'HB7:weights',BB2:'HA6:weights',BB3:'PL12:band',BB4:'PL5:band'};
 const ADD={1:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:2,CF:4,PLB:3},2:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:3,CF:5,PLB:3},3:{CH:2,TR:2,SH:2,BI:2,LT:2,LB:3,CF:5,PLB:3}};
 const STD=[
- {s:'PA',g:'U',l:['PU7:door']},{s:'CH',g:'U',l:['PU8:door'],l2:['PU11:band'],from:ADD0},{s:'PB',g:'U',l:['PU5:band','PU10'],l2:['PU10:band']},{s:'TR',g:'U',l:['PU6:weights','PU5:band'],l2:['PU5:band','PU9:door'],from:ADD0},{s:'SH',g:'U',l:['PU10','PL8:weights'],l2:['PL6:band','PL6:weights'],from:ADD0},
+ {s:'PA',g:'U',l:['PU7:door']},{s:'CH',g:'U',l:['PU8:door'],l2:['PU11:band'],from:ADD0},{s:'PB',g:'U',l:['PU5:band','PU10'],l2:['PU10:band'],l3:['PU10:weights']},{s:'TR',g:'U',l:['PU6:weights','PU5:band'],l2:['PU5:band','PU9:door'],from:ADD0},{s:'SH',g:'U',l:['PU10','PL8:weights'],l2:['PL6:band','PL6:weights'],from:ADD0},
  {s:'PLA',g:'U',l:['PL12'],l2:['PL12','PL9:door'],l3:['PL9:door','BB3:bar']},{s:'PLB',g:'U',l:['PL11:door']},{s:'LT',g:'U',l:['PL4:weights'],from:ADD0},{s:'BI',g:'U',l:['PL5:band'],l3:['BB4:bar','PL5:band'],from:ADD0},{s:'LB',g:'U',l:['HA4:weights'],from:ADD0},
  {s:'SQ',g:'L',l:['SQ7:weights']},{s:'HA',g:'L',l:['HA1:weights','HA6:weights','HA7:weights'],l3:['BB2:bar','HA1:weights','HA7:weights','HA8:weights']},{s:'HB',g:'L',l:['HB7:weights','HB2','HB8:weights'],l2:['HB7:weights','HB2','HB7:weights','HB8:weights'],l3:['HB7:weights','BB1:bar','HB2','BB1:bar']},
  {s:'LU',g:'L',l:['LU1','LU7:band'],l2:['LU4:band','LU1','LU2:weights'],l3:['LU1','LU8:weights','LU2:weights','LU9:bar']},{s:'SD',g:'L',l:['LU5','SD1','LU5','SD2']},{s:'TE',g:'L',l:['SQ4:weights']},{s:'WS',g:'L',l:['WS1']},{s:'SW',g:'L',l:['SW1:weights'],from:ADD0},{s:'CF',g:'L',l:['LL1'],from:ADD0},{s:'LL',g:'L',l:['LL1','LL5','LL2'],l2:['LL5','LL2']},
@@ -214,7 +219,11 @@ function parseHash(){let h=(location.hash||'').slice(1),who=null;
    strength + mobility to their appropriate strength tab". Counted his way: a move counts fully for each main muscle it works (pushes for chest,
    shoulders and triceps; rows for back and biceps; squats and lunges for quads and glutes; RDLs for hamstrings and glutes; swings for glutes and
    hamstrings). Upper 21, Lower 25, Core 8 = 54. The split squat hold moved from Mobility into the lunge rotation. */
-const FIX={PA:6,CH:2,TR:0,PB:0,SH:1,PLA:4,PLB:3,LT:2,BI:2,LB:1,SQ:3,HA:4,HB:3,LU:2,SD:0,TE:0,WS:3,SW:4,CF:3,LL:3,CA:3,RO:2,AR:3,MO:0};
+const FIX={PA:6,CH:2,TR:0,PB:2,SH:0,PLA:4,PLB:3,LT:2,BI:1,LB:1,SQ:3,HA:4,HB:3,LU:2,SD:0,TE:0,WS:3,SW:4,CF:3,LL:3,CA:3,RO:2,AR:3,MO:0};
+const raiseOn=ws=>ME==='H'&&ws>=RAISE0,fixOf=ws=>raiseOn(ws)?FIX:{...FIX,...FIX0};
+/* a week whose extra back move works no biceps (reverse fly): one raise hold goes back to the curls */
+function evenArms(items){const pb=items.find(i=>i.key==='PB'),bi=items.find(i=>i.key==='BI');
+  if(pb&&bi&&pb.n===2&&bi.n===1&&items.some(i=>i.band&&i.from==='PLA'&&!(HELP[i.ex]||{}).Biceps)){pb.n--;bi.n++}}
 const BAND2={U:[['PL9:door>PLA','PL12>PLA','PL2:band>PLA']],
  L:[['SQ3:band>SQ','LU4:band>LU','SQ5:band>SQ'],['HB5:door>HB','HA3:weights>HB','HB4:door>HB','HA3:weights>HB']/* Dec 24 (her words): "add the exercise seated good mornings for glutes (with kb or dumbbell or no equipment)": every other week from Dec 28 */,['HB1:band>HA','HB1:band>HA','HB6:door>HA']],
  C:[['AR2:weights>AR','AR3:weights>AR','AR6:door>AR'],['AR5:band>MO']]};
@@ -223,7 +232,7 @@ const BAND3={...BAND2,L:[['SQ3:band>SQ','LU10:weights>LU','SQ5:band>SQ'],...BAND
 function plan(ws){
   if(memo.has('p'+ws))return memo.get('p'+ws);
   const I=info(ws);const add=ws>=ADD0;let t;
-  if(add)t={...FIX};else{t={...TGT[I.block]};if(I.block===3){t.PB++;t.HB++}
+  if(add)t={...fixOf(ws)};else{t={...TGT[I.block]};if(I.block===3){t.PB++;t.HB++}
   if(I.retest)for(const s in t)t[s]=Math.ceil(t[s]/2);
   Object.assign(t,I.retest?{SD:2,TE:1,LL:2,MO:2}:{SD:2,TE:2,LL:4,MO:5},{WS:3});}
   const items=[],bands=[];
@@ -233,7 +242,7 @@ function plan(ws){
     const [ev,from]=e.split('>');const [ex,v]=ev.split(':');
     if(EXM[ex]&&!(add&&stdEx.has(ex))&&(t[from]||0)>=2){t[from]--;bands.push({key:'B'+g+'_'+ex,g,slot:'B'+g,from,ex,ver:verOf(ex,v),n:1,band:true})}}
   for(const [d,[ex,v]] of std)if(EXM[ex]&&t[d.s]>0)items.push({key:d.s,g:d.g,slot:d.s,ex,ver:verOf(ex,v),n:t[d.s],band:false});
-  items.push(...bands);
+  items.push(...bands);if(raiseOn(ws))evenArms(items);
   const r={I,items};memo.set('p'+ws,r);return r;
 }
 /* Edwin's "At work" switch (Heather's ask, Dec 13): with it on, his Upper and Lower moves that need a band,
@@ -290,6 +299,7 @@ function gplan(ws){const G=gearOn(),P=plan(ws),pre=ws<BAR0;if(pre)G.bar=false;if
     if(!pick&&!GONE.has(old)){const sg=x=>bpOf(x,'')+'|'+Object.keys(HELP[x]||{}).sort().join();for(const c of list){const [ex,v=''] =c.split(':');if(avail(ex,v,G)&&!used[it.g].has(ex)&&sg(ex)===sg(old)){pick=[ex,v];break}}}/* Dec 23: prefer a swap that credits the same body parts, so glutes stay at 15 with bands off */if(!pick)for(const c of list){const [ex,v=''] =c.split(':');if(avail(ex,v,G)&&!used[it.g].has(ex)){pick=[ex,v];break}}
     if(!pick)for(const c of list){const [ex,v=''] =c.split(':');if(avail(ex,v,G)){pick=[ex,v];break}}
     if(!pick)continue;it.ex=pick[0];it.ver=pick[1];it.swap=old;used[it.g].add(it.ex);if(it.band)it.match.push({slot:it.slot,ex:it.ex})}
+  if(raiseOn(ws))evenArms(items);
   const out=[],at={};
   for(const it of items){const k=it.g+'_'+it.ex,t=at[k];if(!t){at[k]=it;out.push(it);continue}
     t.n+=it.n;t.match.push(...it.match);if(!it.band)for(const o of items)if(o.band&&o.from===it.slot)o.from=t.band?t.from:t.slot}
@@ -393,9 +403,11 @@ function weekView(){
 }
 const fmtD=s=>s%60===0?s/60+' min':s+' s';const sU=se=>se.unit||'hold',sUs=se=>se.units||'holds',cap=x=>x[0].toUpperCase()+x.slice(1);
 function chipLabel(t){const a=[];const se=(EXM[t.ex]||{}).session;if(se){a.push((t.reps??'?')+' × '+(t.secs!=null?(t.secs%60===0?t.secs/60+' min':t.secs+' s'):'hold'));if(t.gear)a.push(t.gear);a.push(dow(t.day));return '✓ '+a.join(' · ')}if(t.secsL!=null&&t.secsR!=null)a.push(RF.has(t.ex)?'R '+t.secsR+' / L '+t.secsL+' s':'L '+t.secsL+' / R '+t.secsR+' s');else if(t.secs!=null)a.push(t.secs+' s');if(t.reps!=null)a.push(t.reps+' reps');if(t.gear)a.push(t.gear);a.push(dow(t.day));return '✓ '+a.join(' · ')}
+/* the side raise works with either one, so with both switched on the card says so */
+const eitherRaise=it=>it.ex==='PU10'&&ME==='H'&&/^(weights|band)$/.test(it.ver)&&(G=>G.db&&G.band)(gearOn());
 function card(it,ws,I){
   const e=EXM[it.ex],[lo,hi]=WIN[I.block],tk=itemTicks(it,ws),sided=SIDED.has(it.ex)||((it.ex==='PL1'||it.ex==='PL12')&&it.ver==='weights');
-  const vtxt=it.ver==='work'?it.wtxt:(e.v||{})[it.ver];const eq=it.ver?esc((it.ver==='weights'&&needOf(it.ex,'weights')==='none'?'Bodyweight':VERN[it.ver])||it.ver)+(vtxt?': '+esc(vtxt):''):'';
+  const vtxt=it.ver==='work'?it.wtxt:(e.v||{})[it.ver];const eq=eitherRaise(it)?'Dumbbells or band: a light dumbbell in each hand, or stand on the middle of a band with an end in each hand':it.ver?esc((it.ver==='weights'&&needOf(it.ex,'weights')==='none'?'Bodyweight':VERN[it.ver])||it.ver)+(vtxt?': '+esc(vtxt):''):'';
   let chips='';tk.forEach((t,i)=>{chips+=`<button class="chip done" data-act="edit" data-k="${esc(it.key)}" data-id="${esc(t.id)}">${esc(chipLabel(t))}</button>`});
   for(let i=tk.length;i<it.n;i++)chips+=`<button class="chip" data-act="log" data-k="${esc(it.key)}">${e.session?'Day':'Set'} ${i+1}</button>`;
   let panel='';
@@ -406,7 +418,7 @@ function card(it,ws,I){
     else panel=`<div class="panel"><div class="tside">${RF.has(it.ex)?'Right':'Left'} side: ${timer.L} s. Now the ${RF.has(it.ex)?'left':'right'} side.</div><div class="acts"><button class="btn pri" data-act="tright">Start ${RF.has(it.ex)?'left':'right'} side</button><button class="btn" data-act="tcancel">Cancel</button></div></div>`;
   }else if(form&&form.key===it.key){
     const v=form.v,two=form.sided;
-    panel=`<div class="panel" data-fk="${esc(form.key+'|'+(form.id||''))}"><div class="fields">${two?(()=>{const fl=`<label>Left (seconds)<input id="f_L" type="number" inputmode="numeric" min="0" value="${esc(v.L??'')}"></label>`,fr=`<label>Right (seconds)<input id="f_R" type="number" inputmode="numeric" min="0" value="${esc(v.R??'')}"></label>`;return RF.has(it.ex)?fr+fl:fl+fr})():e.reps?'':`<label>${e.session?'Seconds per '+sU(e.session):'Seconds'}<input id="f_s" type="number" inputmode="numeric" min="0" value="${esc(v.s??'')}"></label>`}<label>${e.session?cap(sUs(e.session)):e.reps?'Reps each side':'Reps'}<input id="f_r" type="number" inputmode="numeric" min="0" value="${esc(v.r??'')}"></label><label class="gear">${e.session?'Weight, if any':gearLabel(it.ver)}<input id="f_g" type="text" maxlength="40" placeholder="${it.ver==='weights'?'e.g. 25 lb kettlebell':'e.g. green'}" value="${esc(v.g??'')}"></label></div>
+    panel=`<div class="panel" data-fk="${esc(form.key+'|'+(form.id||''))}"><div class="fields">${two?(()=>{const fl=`<label>Left (seconds)<input id="f_L" type="number" inputmode="numeric" min="0" value="${esc(v.L??'')}"></label>`,fr=`<label>Right (seconds)<input id="f_R" type="number" inputmode="numeric" min="0" value="${esc(v.R??'')}"></label>`;return RF.has(it.ex)?fr+fl:fl+fr})():e.reps?'':`<label>${e.session?'Seconds per '+sU(e.session):'Seconds'}<input id="f_s" type="number" inputmode="numeric" min="0" value="${esc(v.s??'')}"></label>`}<label>${e.session?cap(sUs(e.session)):e.reps?'Reps each side':'Reps'}<input id="f_r" type="number" inputmode="numeric" min="0" value="${esc(v.r??'')}"></label><label class="gear">${e.session?'Weight, if any':eitherRaise(it)?'Weight or band':gearLabel(it.ver)}<input id="f_g" type="text" maxlength="40" placeholder="${eitherRaise(it)?'e.g. 5 lb dumbbells, or green band':it.ver==='weights'?'e.g. 25 lb kettlebell':'e.g. green'}" value="${esc(v.g??'')}"></label></div>
     <div class="acts"><button class="btn pri" data-act="save">${form.id?'Save changes':'Save set'}</button><button class="btn" data-act="cancel">Cancel</button>${form.id?'<button class="btn del" data-act="del">Remove set</button>':''}</div></div>`;
   }
   const vid=e.video?esc(e.video):'';
