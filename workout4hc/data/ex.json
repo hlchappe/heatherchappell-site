@@ -539,6 +539,22 @@
   }
  },
  {
+  "id": "LU10",
+  "name": "Door-frame split squat hold, leaning forward",
+  "star": false,
+  "pt": false,
+  "video": "https://www.youtube.com/shorts/MCUwctZZUdU",
+  "setup": "Kneel on one knee facing a door frame or the end of a wall, back knee right under that hip, front foot flat. Be far enough away that you have to reach a little to put your palm flat on it, using the hand on the front-leg side. For more, hold a dumbbell or kettlebell straight down in the other hand.",
+  "hold": "Start tall, then push your hips back a little and lean your chest forward until you feel a mild stretch in the front-leg glute. Keep that lean, press through the front foot, and lift the back knee an inch or two off the floor. Hold there. Push the floor away to stand.",
+  "watch": "Feel three points of the front foot, most of all the inner heel and the base of the big toe. It’s only a small lean, with a flat back. No stretch? Tip your pelvis slightly forward. The hand is for balance, so don’t push off the wall. Rise a little higher if your front knee hurts. The video shows reps; you hold near the bottom.",
+  "slot": "LU",
+  "thumb": "thumbs/LU10.jpg",
+  "v": {
+   "weights": "Dumbbell or kettlebell in the hand opposite the front leg",
+   "body": "No weight, one hand on the door frame"
+  }
+ },
+ {
   "id": "PU7",
   "name": "Door chest press, stretched hold",
   "star": true,
