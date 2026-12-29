@@ -8,11 +8,6 @@ view already rendered into the DOM and the body class set, so it shows with Java
   /deep-dives/                     archive (all briefings)            page_type dives_index
   /deep-dives/topic/<topic-slug>/  one topic's briefings              page_type topic
   /deep-dives/<slug>/              full briefing text                 page_type dive
-  /fbi-vault-surprises/            FBI articles and briefs            page_type vault_index
-  /fbi-vault-surprises/topic-<x>/  one topic, every article and brief  page_type vault_index
-  /epstein-files/                  Epstein texts by date, then topics  page_type vault_index
-  /fbi-vault-surprises/<slug>/     one brief (vault_briefs/*.json)    page_type vault_brief
-                                   or article (vault_articles/*.json)  page_type vault_article
   /story/                          the short story, expanded          page_type story
   /episodes/                       every SIDE EYE episode             page_type episodes
   /side-eye/                       magazine + show sections           page_type side_eye
@@ -1163,11 +1158,7 @@ def render_episode(e, eps, path, arts_by_slug, dv, DD):
             b += '<div class="chips">' + "".join(f"<span>{esc(x)}</span>" for x in e["topics"]) + "</div>"
     rel = [arts_by_slug[s] for s in e.get("related_articles") or [] if s in arts_by_slug]
     rdv = [s for s in e.get("related_dives") or [] if s in dv]
-    rbr = []  # AI articles in The Epstein Files, by slug
-    for s in e.get("related_briefs") or []:
-        f_ = pathlib.Path(__file__).resolve().parent.parent / "vault_articles" / f"{s}.json"
-        if f_.exists():
-            rbr.append((s, json.loads(f_.read_text(encoding="utf-8"))["title"]))
+    rbr = [(x["url"], x["title"]) for x in e.get("whatsinthefiles") or [] if x.get("url") and x.get("title")]  # articles on whatsinthefiles.com
     if rel or rdv or rbr:
         toc.append(("ep-read", "Read more"))
         b += '<h2 id="ep-read">Read the magazine feature</h2>' if rel else '<h2 id="ep-read">Read more</h2>'
@@ -1175,8 +1166,8 @@ def render_episode(e, eps, path, arts_by_slug, dv, DD):
             xcard(a["_path"], _hero(a), f"SIDE EYE Vol. 1 · {a.get('section') or 'Feature'}", a["title"], a.get("dek") or a.get("summary") or "",
                   img_alt=f"Opening page of {a['title']}") for a in rel) + "</div>"
         if rbr:
-            b += '<h3 style="font-size:20px;margin:28px 0 12px">AI article on this part</h3>' + "".join(
-                f'<p><a href="/fbi-vault-surprises/{s}/">{esc(x)}</a></p>' for s, x in rbr)
+            b += '<h3 style="font-size:20px;margin:28px 0 12px">On What\'s in the Files</h3>' + "".join(
+                f'<p><a href="{esc(u)}" target="_blank" rel="noopener">{esc(x)} ↗</a></p>' for u, x in rbr)
         if rdv:
             b += '<h3 style="font-size:20px;margin:28px 0 12px">Related deep dives</h3><ul class="dd">'
         for s in rdv:
@@ -1253,7 +1244,7 @@ def _hook(modname, fn):
 
 
 def _call(f, page_type, ctx):
-    if not f or page_type in ("work_article", "vault_index", "vault_brief", "vault_article"):  # built here / in seo/vault.py; meta.py and jsonld.py don't know these types
+    if not f or page_type in ("work_article",):  # built here; meta.py and jsonld.py don't know these types
         return None
     try:
         return f(page_type, ctx)
@@ -1318,11 +1309,6 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
     faq_items = faq.get("items") or []
     faq_title = faq.get("title") or "Quick answers"
     base_doc = fill_home_sections(index_html, cfg, copy, dv, online, epp)
-    from seo import vault
-    vlt = vault.load(site_dir)
-    if vlt:
-        base_doc = fill(base_doc, "vaultcards", vault.frag_home(vlt))
-        base_doc = fill(base_doc, "epsteincards", vault.frag_epstein(vlt))
     written, images = [], {}
 
     def ctx_for(page_type, path, **kw):
@@ -1399,31 +1385,6 @@ def prerender(index_html: str, site_dir: pathlib.Path, cfg: dict, copy: dict, di
         emit(p, "dive", ctx_for("dive", p, slug=slug, dive=md, topic=md.get("topic")),
              {"title": f"{d.get('title') or md.get('title')} · Heather Chappell", "description": _desc(d.get("bottomLine")), "image": head_abs},
              divepage(render_dive(slug, d, DD, p)), f"dive:{slug}", "dive-on", og_type="article")
-
-    # The FBI Vault and The Epstein Files: two indexes + one page per brief and article (vault_briefs/*.json, rendered by seo/vault.py)
-    if vlt:
-        card_abs = _abs("assets/share-card.jpg")
-        emit(vault.ROOT, "vault_index", ctx_for("vault_index", vault.ROOT),
-             {"title": vault.smart(vlt["seo_title"]), "description": vault.smart(vlt["meta_description"]), "image": card_abs},
-             divepage(vault.render_index(vlt)), "vault", "dive-on", head_extra=vault.ld_index(vlt))
-        for t_ in vlt["ftopics"]:
-            emit(t_["path"], "vault_index", ctx_for("vault_index", t_["path"]),
-                 {"title": vault.smart(f'{t_["name"]}: The FBI Vault · Heather Chappell'), "description": vault.topic_desc(t_), "image": card_abs},
-                 divepage(vault.render_topic(t_, vlt)), f"vault:topic-{t_['id']}", "dive-on", head_extra=vault.ld_topic(t_, vlt))
-        ec = vlt["epstein"]
-        emit(vault.EROOT, "vault_index", ctx_for("vault_index", vault.EROOT),
-             {"title": vault.smart(ec["seo_title"]), "description": vault.smart(ec["meta_description"]), "image": card_abs},
-             divepage(vault.render_epstein(vlt)), "vault:epstein-files", "dive-on", head_extra=vault.ld_epstein(vlt))
-        for b in vlt["all"]:
-            p = vault.path(b)
-            emit(p, "vault_brief", ctx_for("vault_brief", p),
-                 {"title": vault.smart(b["seo_title"]), "description": vault.smart(b["meta_description"]), "image": card_abs},
-                 divepage(vault.render_brief(b, vlt)), f"vault:{b['slug']}", "dive-on", og_type="article", head_extra=vault.ld_brief(b, vlt))
-        for a in vlt["arts"]:
-            p = vault.path(a)
-            emit(p, "vault_article", ctx_for("vault_article", p),
-                 {"title": vault.smart(a["seo_title"]), "description": vault.smart(a["meta_description"]), "image": card_abs},
-                 divepage(vault.render_article(a, vlt)), f"vault:{a['slug']}", "dive-on", og_type="article", head_extra=vault.ld_article(a, vlt))
 
     # story
     if 'id="story"' in base_doc:
