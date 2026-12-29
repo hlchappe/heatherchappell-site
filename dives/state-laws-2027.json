@@ -1,0 +1,222 @@
+{
+ "slug": "state-laws-2027",
+ "date": "2026-12-28",
+ "title": "Jan. 1, 2027 State Laws: AI Rules Lead a Patchwork Shift",
+ "words": 2990,
+ "from": "HUNDREDS OF NEW STATE LAWS TAKE EFFECT JANUARY 1, 2027",
+ "bottomLine": "The January 1, 2027 wave is less about a single policy than about states filling a federal vacuum: AI guardrails, consumer pricing, and labor obligations are now binding in Illinois and Washington even as Washington's federal preemption push remains legally unproven. For U.S. interests, the central question is whether Congress or the courts will resolve the state-federal conflict before compliance costs and enforcement cases harden the patchwork.",
+ "summary": [
+  {
+   "title": "States are filling the federal AI vacuum",
+   "points": [
+    "Illinois SB 315 (AI Safety Measures Act) signed July 6, 2026 as P.A. 104-0538; penalties up to $1M first violation, $3M after.",
+    "Washington HB 2225 (AI companion chatbots) and HB 1170 (AI content provenance) were signed March 24, 2026.",
+    "NYU's Center on Technology Policy counted 109 state AI laws enacted in the first half of 2026.",
+    "Congress struck a 10-year state AI moratorium 99-1 on July 1, 2025 and dropped a later NDAA attempt."
+   ],
+   "plain": "The national government has not written a full set of AI rules, so states are writing their own. Lots of different state rules can be hard for companies to follow."
+  },
+  {
+   "title": "Federal preemption is threatened but legally unproven",
+   "points": [
+    "Executive Order 14365 (Dec. 11, 2025) does not itself preempt any state law; only a statute or court ruling can.",
+    "DOJ's AI Litigation Task Force was created Jan. 9, 2026 and intervened in xAI v. Weiser (Colorado) on April 24, 2026.",
+    "Commerce's list of 'onerous' state laws, due March 11, 2026, has not been publicly released.",
+    "The FTC preemption policy statement was proposed July 2026 and is not final."
+   ],
+   "plain": "The White House wants to block some state AI laws, but an order alone cannot do it. The federal government has so far taken few concrete steps."
+  },
+  {
+   "title": "Illinois' labor and pricing mandates raise near-term costs",
+   "points": [
+    "Illinois HB 4844 (P.A. 104-0683), signed July 31, 2026, requires employers with more than 25 workers to pay regular rate during jury service.",
+    "Illinois HB 228, signed June 25, 2026, requires advertised prices to include mandatory fees starting Jan. 1, 2027.",
+    "The jury-pay law leaves 'regular rate of pay' undefined and has no cost cap; no state cost estimate was found.",
+    "Sources conflict on whether pay covers only scheduled hours."
+   ],
+   "plain": "Starting next year, many Illinois employers must pay workers while they serve on juries, and stores and websites must show full prices including fees. Some rules are still unclear."
+  },
+  {
+   "title": "Colorado shows how federal pressure reshapes state law",
+   "points": [
+    "Colorado SB 24-205 (2024) was the first comprehensive state AI consumer-protection law; its effective date was delayed to June 30, 2026.",
+    "Colorado repealed and replaced it with SB 26-189, signed May 14, 2026, shifting from duty-of-care rules toward procedural transparency.",
+    "xAI sued April 9, 2026; a federal stay on Colorado enforcement was reported April 27 by one source only.",
+    "DOJ later voluntarily dismissed its complaint in intervention after the rewrite."
+   ],
+   "plain": "Colorado wrote a strong AI law, then rewrote it into a weaker one after a federal lawsuit. Other states may follow that example."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic options",
+   "points": [
+    "Public opinion favors regulation: Economist/YouGov (Dec. 2026) found 62% want more AI regulation, including 53% of Republicans.",
+    "A House discussion draft (June 4, 2026) proposes three-year preemption but has not been filed as a bill.",
+    "The Illinois SB 315 effective date is disputed: 2027 per the governor's office, 2028 per Capitol News Illinois.",
+    "Options: federal preemption statute with carve-outs; interagency coordination; letting state litigation set standards."
+   ],
+   "plain": "Americans want AI rules, and the choice is whether Congress writes one national set or lets states keep going. Each path has costs for businesses and for consumers."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "Hundreds of state laws take effect January 1, 2027, including Illinois' jury-pay mandate and junk-fee ban and Washington's AI companion chatbot rules. Many provisions are already in effect, but enforcement details vary by state."
+  },
+  {
+   "label": "How we got here",
+   "text": "Colorado passed the first comprehensive state AI law in 2024 and rewrote it in 2026 after federal pressure. Illinois' 2016 Kakos decision struck a prior jury-pay law, and Alaska and Illinois pioneered pet-custody standards."
+  },
+  {
+   "label": "The politics",
+   "text": "Congress rejected broad preemption twice in 2025, and the White House's March 2026 framework asks Congress to act again. Opposition to preemption is bipartisan, including Sens. Markey, Warren, Hawley and Blackburn."
+  },
+  {
+   "label": "The people",
+   "text": "Gov. JB Pritzker (Illinois) signed SB 315 and wants state leadership on AI; AG Kwame Raoul enforces it. Gov. Bob Ferguson (Washington) signed the chatbot law. AG Pam Bondi leads DOJ's AI task force, while Sens. Cruz and Hawley split on preemption."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "Next dates: Jan. 1, 2027 (most effective dates); Feb. 1, 2027 (Washington HB 1170); Jan. 11, 2027 (Washington lawmakers reconvene on AI); Jan. 1, 2028 (SB 315 audits, if that date holds)."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Public opinion favors more AI regulation across parties, but advocacy-affiliated polling dominates the available data. Consumers are also focused on hidden fees and paid-leave rights."
+  }
+ ],
+ "sections": [
+  {
+   "title": "States are filling the federal AI vacuum",
+   "paragraphs": [
+    "Congress has not passed a national framework for artificial intelligence, and states have moved to fill the gap. Illinois Gov. JB Pritzker signed SB 315, the Artificial Intelligence Safety Measures Act, on July 6, 2026 as P.A. 104-0538, after it passed the Senate 52-5 and the House 110-0. Its penalties run up to $1 million for a first violation and $3 million after, enforced by Attorney General Kwame Raoul. Pritzker framed the move bluntly: \"the federal government is unwilling to step in, states have a responsibility.\" Washington followed with HB 2225 on AI companion chatbots and HB 1170 on AI content provenance, both signed March 24, 2026 by Gov. Bob Ferguson.",
+    "The pattern is older than the current fight. Colorado passed the first comprehensive state AI consumer-protection law in 2024, and California, New York and others have followed. NYU's Center on Technology Policy counted 109 state AI laws enacted in the first half of 2026, though fewer states legislated than in prior periods (29, down from 39). Public support is part of the driver. Economist/YouGov polling from December 4 to 7, 2026 found 62% of Americans want more government regulation of AI, including 53% of Republicans. Advocacy-affiliated polls show similar majorities against letting AI rules be set by federal preemption alone, though those samples come from groups with a stake in the outcome.",
+    "Congress has repeatedly failed to resolve the question. The Senate voted 99-1 on July 1, 2025 to strip a 10-year state AI moratorium from a budget bill, and a later attempt to attach preemption to the defense authorization bill was dropped in December 2025. A House discussion draft from June 4, 2026 would impose three years of preemption, but it has not been filed as a bill. Until a statute passes, state laws remain fully operative, and the executive branch cannot displace them by order.",
+    "The gap is likely to last. Preemption has bipartisan opponents, including Sens. Markey and Warren on the Democratic side and Hawley and Blackburn among Republicans, so no coalition for a broad standard is clearly forming. Absent a federal statute with real content, states will keep legislating, and the patchwork will persist."
+   ],
+   "why": "Each state law that takes effect on January 1 hardens the compliance baseline companies must plan around, making a later federal standard harder to write and more contested."
+  },
+  {
+   "title": "Federal preemption is threatened but legally unproven",
+   "paragraphs": [
+    "The executive branch has spent the past year signaling that state AI laws are a federal problem, but signals are not legal authority. Executive Order 14365, signed December 11, 2025, directs the Justice Department to build a litigation task force, asks Commerce to list \"onerous\" state laws, and ties some broadband money to state AI policy. It does not itself preempt any state law. Under the Supremacy Clause, only a federal statute, or a court applying one, can displace a validly enacted state law. Law firms and trackers across the spectrum agree on this point, and Washburn University law professor David S. Rubenstein has put it bluntly: the executive branch cannot unilaterally preempt state law without a delegation from Congress.",
+    "The gap between rhetoric and action is wide. The DOJ AI Litigation Task Force was created by Attorney General memorandum on January 9, 2026, and its one public move has been intervening in xAI's suit against Colorado on April 24, 2026. DOJ later voluntarily dismissed its complaint in intervention after Colorado repealed and replaced its law. Commerce's list of \"onerous\" state laws, due March 11, 2026, has not been publicly released as far as trackers can find. The FTC's preemption policy statement, proposed in July 2026 with comments closed July 31, remains non-final. None of these steps has produced a court ruling against a state AI statute.",
+    "Congress has been the more consequential actor, and it has declined twice. The Senate voted 99-1 on July 1, 2025 to strip a 10-year state AI moratorium from the reconciliation bill, and a later attempt to carry preemption in the FY2026 defense authorization was dropped in December 2025. The opposition is bipartisan. Senators Markey and Warren (D) and Hawley and Blackburn (R) helped kill the 2025 moratorium, while Sen. Ted Cruz (R-TX) backed it. A House discussion draft released June 4, 2026 would impose three years of preemption, but it has not been filed as a bill, so it carries no legal force.",
+    "The timing favors the states for now. Illinois and Washington laws are being enforced on their own terms, and no state AI law has been invalidated on preemption grounds. Any federal challenge would have to run through the courts, and the Colorado stay, which one secondary source reports as an April 27 order, is not a merits ruling. Courts will not engage seriously with new state AI statutes until their enforcement actually begins."
+   ],
+   "why": "until a court or Congress settles the question, states will keep writing AI rules, and companies will keep complying with whichever rules are in force."
+  },
+  {
+   "title": "Illinois' labor and pricing mandates raise near-term costs",
+   "paragraphs": [
+    "Illinois' two January 1 mandates, one on jury pay and one on advertised prices, shift real costs onto employers and merchants, and neither law states how much. That gap, not the policy goal, is what compliance teams will spend 2027 trying to close.",
+    "The jury-pay law, HB 4844 (P.A. 104-0683), signed July 31, 2026 by Gov. JB Pritzker, requires employers with more than 25 employees to pay their \"regular rate of pay\" during jury service. The statute does not define \"regular rate of pay,\" sets no cap, and does not say how it interacts with paid time off or union contracts. Commentators also disagree on whether pay covers only scheduled work hours or all hours spent on jury duty. Counsel at Littler and Clark Hill have flagged these points, and the sponsor's own account is narrower: Rep. Jay Hoffman told the Daily Herald he understood pay was owed only when an employee missed work, and said he would \"clarify the language in the spring if needed.\" That remark creates a second ambiguity: the sponsor's reading and the law-firm reading diverge, and the text currently favors neither.",
+    "The pricing law, HB 228, signed June 25, 2026, requires advertised prices to include mandatory fees starting January 1, 2027, with government taxes exempt. Restaurants, hotels and delivery platforms must itemize fees before checkout, and gratuities may be stated as a percentage. Some trackers place Illinois among a broader group of all-in pricing states, but those counts come from secondary sites and are not an official tally. No Attorney General guidance was found, so merchants face enforcement without a published safe harbor.",
+    "Cost exposure is unquantified on both fronts. No state fiscal or Illinois Department of Labor estimate for the jury-pay law was located, and its cost depends on how many covered employees are summoned, a figure nobody has published. Advocates say roughly 30% of large employers already pay jurors, an estimate without a named source. Management-side analysis from Amundsen Davis offers a $250,000-salary example of about $70,000 for a three-month trial, but that is advocacy framing, not a forecast.",
+    "The likely sequence is predictable. Employers will send guidance requests to the Illinois Department of Labor and the Attorney General, and the Illinois Trial Lawyers Association, which backed the bill, will test the statute's private right of action with attorney fees in the first cases. The National Federation of Independent Business, which opposed the law, has already argued jury service should be funded by government, and a dedicated state fund proposed by Sen. Jil Tracy would sidestep the employer-cost question entirely. Historically, Illinois' attempt to set jury pay in 2014 was struck down in Kakos v. Butler (2016 IL 120377), though that case turned on jury size, which this law does not touch."
+   ],
+   "why": "Illinois has written two binding January 1 duties whose key terms are undefined and whose costs are unmeasured, so the first real cost figures will come from litigation and guidance, not from the legislature."
+  },
+  {
+   "title": "Colorado shows how federal pressure reshapes state law",
+   "paragraphs": [
+    "Colorado's retreat is the strongest evidence so far that federal pressure can reshape state AI law, though the mechanism is less clean than the headlines suggest. Colorado passed SB 24-205 in 2024, the first comprehensive state AI consumer-protection law. Gov. Jared Polis signed it on May 17, 2024, reluctantly, while calling for federal preemption to avoid a patchwork of state rules. The law was then delayed, first in a special session in August 2025 that pushed its effective date to June 30, 2026.",
+    "The federal pressure arrived in stages. Executive Order 14365, signed December 11, 2025, created a DOJ AI Litigation Task Force. xAI sued Colorado on April 9, 2026 in X.AI LLC v. Weiser, and DOJ intervened on April 24. A federal magistrate judge stayed enforcement on April 27. That stay is reported by a single secondary source and needs checking against the court docket before anyone relies on it. The parties' stipulation, as one tracker describes it, is that Colorado will not enforce pending further rulings; the stay is not a merits ruling, and no court has invalidated a state AI law on preemption grounds.",
+    "Colorado then changed course. Senate Bill 26-189 passed the House 57-6 and the Senate 34-1, and Polis signed it May 14, 2026. Analysts describe a shift away from duty-of-care and impact-assessment rules toward procedural transparency. After the rewrite, DOJ voluntarily dismissed its complaint in intervention. That sequence is the basis for the argument that federal pressure worked, but it is a single case, and Colorado's legislature acted on its own timetable, so causation is an inference, not a finding. The rewrite's January 1, 2027 effective date appears in compliance-vendor material and has not been confirmed against session-law text.",
+    "The political context matters. Opposition to federal preemption is bipartisan. The Senate voted 99-1 on July 1, 2025 to strip a 10-year state AI moratorium, and Sen. Marsha Blackburn reversed her support over child and creator protections. Colorado's retreat therefore came from a state that felt the federal and industry pressure directly, not from a national consensus that states should step back. Other states have not followed, and Illinois passed its own frontier-AI law in July 2026."
+   ],
+   "why": "Colorado is the clearest test case that federal litigation and executive pressure can change state AI law without a statute, but whether that outcome repeats in Illinois or Washington depends on rulings that have not yet been issued."
+  },
+  {
+   "title": "Implications for U.S. interests and realistic options",
+   "paragraphs": [
+    "Realistic policy paths fall into three groups, and each carries a different tradeoff for U.S. competitiveness, consumer protection and federal authority. The first is a federal preemption statute. The House discussion draft released June 4, 2026 by Reps. Obernolte and Trahan would bar state laws \"specifically targeting the development of AI models\" for three years, and it has not been filed as a bill. Its appeal is that it would give developers one rulebook, which industry and the White House framework of March 20, 2026 both want. Its cost is that it would sweep away consumer protections that polling shows voters want kept. The second path is leaving standards to state litigation and state legislatures, which is roughly the status quo. That protects consumers quickly but produces a patchwork that firms say raises compliance costs, and it leaves federal authority contested.",
+    "The third path, which I judge the most plausible durable outcome, is a narrow congressional standard with explicit carve-outs. Congress has twice refused broad preemption: the Senate voted 99-1 on July 1, 2025 to strip the moratorium, and a later NDAA attempt was dropped. A bill that preempts only conflicting state rules, and that carves out child safety, as the White House framework and H.R. 7757 KIDS Act already propose, has a better chance of passing a closely divided Congress than a blanket moratorium. Bipartisan opposition came from Sens. Hawley and Blackburn on the right and Markey and Warren on the left, so any durable deal has to satisfy both coalitions. Executive action cannot substitute for that deal. Commerce's list of \"onerous\" state laws, due March 11, 2026, has not been published, and the FTC's preemption statement remains a proposal.",
+    "Public opinion and timing push toward that middle path. The Economist/YouGov poll of December 4–7, 2026 found 62% want more AI regulation, including 53% of Republicans, which makes a deal that simply erases state rules politically costly. Timing matters as well. Illinois's SB 315 carries disputed effective dates, 2027 per the governor's office and 2028 per Capitol News Illinois, and Colorado's rewrite reflects how federal pressure has reshaped state law. Courts have not yet ruled on preemption, so the window for a congressional settlement is open but narrowing as state obligations take hold."
+   ],
+   "why": "a durable federal standard with carve-outs would protect the regulatory authority Congress has so far declined to give up, while giving developers the single rulebook they say they need."
+  }
+ ],
+ "watch": [
+  "Whether DOJ files suit against Illinois SB 315 or Washington's AI laws before or after Jan. 1, 2027.",
+  "Publication of Commerce's 'onerous state laws' list, overdue since March 11, 2026.",
+  "Whether Illinois IDOL or AG issues guidance on 'regular rate of pay' and the 25-employee threshold in early 2027.",
+  "Washington lawmakers reconvene Jan. 11, 2027 to consider further AI rules.",
+  "Whether the House AI preemption discussion draft is filed as a bill in the 2027 session."
+ ],
+ "sources": [
+  "Washington to require AI disclosure on images, set chatbot limits - Axios Seattle",
+  "[FPF Legislation] Policy Brief: The Colorado AI Act",
+  "AI Regulation and Federalism: What the Moratorium (That Wasn’t) Debate Revealed",
+  "United States AI Policy 50-State Tracker: How U.S. States Are Regulating Artificial Intelligence Amid an Unsettled Federal Preemption Fight - Center for Assurance Research and Engineering",
+  "US states seek moratorium on AI development without safeguards",
+  "DOJ creates task force to challenge state AI regulations - CBS News",
+  "Official government website of the Illinois General Assembly",
+  "New Yorkers want AI guardrails, according to Empire State Poll",
+  "State Supreme Court Tosses Law Viewed As Quinn’s Parting Gift To Trial Lawyers",
+  "6110-S.E HBR TR 26",
+  "6110-S.E HBA TR 26",
+  "6110-S.E SBR HA 26",
+  "SENATE BILL REPORT SB 6110 As of January 26, 2026",
+  "SENATE BILL REPORT SB 6110 As of January 23, 2026",
+  "New Laws Taking Effect January 1, 2027 by State",
+  "New Laws Taking Effect January 1, 2027: State-by-State List",
+  "New US Laws Taking Effect January 1, 2027: What Changes and Who It Affects",
+  "New Laws January 1, 2027: State-by-State List of 21 Laws",
+  "New Laws on January 1, 2027 by State",
+  "New California laws in 2027: These laws will take effect on January 1",
+  "9 State Law Changes Taking Hold Jan. 1, 2027",
+  "New laws January 1, 2027: what changes in your state",
+  "New Year will ring in several new state laws",
+  "New Year, New Employment Laws",
+  "Pritzker signs new laws requiring businesses to accept cash, pay employees for jury duty",
+  "Illinois Enacts Laws Codifying Disparate Impact and Requiring Jury Duty Pay",
+  "New Illinois law mandates employers pay employees on jury duty leave",
+  "Illinois Jury Duty Pay Law: What HB 4844 Means for Employees",
+  "New Illinois Laws 2027 Jury Pay, Rent Fees & Child Support",
+  "Illinois Will Require Paid Jury-Duty Leave Beginning January 1, 2027",
+  "Pay for Jury Duty: New Compliance Obligation in Illinois",
+  "New Illinois Law Requires Paid Time Off for Jury Duty",
+  "Making “Cents” of Jury Service: Illinois General Assembly Requires Pay for Certain Employees’ Civic Duty",
+  "Illinois Employers Must Pay Employees for Jury Service Starting January 1, 2027 - Lexology",
+  "Washington State Enacts Law Regulating AI Companion Chatbots with Private Right of Action",
+  "Washington Enacts 2027 AI Content Provenance Disclosure Law"
+ ],
+ "links": [
+  "https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states",
+  "https://www.axios.com/local/seattle/2026/04/03/washington-ai-disclosure-law-images-video-watermarks-chatbots-minors",
+  "https://content.leg.colorado.gov/sites/default/files/images/fpf_legislation_policy_brief_the_colorado_ai_act_final.pdf",
+  "https://regulatorystudies.columbian.gwu.edu/ai-regulation-and-federalism-what-moratorium-wasnt-debate-revealed",
+  "https://care.gmu.edu/state-ai-policy-a-50-state-tracker/",
+  "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards",
+  "https://www.cbsnews.com/news/doj-creates-task-force-to-challenge-state-ai-regulations/",
+  "https://www.ilga.gov/Legislation/BillStatus?DocNum=4844&GAID=18&DocTypeID=HB&LegId=166108&SessionID=114",
+  "https://news.cornell.edu/stories/2026/12/new-yorkers-want-ai-guardrails-according-empire-state-poll",
+  "https://will.illinois.edu/news/story/state-supreme-court-tosses-law-viewed-as-quinns-parting-gift-to-trial-lawye",
+  "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/6110-S.E%20HBR%20TR%2026.htm",
+  "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/6110-S.E%20HBA%20TR%2026.htm",
+  "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6110-S.E%20SBR%20HA%2026.htm",
+  "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/Senate/6110%20SBR%20TRAN%20TA%2026.pdf",
+  "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/Senate/6110%20SBA%20TRAN%2026.pdf",
+  "https://www.recordinglaw.com/tools/new-laws-by-state/",
+  "https://www.recordinglaw.com/us-laws/new-laws/",
+  "https://theusastartup.com/new-us-laws-january-2027/",
+  "https://freshcalendars.com/news/new-laws-january-1-2027-by-state/",
+  "https://robinclaim.com/new-laws-2027",
+  "https://www.kcra.com/article/new-california-laws-2027-january-1/74654913",
+  "https://www.yahoo.com/news/politics/articles/9-state-law-changes-taking-200000167.html",
+  "https://legalsmart.media/new-laws-january-1-2027-by-state-what-changes/",
+  "https://www.yahoo.com/news/politics/articles/ring-several-state-laws-171700984.html",
+  "https://www.littler.com/news-analysis/asap/new-year-new-employment-laws-what-takes-effect-january-1-2027",
+  "https://capitolnewsillinois.com/news/pritzker-signs-new-laws-requiring-businesses-to-accept-cash-pay-employees-for-jury-duty/",
+  "https://www.littler.com/news-analysis/asap/illinois-enacts-laws-codifying-disparate-impact-and-requiring-jury-duty-pay",
+  "https://www.thetelegraph.com/news/article/illinois-jury-duty-pay-law-22375265.php",
+  "https://www.fishlawfirm.com/blog/2026/august/illinois-employers-must-now-pay-you-for-jury-dut/",
+  "https://allaboutlawyer.com/new-illinois-laws-2027/",
+  "https://www.agdglaw.com/illinois-will-require-paid-juryduty-leave-beginning-january-1-2027",
+  "https://www.hrmorning.com/news/paid-jury-duty-illinois-law/",
+  "https://www.constangy.com/newsroom/newsletters/new-illinois-law-mandates-paid-time-off-for-jury-duty",
+  "https://natlawreview.com/article/making-cents-jury-service-illinois-general-assembly-requires-pay-certain-0",
+  "https://www.lexology.com/library/detail.aspx?g=4bff426d-1570-4ae6-bcf2-3f875ed5e006",
+  "https://www.hunton.com/privacy-and-cybersecurity-law-blog/washington-state-enacts-law-regulating-ai-companion-chatbots-with-private-right-of-action",
+  "https://www.theleveragedyears.com/ai-regulation-news/washington-hb-1170-ai-content-provenance-disclosure-law-2026"
+ ]
+}

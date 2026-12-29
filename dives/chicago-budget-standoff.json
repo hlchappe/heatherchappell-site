@@ -1,0 +1,221 @@
+{
+ "slug": "chicago-budget-standoff",
+ "date": "2026-12-28",
+ "title": "Chicago's Budget Standoff Tests a Deadline With No Precedent",
+ "words": 3091,
+ "from": "CHICAGO CITY COUNCIL FAILS AGAIN TO PASS BUDGET; SHUTDOWN LOOMS",
+ "bottomLine": "Chicago's failure to pass a 2027 budget before the December 29 levy deadline is a local fiscal crisis with a real credit dimension, not a federal matter. Its outcome hinges on a 34-vote procedural threshold that neither side has reached and on legal questions no court has tested, so the realistic forecast is last-minute brinkmanship rather than a clean resolution. For U.S. interests it is a bellwether for how large municipalities manage fiscal gridlock and credit downgrades, and for how far a mayor and a council majority will go in a pre-election year.",
+ "summary": [
+  {
+   "title": "The vote math is the binding constraint",
+   "points": [
+    "The Budget Accountability Coalition needs 34 of 50 votes to suspend rules; it drew 28 on December 23 and 26 on December 27.",
+    "The coalition claims about 30 supporters, a figure Block Club calls unverified.",
+    "The mayor's allies and the Progressive Caucus have not produced a publicly released compromise text.",
+    "The 34-vote threshold also governs veto override, so the same arithmetic constrains every path forward."
+   ],
+   "plain": "To change the rules and skip the usual steps, the council needs about two-thirds of its members to agree. Right now the group pushing a plan is a few votes short, like a team trying to get a big door open with too few people pushing."
+  },
+  {
+   "title": "A hard legal deadline with untested consequences",
+   "points": [
+    "The city's property tax levy must be certified by Cook County by December 29; missing it would block property tax collection in 2027.",
+    "Illinois law requires a balanced budget by December 31 for cities of 500,000 or more residents.",
+    "The Law Department memo says without an appropriation the city cannot pay employees for work performed, absent a change in state law or a court order.",
+    "No Illinois statute or court ruling directly governing a municipal budget shutdown has been identified."
+   ],
+   "plain": "A city's budget is like a family's plan for the year. If the plan isn't approved by a set date, the bills, paychecks, and tax collections may stop, and nobody is sure what a judge would do."
+  },
+  {
+   "title": "Credit downgrades raise the stakes beyond City Hall",
+   "points": [
+    "Fitch cut Chicago from BBB+ to BBB- on December 7, one notch above junk, with a stable outlook.",
+    "S&P placed the city on CreditWatch negative in November, flagging roughly a one-in-two chance of a downgrade within 90 days.",
+    "The Civic Federation and BGA warn that junk ratings from two of three agencies could let banks demand repayment on about $600 million in short-term lines.",
+    "Whether downgrades would trigger immediate loan calls has not been confirmed."
+   ],
+   "plain": "The city borrows money the way a person uses a credit card. A lower credit score makes borrowing more expensive, and in the worst case the lenders can ask for their money back early."
+  },
+  {
+   "title": "A political fight over taxes and the February election",
+   "points": [
+    "Mayor Johnson's final compromise cuts the proposed lease tax to 16.25% from 20%, raising about $425 million in revenue per Block Club.",
+    "The coalition's alternative plan cuts $113.9 million in spending and cites $149.2 million in new revenue, which the mayor's budget office disputes by $65.6 million.",
+    "Johnson's office calls the coalition the 'corporate caucus'; coalition members accuse him of trying to 'run out the clock.'",
+    "Mayoral elections are set for February 23, 2027, with a runoff April 6 if needed; a ballot-access challenge is pending."
+   ],
+   "plain": "Both sides are arguing about who pays: higher taxes on businesses and rentals, or cuts to services. Each side is also trying to look strong before voters choose a mayor next February."
+  },
+  {
+   "title": "U.S. implications and realistic options for policymakers",
+   "points": [
+    "No shutdown of a major U.S. city over a missed budget has occurred, so projected harms (30,000+ unpaid workers) remain estimates.",
+    "Springfield has not publicly intervened; Gov. Pritzker's position is unknown, making state action a key unknown.",
+    "Possible paths: a last-minute compromise reaching 34 votes, a mayoral non-veto letting a council budget take effect, or a court-tested shutdown.",
+    "Neither side has published a contingency plan for essential services such as police, fire, water, and sanitation, which sources report differently."
+   ],
+   "plain": "This is a test of whether a big city can keep running when its leaders can't agree. Officials elsewhere will watch closely to learn what to do if they face the same problem."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "As of December 28, 2026, the council has adjourned without a budget, the coalition's rule-suspension motion failed 26-28 times in two votes, and the December 29 levy deadline is hours away. Neither side has published a final compromise text."
+  },
+  {
+   "label": "How we got here",
+   "text": "Chicago has never experienced a shutdown from a missed budget, so precedent is thin. The closest analogue is the 1983-87 Council Wars, when Mayor Washington's vetoes were overridden only after a late-1984 compromise, and the 2025 budget passed over Johnson's objections without his signature."
+  },
+  {
+   "label": "The politics",
+   "text": "The fight pits Johnson and his council allies against a coalition of roughly 30 aldermen led by Finance Chair Pat Dowell, over a proposed lease tax increase and spending cuts. Both sides frame the other as obstructionist, and the February 2027 mayoral election hangs over every choice."
+  },
+  {
+   "label": "The people",
+   "text": "Mayor Brandon Johnson wants to avoid a shutdown and protect his revenue plan, and has not said whether he would veto a coalition budget. Ald. Pat Dowell and Ald. Ray Lopez want a smaller tax burden and a rules-based path to a vote. Acting CFO Michael Belsky and Budget Office leaders defend the administration's numbers against the coalition's."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The next binding dates are the December 29 property tax levy certification and the December 31 state budget deadline, followed by S&P's pending rating decision and the February 23 municipal election. Any lapse after December 29 would immediately affect 2027 property tax collection."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "Public opinion is hostile to both the taxes and the process, with polling from 2025 showing low trust in the mayor (34%) and council (26%). Residents chanted 'vote them out' at the December 28 adjournment, and business groups, including sports teams and festival organizers, warn of relocation if taxes rise."
+  }
+ ],
+ "sections": [
+  {
+   "title": "The vote math is the binding constraint",
+   "paragraphs": [
+    "The binding constraint before Tuesday's deadline is a procedural arithmetic problem, not a disagreement over policy substance. The Budget Accountability Coalition needs 34 of the council's 50 votes to suspend the rules and bring its alternative budget to a floor vote, bypassing committee. That two-thirds threshold is the same one that would be needed to override a mayoral veto, so every path forward runs through it. The coalition's motion drew 28 votes on December 23 and 26 on December 27, according to the Sun-Times, Block Club and WGN. Block Club also reports a 26-22 procedural vote on the Sunday count. Outlets agree on the direction of the tallies but not on every figure, and those discrepancies should be treated as unresolved.",
+    "The coalition says it has about 30 supporters. Block Club calls that claim unverified, and it has not been tested on the floor. Even at 30, the bloc would be four votes short. Ald. Brendan Reilly has described the talks as \"good progress,\" but the coalition says those talks exclude the mayor's office, while Ald. William Hall says \"everyone is involved.\" Neither claim has been shown in a count. Swing members such as Ald. Jim Gardiner, who left the coalition on December 23, and Ald. Nicholas Sposato, who says he would have backed the coalition had he not missed the December 27 vote, show how much a few names can move the total.",
+    "The mayor's side faces the same arithmetic. Johnson's allies and the Progressive Caucus have not released a compromise text, and co-chair Ald. Maria Hadden has said only that the caucus \"will not block a vote\" Tuesday. Ald. Jason Ervin, the Budget Committee chair and a Johnson ally, said he had not seen the latest proposal. A third Progressive Caucus plan exists in reporting but has not been made public. Without published text, no faction can show it has 34 votes, and no one can show a simple-majority route either.",
+    "The politics of the calendar make this harder. The mayoral vote is February 23, 2027, and both camps are trading accusations that the other is playing for advantage. Coalition members accuse Johnson of trying to \"run out the clock\"; his office calls the coalition the \"corporate caucus.\" Those charges shape how each side counts votes, because a vote that looks like a loss today can be used as an election message later. Public anger is visible at City Hall, with \"vote them out\" chants at the December 28 adjournment."
+   ],
+   "why": "unless one faction can produce a 34-vote majority on a published text before 11:59 p.m. Tuesday, the substance of the budget will not decide what happens, and the realistic outcome will be last-minute maneuvering rather than a clean vote."
+  },
+  {
+   "title": "A hard legal deadline with untested consequences",
+   "paragraphs": [
+    "The city's legal clock runs on two dates that reporting has not reconciled. Illinois law requires municipalities of 500,000 or more residents to pass a balanced budget by December 31. The property tax levy, however, must be certified by Cook County by Tuesday, December 29, and Block Club reports that a missed levy means the city cannot collect property taxes in 2027. Sun-Times and WTTW treat December 29 as the operative deadline; some outlets cite December 31. The levy date is the practical constraint, and it falls before the budget's statutory deadline.",
+    "The Department of Law's December memo is the city's most direct statement of its own legal position. As quoted by Block Club, it says that \"absent a change in Illinois law or a court order to the contrary, the City would be unable to pay employees for work performed before an appropriation has been made.\" It also says that if there is no money to pay employees, \"it is unclear how or whether courts could order the City or its employees to provide services.\" That memo is one department's view, reported in excerpts; whether the administration has formally adopted it has not been confirmed, and the coalition's counsel has not publicly answered it.",
+    "No precedent settles the question. Chicago has never shut down over a missed budget, and the sources found no Illinois statute or court ruling directly governing a municipal budget shutdown. The only state court ruling located concerned Election Day closures, a different matter. Chicago also cannot adopt the stopgap continuing resolutions that Washington uses. A Civic Federation and Better Government Association memo of December 9 says a partial stopgap for some services is not authorized by state law, though that view comes from advocacy groups and has not been tested in court.",
+    "The open question is whether a court would compel unpaid work or enjoin a shutdown. Labor law bars requiring unpaid work, and unions could sue, but no filing has been confirmed. Courts have in past budget stalemates ordered employees paid when funds existed; whether they would do so with no appropriation at all is, in the Law Department's own word, unclear. Until a judge rules, the 30,000-plus worker figure reported by WGN and Block Club is a projection, not a measured outcome."
+   ],
+   "why": "the city's lawyers have said the shutdown's legal basis is unsettled, so a budget passed by Tuesday will matter more than any litigation that follows."
+  },
+  {
+   "title": "Credit downgrades raise the stakes beyond City Hall",
+   "paragraphs": [
+    "Fitch Ratings cut Chicago's general obligation rating from BBB+ to BBB- on December 7, 2026, one notch above junk. Fitch kept a stable outlook and said it did not expect an imminent further downgrade. The agency cited the budget stalemate, reliance on one-time measures and uncertainty in financial leadership. That is the confirmed action.",
+    "S&P Global placed the city's BBB rating on CreditWatch with negative implications in November, after the resignation of CFO Ashlee Gabrysch. S&P said there was at least a one-in-two chance of a cut within three months. Its decision is still pending. Acting CFO Michael Belsky has said a balanced budget could head off a downgrade, and Fitch's timing is disputed: Belsky called it \"premature,\" while Mayor Johnson disputes both the outlook and the timing.",
+    "The Civic Federation and the Better Government Association warn that junk ratings from two of the three major agencies could let banks demand repayment on about $600 million in short-term credit lines. That warning is an analysis from watchdogs, not a rating action. The Civic Federation's direct statement has not been retrieved, and whether a downgrade would trigger immediate loan calls remains unconfirmed. Treat the $600 million figure as exposure at stake, not as a sum that is certain to come due.",
+    "The rating story also carries history. Chicago's bond rating fell from A- to BBB+ in February 2026, so the December action continues a downward path rather than starting one. Civic Federation president Joe Ferguson said the city is \"on the brink of junk bond status,\" and the Illinois Policy Institute argues neither the mayor's plan nor the coalition's is likely to improve the rating. Those are opinions about the policy options, and they show the rating question is now part of the political argument rather than a background fact."
+   ],
+   "why": "Whether a downgrade follows, and whether it reaches the short-term lines, depends on the budget vote that has not yet happened, so credit exposure will shape the stakes of the Tuesday deadline."
+  },
+  {
+   "title": "A political fight over taxes and the February election",
+   "paragraphs": [
+    "The two plans differ most on revenue. Johnson's \"final compromise,\" sent on Christmas Eve, trims his proposed lease tax from 20% to 16.25% and raises the personal property lease tax from 15%, along with a higher rideshare tax and a new nicotine tax. Block Club puts the lease-tax change at about $425 million in revenue and $89 million in spending. The Budget Accountability Coalition (BAC), led by Finance Chair Pat Dowell (3rd) and Ald. Ray Lopez (15th), instead freezes the lease tax and proposes $113.9 million in spending cuts and $149.2 million in new revenue, drawing on a tax-increment financing surplus, higher traffic fines and an amusement-tax increase. Its numbers are contested. The mayor's Budget Office, under Acting Director Jonathan Ernst, says $65.6 million of the coalition's revenue is unlikely to materialize, and the administration says the coalition's $27 million library transfer is already committed to mental health services. The coalition disputes both claims. Sports teams and Lollapalooza organizers have warned that the amusement-tax hike could push them away, a risk neither side has quantified publicly.",
+    "The political framing is openly partisan. Johnson calls the opposition the \"corporate caucus\" and has called the coalition's plan unconstitutional. Ald. Lopez accuses the mayor of trying to \"run out the clock,\" and Ald. Samantha Nugent says he is keeping his base energized. Each side's characterization of the other is advocacy, not finding. Dowell's coalition says Johnson broke a promise to freeze the lease tax for two years, a claim the mayor's office has not publicly confirmed.",
+    "The election calendar sharpens every incentive. Mayoral voting is set for February 23, 2027, with a runoff on April 6 if no candidate clears 50%. Reported challengers include Ald. George Cardenas, Secretary of State Alexi Giannoulias, Comptroller Susana Mendoza and Treasurer Maria Pappas, and a petition challenge against Johnson's signatures is pending before the Board of Elections. Johnson's critics say he is campaigning for 2027 and that his tax proposals are designed to rally supporters, a motive his office disputes. Aldermen who vote for a lease-tax increase face voters within weeks of the budget vote. Public sentiment is hostile: residents chanted \"Vote them out\" at the December 28 committee adjournment, and 2025 polling showed low trust in both the mayor (34%) and the council (26%), though those figures predate the current fight."
+   ],
+   "why": "Whichever plan prevails will be decided less by the merits of the revenue math than by whether anyone can assemble 34 votes before a deadline that leaves little room to recover."
+  },
+  {
+   "title": "U.S. implications and realistic options for policymakers",
+   "paragraphs": [
+    "What Chicago does this week will say less about Chicago than about how large American cities handle fiscal gridlock when a mayor and a council majority are at odds before an election. No major U.S. city has shut down over a missed annual budget, so any harm figure, including the 30,000-plus unpaid workers cited by WGN and Block Club, is a projection. The credit dimension is more concrete. Fitch cut Chicago to BBB- on December 7, one notch above junk with a stable outlook, and S&P's CreditWatch decision is pending. Civic Federation and BGA warn that two junk ratings could let banks demand repayment on about $600 million in short-term lines, though whether downgrades would trigger immediate calls is unconfirmed.",
+    "The levers are mostly local. The binding constraints are Illinois statute and the Cook County levy calendar, and the Law Department memo says the city cannot pay for work performed without an appropriation absent a change in state law or a court order. Springfield has not publicly intervened, and Gov. Pritzker's position is unknown, so state legislation is the largest open variable. No Illinois statute or court ruling directly governing a municipal budget shutdown has been identified. Federal involvement is unverified: no federal role appears in the sources, and the only federal-adjacent item, a grant-compliance risk for airports, comes from a single non-major outlet.",
+    "Ranked by likelihood, the realistic paths are these. First, a last-minute compromise that reaches 34 votes or a workable procedural route before 11:59 p.m. Tuesday, which both sides' rhetoric about avoiding a shutdown points toward. Second, the mayor declining to veto a council-passed budget, as he did in 2025, letting it take effect without his signature. Third, a shutdown tested in court, the least likely and the one with no precedent. Neither side has published a contingency plan for police, fire, water or sanitation, so even the first path leaves operational questions unanswered.",
+    "Policymakers should read the episode as a warning about pre-election budget brinkmanship and about the link between a council's procedural rules and a city's credit. Both partisan framings, the mayor's \"corporate caucus\" and the coalition's \"run out the clock,\" will shape the February 23 vote, and neither should be taken as neutral analysis."
+   ],
+   "why": "Chicago's standoff tests whether a major city's budget can be held hostage to a supermajority rule, and whether credit agencies will punish that process faster than voters do."
+  }
+ ],
+ "watch": [
+  "Whether any compromise reaches 34 votes before the 11:59 p.m. deadline on Tuesday, December 29.",
+  "Whether Cook County certifies the city's property tax levy by December 29, and whether it does so without an adopted budget.",
+  "Whether Mayor Johnson vetoes or lets any council-passed budget take effect without signature, and whether a veto override is attempted.",
+  "S&P's pending decision on the city's BBB rating after the CreditWatch negative listing; any downgrade would add pressure on short-term credit lines.",
+  "Whether the Law Department's no-appropriation position is tested in court, or Springfield or Gov. Pritzker intervenes before December 31."
+ ],
+ "sources": [
+  "Chicago 2027 budget battle pushes city closer to government shutdown as clash between mayor, alders heats up - CBS Chicago",
+  "Mayor Brandon Johnson declines to veto budget passed by his City Council rivals - CBS Chicago",
+  "Chicago City Council votes 29-19 to approve 2026 revenue plan without mayor's controversial head tax - CBS Chicago",
+  "Chicago City Council finance committee rejects mayor's 2027 budget as alders propose an alternative, again - CBS Chicago",
+  "Chicago City Council ends another meeting without vote on 2027 budget as deadline looms - CBS Chicago",
+  "Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline - ABC7 Chicago",
+  "City Council again fails to pass budget with 1 day left to avoid shutdown - Chicago Sun-Times",
+  "City Council, Johnson fail again to pass a budget for 2027 - Chicago Sun-Times",
+  "Council's Budget Stalemate Continues A Day Before Shutdown, But Some See Progress",
+  "Chicago City Council fails to pass budget in Sunday special meeting ahead of Tuesday shutdown deadline - Chicago City Wire",
+  "City Council's Latest Effort To Pass Budget Fails With 2 Days Left Before Government Shutdown",
+  "Chicago City Council Fails to Pass 2027 Budget as Shutdown Deadline Looms",
+  "Chicago City Council Adjourns Monday Without Passing 2027 Budget - News USA Today",
+  "Will Chicago's city government shut down? The council failed again Sunday, and Tuesday is the deadline",
+  "Chicago Council Fails to Pass 2027 Budget in Sunday Vote; Shutdown Looms",
+  "Chicago gets $16.6B budget after mayor refuses to veto",
+  "Once again, City Hall is mired in a budget standoff. Why, and what does it mean for Chicagoans? - Chicago Sun-Times",
+  "Mayor Brandon Johnson shares amended budget proposal with Chicago City Council on Christmas Eve as deadline looms - ABC7 Chicago",
+  "Chicago budget battle intensifies as year-end deadline approaches",
+  "Opposition City Council Members Propose Balancing Budget by Slashing Spending, Ramping Up Traffic Enforcement",
+  "Chicago faces government shutdown as budget deadline nears",
+  "No Police Or Garbage Pickup: Here's What A Government Shutdown Could Mean For Chicago",
+  "Chicago budget stalemate continues as possible government shutdown looms - ABC7 Chicago",
+  "Chicago Council to Vote on 2027 Budget Amid Shutdown Deadline",
+  "Chicago budget deadlock deepens as aldermen fail again, leaving two days to avert a city shutdown",
+  "Chicago budget battle intensifies as government shutdown threat looms",
+  "Chicago City Council to meet Monday, with budget deadline 1 day away",
+  "Chicago Budget Standoff Intensifies as Coalition Fails to Force Vote Before Shutdown Deadline",
+  "Competing Chicago budget proposals unlikely to improve city’s near-junk credit rating",
+  "Fitch downgrades Chicago to one notch above junk rating",
+  "Chicago credit rating drops to one notch above junk bond status",
+  "Fitch cuts Chicago's bond rating to one notch above junk - Newzino",
+  "Fitch Downgrades Chicago Credit Rating to BBB- Citing Budget Dispute and CFO Resignation - ByteWire News",
+  "Johnson’s proposed budget threatens Chicago’s already-low credit rating",
+  "Wall Street Ratings Agency Downgrades Chicago’s Credit, Pointing to ‘Sizable Structural Imbalance’",
+  "America’s Cities Choose Decline - by S. T. Karnick"
+ ],
+ "links": [
+  "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba",
+  "https://www.cbsnews.com/chicago/news/chicago-city-council-to-meet-again-could-vote-2027-budget/",
+  "https://www.cbsnews.com/chicago/news/mayor-brandon-johnson-declines-2026-budget-veto/",
+  "https://www.cbsnews.com/chicago/news/chicago-city-council-passes-2026-revenue-plan-budget-vote-brandon-johnson/",
+  "https://www.cbsnews.com/chicago/news/chicago-city-council-committees-meeting-2027-budget/",
+  "https://www.cbsnews.com/chicago/news/chicago-city-council-meet-again-passing-2027-budget/",
+  "https://abc7chicago.com/post/chicago-budget-latest-council-holding-special-meeting-sunday-avoid-government-shutdown-brandon-johnson-offers-compromise/20199372/",
+  "https://chicago.suntimes.com/city-hall/2026/12/28/city-council-budget-vote-mayor-johnson-government-shutdown",
+  "https://chicago.suntimes.com/city-hall/2026/12/27/mayor-johnson-alders-2027-city-budget-plan",
+  "https://blockclubchicago.org/2026/12/28/councils-budget-stalemate-continues-a-day-before-shutdown-but-some-see-progress/",
+  "https://chicagocitywire.com/chicago-city-council-fails-to-pass-budget-in-sunday-special-meeting-ahead-of-tuesday-shutdown-deadline",
+  "https://blockclubchicago.org/2026/12/27/city-councils-latest-effort-to-pass-budget-fails-with-2-days-left-before-government-shutdown/",
+  "https://tldrdailynews.com/news/nation/politics/chicago-city-council-fails-to-pass-2027-budget-as-shutdown-deadline-looms-uc9eu6waqz",
+  "https://news-usa.today/chicago-city-council-adjourns-monday-without-passing-2027-budget/",
+  "https://www.nacionale.com/en/articles/will-chicago-government-shut-down-budget-deadline-tuesday-december-29-what-happens",
+  "https://tldrdailynews.com/news/nation/politics/chicago-council-fails-to-pass-2027-budget-in-sunday-vote-shutdown-looms-qsowgrxvxk",
+  "https://www.illinoispolicy.org/chicago-gets-16-6b-budget-after-mayor-signs-it/",
+  "https://chicago.suntimes.com/city-hall/2026/12/16/chicago-city-council-mayor-brandon-johnson-budget-stalemate-explainer",
+  "https://abc7chicago.com/post/mayor-brandon-johnson-shares-amended-budget-proposal-chicago-city-council-christmas-eve-deadline-looms/20194472/",
+  "https://www.fox32chicago.com/news/chicago-budget-battle-intensifies-year-end-deadline-approaches",
+  "https://news.wttw.com/2026/12/21/opposition-city-council-members-propose-balancing-budget-slashing-spending-ramping",
+  "https://www.fox32chicago.com/news/chicago-budget-deadline-city-council-government-shutdown",
+  "https://blockclubchicago.org/2026/12/28/no-police-or-garbage-pickup-heres-what-a-government-shutdown-could-mean-for-chicago/",
+  "https://abc7chicago.com/post/chicago-city-council-meet-monday-budget-deadline-possible-government-shutdown-1-day-away/20201462/",
+  "https://tldrdailynews.com/news/nation/politics/chicago-council-to-vote-on-2027-budget-amid-shutdown-deadline-d2jyb-ohqh",
+  "https://www.yahoo.com/news/politics/articles/chicago-budget-deadlock-deepens-aldermen-205400088.html",
+  "https://www.fox32chicago.com/news/chicago-alternative-budget-vote-fails-sunday-meeting",
+  "https://www.yahoo.com/news/politics/articles/chicago-city-council-meet-monday-103338112.html",
+  "https://tldrdailynews.com/news/nation/politics/chicago-budget-standoff-intensifies-as-coalition-fails-to-force-vote-before-shutdown-deadline-4vitueg3vg",
+  "https://www.illinoispolicy.org/rating-agencies-put-chicago-credit-near-junk/",
+  "https://www.yahoo.com/news/politics/articles/fitch-downgrades-chicago-one-notch-232900134.html",
+  "https://www.yahoo.com/news/politics/articles/chicago-credit-rating-drops-one-031725738.html",
+  "https://newzino.com/story/chicago-fitch-drops-chicago-s-bond-rating-for-second-time-this-year-to-on-9ba46a",
+  "https://bytewire.news/fitch-downgrades-chicago-credit-rating-to-bbb-citing-budget-dispute-and-cfo-resignation/",
+  "https://www.illinoispolicy.org/johnsons-proposed-budget-threatens-chicagos-already-low-credit-rating/",
+  "https://news.wttw.com/2026/12/07/wall-street-ratings-agency-downgrades-chicago-s-credit-pointing-sizable-structural",
+  "https://stkarnick.substack.com/p/americas-cities-choose-decline-2a6"
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "slug": "tiktok-settlement-funds",
+ "date": "2026-12-28",
+ "title": "TikTok Settlement Funds Routed to Trump's Projects Under Scrutiny",
+ "words": 3232,
+ "from": "DEMOCRATS QUESTION LUTNICK OVER TIKTOK SETTLEMENT FUNDS",
+ "bottomLine": "The dispute is less about a lost penny than about whether an executive agency can redirect a child-privacy penalty into presidential building projects without congressional appropriation. The core question is contested: DOJ calls the routing an accounting correction or lawful gift, while Senate Democrats and TikTok's own statements point to deliberate direction through a Commerce-linked wire. The outcome will shape how settlement money is used, the limits of Park Service gift authority, and congressional oversight leverage after January 2027.",
+ "summary": [
+  {
+   "title": "Routing account is the central unresolved fact",
+   "points": [
+    "DOJ says TikTok used the wrong account number by mistake and the money was later moved to the National Park Service account.",
+    "Senators cite TikTok counsel describing wire instructions naming \"US Dept of Commerce OS\" on what they say was NIST letterhead.",
+    "TikTok's accounts conflict on whether it knew earlier that the funds could go to Trump's projects.",
+    "No Commerce or TikTok response had been reported as of December 28, 2026."
+   ],
+   "plain": "The money was supposed to go one place, but people disagree about whether it was a mistake or a planned change. Each side points to different papers to prove its version."
+  },
+  {
+   "title": "Legal basis rests on an unreleased DOJ memo",
+   "points": [
+    "DOJ says an internal memo supports legality but has refused to make it public.",
+    "Park Service donation authority under 54 U.S.C. §100725 is the cited hook, while the Miscellaneous Receipts Act generally requires deposit into the Treasury.",
+    "A D.C. Circuit panel in August 2026 held the Park Service may only accept, not accept and use, donations in the ballroom case.",
+    "The Woodward memo states settlements to a non-party federal agency are lawful when consistent with the recipient's gift statute."
+   ],
+   "plain": "The government says a rule lets it spend this money this way. Critics say the rule doesn't cover it, and the government won't show the lawyers' written reasoning."
+  },
+  {
+   "title": "Scale and purpose of the diverted money",
+   "points": [
+    "The TikTok settlement is up to $400M, with $300M due immediately and $100M contingent on vacatur of a 2019 FTC consent decree.",
+    "The NPS donations account took in $347M in September against a historical norm under $100M per year.",
+    "The arch's construction cost benchmark is at least $100M, with some estimates above $1B, and no final budget has been released.",
+    "Advocates say the funds were meant for child online-privacy enforcement, while DOJ says spending 'depends' on the decision."
+   ],
+   "plain": "This is a large pile of money, and it was meant to protect kids online. Now it may be paying for a big monument instead."
+  },
+  {
+   "title": "Oversight tools are limited before 2027",
+   "points": [
+    "Murray, Van Hollen, Reed and Merkley demanded Lutnick's legal justification and responses by January 8, 2027.",
+    "Schiff and Padilla's Judiciary track requested TikTok records with a January 8, 2027 deadline.",
+    "House Democrats asked GAO to review the transfer on December 22, a separate track from the Senate letters.",
+    "Murkowski called the move wrong but said courts would likely decide it, and no Republican senator has joined the inquiry."
+   ],
+   "plain": "Democrats can ask questions and request reviews now, but they can't force answers until they gain more power. Real consequences would take months or years."
+  },
+  {
+   "title": "Implications for U.S. interests and policy options",
+   "points": [
+    "Precedent risk: if settlement money can be routed to presidential projects, similar diversion could affect the Meta settlement of up to $18B.",
+    "Congressional power of the purse is weakened when executive agencies claim donation or gift authority over penalty money.",
+    "Policymakers could require Treasury deposit of settlement funds, mandate reporting on settlement routing, or restrict gift authority in FY2027 appropriations.",
+    "Courts may ultimately decide standing and statutory meaning; the Chutkan and Brinkema orders constrain the arch regardless of TikTok."
+   ],
+   "plain": "If the government can take penalty money meant for kids and spend it on its own projects without Congress saying yes, it weakens Congress's control over spending. Lawmakers can fix that with clear rules."
+  }
+ ],
+ "context": [
+  {
+   "label": "Right now",
+   "text": "Senate Democrats sent a December 28 letter to Commerce Secretary Lutnick demanding the legal basis and money flow of TikTok settlement funds routed toward Trump's Washington projects. DOJ says the transfer was lawful and corrected an account error; no Commerce response was reported."
+  },
+  {
+   "label": "How we got here",
+   "text": "The Judgment Fund and Miscellaneous Receipts Act have long constrained settlement payments, and GAO has previously held that settlements cannot override those limits. Obama-era bank settlement diversions drew similar bipartisan objections."
+  },
+  {
+   "label": "The politics",
+   "text": "The issue is a Democratic oversight theme with limited Republican engagement, and it will gain leverage if Democrats control the chambers in January 2027. Bondi's 2025 memo barred payments to third parties, and DOJ argues Park Service is a federal agency outside that bar."
+  },
+  {
+   "label": "The people",
+   "text": "Lutnick must answer Senate Democrats by January 8, 2027 and has a record of evasive congressional appearances. Blanche, Woodward and Bessent defend the arrangement, while Murray, Van Hollen, Schiff and Padilla press for records and accountability."
+  },
+  {
+   "label": "Why now, and what's next",
+   "text": "The Senate letter deadline is January 8, 2027, the same date as the Schiff/Padilla request for TikTok records. The December 22 GAO request is pending, and the arch litigation continues with a March 15 window for a new Chutkan motion."
+  },
+  {
+   "label": "The culture and the public",
+   "text": "TikTok remains widely used, with about 37% of U.S. adults using it according to Pew, so the settlement story has an audience. No poll found measures public views of this specific use of settlement money."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Routing account is the central unresolved fact",
+   "paragraphs": [
+    "The central unresolved fact is where TikTok's $300 million actually went at the moment of wiring. The Justice Department says TikTok intended to pay the National Park Service donations account but entered the wrong account number by mistake, and that the money was later moved to the Park Service account. Senators Patty Murray, Chris Van Hollen, Jack Reed and Jeff Merkley dispute this. Their December 28 letter to Commerce Secretary Howard Lutnick says TikTok's outside counsel, Michael Bopp of Gibson Dunn, described wire instructions naming \"US Dept of Commerce OS,\" which the senators read as a reference to the Office of the Secretary. They also say the instructions appeared on letterhead from the National Institute of Standards and Technology, a Commerce agency. Those letterhead details rest on the senators' own account of what TikTok's lawyers told them. No copy of the wire instructions has been made public.",
+    "TikTok's own statements also conflict. Schiff's office says TikTok stated it was aware, from discussions with the government and May 2026 media reporting, that the funds might go to Washington construction or beautification projects. Other TikTok replies deny prior knowledge, and TikTok says U.S. personnel learned of the Trump-project use only from news reports. Schiff and Padilla, who are pursuing the Judiciary track, say TikTok has not produced records or fully answered. Lawyers' accounts relayed by senators are attributed, not verified. The Justice Department's wrong-account claim is also attributed, and DOJ has not released the internal memo it cites.",
+    "Verified facts are narrower than the dispute. The settlement text, as reported by AP and others, directs payment to the \"Treasurer of the United States,\" not to the Park Service, which cuts against DOJ's framing. Commerce had not responded publicly as of December 28, and Lutnick's response is requested by January 8, 2027. TikTok's counsel reportedly said the company followed federal instructions and did not control later movement of the funds, which is a third version. What would resolve the question is the actual wire confirmation showing the receiving account and routing, TikTok's full set of communications with federal staff, and the identity of whoever authored the Commerce-labeled instructions, all of which Commerce, DOJ and TikTok hold."
+   ],
+   "why": "if the routing was deliberate, the dispute is about executive direction of penalty money; if it was an error later corrected, the legal question is narrower, but the Treasurer-named settlement text still needs explaining."
+  },
+  {
+   "title": "Legal basis rests on an unreleased DOJ memo",
+   "paragraphs": [
+    "The government's position rests on a memo it has not released. The Justice Department says an internal legal memorandum supports the transfer of TikTok settlement money to the National Park Service donations account, and spokeswoman Emily Covington has called the arrangement a \"public gift\" made \"in accordance with the laws set by Congress.\" DOJ has refused to make the memo public. The text DOJ does have is the February 2025 Bondi memo, which barred settlements to third-party organizations that were neither victims nor parties, and the September 20 Woodward memo, which states that a settlement paying a non-party federal agency \"is lawful when consistent with a recipient agency's gift statute.\" DOJ says the Park Service is a federal agency, so the Bondi bar does not reach it. That reading is plausible, but the Bondi text as quoted does not expressly address federal-agency recipients, so the argument is only as strong as the memo behind it.",
+    "The gift-statute theory is the weakest link. The cited authority, 54 U.S.C. §100725, lets donated money be used without further congressional action. Whether a federal penalty paid under a consent decree is a \"donation\" at all is the first problem. The second is the Miscellaneous Receipts Act, which generally requires officials who collect money for the government to deposit it in the Treasury, and which the Park Service's gift authority would have to override by implication. Critics also point to the August 2026 D.C. Circuit ballroom decision, which held the Park Service may \"accept\" donations but not \"accept and use\" them. That ruling concerned a privately funded project, not a settlement payment, and it was stayed by the Supreme Court 5-4 on August 31 without a ruling on the merits. It is persuasive on statutory meaning but does not bind a court deciding where penalty money may lawfully go.",
+    "Judgment Fund precedent cuts against the administration more directly. The fund's own text applies only when payment \"is not otherwise provided for,\" and GAO's position, as cited in a 1992 decision (B-246660), is that a DOJ settlement cannot overcome the legal limits on the fund. That 1992 citation comes from an advocacy source and should be verified against GAO's database before it is quoted. The Pigford II settlement, where an existing appropriation barred use of the fund, shows how Congress's own appropriations can close the route. Before 1956 Congress paid judgments itself, which is why senators argue the power of the purse belongs to them, not to DOJ's reading of a gift statute.",
+    "Timing and politics shape how much the memo matters. The routing surfaced in early December, months after the August 21 settlement, and became a Democratic oversight theme as the White House defended the arch and ballroom. Republican senators have not joined the inquiry, and Murkowski's view that the move was \"wrong\" but would likely be settled by courts points to litigation as the main venue. A court would need a party with standing, and no suit specific to the TikTok money had been filed as of December 28. Public polling has not measured views of this particular use of settlement funds."
+   ],
+   "why": "if a memo the public cannot read is enough to move penalty money into presidential projects, the legal limits on settlement routing will be set by the executive branch rather than by statute or courts."
+  },
+  {
+   "title": "Scale and purpose of the diverted money",
+   "paragraphs": [
+    "The TikTok settlement is up to $400 million. Of that, $300 million was due immediately, and a further $100 million depends on a court vacating a 2019 FTC consent decree against Musical.ly, TikTok's predecessor. The $300 million is the figure at the center of the dispute. The $100 million is unpaid, and it is not yet clear whether it will follow the same route.",
+    "The money needs to be kept apart from the Park Service donations account's wider intake. That account received $747 million in fiscal year 2026, and it has taken in about $790 million since Trump returned to office, according to the New York Times and CREW. Historically it received under $100 million a year. In September alone it took in $347 million, against an expected $50 million, and the Times reports that another $300 million came from Trump's fundraising for the White House ballroom. That leaves more than $100 million whose origin is not explained. The Times itself says it is unclear how much of the remainder came from other legal settlements. Reporting that ties the whole account to TikTok overstates what is known.",
+    "The purpose gap is the sharper issue. The 2024 suit alleged TikTok collected data from children under 13 without parental consent, and advocates such as Fairplay and Parents RISE say the money should go to enforcing the Children's Online Privacy Protection Act. Associate AG Stanley Woodward described the deal as reinforcing \"the protections that families expect and deserve.\" When asked whether the money would go to child online safety, Attorney General Todd Blanche said \"Where the money goes from the settlement depends.\" Trump has said he is \"entitled\" to the money and that the ballroom will not receive any of it. The arch, whose construction cost is benchmarked at at least $100 million, with some estimates above $1 billion, has no final budget published. Vance, at a December 7 press conference, said the administration created a \"legal mechanism\" to direct the $300 million into Trump's D.C. projects. Whatever the intended use, the money has moved from a child-privacy penalty toward presidential building projects, and no budget shows where it is going."
+   ],
+   "why": "a penalty meant to protect children is now being measured against spending that Congress has not appropriated, and the gap between the two is still largely unexplained."
+  },
+  {
+   "title": "Oversight tools are limited before 2027",
+   "paragraphs": [
+    "Congressional Democrats have a set of tools over the TikTok settlement money, but most of them produce answers rather than binding consequences before January 2027. The most immediate lever is the letter. Murray, Van Hollen, Reed and Merkley have asked Commerce Secretary Howard Lutnick for the legal justification, the money flow, and whether Commerce made similar transfers, with responses requested by January 8, 2027. Schiff and Padilla, on the Judiciary side, have sent parallel requests to TikTok, with records requested by the same date. Letters create a public record and can force a written answer, but neither committee can compel production from an executive agency on its own. Lutnick has already reversed himself twice on testifying before Senate Banking this month, which shows that Republican chairs, not Democrats, hold the practical power to schedule and enforce appearances.",
+    "The Government Accountability Office is a second channel. House Democrats asked GAO on December 22 to review the transfer, which is a separate track from the Senate letters and should not be merged with them. GAO reviews on legal questions like this typically take months, and the agency's reasoning is persuasive but not enforceable. Its 1992 position that settlements cannot override Judgment Fund limits would be the core precedent, though that citation still needs verification. Appropriations riders are the most potent tool on paper. Democrats could seek FY2027 language restricting Park Service donation use or requiring Treasury deposit of settlement proceeds. That depends on the broader funding fight and on Republican votes, and Senate Republicans have already stripped $1 billion in ballroom security money from a June bill, which suggests appropriators will act selectively.",
+    "Subpoena power is the lever that could change the picture, but it arrives only if Democrats win control of committees in 2027, and it would then face a multi-month fight over scope and privilege. Litigation is slower still. Standing is the central obstacle: the Supreme Court's 5-4 stay in the ballroom case turned in part on the challengers likely lacking standing, and no suit specific to this settlement money has been filed. Judges Chutkan and Brinkema have already constrained the arch, but on Commemorative Works Act and Organic Act grounds, not on the TikTok money.",
+    "Political and cultural context narrows the window further. Murkowski called the move wrong yet said the courts would probably decide it, and no Republican senator has joined the inquiry in the sources reviewed. The issue is framed by Democrats as a corrupt scheme and by the administration as a win for the American people, which leaves little bipartisan pressure before the midterms."
+   ],
+   "why": "without a Republican hook or a standing plaintiff, the near-term oversight record will consist mostly of letters and answers, so the real test of congressional power over this money comes after January 2027."
+  },
+  {
+   "title": "Implications for U.S. interests and policy options",
+   "paragraphs": [
+    "The central stake is the power of the purse. Congress appropriates money, and the Judgment Fund is limited to cases where payment \"is not otherwise provided for.\" If a $300 million penalty for violating children's privacy law can be routed to presidential building projects without appropriation, the appropriations process becomes optional for any settlement the Justice Department negotiates. GAO has long held that resort to a DOJ settlement cannot overcome the legal obstacles to using the Judgment Fund, a 1992 position that advocacy sources cite and that should be checked against GAO's database before use. Democrats frame this as \"a corrupt scheme,\" language Patty Murray used in her December letter to Blanche, Bessent and Burgum. The administration frames it as a legal gift. The argument turns on whether a donation statute can convert penalty money into spending authority that Congress never granted.",
+    "Enforcement credibility is the second stake. COPPA penalties exist to deter companies from collecting data on children. If a penalty can be redirected into a donations account and then spent on projects the company had no part in choosing, the deterrent weakens, and companies have a reason to negotiate with the executive rather than comply. Advocates such as Parents RISE and Fairplay are already warning that Meta's settlement of up to $18 billion could be treated the same way. That warning is a concern, not a documented diversion, but it shows how the precedent would travel.",
+    "The rule of law question is sharper because the ballroom ruling cuts against the administration's reading. A D.C. Circuit panel held in August 2026 that the Park Service has \"only the ability to 'accept' donations, not to 'accept and use' them,\" with Judge Neomi Rao dissenting. The Supreme Court stayed that injunction 5-4 but expressly did not pass on the legality of the project. Whether that reasoning transfers to settlement proceeds is untested. The Woodward memo says such payments are lawful when consistent with a recipient agency's gift statute, yet DOJ has not released the underlying analysis, and that refusal is itself an argument Democrats can use.",
+    "Options differ by actor. Congress can require that settlement proceeds be deposited in the Treasury and that DOJ report every settlement payment routing, using FY2027 appropriations riders; Murray becomes Appropriations chair in January, which gives that route a real chance, though it depends on the broader funding fight. Congress can also restrict Park Service gift authority over non-donor money. DOJ can release its memo, which would narrow the dispute, or it can keep the memo private and face sharper scrutiny. Courts are the slowest option: standing is contested, and Judges Chutkan and Brinkema have already constrained the arch, with Chutkan allowing a renewed government motion by March 15. A GAO opinion would carry weight but takes months."
+   ],
+   "why": "how this is resolved will set the limit on whether a penalty collected for harming children can be spent on the president's projects without a vote of Congress."
+  }
+ ],
+ "watch": [
+  "January 8, 2027: deadline for Commerce/Lutnick response to Murray and Van Hollen letter",
+  "January 8, 2027: deadline for TikTok records requested by Schiff and Padilla",
+  "Any GAO decision to accept or decline the December 22 House Democratic review request",
+  "Whether DOJ releases its internal legality memo under congressional or press pressure",
+  "March 15, 2027: window for the government to file a new motion in the arch litigation before Judge Chutkan"
+ ],
+ "sources": [
+  "Appropriators Press Lutnick on His Department’s Role in Facilitating Scheme to Use $300 Million TikTok Settlement to Fund Trump’s Vanity Projects - United States Senate Committee on Appropriations",
+  "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+  "Protecting Americans from Foreign Adversary Controlled Applications Act",
+  "The Judgment Fund: America's Deepest Pocket & Its Susceptibility to Executive Branch Misuse",
+  "Congress’s Authority to Restrict Monetary Civil Settlements",
+  "Practice Notes: Fiscal Implications of Court and Administrative Orders, Settlement Agreements, and Civil Consent Decrees",
+  "1 Statement of Paul F. Figley Before the Committee on the Judiciary",
+  "[Comments on Payment of Settlements from FCA Funds]",
+  "Trump's triumphal arch, D.C. makeover funded by TikTok settlement with DOJ - CBS News",
+  "A second judge blocks Trump's arch, saying it's unlikely to succeed in court",
+  "NEWS: Schiff, Padilla Seek New Answers from TikTok After Company Acknowledges It May Have Known Settlement Funds Could be Used to Support Trump Arch",
+  "U.S. Department of Commerce Secretary Howard Lutnick Will Appear Before the Senate Banking Committee on December 17th",
+  "Commerce Secretary Lutnick defends Nvidia’s Jensen Huang in Senate hearing, then says he should be investigated",
+  "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+  "Meta Platforms, Inc. - Form PX14A6G - FY2025",
+  "PBS News Hour",
+  "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
+  "Child safety advocates hoped TikTok settlement money would help kids. Trump is using it to remake D.C.",
+  "B-56153, MARCH 7, 1946, 25 COMP. GEN. 637",
+  "A-43819, AUGUST 9, 1932, 12 COMP. GEN. 220",
+  "United States Government Accountability Office Washington, DC 20548",
+  "Page 1 TITLE 54—NATIONAL PARK SERVICE AND RELATED PROGRAMS",
+  "NATIONAL PARK SERVICE AND RELATED PROGRAMS",
+  "Democratic senators press Lutnick over TikTok settlement funds",
+  "Lutnick Is Under Fresh Scrutiny for Role in Trump’s Shady Cash Supply",
+  "Democrats question Howard Lutnick over use of TikTok settlement funds for DC projects",
+  "Democrats press Lutnick on TikTok money shifted to Trump projects",
+  "Did TikTok's $300 Million Settlement Fund Trump's Construction Projects? Senate Investigates",
+  "Dems follow $300 million TikTok money trail to Trump's triumphal arch, now they want answers from Lutnick - The Daily Bo Snerdley",
+  "Senate Democrats demand answers on TikTok settlement funds routed to D.C. projects — The World Signal",
+  "Democrats press Lutnick over $300M TikTok payout",
+  "Senate Democrats Ask Lutnick About $300 Million TikTok Funds Routed to Trump Projects - ByteWire News",
+  "Lutnick in Hot Seat Over $300 Million Mystery About Trump Projects",
+  "This week on the Hill: Democrats plot investigations as they take power",
+  "Child safety advocates hoped TikTok settlement fund would help kids. Trump is using it to remake DC",
+  "Commerce Department was used to move TikTok funds to Trump’s projects"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTBIQ2NqUnd0b3lvVEdaa1o3V0JiMzlsSEQ3ZkNzV002aFExQkxLMTlHeS1xNFB6Wm9NX21ZVDJXcXVWN1JCY0g0SXZsanhOaUpUQnVOT25WcnM1SnJ5NTJVcFkyVnp1UmE1SVdwX2R6Q1JNQ0NaaGp0NFJfbFFvUTgzTERfUjlqLTVoVGNmWF9XY3Y3Z0o40gGcAUFVX3lxTE5GdmhRRUJPWFFJV1FIcmFMZC1sWGE4SjkzcXRZYXJCVzBqWlZWUjRBdjcxSVNQY2FBVVhzRXhneVo3NEdHWjBzYXpLQ2c3NTRLSVpPMjJQU25uaTJ0Uzhwd1VOcXRwX1FxUFVvSVlidjNMdWpvdHZyNm56ZXF2NlJWWlItdkJKZFRpT1pha1NrOWJNYW9iT2ZpSGtzMg?oc=5",
+  "https://www.appropriations.senate.gov/news/minority/appropriators-press-lutnick-on-his-departments-role-in-facilitating-scheme-to-use-300-million-tiktok-settlement-to-fund-trumps-vanity-projects/",
+  "https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292",
+  "https://en.wikipedia.org/wiki/Protecting_Americans_from_Foreign_Adversary_Controlled_Applications_Act",
+  "https://digitalcommons.wcl.american.edu/cgi/viewcontent.cgi?params=%2Fcontext%2Ffacsch_lawrev%2Farticle%2F2249%2F&path_info=The_Judgment_Fund__Americas_Deepest_Pocket___Its_Susceptibility.pdf",
+  "https://www.congress.gov/crs-product/IF13139",
+  "https://tjaglcs.army.mil/Periodicals/The-Army-Lawyer/tal-2024-issue-2/Post/6282/Practice-Notes-Fiscal-Implications-of-Court-and-Administrative-Orders-Settlement-Agreements-and-Civil-Consent-Decrees",
+  "https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/legacy_files/wp-content/uploads/2017/02/Witness-Testimony-Figley-03.02.2017.pdf",
+  "https://www.gao.gov/products/b-251061.2",
+  "https://www.cbsnews.com/news/trumps-triumphal-arch-d-c-makeover-tiktok-settlement/",
+  "https://www.npr.org/2026/11/20/nx-s1-6048675/trump-arch-blocked-arlington",
+  "https://schiff.senate.gov/news/press-releases/news-schiff-padilla-seek-new-answers-from-tiktok-after-company-acknowledges-it-may-have-known-settlement-funds-could-be-used-to-support-trump-arch",
+  "https://www.commerce.gov/news/press-releases/2026/12/us-department-commerce-secretary-howard-lutnick-will-appear-senate",
+  "https://www.washingtonpost.com/technology/2026/12/17/howard-lutnick-testifies-senate-hearing-nvidia-scandal-live-updates/",
+  "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+  "https://www.sec.gov/Archives/edgar/data/1326801/000121465925007546/d514251px14a6g.htm",
+  "https://www.pbs.org/video/sold-tik-tok-1769206570/",
+  "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch",
+  "https://www.nbcnews.com/news/us-news/child-safety-advocates-hoped-tiktok-settlement-money-help-kids-trump-u-rcna614701",
+  "https://www.gao.gov/products/b-56153",
+  "https://www.gao.gov/products/43819",
+  "https://www.gao.gov/assets/b-307319.pdf",
+  "https://www.govinfo.gov/content/pkg/USCODE-2014-title54/pdf/USCODE-2014-title54.pdf",
+  "https://uscode.house.gov/view.xhtml?path=%2Fprelim%40title54&edition=prelim",
+  "https://www.yahoo.com/news/politics/articles/democratic-senators-press-lutnick-over-195444411.html",
+  "https://newrepublic.com/post/219394/howard-lutnick-300-million-donald-trump-arch",
+  "https://thehill.com/homenews/senate/6304761-democrats-press-lutnick-tiktok-settlement-funds/",
+  "https://www.yahoo.com/news/politics/articles/democrats-press-lutnick-tiktok-money-173000683.html",
+  "https://news.jkn.co.kr/editions/english/post/1205635",
+  "https://thedailybs.com/2026/12/28/dems-follow-300-million-tiktok-money-trail-to-trumps-triumphal-arch-now-they-want-answers-from-lutnick/",
+  "https://theworldsignal.com/article/senate-democrats-demand-answers-on-tiktok-settlement-funds-routed-to-d-c-projects",
+  "https://www.ajupress.com/view/20261229081951400",
+  "https://bytewire.news/senate-democrats-ask-lutnick-300-million-tiktok-funds-routed/",
+  "https://www.yahoo.com/news/politics/articles/lutnick-hot-seat-over-300-191059123.html",
+  "https://thehill.com/homenews/6301958-democrats-plan-trump-investigations",
+  "https://wtop.com/national/2026/12/child-safety-advocates-hoped-tiktok-settlement-fund-would-help-kids-trump-is-using-it-to-remake-dc",
+  "https://www.seattletimes.com/nation-world/nation-politics/commerce-department-was-used-to-move-tiktok-funds-to-trumps-projects/"
+ ]
+}
