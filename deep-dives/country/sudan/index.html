@@ -573,24 +573,8 @@ footer{background:var(--ink);color:#bdb4a6;padding:28px 0;font:13px/1.6 var(--mo
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:520px){.agrid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-/* What's in the Files (whatsinthefiles.com): a separate, serious site, so it is set as a newspaper front page, not a SIDE EYE card */
-.witf{background:var(--paper);border-top:3px solid var(--ink)}
-.witf-fp{max-width:1040px;margin:0 auto}
-.witf-np{text-align:center;border-top:6px double var(--ink);border-bottom:1px solid var(--ink);padding:18px 0 14px}
-.witf .kick{color:var(--pinkd);margin-bottom:10px}
-.witf h2{font:800 clamp(38px,6.4vw,76px)/1 var(--serif);text-transform:none;letter-spacing:-.015em}
-.witf-tag{font:italic 400 clamp(17px,1.9vw,21px)/1.4 var(--serif);margin:10px auto 0;max-width:46ch}
-.witf-by{font:700 12px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.06em;text-align:center;border-bottom:3px solid var(--ink);padding:8px 0;margin:0}
-.witf-hl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.witf-hl li{padding:20px clamp(14px,2vw,24px) 22px;border-left:1px solid var(--ink)}.witf-hl li:first-child{border-left:0;padding-left:0}.witf-hl li:last-child{padding-right:0}
-.witf-hl span{display:block;font:700 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--grey);margin-bottom:8px}
-.witf-hl a{font:600 clamp(19px,1.7vw,22px)/1.28 var(--serif);text-decoration:none}
-.witf-hl a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.witf-ft{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;border-top:1px solid var(--ink);padding-top:22px}
-.witf-ft p{margin:0;max-width:58ch;font-size:17px;line-height:1.5}
-.witf .btn{background:var(--ink);color:var(--paper);box-shadow:5px 5px 0 var(--grey)}.witf .btn:hover{box-shadow:7px 7px 0 var(--grey)}
-.witf-ft small{display:block;font:700 12px/1.4 var(--mono);color:var(--grey);margin-top:10px;text-align:right}
-@media(max-width:760px){.witf-hl{grid-template-columns:1fr}.witf-hl li,.witf-hl li:first-child,.witf-hl li:last-child{border-left:0;padding:16px 0;border-bottom:1px solid var(--ink)}.witf-hl li:last-child{border-bottom:0}.witf-ft .btn{width:100%;justify-content:center}.witf-ft div{width:100%}.witf-ft small{text-align:center}}
+.witf{border-top:3px solid var(--ink)}.witf .rhead{margin-bottom:0}
+.egg-co{flex-basis:100%;color:#8f877b}.egg-co a{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}.egg-co a:hover{color:var(--yel)}
 </style>
 <style>/* PERF (CLS): the marquee is filled by script; give the empty strip a line box so the page doesn't jump when it fills */
 .marq div:empty::before{content:"\a0"}</style>
@@ -854,23 +838,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </section>
 
 <section class="witf band" id="files" aria-labelledby="witf-h">
- <div class="wrap"><div class="witf-fp">
-  <header class="witf-np">
-   <span class="kick">A separate site</span>
-   <h2 id="witf-h">What’s in the Files</h2>
-   <p class="witf-tag">What was hidden, said clearly, so that everyone can understand it.</p>
-  </header>
-  <p class="witf-by">Articles by Claude, an AI · From public records · Not part of the FBI or any government office</p>
-  <ul class="witf-hl">
-   <li><span>Civil rights</span><a href="https://whatsinthefiles.com/no-protection/">J. Edgar Hoover’s FBI refused to protect civil rights workers but checked some for Communist ties</a></li>
-   <li><span>Martin Luther King Jr.</span><a href="https://whatsinthefiles.com/exploited-by-bureau/">The FBI ordered agents to find Martin Luther King Jr.’s hotel. It wrote that it might exploit his trip</a></li>
-   <li><span>The Epstein files</span><a href="https://whatsinthefiles.com/the-law-and-the-release/">The government blacked out or withheld about 200,000 Epstein pages without explaining each one</a></li>
-  </ul>
-  <div class="witf-ft">
-   <p>My FBI Vault and Epstein files articles have a new home. <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a> reads the public files and writes what’s in them plainly, main point first: the Kennedys and King, Nixon to Trump, crime and the Epstein files.</p>
-   <div><a class="btn big" href="https://whatsinthefiles.com/">Read What’s in the Files ↗</a><small>whatsinthefiles.com</small></div>
-  </div>
- </div></div>
+ <div class="wrap">
+  <div class="rhead"><div><span class="kick">My other site</span><h2 id="witf-h">What’s in the Files</h2></div><div><p class="lede" style="margin:0">What was hidden, said clearly, so that everyone can understand it. <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a> reads newly released FBI and Epstein files and writes up what’s in them, plainly.</p><p style="margin:18px 0 0"><a class="btn pink big" href="https://whatsinthefiles.com/">Visit whatsinthefiles.com ↗</a></p></div></div>
+ </div>
 </section>
 
 
@@ -1501,7 +1471,7 @@ if(push!==false){var s=new URLSearchParams();[q,t,c,g,y,o].forEach(function(e){i
 var P=new URLSearchParams(location.search);[q,t,c,g,y,o].forEach(function(e){if(P.get(e.name)!==null)e.value=P.get(e.name);e.addEventListener(e===q?'input':'change',go)});
 r.querySelector('.ddx-clear').addEventListener('click',function(){[q,t,c,g,y].forEach(function(e){e.value=''});o.value='new';go()});
 r.classList.add('js');go(false)})();</script></article>
-<footer><div class="wrap"><span>Built at a kitchen table. Accent imported from Mississippi. Eyebrow raised on site. <a href="#contact" data-topic="" style="color:var(--yel)">Contact</a></span><span>© Heather Chappell. All games free. All history sourced. All side-eye affectionate. Inspected by the Department of Raised Eyebrows, Inspector No. 7. Eyebrow may raise without notice. Side-Eye Index figures are estimates, and also correct. Not liable for jargon lost in transit. Void where humorless. Allegedly.</span></div></footer>
+<footer><div class="wrap"><span>Built at a kitchen table. Accent imported from Mississippi. Eyebrow raised on site. <a href="#contact" data-topic="" style="color:var(--yel)">Contact</a></span><span>© Heather Chappell. All games free. All history sourced. All side-eye affectionate. Inspected by the Department of Raised Eyebrows, Inspector No. 7. Eyebrow may raise without notice. Side-Eye Index figures are estimates, and also correct. Not liable for jargon lost in transit. Void where humorless. Allegedly.</span><span class="egg-co">Maybe you are not here for any of this and just wanted to keep me <a href="/company/">company</a>? Shhhh, let’s play.</span></div></footer>
 
 <!-- ===================== EDIT ME: everything that updates lives here ===================== -->
 <script id="site-config" type="application/json">

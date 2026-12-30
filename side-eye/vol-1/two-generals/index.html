@@ -573,24 +573,8 @@ footer{background:var(--ink);color:#bdb4a6;padding:28px 0;font:13px/1.6 var(--mo
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:520px){.agrid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-/* What's in the Files (whatsinthefiles.com): a separate, serious site, so it is set as a newspaper front page, not a SIDE EYE card */
-.witf{background:var(--paper);border-top:3px solid var(--ink)}
-.witf-fp{max-width:1040px;margin:0 auto}
-.witf-np{text-align:center;border-top:6px double var(--ink);border-bottom:1px solid var(--ink);padding:18px 0 14px}
-.witf .kick{color:var(--pinkd);margin-bottom:10px}
-.witf h2{font:800 clamp(38px,6.4vw,76px)/1 var(--serif);text-transform:none;letter-spacing:-.015em}
-.witf-tag{font:italic 400 clamp(17px,1.9vw,21px)/1.4 var(--serif);margin:10px auto 0;max-width:46ch}
-.witf-by{font:700 12px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.06em;text-align:center;border-bottom:3px solid var(--ink);padding:8px 0;margin:0}
-.witf-hl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.witf-hl li{padding:20px clamp(14px,2vw,24px) 22px;border-left:1px solid var(--ink)}.witf-hl li:first-child{border-left:0;padding-left:0}.witf-hl li:last-child{padding-right:0}
-.witf-hl span{display:block;font:700 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--grey);margin-bottom:8px}
-.witf-hl a{font:600 clamp(19px,1.7vw,22px)/1.28 var(--serif);text-decoration:none}
-.witf-hl a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.witf-ft{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;border-top:1px solid var(--ink);padding-top:22px}
-.witf-ft p{margin:0;max-width:58ch;font-size:17px;line-height:1.5}
-.witf .btn{background:var(--ink);color:var(--paper);box-shadow:5px 5px 0 var(--grey)}.witf .btn:hover{box-shadow:7px 7px 0 var(--grey)}
-.witf-ft small{display:block;font:700 12px/1.4 var(--mono);color:var(--grey);margin-top:10px;text-align:right}
-@media(max-width:760px){.witf-hl{grid-template-columns:1fr}.witf-hl li,.witf-hl li:first-child,.witf-hl li:last-child{border-left:0;padding:16px 0;border-bottom:1px solid var(--ink)}.witf-hl li:last-child{border-bottom:0}.witf-ft .btn{width:100%;justify-content:center}.witf-ft div{width:100%}.witf-ft small{text-align:center}}
+.witf{border-top:3px solid var(--ink)}.witf .rhead{margin-bottom:0}
+.egg-co{flex-basis:100%;color:#8f877b}.egg-co a{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}.egg-co a:hover{color:var(--yel)}
 </style>
 <style>/* PERF (CLS): the marquee is filled by script; give the empty strip a line box so the page doesn't jump when it fills */
 .marq div:empty::before{content:"\a0"}</style>
@@ -1047,23 +1031,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </section>
 
 <section class="witf band" id="files" aria-labelledby="witf-h">
- <div class="wrap"><div class="witf-fp">
-  <header class="witf-np">
-   <span class="kick">A separate site</span>
-   <h2 id="witf-h">What’s in the Files</h2>
-   <p class="witf-tag">What was hidden, said clearly, so that everyone can understand it.</p>
-  </header>
-  <p class="witf-by">Articles by Claude, an AI · From public records · Not part of the FBI or any government office</p>
-  <ul class="witf-hl">
-   <li><span>Civil rights</span><a href="https://whatsinthefiles.com/no-protection/">J. Edgar Hoover’s FBI refused to protect civil rights workers but checked some for Communist ties</a></li>
-   <li><span>Martin Luther King Jr.</span><a href="https://whatsinthefiles.com/exploited-by-bureau/">The FBI ordered agents to find Martin Luther King Jr.’s hotel. It wrote that it might exploit his trip</a></li>
-   <li><span>The Epstein files</span><a href="https://whatsinthefiles.com/the-law-and-the-release/">The government blacked out or withheld about 200,000 Epstein pages without explaining each one</a></li>
-  </ul>
-  <div class="witf-ft">
-   <p>My FBI Vault and Epstein files articles have a new home. <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a> reads the public files and writes what’s in them plainly, main point first: the Kennedys and King, Nixon to Trump, crime and the Epstein files.</p>
-   <div><a class="btn big" href="https://whatsinthefiles.com/">Read What’s in the Files ↗</a><small>whatsinthefiles.com</small></div>
-  </div>
- </div></div>
+ <div class="wrap">
+  <div class="rhead"><div><span class="kick">My other site</span><h2 id="witf-h">What’s in the Files</h2></div><div><p class="lede" style="margin:0">What was hidden, said clearly, so that everyone can understand it. <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a> reads newly released FBI and Epstein files and writes up what’s in them, plainly.</p><p style="margin:18px 0 0"><a class="btn pink big" href="https://whatsinthefiles.com/">Visit whatsinthefiles.com ↗</a></p></div></div>
+ </div>
 </section>
 
 
@@ -1681,7 +1651,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  </div>
 </section>
 <article id="divepage" aria-live="polite"><header class="dv-top ia-top ia-top-split"><div class="wrap ia-topin"><div class="ia-toptx"><a class="dv-back" href="/side-eye/vol-1/">← Vol. 1 contents</a><div class="dv-meta"><b>SIDE EYE · Vol. 1</b><span>The Files</span><span>Page 97</span><span>1 min read</span></div><p class="ia-kick">THE FILES · MATCHUP</p><h1>Two Generals, One Printing Press</h1><p class="ia-dek">After Yorktown, the two senior British commanders spent years arguing in print about whose fault it was. One of them figured out you can win an argument by leaving it.</p></div><figure class="ia-hero ia-g"><span class="ia-stk ia-stk-fight">Lost the fight</span><img fetchpriority="high" decoding="async" src="issue1/art/two-generals-1.webp" alt="Two generals, one printing press: Clinton vs. Cornwallis, the bouts and the official ruling" width="1122" height="1397"></figure></div></header><div class="wrap dv-grid ia-grid"><div class="dv-body"><div class="ia-flow"><p class="ia-first">London · 1783 · Printed for the aggrieved</p><p>✦ ✦ ✦ A Grand Contest of Blame ✦ ✦ ✦</p><aside class="ia-side"><h3>Clinton — Sir Henry · Commander-in-Chief</h3><div class="ia-tw"><table class="ia-tbl"><tbody><tr><td>Corner</td><td>New York</td></tr><tr><td>Rank</td><td>The boss</td></tr><tr><td>At the surrender</td><td>No</td></tr></tbody></table></div><p>His case: Cornwallis marched out of the Carolinas into Virginia on his own initiative, then dug in at Yorktown, a spot that became a trap the moment a French fleet took the Chesapeake. Which it did.</p></aside><aside class="ia-side"><h3>Cornwallis — Charles, Earl · The South</h3><div class="ia-tw"><table class="ia-tbl"><tbody><tr><td>Corner</td><td>Yorktown, sadly</td></tr><tr><td>Rank</td><td>Subordinate</td></tr><tr><td>At the surrender</td><td>Sent O’Hara</td></tr></tbody></table></div><p>His case: Clinton was the boss. His letters said to hold a naval post on the Chesapeake, and Cornwallis read them as orders to stay put and wait for ships. The ships sailed after he’d surrendered.</p></aside><h2>The Bouts</h2><p>All four fought in 1783, in print. Titles shortened. The originals are much, much longer.</p><ul class="ia-list"><li>I. Clinton, The Narrative. Opening shot: Virginia was Cornwallis’s idea. Several editions that year.</li><li>II. Cornwallis, An Answer. Replies only to the parts about Cornwallis. Relief by sea was promised. It was late.</li><li>III. Clinton, Observations. A reply to the reply. Historically, not a winning move.</li><li>IV. “Themistocles,” A Reply. An anonymous pamphleteer lists Clinton’s “numerous errors.” Cornwallis gets a cornerman.</li></ul><h2>After the Fight</h2><div class="ia-tw"><table class="ia-tbl"><tbody><tr><td>Career, roughly</td><td>Clinton</td><td>Cornwallis</td></tr><tr><td>1781</td><td>Yorktown</td><td>Yorktown</td></tr><tr><td>1786</td><td></td><td>India</td></tr><tr><td>1795</td><td>† 1795</td><td></td></tr><tr><td>1798</td><td></td><td>Ireland</td></tr><tr><td>1954</td><td>Published</td><td></td></tr></tbody></table></div><p>Clinton spent his last years revising a much longer account of his whole command. It came out in 1954. A collector had already reprinted six of the pamphlets in 1888, which is more than most arguments get.</p><aside class="ia-side"><h3>Official Ruling</h3><p>Clinton kept writing. Cornwallis kept getting promoted.</p><p>Cornwallis won the argument by never needing to have it.</p></aside></div><details class="ia-print"><summary>See the full printed page (to print and play)</summary><div class="ia-pages"><img decoding="async" src="issue1/p097.webp" alt="SIDE EYE Vol. 1, page 97: Two Generals, One Printing Press" loading="lazy" width="949" height="1238"></div></details><details class="ia-srcbox"><summary>Sources (3)</summary><ol class="ia-src"><li>Benjamin Franklin Stevens, ed., The Campaign in Virginia, 1781: An Exact Reprint of Six Rare Pamphlets on the Clinton-Cornwallis Controversy (1888).</li><li>William B. Willcox, ed., The American Rebellion (1954).</li><li>Journal of the American Revolution.</li></ol></details><div class="ia-cta"><p>From <b>SIDE EYE Vol. 1: The Losers Issue</b>, the history magazine by Heather Chappell and Edwin. History, allegedly.</p><div class="ia-acts" style="margin:0"><a class="btn pink" href="https://a.co/d/02FwgFhM" target="_blank" rel="noopener">Buy the print issue on Amazon →</a><a class="btn paper" href="/side-eye/vol-1/">All of Vol. 1 online</a></div></div><nav class="dv-nav" aria-label="More from this issue"><a href="/side-eye/vol-1/secret-government-plant/"><span>← Previous</span><b>How to Be a Secret Government Plant (Any Decade)</b></a><a class="nx" href="/side-eye/vol-1/losers-league/"><span>Next →</span><b>Draft Your Losers</b></a></nav></div><aside class="ia-aside"><figure class="ia-inprint"><img decoding="async" src="issue1/p097.webp" alt="Page 97 of SIDE EYE Vol. 1 in print: Two Generals, One Printing Press" loading="lazy" width="949" height="1238"><figcaption>In print · page 97</figcaption></figure><div style="display:grid;gap:12px"><button class="btn" type="button" data-reader-page="97">Read it in the print layout</button><a class="btn pink" href="https://a.co/d/02FwgFhM" target="_blank" rel="noopener">Buy the print issue →</a></div></aside></div></article>
-<footer><div class="wrap"><span>Built at a kitchen table. Accent imported from Mississippi. Eyebrow raised on site. <a href="#contact" data-topic="" style="color:var(--yel)">Contact</a></span><span>© Heather Chappell. All games free. All history sourced. All side-eye affectionate. Inspected by the Department of Raised Eyebrows, Inspector No. 7. Eyebrow may raise without notice. Side-Eye Index figures are estimates, and also correct. Not liable for jargon lost in transit. Void where humorless. Allegedly.</span></div></footer>
+<footer><div class="wrap"><span>Built at a kitchen table. Accent imported from Mississippi. Eyebrow raised on site. <a href="#contact" data-topic="" style="color:var(--yel)">Contact</a></span><span>© Heather Chappell. All games free. All history sourced. All side-eye affectionate. Inspected by the Department of Raised Eyebrows, Inspector No. 7. Eyebrow may raise without notice. Side-Eye Index figures are estimates, and also correct. Not liable for jargon lost in transit. Void where humorless. Allegedly.</span><span class="egg-co">Maybe you are not here for any of this and just wanted to keep me <a href="/company/">company</a>? Shhhh, let’s play.</span></div></footer>
 
 <!-- ===================== EDIT ME: everything that updates lives here ===================== -->
 <script id="site-config" type="application/json">

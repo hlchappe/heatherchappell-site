@@ -573,24 +573,8 @@ footer{background:var(--ink);color:#bdb4a6;padding:28px 0;font:13px/1.6 var(--mo
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:520px){.agrid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-/* What's in the Files (whatsinthefiles.com): a separate, serious site, so it is set as a newspaper front page, not a SIDE EYE card */
-.witf{background:var(--paper);border-top:3px solid var(--ink)}
-.witf-fp{max-width:1040px;margin:0 auto}
-.witf-np{text-align:center;border-top:6px double var(--ink);border-bottom:1px solid var(--ink);padding:18px 0 14px}
-.witf .kick{color:var(--pinkd);margin-bottom:10px}
-.witf h2{font:800 clamp(38px,6.4vw,76px)/1 var(--serif);text-transform:none;letter-spacing:-.015em}
-.witf-tag{font:italic 400 clamp(17px,1.9vw,21px)/1.4 var(--serif);margin:10px auto 0;max-width:46ch}
-.witf-by{font:700 12px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.06em;text-align:center;border-bottom:3px solid var(--ink);padding:8px 0;margin:0}
-.witf-hl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.witf-hl li{padding:20px clamp(14px,2vw,24px) 22px;border-left:1px solid var(--ink)}.witf-hl li:first-child{border-left:0;padding-left:0}.witf-hl li:last-child{padding-right:0}
-.witf-hl span{display:block;font:700 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--grey);margin-bottom:8px}
-.witf-hl a{font:600 clamp(19px,1.7vw,22px)/1.28 var(--serif);text-decoration:none}
-.witf-hl a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.witf-ft{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;border-top:1px solid var(--ink);padding-top:22px}
-.witf-ft p{margin:0;max-width:58ch;font-size:17px;line-height:1.5}
-.witf .btn{background:var(--ink);color:var(--paper);box-shadow:5px 5px 0 var(--grey)}.witf .btn:hover{box-shadow:7px 7px 0 var(--grey)}
-.witf-ft small{display:block;font:700 12px/1.4 var(--mono);color:var(--grey);margin-top:10px;text-align:right}
-@media(max-width:760px){.witf-hl{grid-template-columns:1fr}.witf-hl li,.witf-hl li:first-child,.witf-hl li:last-child{border-left:0;padding:16px 0;border-bottom:1px solid var(--ink)}.witf-hl li:last-child{border-bottom:0}.witf-ft .btn{width:100%;justify-content:center}.witf-ft div{width:100%}.witf-ft small{text-align:center}}
+.witf{border-top:3px solid var(--ink)}.witf .rhead{margin-bottom:0}
+.egg-co{flex-basis:100%;color:#8f877b}.egg-co a{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}.egg-co a:hover{color:var(--yel)}
 </style>
 <style>/* PERF (CLS): the marquee is filled by script; give the empty strip a line box so the page doesn't jump when it fills */
 .marq div:empty::before{content:"\a0"}</style>
@@ -1048,23 +1032,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </section>
 
 <section class="witf band" id="files" aria-labelledby="witf-h">
- <div class="wrap"><div class="witf-fp">
-  <header class="witf-np">
-   <span class="kick">A separate site</span>
-   <h2 id="witf-h">What’s in the Files</h2>
-   <p class="witf-tag">What was hidden, said clearly, so that everyone can understand it.</p>
-  </header>
-  <p class="witf-by">Articles by Claude, an AI · From public records · Not part of the FBI or any government office</p>
-  <ul class="witf-hl">
-   <li><span>Civil rights</span><a href="https://whatsinthefiles.com/no-protection/">J. Edgar Hoover’s FBI refused to protect civil rights workers but checked some for Communist ties</a></li>
-   <li><span>Martin Luther King Jr.</span><a href="https://whatsinthefiles.com/exploited-by-bureau/">The FBI ordered agents to find Martin Luther King Jr.’s hotel. It wrote that it might exploit his trip</a></li>
-   <li><span>The Epstein files</span><a href="https://whatsinthefiles.com/the-law-and-the-release/">The government blacked out or withheld about 200,000 Epstein pages without explaining each one</a></li>
-  </ul>
-  <div class="witf-ft">
-   <p>My FBI Vault and Epstein files articles have a new home. <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a> reads the public files and writes what’s in them plainly, main point first: the Kennedys and King, Nixon to Trump, crime and the Epstein files.</p>
-   <div><a class="btn big" href="https://whatsinthefiles.com/">Read What’s in the Files ↗</a><small>whatsinthefiles.com</small></div>
-  </div>
- </div></div>
+ <div class="wrap">
+  <div class="rhead"><div><span class="kick">My other site</span><h2 id="witf-h">What’s in the Files</h2></div><div><p class="lede" style="margin:0">What was hidden, said clearly, so that everyone can understand it. <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a> reads newly released FBI and Epstein files and writes up what’s in them, plainly.</p><p style="margin:18px 0 0"><a class="btn pink big" href="https://whatsinthefiles.com/">Visit whatsinthefiles.com ↗</a></p></div></div>
+ </div>
 </section>
 
 
@@ -1682,7 +1652,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  </div>
 </section>
 <article id="divepage" aria-live="polite"><header class="dv-top ia-top"><div class="wrap ia-topin"><div class="ia-toptx"><a class="dv-back" href="/side-eye/vol-1/">← Vol. 1 contents</a><div class="dv-meta"><b>SIDE EYE · Vol. 1</b><span>Out Back</span><span>Page 111</span><span>1 min read</span></div><p class="ia-kick">THE BACK OF THE BACK OF THE BOOK</p><h1>The Trophy Case</h1><p class="ia-dek">Real prizes, really awarded, for coming in last. History’s losers would like a word with the people who get these.</p></div></div></header><div class="wrap ia-splash"><figure class="ia-fig ia-fig-wide ia-g"><span class="ia-stk ia-stk-play">Play along</span><img fetchpriority="high" decoding="async" src="issue1/art/trophy-case-1.webp" alt="The trophy case: lantern rouge, the lowsman, nul points, the razzie, the sacko" width="964" height="570"></figure></div><div class="wrap dv-grid ia-grid"><div class="dv-body"><div class="ia-flow"><aside class="ia-side"><h3>Answers Below</h3><p>Turn the book upside down. Losers see the world from a different angle.</p><p>The answers printed upside down on this page belong to A Quiz That Doesn’t Like You (pp. 106–107), Crack the Losers’ Code (p. 109) and Find the Outsider (p. 108); they appear with those pieces.</p></aside><ul class="ia-list"><li>Lanterne Rouge · Tour de France: The red lantern goes to the rider who finishes the Tour dead last, named for the light on the back of a train’s last car. You still have to ride every mile to get it.</li><li>The Lowsman · NFL Draft: The last pick in the draft is crowned “Mr. Irrelevant” and gets a trophy of a player fumbling the ball. Then a week of parties.</li><li>Nul Points · Eurovision: A song so unloved that no country gave it a single point. Fans keep a list, the way other people keep a list of champions.</li><li>The Razzie · Hollywood: Halle Berry showed up in 2005 to accept her Worst Actress award for Catwoman, holding her Oscar in the other hand.</li><li>The Sacko · Your fantasy league: Last place takes home a trophy and the shame that comes with it. Ours is a plunger in a goblet. See page 4.</li></ul><h2>And in the Overflow Cabinet</h2><ul class="ia-list"><li>The Wooden Spoon · Cambridge, 1800s–1909: For the worst math score that still passed: a wooden spoon lowered from the gallery on strings. The last one was an oar.</li><li>The Lottery Ball · NBA: Finish with the worst record and you get the best odds at next year’s top pick: 14%. Losing, rewarded in Ping-Pong balls.</li><li>The Booby Prize · Michigan card parties, 1880s: One unlucky loser went home with a live mouse in a box. Nobody recorded what the mouse thought.</li></ul></div><details class="ia-print"><summary>See the full printed page (to print and play)</summary><div class="ia-pages"><img decoding="async" src="issue1/p111.webp" alt="SIDE EYE Vol. 1, page 111: The Trophy Case" loading="lazy" width="949" height="1238"></div></details><details class="ia-srcbox"><summary>Sources (4)</summary><ol class="ia-src"><li>The Lanterne Rouge, Mr. Irrelevant, nul points, the Razzies (including Halle Berry’s 2005 acceptance) and the Sacko are widely reported.</li><li>Word Histories, “Wooden spoon” origin. https://wordhistories.net/2017/12/09/wooden-spoon-origin/</li><li>Hear the Boat Sing, “Cuthbert Lempriere Holthouse: the man with the last wooden spoon.” https://heartheboatsing.com/2020/09/24/cuthbert-lempriere-holthouse-the-man-with-the-last-wooden-spoon/</li><li>Wordorigins.org, “Booby.” https://www.wordorigins.org/big-list-entries/booby</li></ol></details><div class="ia-cta"><p>From <b>SIDE EYE Vol. 1: The Losers Issue</b>, the history magazine by Heather Chappell and Edwin. History, allegedly.</p><div class="ia-acts" style="margin:0"><a class="btn pink" href="https://a.co/d/02FwgFhM" target="_blank" rel="noopener">Buy the print issue on Amazon →</a><a class="btn paper" href="/side-eye/vol-1/">All of Vol. 1 online</a></div></div><nav class="dv-nav" aria-label="More from this issue"><a href="/side-eye/vol-1/betamax/"><span>← Previous</span><b>The Better Tape Lost.</b></a></nav></div><aside class="ia-aside"><figure class="ia-inprint"><img decoding="async" src="issue1/p111.webp" alt="Page 111 of SIDE EYE Vol. 1 in print: The Trophy Case" loading="lazy" width="949" height="1238"><figcaption>In print · page 111</figcaption></figure><div style="display:grid;gap:12px"><button class="btn" type="button" data-reader-page="111">Read it in the print layout</button><a class="btn pink" href="https://a.co/d/02FwgFhM" target="_blank" rel="noopener">Buy the print issue →</a></div></aside></div></article>
-<footer><div class="wrap"><span>Built at a kitchen table. Accent imported from Mississippi. Eyebrow raised on site. <a href="#contact" data-topic="" style="color:var(--yel)">Contact</a></span><span>© Heather Chappell. All games free. All history sourced. All side-eye affectionate. Inspected by the Department of Raised Eyebrows, Inspector No. 7. Eyebrow may raise without notice. Side-Eye Index figures are estimates, and also correct. Not liable for jargon lost in transit. Void where humorless. Allegedly.</span></div></footer>
+<footer><div class="wrap"><span>Built at a kitchen table. Accent imported from Mississippi. Eyebrow raised on site. <a href="#contact" data-topic="" style="color:var(--yel)">Contact</a></span><span>© Heather Chappell. All games free. All history sourced. All side-eye affectionate. Inspected by the Department of Raised Eyebrows, Inspector No. 7. Eyebrow may raise without notice. Side-Eye Index figures are estimates, and also correct. Not liable for jargon lost in transit. Void where humorless. Allegedly.</span><span class="egg-co">Maybe you are not here for any of this and just wanted to keep me <a href="/company/">company</a>? Shhhh, let’s play.</span></div></footer>
 
 <!-- ===================== EDIT ME: everything that updates lives here ===================== -->
 <script id="site-config" type="application/json">
