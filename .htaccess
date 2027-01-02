@@ -22,7 +22,11 @@ RewriteRule ^(innercave|refraction|longhall|shadowcount|switchback|fields|gluedc
 RewriteRule ^fbi-vault-surprises/?(?:index\.html)?$ https://whatsinthefiles.com/ [NC,R=301,L]
 RewriteRule ^fbi-vault-surprises/the-one-who-got-away(?:/.*)?$ https://whatsinthefiles.com/north-fox-island-deep-dive/ [NC,R=301,L]
 # six Watergate briefs not on the new site yet: send them to its Watergate page
-RewriteRule ^fbi-vault-surprises/(day-one-log|five-missing-telephones|home-movie|mi5-source|stapled-five-ways|sweep-the-grand-jury)(?:/.*)?$ https://whatsinthefiles.com/watergate/ [NC,R=301,L]
+RewriteRule ^fbi-vault-surprises/day-one-log(?:/.*)?$ https://whatsinthefiles.com/thought-it-was-a-bomb/ [NC,R=301,L]
+RewriteRule ^fbi-vault-surprises/five-missing-telephones(?:/.*)?$ https://whatsinthefiles.com/martha-mitchell-calls/ [NC,R=301,L]
+RewriteRule ^fbi-vault-surprises/(home-movie|mi5-source)(?:/.*)?$ https://whatsinthefiles.com/one-quarter-lie/ [NC,R=301,L]
+RewriteRule ^fbi-vault-surprises/stapled-five-ways(?:/.*)?$ https://whatsinthefiles.com/felt-stops-the-leaks/ [NC,R=301,L]
+RewriteRule ^fbi-vault-surprises/sweep-the-grand-jury(?:/.*)?$ https://whatsinthefiles.com/burned-at-the-farm/ [NC,R=301,L]
 RewriteRule ^fbi-vault-surprises/topic-jack-ruby(?:/.*)?$ https://whatsinthefiles.com/jfk/ [NC,R=301,L]
 RewriteRule ^fbi-vault-surprises/topic-john-wayne-gacy(?:/.*)?$ https://whatsinthefiles.com/gacy-hannibal/ [NC,R=301,L]
 RewriteRule ^fbi-vault-surprises/topic-more-from-the-vault(?:/.*)?$ https://whatsinthefiles.com/all-stories/ [NC,R=301,L]
